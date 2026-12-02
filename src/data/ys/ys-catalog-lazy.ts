@@ -1,4 +1,5 @@
 import { readCatalogJson } from "@/data/catalog-json";
+import { discountProductPrices } from "@/data/product-utils";
 import type { Product } from "@/data/product-types";
 
 /**
@@ -12,7 +13,7 @@ let shoesCached: Product[] | null = null;
 
 export function getYsCatalogProducts(): Product[] {
   if (!cached) {
-    cached = readCatalogJson("ys/ys-catalog.json");
+    cached = discountProductPrices(readCatalogJson("ys/ys-catalog.json"));
   }
   return cached;
 }
@@ -20,7 +21,7 @@ export function getYsCatalogProducts(): Product[] {
 /** Bags-only YS slice — bags brand clicks must not parse the full YS catalogue. */
 export function getYsBagsCatalogProducts(): Product[] {
   if (!bagsCached) {
-    bagsCached = readCatalogJson("ys/ys-bags-catalog.json");
+    bagsCached = discountProductPrices(readCatalogJson("ys/ys-bags-catalog.json"));
   }
   return bagsCached;
 }
@@ -28,7 +29,7 @@ export function getYsBagsCatalogProducts(): Product[] {
 /** Shoes-only YS slice — shoes brand clicks must not parse the full YS catalogue. */
 export function getYsShoesCatalogProducts(): Product[] {
   if (!shoesCached) {
-    shoesCached = readCatalogJson("ys/ys-shoes-catalog.json");
+    shoesCached = discountProductPrices(readCatalogJson("ys/ys-shoes-catalog.json"));
   }
   return shoesCached;
 }

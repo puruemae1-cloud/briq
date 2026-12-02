@@ -1,6 +1,7 @@
 import type { Product } from "@/data/product-types";
 import { expandSubcategoryFilter } from "@/data/categories";
 import { dropMissingImages, readCatalogJson } from "@/data/catalog-json";
+import { discountProductPrices } from "@/data/product-utils";
 import { isYsShopSub } from "@/data/ys/ys-catalog-lazy";
 
 /**
@@ -114,6 +115,11 @@ const SHOES_BRAND_KEYS: BrandCatalogKey[] = [
   "mc",
   "fl",
 ];
+
+/** Wrap a loader so its output carries the extra site discount (cached once per key). */
+function discounted(load: Loader): Loader {
+  return () => discountProductPrices(load());
+}
 
 function cached(
   map: Map<BrandCatalogKey, Product[]>,
@@ -247,7 +253,7 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
 };
 
 export function loadBrandCatalog(key: BrandCatalogKey): Product[] {
-  return cached(cache, key, LOADERS[key]);
+  return cached(cache, key, discounted(LOADERS[key]));
 }
 
 /** Bags-only loaders — keep bags brand clicks ~same TTFB regardless of RTW/acc size. */
@@ -293,7 +299,7 @@ const BAGS_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
 export function loadBrandBagsCatalog(key: BrandCatalogKey): Product[] {
   const loader = BAGS_LOADERS[key];
   if (!loader) return [];
-  return cached(bagsCache, key, loader);
+  return cached(bagsCache, key, discounted(loader));
 }
 
 export function loadAllBagsCatalogs(): Product[] {
@@ -352,7 +358,7 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
 export function loadBrandShoesCatalog(key: BrandCatalogKey): Product[] {
   const loader = SHOES_LOADERS[key];
   if (!loader) return [];
-  return cached(shoesCache, key, loader);
+  return cached(shoesCache, key, discounted(loader));
 }
 
 export function loadAllShoesCatalogs(): Product[] {

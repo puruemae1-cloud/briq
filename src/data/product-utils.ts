@@ -8,6 +8,32 @@ export function applySitePrice(krw: number): number {
   return Math.round((krw * SITE_PRICE_FACTOR) / 1_000) * 1_000;
 }
 
+/** Extra site-wide 5% off on top of SITE_PRICE_FACTOR (applied once, at catalogue load). */
+export const EXTRA_SITE_DISCOUNT = 0.95;
+
+export function applyExtraSiteDiscount(krw: number): number {
+  if (!krw || krw <= 0) return krw ?? 0;
+  return Math.round((krw * EXTRA_SITE_DISCOUNT) / 1_000) * 1_000;
+}
+
+/** Returns new product objects with price and variant prices discounted. Never mutates input. */
+export function discountProductPrices<T extends Product>(list: T[]): T[] {
+  return list.map((p) => {
+    const next: T = { ...p };
+    if (typeof p.price === "number" && p.price > 0) {
+      next.price = applyExtraSiteDiscount(p.price);
+    }
+    if (p.variants && p.variants.length > 0) {
+      next.variants = p.variants.map((v) =>
+        typeof v.price === "number" && v.price > 0
+          ? { ...v, price: applyExtraSiteDiscount(v.price) }
+          : v,
+      );
+    }
+    return next;
+  });
+}
+
 /** KRW = applySitePrice(round_만원(GBP × 2100 × 1.05 + 200,000)) */
 export function gbpToBriqKrw(gbp: number) {
   const base = Math.round((gbp * 2100 * 1.05 + 200_000) / 10_000) * 10_000;
@@ -32,7 +58,7 @@ export function productDisplayPrice(
     .filter((p): p is number => typeof p === "number" && p > 0);
   if (variantPrices.length > 0) return Math.min(...variantPrices);
   if (product.gbpPrice != null && product.gbpPrice > 0) {
-    return gbpToBriqKrw(product.gbpPrice);
+    return applyExtraSiteDiscount(gbpToBriqKrw(product.gbpPrice));
   }
   return 0;
 }
