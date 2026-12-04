@@ -148,21 +148,13 @@
     "gbpPrice": 36,
     "gbpListPrice": 36,
     "colours": [
-      "Sea Salt",
-      "Lt Renegade / Renegade"
+      "Lt Renegade / Renegade",
+      "Sea Salt"
     ],
     "sizes": [
       "NA"
     ],
     "colourImages": {
-      "Sea Salt": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Back.jpg"
-      ],
       "Lt Renegade / Renegade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Lt-Renegade-Renegade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Lt-Renegade-Renegade-Front-View.jpg",
@@ -170,12 +162,20 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Lt-Renegade-Renegade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Lt-Renegade-Renegade-Back-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Lt-Renegade-Renegade-Back.jpg"
+      ],
+      "Sea Salt": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010184-Sinsolo-Bandana-Sea-Salt-Back.jpg"
       ]
     },
     "variants": [
       {
-        "variantSku": "X000010184004",
-        "color": "Sea Salt",
+        "variantSku": "X000010184006",
+        "color": "Lt Renegade / Renegade",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -183,8 +183,8 @@
         "gbpListPrice": 36
       },
       {
-        "variantSku": "X000010184006",
-        "color": "Lt Renegade / Renegade",
+        "variantSku": "X000010184004",
+        "color": "Sea Salt",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -606,7 +606,8 @@
       "label": "Weight",
       "value": "62g / 2.2 oz"
     },
-    "has3d": false
+    "has3d": false,
+    "error": "no product"
   },
   "X000009489": {
     "url": "https://arcteryx.com/gb/en/shop/aerios-5-panel-cap-9489",
@@ -765,8 +766,8 @@
         "variantSku": "X000010468002",
         "color": "Black",
         "size": "M",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 23,
         "gbpListPrice": 23
       },
@@ -774,8 +775,8 @@
         "variantSku": "X000010468008",
         "color": "White",
         "size": "XL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 23,
         "gbpListPrice": 23
       },
@@ -801,8 +802,8 @@
         "variantSku": "X000010468001",
         "color": "Black",
         "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 23,
         "gbpListPrice": 23
       },
@@ -828,8 +829,8 @@
         "variantSku": "X000010468005",
         "color": "White",
         "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 23,
         "gbpListPrice": 23
       }
@@ -882,10 +883,11 @@
     "gbpPrice": 55,
     "gbpListPrice": 55,
     "colours": [
-      "Nucleus / Mongoose",
       "Blurple / Kasumi",
+      "Sea Salt / Kasumi",
       "Lt Renegade / Rose",
       "Ultima / Aquaculture",
+      "Mongoose / Rune",
       "24K Black",
       "Orca",
       "Solitude / Arctic Silk"
@@ -894,19 +896,19 @@
       "NA"
     ],
     "colourImages": {
-      "Nucleus / Mongoose": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Nucleus-Mongoose-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Nucleus-Mongoose-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Nucleus-Mongoose-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Nucleus-Mongoose-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Nucleus-Mongoose-Side-View.jpg"
-      ],
       "Blurple / Kasumi": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Front-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Hover.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Blurple-Kasumi-Back-View.jpg"
+      ],
+      "Sea Salt / Kasumi": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Sea-Salt-Kasumi-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Sea-Salt-Kasumi-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Sea-Salt-Kasumi-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Sea-Salt-Kasumi-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Sea-Salt-Kasumi-Back-View.jpg"
       ],
       "Lt Renegade / Rose": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Lt-Renegade-Rose-Front.jpg",
@@ -921,6 +923,13 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Ultima-Aquaculture-Hover.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Ultima-Aquaculture-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Ultima-Aquaculture-Back-View.jpg"
+      ],
+      "Mongoose / Rune": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Mongoose-Rune-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Mongoose-Rune-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Mongoose-Rune-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Mongoose-Rune-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-Mongoose-Rune-Back-View.jpg"
       ],
       "24K Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000006756-Bird-Head-Toque-24K-Black-Front.jpg",
@@ -946,20 +955,20 @@
     },
     "variants": [
       {
-        "variantSku": "X000006756042",
-        "color": "Nucleus / Mongoose",
+        "variantSku": "X000006756038",
+        "color": "Blurple / Kasumi",
         "size": "NA",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
       {
-        "variantSku": "X000006756038",
-        "color": "Blurple / Kasumi",
+        "variantSku": "X000006756043",
+        "color": "Sea Salt / Kasumi",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -982,6 +991,15 @@
         "gbpListPrice": 55
       },
       {
+        "variantSku": "X000006756040",
+        "color": "Mongoose / Rune",
+        "size": "NA",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
+        "gbpPrice": 55,
+        "gbpListPrice": 55
+      },
+      {
         "variantSku": "X000006756029",
         "color": "24K Black",
         "size": "NA",
@@ -994,8 +1012,8 @@
         "variantSku": "X000006756004",
         "color": "Orca",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -2145,27 +2163,18 @@
     "url": "https://arcteryx.com/gb/en/shop/bird-word-cap-9463",
     "title": "Bird Word Cap",
     "tagline": "Adjustable, sweat-wicking six-panel ball cap for hikes and climbs.",
-    "gbpPrice": 31.5,
+    "gbpPrice": 45,
     "gbpListPrice": 45,
     "colours": [
-      "Cosmic Bloom",
       "Mongoose",
-      "24K Black",
-      "Lt Renegade"
+      "Lt Renegade",
+      "24K Black"
     ],
     "sizes": [
       "SM",
       "LXL"
     ],
     "colourImages": {
-      "Cosmic Bloom": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009463-Bird-Word-Cap-Cosmic-Bloom-Back.jpg"
-      ],
       "Mongoose": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Mongoose-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Mongoose-Front-View.jpg",
@@ -2174,14 +2183,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Mongoose-Back-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Mongoose-Back.jpg"
       ],
-      "24K Black": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Back.jpg"
-      ],
       "Lt Renegade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Lt-Renegade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Lt-Renegade-Front-View.jpg",
@@ -2189,24 +2190,32 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Lt-Renegade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Lt-Renegade-Back-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-Lt-Renegade-Back.jpg"
+      ],
+      "24K Black": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009463-Bird-Word-Cap-24K-Black-Back.jpg"
       ]
     },
     "variants": [
-      {
-        "variantSku": "X000009463027",
-        "color": "Cosmic Bloom",
-        "size": "LXL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 31.5,
-        "gbpListPrice": 45
-      },
       {
         "variantSku": "X000009463035",
         "color": "Mongoose",
         "size": "LXL",
         "stockStatus": "OutOfStock",
         "inStock": false,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
+        "variantSku": "X000009463033",
+        "color": "Lt Renegade",
+        "size": "LXL",
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -2229,29 +2238,20 @@
         "gbpListPrice": 45
       },
       {
-        "variantSku": "X000009463007",
-        "color": "24K Black",
-        "size": "LXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
-        "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000009463033",
-        "color": "Lt Renegade",
-        "size": "LXL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
         "variantSku": "X000009463032",
         "color": "Lt Renegade",
         "size": "SM",
         "stockStatus": "InStock",
         "inStock": true,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
+        "variantSku": "X000009463007",
+        "color": "24K Black",
+        "size": "LXL",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       }
@@ -2385,8 +2385,8 @@
         "variantSku": "X000010464021",
         "color": "Mongoose",
         "size": "S",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2421,8 +2421,8 @@
         "variantSku": "X000010464013",
         "color": "Kasumi",
         "size": "S",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2439,8 +2439,8 @@
         "variantSku": "X000010464014",
         "color": "Kasumi",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2493,8 +2493,8 @@
         "variantSku": "X000010464024",
         "color": "Mongoose",
         "size": "XL",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       }
@@ -2547,9 +2547,9 @@
     "gbpPrice": 70,
     "gbpListPrice": 70,
     "colours": [
+      "Bracken",
       "Dk Stratus",
-      "Black",
-      "Bracken"
+      "Black"
     ],
     "sizes": [
       "XXS",
@@ -2561,6 +2561,11 @@
       "XXL"
     ],
     "colourImages": {
+      "Bracken": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Back.jpg"
+      ],
       "Dk Stratus": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Dk-Stratus-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Dk-Stratus-Hover.jpg",
@@ -2570,18 +2575,49 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Black-Hover.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Black-Back.jpg"
-      ],
-      "Bracken": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009934-Venta-Glove-Bracken-Back.jpg"
       ]
     },
     "variants": [
       {
+        "variantSku": "X000009934039",
+        "color": "Bracken",
+        "size": "S",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
+        "variantSku": "X000009934040",
+        "color": "Bracken",
+        "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
+        "variantSku": "X000009934043",
+        "color": "Bracken",
+        "size": "XXL",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
         "variantSku": "X000009934026",
         "color": "Dk Stratus",
         "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
+        "variantSku": "X000009934037",
+        "color": "Bracken",
+        "size": "XXS",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 70,
@@ -2606,6 +2642,15 @@
         "gbpListPrice": 70
       },
       {
+        "variantSku": "X000009934041",
+        "color": "Bracken",
+        "size": "L",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
         "variantSku": "X000009934029",
         "color": "Dk Stratus",
         "size": "XXL",
@@ -2618,6 +2663,24 @@
         "variantSku": "X000009934019",
         "color": "Black",
         "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
+        "variantSku": "X000009934042",
+        "color": "Bracken",
+        "size": "XL",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
+        "variantSku": "X000009934038",
+        "color": "Bracken",
+        "size": "XS",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 70,
@@ -2672,8 +2735,8 @@
         "variantSku": "X000009934016",
         "color": "Black",
         "size": "XXS",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -2690,8 +2753,8 @@
         "variantSku": "X000009934022",
         "color": "Black",
         "size": "XXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -2699,69 +2762,6 @@
         "variantSku": "X000009934028",
         "color": "Dk Stratus",
         "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934039",
-        "color": "Bracken",
-        "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934040",
-        "color": "Bracken",
-        "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934043",
-        "color": "Bracken",
-        "size": "XXL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934037",
-        "color": "Bracken",
-        "size": "XXS",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934041",
-        "color": "Bracken",
-        "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934042",
-        "color": "Bracken",
-        "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000009934038",
-        "color": "Bracken",
-        "size": "XS",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 70,
@@ -3099,7 +3099,7 @@
         "variantSku": "X000010462005",
         "color": "White",
         "size": "S",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 22,
         "gbpListPrice": 22
@@ -3242,42 +3242,6 @@
         "gbpListPrice": 27
       },
       {
-        "variantSku": "X000010461003",
-        "color": "Black/Graphite",
-        "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010461009",
-        "color": "White / Black",
-        "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010461002",
-        "color": "Black/Graphite",
-        "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010461012",
-        "color": "White / Black",
-        "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
         "variantSku": "X000010461015",
         "color": "Larch",
         "size": "L",
@@ -3296,8 +3260,44 @@
         "gbpListPrice": 27
       },
       {
+        "variantSku": "X000010461003",
+        "color": "Black/Graphite",
+        "size": "L",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
         "variantSku": "X000010461016",
         "color": "Larch",
+        "size": "XL",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010461009",
+        "color": "White / Black",
+        "size": "S",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010461002",
+        "color": "Black/Graphite",
+        "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010461012",
+        "color": "White / Black",
         "size": "XL",
         "stockStatus": "InStock",
         "inStock": true,
@@ -3429,8 +3429,8 @@
         "variantSku": "X000010178007",
         "color": "Black",
         "size": "XXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 110,
         "gbpListPrice": 110
       }
@@ -3525,7 +3525,9 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Fabric-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Front-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Back-View.jpg"
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/S27-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Fabric-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/S27-X000010463-Merino-Wool-Mid-Bird-Sock-Larch-Hover.jpg"
       ]
     },
     "variants": [
@@ -3566,11 +3568,38 @@
         "gbpListPrice": 27
       },
       {
+        "variantSku": "X000010463019",
+        "color": "Larch",
+        "size": "L",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010463017",
+        "color": "Larch",
+        "size": "S",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
         "variantSku": "X000010463007",
         "color": "White/Pearl Gray",
         "size": "L",
         "stockStatus": "InStock",
         "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010463020",
+        "color": "Larch",
+        "size": "XL",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3593,45 +3622,18 @@
         "gbpListPrice": 27
       },
       {
-        "variantSku": "X000010463004",
-        "color": "Black / White",
-        "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010463019",
-        "color": "Larch",
-        "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010463017",
-        "color": "Larch",
-        "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
-        "variantSku": "X000010463020",
-        "color": "Larch",
-        "size": "XL",
-        "stockStatus": "LowStock",
-        "inStock": true,
-        "gbpPrice": 27,
-        "gbpListPrice": 27
-      },
-      {
         "variantSku": "X000010463018",
         "color": "Larch",
         "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 27,
+        "gbpListPrice": 27
+      },
+      {
+        "variantSku": "X000010463004",
+        "color": "Black / White",
+        "size": "XL",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 27,
@@ -3723,8 +3725,8 @@
         "variantSku": "X000007284002",
         "color": "Black",
         "size": "LXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 40,
         "gbpListPrice": 40
       },
@@ -3732,8 +3734,8 @@
         "variantSku": "X000007284021",
         "color": "Dark Jade",
         "size": "SM",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 40,
         "gbpListPrice": 40
       },
@@ -3870,7 +3872,7 @@
         "variantSku": "X000009935036",
         "color": "Dk Stratus / Black",
         "size": "XXL",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
@@ -4421,8 +4423,8 @@
         "variantSku": "X000010467008",
         "color": "White",
         "size": "XL",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 22,
         "gbpListPrice": 22
       },
@@ -4767,7 +4769,8 @@
       "label": "Weight",
       "value": "71g / 2.5 oz"
     },
-    "has3d": false
+    "has3d": false,
+    "error": "no product"
   },
   "XH00002055": {
     "url": "https://arcteryx.com/gb/en/shop/nu-technical-detergent",
@@ -4876,6 +4879,33 @@
         "gbpListPrice": 36
       },
       {
+        "variantSku": "X000006583002",
+        "color": "Black",
+        "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 36,
+        "gbpListPrice": 36
+      },
+      {
+        "variantSku": "X000006583005",
+        "color": "Black",
+        "size": "L",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 36,
+        "gbpListPrice": 36
+      },
+      {
+        "variantSku": "X000006583004",
+        "color": "Black",
+        "size": "S",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 36,
+        "gbpListPrice": 36
+      },
+      {
         "variantSku": "X000006583058",
         "color": "Dark Jade",
         "size": "M",
@@ -4899,33 +4929,6 @@
         "size": "S",
         "stockStatus": "InStock",
         "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000006583002",
-        "color": "Black",
-        "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000006583005",
-        "color": "Black",
-        "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000006583004",
-        "color": "Black",
-        "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -5147,13 +5150,12 @@
     "url": "https://arcteryx.com/gb/en/shop/mantis-26-backpack-0643",
     "title": "Mantis 26 Backpack",
     "tagline": "Comfortable, streamlined, highly versatile 26L pack made with recycled materials.",
-    "gbpPrice": 112,
+    "gbpPrice": 140,
     "gbpListPrice": 140,
     "colours": [
       "Black",
       "Stratus / Blk Sapphire",
       "Renegade",
-      "Nucleus",
       "Dark Jade / Mongoose"
     ],
     "sizes": [
@@ -5196,18 +5198,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Renegade-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Renegade-Side.jpg"
       ],
-      "Nucleus": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Nucleus-Side.jpg"
-      ],
       "Dark Jade / Mongoose": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Dark-Jade-Mongoose-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010643-Mantis-26-Backpack-Dark-Jade-Mongoose-Back.jpg",
@@ -5247,15 +5237,6 @@
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 140,
-        "gbpListPrice": 140
-      },
-      {
-        "variantSku": "X000010643012",
-        "color": "Nucleus",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 112,
         "gbpListPrice": 140
       },
       {
@@ -5337,41 +5318,33 @@
     "url": "https://arcteryx.com/gb/en/shop/mantis-2-waist-pack-8973",
     "title": "Mantis 2 Waist Pack",
     "tagline": "Smart organization in a 2.5L bag that carries on the waist or over the shoulder.",
-    "gbpPrice": 36,
+    "gbpPrice": 45,
     "gbpListPrice": 45,
     "colours": [
-      "Rune",
-      "Stone Red",
-      "Bracken",
-      "Headwaters",
-      "Nucleus",
-      "Renegade",
       "Sea Salt",
+      "Bracken",
+      "Night Shade",
       "Dark Jade",
       "Kasumi",
+      "Nucleus",
+      "Renegade",
       "24K Black"
     ],
     "sizes": [
       "NA"
     ],
     "colourImages": {
-      "Rune": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Rune-Full-Body.jpg"
-      ],
-      "Stone Red": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Stone-Red-Full-Body.jpg"
+      "Sea Salt": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Internal-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Detail-1.jpg"
       ],
       "Bracken": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Bracken-Front.jpg",
@@ -5385,47 +5358,14 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Bracken-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Bracken-Detail-2.jpg"
       ],
-      "Headwaters": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000008973-Mantis-2-Waist-Pack-Headwaters-Detail-1.jpg"
-      ],
-      "Nucleus": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Detail-1.jpg"
-      ],
-      "Renegade": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Detail-1.jpg"
-      ],
-      "Sea Salt": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Internal-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Sea-Salt-Detail-1.jpg"
+      "Night Shade": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Night-Shade-Detail-1.jpg"
       ],
       "Dark Jade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Dark-Jade-Front.jpg",
@@ -5451,6 +5391,28 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Kasumi-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Kasumi-Detail-1.jpg"
       ],
+      "Nucleus": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Nucleus-Detail-1.jpg"
+      ],
+      "Renegade": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Detail-1.jpg"
+      ],
       "24K Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Back.jpg",
@@ -5466,21 +5428,12 @@
     },
     "variants": [
       {
-        "variantSku": "X000008973036",
-        "color": "Rune",
+        "variantSku": "X000008973050",
+        "color": "Sea Salt",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000008973040",
-        "color": "Stone Red",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
+        "gbpPrice": 45,
         "gbpListPrice": 45
       },
       {
@@ -5493,35 +5446,8 @@
         "gbpListPrice": 45
       },
       {
-        "variantSku": "X000008973041",
-        "color": "Headwaters",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000008973048",
-        "color": "Nucleus",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000008973049",
-        "color": "Renegade",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000008973050",
-        "color": "Sea Salt",
+        "variantSku": "X000008973047",
+        "color": "Night Shade",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5540,6 +5466,24 @@
       {
         "variantSku": "X000008973044",
         "color": "Kasumi",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
+        "variantSku": "X000008973048",
+        "color": "Nucleus",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
+        "variantSku": "X000008973049",
+        "color": "Renegade",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5832,44 +5776,21 @@
     "url": "https://arcteryx.com/gb/en/shop/mantis-1-waist-pack-9234",
     "title": "Mantis 1 Waist Pack",
     "tagline": "Smart organization in a 1.5L bag that carries on the waist or over the shoulder.",
-    "gbpPrice": 28.8,
+    "gbpPrice": 36,
     "gbpListPrice": 36,
     "colours": [
-      "Stone Red / Reef",
-      "Lodestar",
       "24K Black",
       "Bracken",
       "Renegade / Rocket",
-      "Fluidity / AlpnBlue",
-      "Headwaters",
-      "Mantis",
       "Rune / Sea Salt",
-      "Nucleus / Mongoose",
-      "Kasumi / Blurple"
+      "Mantis",
+      "Kasumi / Blurple",
+      "Mistline"
     ],
     "sizes": [
       "NA"
     ],
     "colourImages": {
-      "Stone Red / Reef": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Stone-Red-Reef-Full-Body.jpg"
-      ],
-      "Lodestar": [
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F25-X000009234-Mantis-1-Waist-Pack-Lodestar-Detail-1.jpg"
-      ],
       "24K Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-24K-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-24K-Black-Back.jpg",
@@ -5903,25 +5824,17 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Renegade-Rocket-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Renegade-Rocket-Detail-1.jpg"
       ],
-      "Fluidity / AlpnBlue": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Fluidity-AlpnBlue-Full-Body.jpg"
-      ],
-      "Headwaters": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Detail-2.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000009234-Mantis-1-Waist-Pack-Headwaters-Detail-1.jpg"
+      "Rune / Sea Salt": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Internal-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Full-Body.jpg"
       ],
       "Mantis": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Front.jpg",
@@ -5935,31 +5848,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-2.jpg"
       ],
-      "Rune / Sea Salt": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Internal-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Full-Body.jpg"
-      ],
-      "Nucleus / Mongoose": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Internal-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Nucleus-Mongoose-Detail-2.jpg"
-      ],
       "Kasumi / Blurple": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Back.jpg",
@@ -5971,27 +5859,19 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Detail-1.jpg"
+      ],
+      "Mistline": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Detail-2.jpg"
       ]
     },
     "variants": [
-      {
-        "variantSku": "X000009234031",
-        "color": "Stone Red / Reef",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 28.8,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000009234018",
-        "color": "Lodestar",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 28.8,
-        "gbpListPrice": 36
-      },
       {
         "variantSku": "X000009234017",
         "color": "24K Black",
@@ -6020,21 +5900,12 @@
         "gbpListPrice": 36
       },
       {
-        "variantSku": "X000009234028",
-        "color": "Fluidity / AlpnBlue",
+        "variantSku": "X000009234029",
+        "color": "Rune / Sea Salt",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
-        "gbpPrice": 28.8,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000009234027",
-        "color": "Headwaters",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 28.8,
+        "gbpPrice": 36,
         "gbpListPrice": 36
       },
       {
@@ -6047,8 +5918,8 @@
         "gbpListPrice": 36
       },
       {
-        "variantSku": "X000009234029",
-        "color": "Rune / Sea Salt",
+        "variantSku": "X000009234033",
+        "color": "Kasumi / Blurple",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -6056,17 +5927,8 @@
         "gbpListPrice": 36
       },
       {
-        "variantSku": "X000009234036",
-        "color": "Nucleus / Mongoose",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 28.8,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000009234033",
-        "color": "Kasumi / Blurple",
+        "variantSku": "X000009234034",
+        "color": "Mistline",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -6139,7 +6001,7 @@
     "url": "https://arcteryx.com/gb/en/shop/heliad-crossbody-bag-0359",
     "title": "Heliad Crossbody Bag",
     "tagline": "Lightweight, efficient crossbody bag for everyday essentials.",
-    "gbpPrice": 36,
+    "gbpPrice": 45,
     "gbpListPrice": 45,
     "colours": [
       "Aquaculture",
@@ -6147,9 +6009,7 @@
       "Sea Salt",
       "Black",
       "Dark Jade",
-      "Reef",
       "Lt Renegade",
-      "Mallow",
       "Larch"
     ],
     "sizes": [
@@ -6209,15 +6069,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Dark-Jade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Dark-Jade-Full-Body.jpg"
       ],
-      "Reef": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Reef-Full-Body.jpg"
-      ],
       "Lt Renegade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Lt-Renegade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Lt-Renegade-Back.jpg",
@@ -6228,15 +6079,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Lt-Renegade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Lt-Renegade-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Lt-Renegade-Detail-1.jpg"
-      ],
-      "Mallow": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010359-Heliad-Crossbody-Mallow-Full-Body.jpg"
       ],
       "Larch": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010359-Heliad-Crossbody-Bag-Larch-Front.jpg",
@@ -6297,30 +6139,12 @@
         "gbpListPrice": 45
       },
       {
-        "variantSku": "X000010359003",
-        "color": "Reef",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 45
-      },
-      {
         "variantSku": "X000010359012",
         "color": "Lt Renegade",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000010359001",
-        "color": "Mallow",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
         "gbpListPrice": 45
       },
       {
@@ -6665,15 +6489,15 @@
     "url": "https://arcteryx.com/gb/en/shop/heliad-15-backpack-0358",
     "title": "Heliad 15 Backpack",
     "tagline": "Compact, versatile pack designed for daily life, travel, and impromptu day hikes.",
-    "gbpPrice": 56,
+    "gbpPrice": 70,
     "gbpListPrice": 70,
     "colours": [
       "Kasumi",
       "Aquaculture",
       "Lt Renegade",
       "Dark Jade",
+      "Black",
       "Sea Salt",
-      "Reef",
       "Ultima"
     ],
     "sizes": [
@@ -6731,6 +6555,19 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Dark-Jade-Packed.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Dark-Jade-Side.jpg"
       ],
+      "Black": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Packed.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Black-Side.jpg"
+      ],
       "Sea Salt": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Sea-Salt-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Sea-Salt-Back.jpg",
@@ -6743,17 +6580,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Sea-Salt-Packed.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Sea-Salt-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Sea-Salt-Side.jpg"
-      ],
-      "Reef": [
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Packed.jpg",
-        "https://images.arcteryx.com/details/1350x1710/S26-X000010358-Heliad-15-Backpack-Reef-Side.jpg"
       ],
       "Ultima": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010358-Heliad-15-Backpack-Ultima-Front.jpg",
@@ -6807,21 +6633,21 @@
         "gbpListPrice": 70
       },
       {
+        "variantSku": "X000010358006",
+        "color": "Black",
+        "size": "NA",
+        "stockStatus": "LowStock",
+        "inStock": true,
+        "gbpPrice": 70,
+        "gbpListPrice": 70
+      },
+      {
         "variantSku": "X000010358005",
         "color": "Sea Salt",
         "size": "NA",
         "stockStatus": "OutOfStock",
         "inStock": false,
         "gbpPrice": 70,
-        "gbpListPrice": 70
-      },
-      {
-        "variantSku": "X000010358004",
-        "color": "Reef",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 56,
         "gbpListPrice": 70
       },
       {
@@ -6899,6 +6725,7 @@
     "gbpListPrice": 45,
     "colours": [
       "24K Black",
+      "Night Shade",
       "Dark Jade"
     ],
     "sizes": [
@@ -6918,6 +6745,15 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-24K-Black-Detail-2.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-24K-Black-Side.jpg"
       ],
+      "Night Shade": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Night-Shade-Detail-1.jpg"
+      ],
       "Dark Jade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Dark-Jade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010350-Index-10-Gear-Organizer-Dark-Jade-Back.jpg",
@@ -6935,6 +6771,15 @@
       {
         "variantSku": "X000010350001",
         "color": "24K Black",
+        "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
+        "variantSku": "X000010350005",
+        "color": "Night Shade",
         "size": "M",
         "stockStatus": "InStock",
         "inStock": true,
@@ -7233,7 +7078,8 @@
       "label": "Weight",
       "value": "125g / 4.4 oz"
     },
-    "has3d": false
+    "has3d": false,
+    "error": "no product"
   },
   "X000010352": {
     "url": "https://arcteryx.com/gb/en/shop/index-40-bouldering-bag-0352",
@@ -7242,24 +7088,13 @@
     "gbpPrice": 120,
     "gbpListPrice": 120,
     "colours": [
-      "Bracken",
-      "24K Black"
+      "24K Black",
+      "Bracken"
     ],
     "sizes": [
       "NA"
     ],
     "colourImages": {
-      "Bracken": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Side.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Detail-1.jpg"
-      ],
       "24K Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-24K-Black-Side.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-24K-Black-Back.jpg",
@@ -7272,12 +7107,23 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-24K-Black-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-24K-Black-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-24K-Black-Detail-2.jpg"
+      ],
+      "Bracken": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Side.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010352-Index-40-Bouldering-Bag-Bracken-Detail-1.jpg"
       ]
     },
     "variants": [
       {
-        "variantSku": "X000010352004",
-        "color": "Bracken",
+        "variantSku": "X000010352001",
+        "color": "24K Black",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -7285,8 +7131,8 @@
         "gbpListPrice": 120
       },
       {
-        "variantSku": "X000010352001",
-        "color": "24K Black",
+        "variantSku": "X000010352004",
+        "color": "Bracken",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -7499,8 +7345,8 @@
         "variantSku": "X000010705001",
         "color": "Black",
         "size": "SRT",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       },
@@ -7508,8 +7354,8 @@
         "variantSku": "X000010705003",
         "color": "Black",
         "size": "TALL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       },
@@ -7517,8 +7363,8 @@
         "variantSku": "X000010705002",
         "color": "Black",
         "size": "REG",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       }
@@ -8181,8 +8027,8 @@
         "variantSku": "X000006747025",
         "color": "Blurple",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8190,7 +8036,7 @@
         "variantSku": "X000006747026",
         "color": "Blurple",
         "size": "M",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
@@ -8428,24 +8274,6 @@
         "gbpListPrice": 140
       },
       {
-        "variantSku": "X000006803007",
-        "color": "Black",
-        "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 140,
-        "gbpListPrice": 140
-      },
-      {
-        "variantSku": "X000006803008",
-        "color": "Black",
-        "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
-        "gbpPrice": 140,
-        "gbpListPrice": 140
-      },
-      {
         "variantSku": "X000006803022",
         "color": "Blurple",
         "size": "S",
@@ -8460,6 +8288,24 @@
         "size": "M",
         "stockStatus": "InStock",
         "inStock": true,
+        "gbpPrice": 140,
+        "gbpListPrice": 140
+      },
+      {
+        "variantSku": "X000006803007",
+        "color": "Black",
+        "size": "M",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 140,
+        "gbpListPrice": 140
+      },
+      {
+        "variantSku": "X000006803008",
+        "color": "Black",
+        "size": "S",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8769,8 +8615,8 @@
         "variantSku": "X000009982006",
         "color": "Black / Mantis",
         "size": "1A",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       }
@@ -9004,8 +8850,8 @@
         "variantSku": "X000010364009",
         "color": "Arctic Silk",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -9022,8 +8868,8 @@
         "variantSku": "X000010364010",
         "color": "Arctic Silk",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -9137,8 +8983,8 @@
         "variantSku": "X000010388014",
         "color": "Forage / Mantis",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -9164,8 +9010,8 @@
         "variantSku": "X000010388013",
         "color": "Forage / Mantis",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -9653,8 +9499,8 @@
         "variantSku": "X000007590004",
         "color": "Orca",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -9775,8 +9621,8 @@
         "variantSku": "X000010979005",
         "color": "Mongoose / Sea Salt",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -9879,6 +9725,7 @@
     "gbpListPrice": 55,
     "colours": [
       "Solitude / Void",
+      "Night Shade",
       "Aquaculture / Black Sapphire",
       "Bracken / Sea Salt",
       "Shincha / Mantis",
@@ -9895,6 +9742,13 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Solitude-Void-Hover.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Solitude-Void-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Solitude-Void-Back-View.jpg"
+      ],
+      "Night Shade": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Night-Shade-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Night-Shade-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Night-Shade-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Night-Shade-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Night-Shade-Back-View.jpg"
       ],
       "Aquaculture / Black Sapphire": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010980-Grotto-Toque-Aquaculture-Black-Sapphire-Front.jpg",
@@ -9937,6 +9791,15 @@
         "variantSku": "X000010980008",
         "color": "Solitude / Void",
         "size": "NA",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
+        "gbpPrice": 55,
+        "gbpListPrice": 55
+      },
+      {
+        "variantSku": "X000010980005",
+        "color": "Night Shade",
+        "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 55,
@@ -9973,8 +9836,8 @@
         "variantSku": "X000010980002",
         "color": "Black / Void",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -9982,8 +9845,8 @@
         "variantSku": "X000010980006",
         "color": "Renegade / Lt Renegade",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       }
@@ -10172,7 +10035,7 @@
         "variantSku": "X000006539005",
         "color": "Black",
         "size": "S",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 36,
         "gbpListPrice": 36
@@ -10436,8 +10299,8 @@
     "gbpListPrice": 120,
     "colours": [
       "Kasumi / Blurple",
-      "Mongoose",
-      "Black"
+      "Black",
+      "Mongoose"
     ],
     "sizes": [
       "REG"
@@ -10454,18 +10317,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Kasumi-Blurple-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Kasumi-Blurple-Side.jpg"
       ],
-      "Mongoose": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Side.jpg"
-      ],
       "Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Black-Back.jpg",
@@ -10478,6 +10329,18 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Black-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Black-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Black-Side.jpg"
+      ],
+      "Mongoose": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010707-Axios-10-Backpack-Mongoose-Side.jpg"
       ]
     },
     "variants": [
@@ -10491,8 +10354,8 @@
         "gbpListPrice": 120
       },
       {
-        "variantSku": "X000010707004",
-        "color": "Mongoose",
+        "variantSku": "X000010707002",
+        "color": "Black",
         "size": "REG",
         "stockStatus": "InStock",
         "inStock": true,
@@ -10500,8 +10363,8 @@
         "gbpListPrice": 120
       },
       {
-        "variantSku": "X000010707002",
-        "color": "Black",
+        "variantSku": "X000010707004",
+        "color": "Mongoose",
         "size": "REG",
         "stockStatus": "InStock",
         "inStock": true,
@@ -10943,8 +10806,8 @@
     "gbpListPrice": 220,
     "colours": [
       "Mongoose",
-      "Dark Jade",
-      "Black"
+      "Black",
+      "Dark Jade"
     ],
     "sizes": [
       "NA"
@@ -10962,18 +10825,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Mongoose-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Mongoose-Side.jpg"
       ],
-      "Dark Jade": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Side.jpg"
-      ],
       "Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Black-Back.jpg",
@@ -10987,6 +10838,18 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Black-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Black-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Black-Side.jpg"
+      ],
+      "Dark Jade": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010710-Carrier-35-Weekender-Dark-Jade-Side.jpg"
       ]
     },
     "variants": [
@@ -11000,8 +10863,8 @@
         "gbpListPrice": 220
       },
       {
-        "variantSku": "X000010710003",
-        "color": "Dark Jade",
+        "variantSku": "X000010710002",
+        "color": "Black",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -11009,8 +10872,8 @@
         "gbpListPrice": 220
       },
       {
-        "variantSku": "X000010710002",
-        "color": "Black",
+        "variantSku": "X000010710003",
+        "color": "Dark Jade",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -11082,13 +10945,24 @@
     "gbpPrice": 160,
     "gbpListPrice": 160,
     "colours": [
-      "Black",
-      "Mongoose / Nucleus"
+      "Mongoose / Nucleus",
+      "Black"
     ],
     "sizes": [
       "REG"
     ],
     "colourImages": {
+      "Mongoose / Nucleus": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Internal-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Side.jpg"
+      ],
       "Black": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Black-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Black-Back.jpg",
@@ -11100,23 +10974,12 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Black-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Black-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Black-Side.jpg"
-      ],
-      "Mongoose / Nucleus": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Internal-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010704-Aerios-18-Backpack-Mongoose-Nucleus-Side.jpg"
       ]
     },
     "variants": [
       {
-        "variantSku": "X000010704001",
-        "color": "Black",
+        "variantSku": "X000010704002",
+        "color": "Mongoose / Nucleus",
         "size": "REG",
         "stockStatus": "OutOfStock",
         "inStock": false,
@@ -11124,11 +10987,11 @@
         "gbpListPrice": 160
       },
       {
-        "variantSku": "X000010704002",
-        "color": "Mongoose / Nucleus",
+        "variantSku": "X000010704001",
+        "color": "Black",
         "size": "REG",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 160,
         "gbpListPrice": 160
       }
@@ -11413,7 +11276,7 @@
     "sections": [
       {
         "heading": "Alpha SL 30 Backpack",
-        "body": "Lighter’s faster, and with the Alpha 30L pack, it’s stronger, too. Tough enough for rock, ice, and alpine climbing, our unique ALUULA Graflyte™ fabric fuses ultralight, ultra-strong polymer films to create a single material with unrivaled tear strength — and a pack that weighs next to nothing, so all you’ll feel is the weight of your gear."
+        "body": "Lighter’s faster, and with the Alpha 30L pack, it’s stronger, too. Tough enough for rock, ice, and alpine climbing, our unique ALUULA 100AA fabric fuses ultralight, ultra-strong polymer films to create a single material with unrivaled tear strength — and a pack that weighs next to nothing, so all you’ll feel is the weight of your gear."
       }
     ],
     "features": [
@@ -11463,7 +11326,7 @@
       },
       {
         "title": "Materials",
-        "body": "Body: 200d weave, Graflyte VA, 130gsm - 100% Polyethylene · Contrast: 50d Plain Weave, Graflyte V, 52gsm - 100% Polyethylene · Origin of fabric: CANADA · Origin of dyeing: CANADA · Origin of Manufacture: VIETNAM · May release plastic microfibres into the environment when washing"
+        "body": "Body: 200d weave, ALUULA 100AA, 130gsm - 100% Polyethylene · Contrast: 50d Plain Weave, ALUULA 52, 52gsm - 100% Polyethylene · Origin of fabric: CANADA · Origin of dyeing: CANADA · Origin of Manufacture: VIETNAM · May release plastic microfibres into the environment when washing"
       },
       {
         "title": "Care",
@@ -11514,8 +11377,8 @@
         "variantSku": "X000010705001",
         "color": "Black",
         "size": "SRT",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       },
@@ -11523,8 +11386,8 @@
         "variantSku": "X000010705003",
         "color": "Black",
         "size": "TALL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       },
@@ -11532,8 +11395,8 @@
         "variantSku": "X000010705002",
         "color": "Black",
         "size": "REG",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
       }
@@ -11778,8 +11641,8 @@
         "variantSku": "X000007228011",
         "color": "Dark Jade",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 40,
         "gbpListPrice": 40
       }
