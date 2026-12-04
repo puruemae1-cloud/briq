@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T20:39:35.729002+00:00",
+  "scrapedAt": "2026-12-04T20:45:44.512418+00:00",
   "hub": "https://www.chanel.com/gb/eyewear/",
   "note": "Chanel GB eyewear hub — Sunglasses + Optical + Blue Light Glasses under Accessories→샤넬→선글라스; existing SKUs kept, new only scraped.",
   "leaves": [
@@ -14,7 +14,14 @@
     "ch-women-sunglasses": 246
   },
   "skipped": [],
-  "failed": [],
+  "failed": [
+    {
+      "sku": "A71339X02016S821954QOCCI",
+      "url": "https://www.chanel.com/gb/eyewear/p/A71339X02016S821954QOCCI/butterfly-sunglasses-dark-tortoise-beige/",
+      "status": 403,
+      "reason": "akamai"
+    }
+  ],
   "products": [
     {
       "id": "A40888X09955L439559KUNI",

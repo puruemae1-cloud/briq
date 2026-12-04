@@ -1,12 +1,19 @@
 {
-  "scrapedAt": "2026-11-20T20:28:03.362434+00:00",
+  "scrapedAt": "2026-12-04T20:39:58.333611+00:00",
   "hub": "https://www.chanel.com/gb/fine-jewellery/",
   "note": "Chanel GB Fine Jewellery from official hub/PLPs + sitemap; High Jewellery SKUs excluded (kept under ch-high-jewellery).",
   "leafCounts": {
     "ch-fine-jewellery": 254
   },
   "skipped": [],
-  "failed": [],
+  "failed": [
+    {
+      "sku": "J66605",
+      "url": "https://www.chanel.com/gb/fine-jewellery/p/J66605/lion-solaire-de-chanel-earrings/",
+      "status": 403,
+      "reason": "akamai"
+    }
+  ],
   "products": [
     {
       "id": "J0387",
