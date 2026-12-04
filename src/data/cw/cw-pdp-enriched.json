@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T10:53:40Z",
+  "scrapedAt": "2026-12-04T14:25:02Z",
   "products": {
     "C12-36AHC1-T00R0-B0R": {
       "sku": "C12-36AHC1-T00R0-B0R",
@@ -681,7 +681,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00B1-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Blue%20Sherbet&pid=C12-36AHC1-T00B1-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -18698,7 +18698,7 @@
       ],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-B0_braceletResizing=no-resize&dwvar_C6530_WStrapColourMaterialType=Bader%20Bracelet&pid=C65-38A3H3-S00K0-B0&quantity=1",
       "collections": [
         "cw-hidden-gems",
@@ -68300,7 +68300,7 @@
       ],
       "braceletResize": false,
       "braceletResizeFeeKrw": 0,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-cranwell-series-2/C6531.html?dwopt_C65-38A3H3-S00K1-VC_watchEngraving=no-watch-engraving&dwvar_C6531_WStrapColourMaterialType=Camel%20Vintage%20Oak%20Leather&pid=C65-38A3H3-S00K1-VC&quantity=1",
       "collections": [
         "cw-clearance",
@@ -70548,7 +70548,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-cranwell-series-2/C6531.html?dwopt_C65-38A3H3-S00K1-B0_braceletResizing=no-resize&dwvar_C6531_WStrapColourMaterialType=Bader%20Bracelet&pid=C65-38A3H3-S00K1-B0&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K1-VC",
       "collections": [
@@ -81130,7 +81130,7 @@
           "size": "40mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-pro-300---bundle/C632.html?dwopt_C60-40ADA31S0KK1-HK_watchEngraving=no-watch-engraving&dwvar_C632_WDialBezelColour=Black&dwvar_C632_WSize=40mm&dwvar_C632_WStrapColourMaterialType=Black%20Hybrid%20Rubber&pid=C60-40ADA31S0KK1-HK&quantity=1",
       "derivedFrom": "C60-40ADA31S0KK1-RK",
       "collections": [
@@ -82261,7 +82261,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-VC_watchEngraving=no-watch-engraving&dwvar_C6530_WStrapColourMaterialType=Camel%20Vintage%20Oak%20Leather&pid=C65-38A3H3-S00K0-VC&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K0-B0",
       "collections": [
@@ -97901,7 +97901,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-WC_watchEngraving=no-watch-engraving&dwvar_C6530_WStrapColourMaterialType=Camel%20Canvas%20Webbing&pid=C65-38A3H3-S00K0-WC&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K0-B0",
       "collections": [
@@ -100605,7 +100605,7 @@
       ],
       "braceletResize": false,
       "braceletResizeFeeKrw": 0,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-pro-300---bundle/C632.html?dwopt_C60-42ADA31S0KW1-HK_watchEngraving=no-watch-engraving&dwvar_C632_WDialBezelColour=White%2FBlack&dwvar_C632_WSize=42mm&dwvar_C632_WStrapColourMaterialType=Black%20Hybrid%20Rubber&pid=C60-42ADA31S0KW1-HK&quantity=1",
       "collections": [
         "cw-clearance",
@@ -117881,14 +117881,12 @@
         "/products/cw-pdp/c60-38ada31s0bb1-hbo/7.jpg"
       ],
       "nameEn": "C60 Trident Pro 300",
-      "inStock": false,
+      "inStock": true,
       "gbpPrice": 1095.0,
       "collections": [
-        "cw-new-releases",
-        "cw-dive",
-        "cw-trident"
+        "cw-clearance"
       ],
-      "primaryCollection": "cw-new-releases",
+      "primaryCollection": "cw-clearance",
       "size": "38mm",
       "colour": "Blue",
       "strap": "Blue Orange Hybrid Rubber",
@@ -122804,7 +122802,9 @@
       "inStock": true,
       "gbpPrice": 2220.0,
       "collections": [
-        "cw-clearance"
+        "cw-clearance",
+        "cw-dive",
+        "cw-trident"
       ],
       "primaryCollection": "cw-clearance",
       "size": "42mm",
@@ -148071,6 +148071,275 @@
         {
           "labelEn": "Strap Colour",
           "valueEn": "Silver"
+        }
+      ]
+    },
+    "C60-42ADA31S0KK1-HK1": {
+      "sku": "C60-42ADA31S0KK1-HK1",
+      "images": [
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/1.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/2.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/3.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/4.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/5.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/6.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/7.jpg",
+        "/products/cw-pdp/c60-42ada31s0kk1-hk1/8.jpg"
+      ],
+      "nameEn": "C60 Trident Pro 300",
+      "size": "42mm",
+      "colour": "Black",
+      "strap": "Black Hybrid Rubber",
+      "inStock": true,
+      "gbpPrice": 1095.0,
+      "collections": [
+        "cw-clearance"
+      ],
+      "primaryCollection": "cw-clearance",
+      "shortDescriptionEn": "An ultra-wearable Trident – that’s slimmer and lighter on the wrist. Two-part unidirectional, ceramic bezel with a perfectly engineered ‘click’. Larger indexes with increased lume, and a dial that plays host to our applied logo. Available in three case sizes and four colours – with the option of a redesigned bracelet or quick-release strap. Plus, an exhibition caseback so you can see Sellita’s SW200-1 movement – and water-resistance to 300m.",
+      "featuresEn": [
+        "Swiss made",
+        "38-hour power reserve",
+        "26 jewel self-winding mechanical movement",
+        "Date calendar",
+        "Central hacking seconds",
+        "Anti-shock system",
+        "Elaboré ‘Colimaçoné’ finish on the movement",
+        "Twin-flags engraving over 'Colimaçoné' finish on the rotor",
+        "Brushed and polished Light-catcher™ stainless steel case",
+        "Unidirectional zirconia (ZrOÇ) ceramic bezel with Super-LumiNova® Grade X1 BL C1-filled numbers and indicies",
+        "Anti-reflective sapphire crystal",
+        "Screw down display caseback",
+        "Polished lacquer dial",
+        "Unique engraved serial number",
+        "Top-brushed indexes with diamond polished facets",
+        "Signature Trident counter-balance on seconds hand",
+        "Super-LumiNova® Grade X1 BL C1-filled hands and indexes",
+        "Cordura® and rubber hybrid waterproof strap with Christopher Ward buckle and quick-release pins for easy changing",
+        "Eco-friendly luxury presentation case and owner’s handbook"
+      ],
+      "technicalsEn": [
+        {
+          "labelEn": "Watch Model",
+          "valueEn": "C60"
+        },
+        {
+          "labelEn": "Size",
+          "valueEn": "42mm"
+        },
+        {
+          "labelEn": "Dial Colour",
+          "valueEn": "Black"
+        },
+        {
+          "labelEn": "Case Material",
+          "valueEn": "Stainless steel"
+        },
+        {
+          "labelEn": "Case Colour",
+          "valueEn": "Silver"
+        },
+        {
+          "labelEn": "Bezel Colour",
+          "valueEn": "Black"
+        },
+        {
+          "labelEn": "Height",
+          "valueEn": "11.5mm"
+        },
+        {
+          "labelEn": "Lug-to-Lug",
+          "valueEn": "49.3mm"
+        },
+        {
+          "labelEn": "Case Weight",
+          "valueEn": "78g"
+        },
+        {
+          "labelEn": "Weight inc. Strap",
+          "valueEn": "86g"
+        },
+        {
+          "labelEn": "Water Resistance",
+          "valueEn": "30 ATM (300m)"
+        },
+        {
+          "labelEn": "Movement",
+          "valueEn": "Sellita SW200-1"
+        },
+        {
+          "labelEn": "Power Reserve",
+          "valueEn": "38 hours"
+        },
+        {
+          "labelEn": "No of Jewels",
+          "valueEn": "26"
+        },
+        {
+          "labelEn": "Complication Type",
+          "valueEn": "Date"
+        },
+        {
+          "labelEn": "Vibrations",
+          "valueEn": "28,800 vph (4Hz)"
+        },
+        {
+          "labelEn": "Timing Tolerance",
+          "valueEn": "-5/+12 seconds per day"
+        },
+        {
+          "labelEn": "Lume",
+          "valueEn": "SLN X1 BL C1"
+        },
+        {
+          "labelEn": "Strap SKU",
+          "valueEn": "22-HYB-02-SXK-DC-ST"
+        },
+        {
+          "labelEn": "Strap Size",
+          "valueEn": "22mm"
+        },
+        {
+          "labelEn": "Strap Material",
+          "valueEn": "Hybrid rubber"
+        },
+        {
+          "labelEn": "Strap Colour",
+          "valueEn": "Black"
+        }
+      ]
+    },
+    "C60-42ADA31S0KW1-HK1": {
+      "sku": "C60-42ADA31S0KW1-HK1",
+      "images": [
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/1.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/2.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/3.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/4.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/5.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/6.jpg",
+        "/products/cw-pdp/c60-42ada31s0kw1-hk1/7.jpg"
+      ],
+      "nameEn": "C60 Trident Pro 300",
+      "size": "42mm",
+      "colour": "White/Black",
+      "strap": "Black Hybrid Rubber",
+      "inStock": true,
+      "gbpPrice": 1095.0,
+      "collections": [
+        "cw-clearance"
+      ],
+      "primaryCollection": "cw-clearance",
+      "shortDescriptionEn": "An ultra-wearable Trident – that’s slimmer and lighter on the wrist. Two-part unidirectional, ceramic bezel with a perfectly engineered ‘click’. Larger indexes with increased lume, and a dial that plays host to our applied logo. Available in three case sizes and four colours – with the option of a redesigned bracelet or quick-release strap. Plus, an exhibition caseback so you can see Sellita’s SW200-1 movement – and water-resistance to 300m.",
+      "featuresEn": [
+        "Swiss made",
+        "38-hour power reserve",
+        "26 jewel self-winding mechanical movement",
+        "Date calendar",
+        "Central hacking seconds",
+        "Anti-shock system",
+        "Elaboré ‘Colimaçoné’ finish on the movement",
+        "Twin-flags engraving over 'Colimaçoné' finish on the rotor",
+        "Brushed and polished Light-catcher™ stainless steel case",
+        "Unidirectional zirconia (ZrOÇ) ceramic bezel with Super-LumiNova® Grade X1 BL C1-filled numbers and indicies",
+        "Anti-reflective sapphire crystal",
+        "Screw down display caseback",
+        "Polished lacquer dial",
+        "Unique engraved serial number",
+        "Top-brushed indexes with diamond polished facets",
+        "Signature Trident counter-balance on seconds hand",
+        "Super-LumiNova® Grade X1 BL C1-filled hands and indexes",
+        "Cordura® and rubber hybrid waterproof strap with Christopher Ward buckle and quick-release pins for easy changing",
+        "Eco-friendly luxury presentation case and owner’s handbook"
+      ],
+      "technicalsEn": [
+        {
+          "labelEn": "Watch Model",
+          "valueEn": "C60"
+        },
+        {
+          "labelEn": "Size",
+          "valueEn": "42mm"
+        },
+        {
+          "labelEn": "Dial Colour",
+          "valueEn": "White"
+        },
+        {
+          "labelEn": "Case Material",
+          "valueEn": "Stainless steel"
+        },
+        {
+          "labelEn": "Case Colour",
+          "valueEn": "Silver"
+        },
+        {
+          "labelEn": "Bezel Colour",
+          "valueEn": "Black"
+        },
+        {
+          "labelEn": "Height",
+          "valueEn": "11.5mm"
+        },
+        {
+          "labelEn": "Lug-to-Lug",
+          "valueEn": "49.3mm"
+        },
+        {
+          "labelEn": "Case Weight",
+          "valueEn": "78g"
+        },
+        {
+          "labelEn": "Weight inc. Strap",
+          "valueEn": "86g"
+        },
+        {
+          "labelEn": "Water Resistance",
+          "valueEn": "30 ATM (300m)"
+        },
+        {
+          "labelEn": "Movement",
+          "valueEn": "Sellita SW200-1"
+        },
+        {
+          "labelEn": "Power Reserve",
+          "valueEn": "38 hours"
+        },
+        {
+          "labelEn": "No of Jewels",
+          "valueEn": "26"
+        },
+        {
+          "labelEn": "Complication Type",
+          "valueEn": "Date"
+        },
+        {
+          "labelEn": "Vibrations",
+          "valueEn": "28,800 vph (4Hz)"
+        },
+        {
+          "labelEn": "Timing Tolerance",
+          "valueEn": "-5/+12 seconds per day"
+        },
+        {
+          "labelEn": "Lume",
+          "valueEn": "SLN X1 BL C1"
+        },
+        {
+          "labelEn": "Strap SKU",
+          "valueEn": "22-HYB-02-SXK-DC-ST"
+        },
+        {
+          "labelEn": "Strap Size",
+          "valueEn": "22mm"
+        },
+        {
+          "labelEn": "Strap Material",
+          "valueEn": "Hybrid rubber"
+        },
+        {
+          "labelEn": "Strap Colour",
+          "valueEn": "Black"
         }
       ]
     }
