@@ -1,46 +1,6 @@
 {
-  "scrapedAt": "2026-11-20T18:08:24Z",
+  "scrapedAt": "2026-12-04T18:14:20Z",
   "products": [
-    {
-      "id": "14874104922489",
-      "handle": "black-auto-compact-umbrella",
-      "title": "London Undercover Black Auto-Compact Umbrella"
-    },
-    {
-      "id": "15062573810041",
-      "handle": "navy-auto-compact-umbrella",
-      "title": "London Undercover Navy Auto-Compact Umbrella"
-    },
-    {
-      "id": "15062567190905",
-      "handle": "olive-green-auto-compact-umbrella",
-      "title": "London Undercover Olive Green Auto-Compact Umbrella"
-    },
-    {
-      "id": "15271729791353",
-      "handle": "london-map-auto-compact-umbrella",
-      "title": "London Undercover London Map Auto-compact umbrella"
-    },
-    {
-      "id": "15062570238329",
-      "handle": "orange-auto-compact-umbrella",
-      "title": "London Undercover Orange Auto-Compact Umbrella"
-    },
-    {
-      "id": "15062571876729",
-      "handle": "yellow-auto-compact-umbrella",
-      "title": "London Undercover Yellow Auto-Compact Umbrella"
-    },
-    {
-      "id": "15062569058681",
-      "handle": "light-olive-green-auto-compact-umbrella",
-      "title": "London Undercover Light Olive Green Auto-Compact Umbrella"
-    },
-    {
-      "id": "15062560604537",
-      "handle": "black-watch-tartan-auto-compact-umbrella",
-      "title": "London Undercover Black Watch Tartan Auto-Compact Umbrella"
-    },
     {
       "id": "15062551953785",
       "handle": "light-roast-auto-compact-umbrella",
@@ -62,6 +22,31 @@
       "title": "London Undercover Black Coffee Auto-Compact Umbrella"
     },
     {
+      "id": "15062573810041",
+      "handle": "navy-auto-compact-umbrella",
+      "title": "London Undercover Navy Auto-Compact Umbrella"
+    },
+    {
+      "id": "15062567190905",
+      "handle": "olive-green-auto-compact-umbrella",
+      "title": "London Undercover Olive Green Auto-Compact Umbrella"
+    },
+    {
+      "id": "15062570238329",
+      "handle": "orange-auto-compact-umbrella",
+      "title": "London Undercover Orange Auto-Compact Umbrella"
+    },
+    {
+      "id": "15271729791353",
+      "handle": "london-map-auto-compact-umbrella",
+      "title": "London Undercover London Map Auto-compact umbrella"
+    },
+    {
+      "id": "15062571876729",
+      "handle": "yellow-auto-compact-umbrella",
+      "title": "London Undercover Yellow Auto-Compact Umbrella"
+    },
+    {
       "id": "15062566338937",
       "handle": "dark-grey-auto-compact-umbrella",
       "title": "London Undercover Dark Grey Auto-Compact Umbrella"
@@ -80,6 +65,21 @@
       "id": "15062561948025",
       "handle": "neon-pink-auto-compact-umbrella",
       "title": "London Undercover Neon Pink Auto-Compact Umbrella"
+    },
+    {
+      "id": "15062569058681",
+      "handle": "light-olive-green-auto-compact-umbrella",
+      "title": "London Undercover Light Olive Green Auto-Compact Umbrella"
+    },
+    {
+      "id": "15062560604537",
+      "handle": "black-watch-tartan-auto-compact-umbrella",
+      "title": "London Undercover Black Watch Tartan Auto-Compact Umbrella"
+    },
+    {
+      "id": "14874104922489",
+      "handle": "black-auto-compact-umbrella",
+      "title": "London Undercover Black Auto-Compact Umbrella"
     },
     {
       "id": "15062563553657",
@@ -157,14 +157,14 @@
       "title": "London Undercover Orange Maple Telescopic Umbrella"
     },
     {
-      "id": "15062526132601",
-      "handle": "british-woodland-camouflage-whangee-telescopic-umbrella",
-      "title": "London Undercover British Woodland Camouflage Whangee Telescopic Umbrella"
-    },
-    {
       "id": "15062542877049",
       "handle": "yellow-whangee-telescopic-umbrella",
       "title": "London Undercover Yellow Whangee Telescopic Umbrella"
+    },
+    {
+      "id": "15062526132601",
+      "handle": "british-woodland-camouflage-whangee-telescopic-umbrella",
+      "title": "London Undercover British Woodland Camouflage Whangee Telescopic Umbrella"
     },
     {
       "id": "15062516695417",
@@ -222,14 +222,19 @@
       "title": "London Undercover Olive Oxford Stripe Classic Umbrella"
     },
     {
-      "id": "15062369272185",
-      "handle": "navy-pinstripe-orange-classic-umbrella",
-      "title": "London Undercover Navy Pinstripe Orange Classic Umbrella"
-    },
-    {
       "id": "9432428511539",
       "handle": "navy-e1-city-gent-umbrella",
       "title": "London Undercover Navy E1 City Gent Umbrella"
+    },
+    {
+      "id": "15062408331641",
+      "handle": "navy-city-lux-umbrella",
+      "title": "London Undercover Navy City Lux Umbrella"
+    },
+    {
+      "id": "15062369272185",
+      "handle": "navy-pinstripe-orange-classic-umbrella",
+      "title": "London Undercover Navy Pinstripe Orange Classic Umbrella"
     },
     {
       "id": "9462103638323",
@@ -242,11 +247,6 @@
       "title": "London Undercover Olive Green City Lux Umbrella"
     },
     {
-      "id": "15062408331641",
-      "handle": "navy-city-lux-umbrella",
-      "title": "London Undercover Navy City Lux Umbrella"
-    },
-    {
       "id": "15062261793145",
       "handle": "navy-and-orange-double-cg-umbrella",
       "title": "London Undercover Navy and Orange Double CG Umbrella"
@@ -255,6 +255,11 @@
       "id": "15062303998329",
       "handle": "yellow-e1-city-gent-umbrella",
       "title": "London Undercover Yellow E1 City Gent Umbrella"
+    },
+    {
+      "id": "15275274076537",
+      "handle": "black-city-lux-umbrella",
+      "title": "London Undercover Black City Lux Umbrella"
     },
     {
       "id": "15062255370617",
@@ -272,24 +277,9 @@
       "title": "London Undercover Brown City Lux Umbrella"
     },
     {
-      "id": "15062348169593",
-      "handle": "navy-black-watch-tartan-classic-umbrella",
-      "title": "London Undercover Navy Black Watch Tartan Classic Umbrella"
-    },
-    {
-      "id": "15062247604601",
-      "handle": "tan-and-yellow-double-cg-umbrella",
-      "title": "London Undercover Tan and Yellow Double CG Umbrella"
-    },
-    {
-      "id": "15275274076537",
-      "handle": "black-city-lux-umbrella",
-      "title": "London Undercover Black City Lux Umbrella"
-    },
-    {
-      "id": "15062433071481",
-      "handle": "olive-green-oak-solid-stick-umbrella",
-      "title": "London Undercover Olive Green Oak Solid Stick Umbrella"
+      "id": "15062265528697",
+      "handle": "olive-green-and-orange-double-cg-umbrella",
+      "title": "London Undercover Olive Green and Orange Double CG Umbrella"
     },
     {
       "id": "15062420259193",
@@ -297,24 +287,19 @@
       "title": "London Undercover Black Oak Solid Stick Umbrella"
     },
     {
-      "id": "15062272442745",
-      "handle": "constellation-double-cg-umbrella",
-      "title": "London Undercover Constellation Double CG Umbrella"
-    },
-    {
-      "id": "15062265528697",
-      "handle": "olive-green-and-orange-double-cg-umbrella",
-      "title": "London Undercover Olive Green and Orange Double CG Umbrella"
-    },
-    {
       "id": "15062426550649",
       "handle": "navy-oak-solid-stick-umbrella",
       "title": "London Undercover Navy Oak Solid Stick Umbrella"
     },
     {
-      "id": "15062267953529",
-      "handle": "black-watch-tartan-and-orange-double-cg-umbrella",
-      "title": "London Undercover Black Watch Tartan and Orange Double CG Umbrella"
+      "id": "15062247604601",
+      "handle": "tan-and-yellow-double-cg-umbrella",
+      "title": "London Undercover Tan and Yellow Double CG Umbrella"
+    },
+    {
+      "id": "15062272442745",
+      "handle": "constellation-double-cg-umbrella",
+      "title": "London Undercover Constellation Double CG Umbrella"
     },
     {
       "id": "15062234497401",
@@ -322,19 +307,24 @@
       "title": "London Undercover Olive Green W1 City Gent Umbrella"
     },
     {
-      "id": "15062341812601",
-      "handle": "burgundy-maclean-tartan-classic-umbrella",
-      "title": "London Undercover Burgundy Maclean Tartan Classic Umbrella"
+      "id": "15062433071481",
+      "handle": "olive-green-oak-solid-stick-umbrella",
+      "title": "London Undercover Olive Green Oak Solid Stick Umbrella"
+    },
+    {
+      "id": "15062348169593",
+      "handle": "navy-black-watch-tartan-classic-umbrella",
+      "title": "London Undercover Navy Black Watch Tartan Classic Umbrella"
+    },
+    {
+      "id": "15062267953529",
+      "handle": "black-watch-tartan-and-orange-double-cg-umbrella",
+      "title": "London Undercover Black Watch Tartan and Orange Double CG Umbrella"
     },
     {
       "id": "15062270902649",
       "handle": "moon-double-cg-umbrella",
       "title": "London Undercover Moon Double CG Umbrella"
-    },
-    {
-      "id": "15062278209913",
-      "handle": "hibiscus-double-cg-umbrella",
-      "title": "London Undercover Hibiscus Double CG Umbrella"
     },
     {
       "id": "15062204514681",
@@ -345,6 +335,16 @@
       "id": "15062180626809",
       "handle": "dark-brown-defence-city-gent-umbrella",
       "title": "London Undercover Dark Brown Defence City Gent Umbrella"
+    },
+    {
+      "id": "15062278209913",
+      "handle": "hibiscus-double-cg-umbrella",
+      "title": "London Undercover Hibiscus Double CG Umbrella"
+    },
+    {
+      "id": "15062341812601",
+      "handle": "burgundy-maclean-tartan-classic-umbrella",
+      "title": "London Undercover Burgundy Maclean Tartan Classic Umbrella"
     },
     {
       "id": "15062301114745",
@@ -362,39 +362,9 @@
       "title": "London Undercover Dark Grey Defence City Gent Umbrella"
     },
     {
-      "id": "15068479816057",
-      "handle": "london-undercover-e-gift-card",
-      "title": "London Undercover E-Gift Card"
-    },
-    {
-      "id": "15062437429625",
-      "handle": "navy-pinstripe-oak-solid-stick-umbrella",
-      "title": "London Undercover Navy Pinstripe Oak Solid Stick Umbrella"
-    },
-    {
-      "id": "15062192390521",
-      "handle": "navy-multibraid-city-gent-umbrella",
-      "title": "London Undercover Navy Multibraid City Gent Umbrella"
-    },
-    {
-      "id": "9432432050483",
-      "handle": "prince-of-wales-check-oak-solid-stick-umbrella",
-      "title": "London Undercover Prince of Wales Check Oak Solid Stick Umbrella"
-    },
-    {
       "id": "15062251929977",
       "handle": "tan-and-orange-double-cg-umbrella",
       "title": "London Undercover Tan and Orange Double CG Umbrella"
-    },
-    {
-      "id": "15372575342969",
-      "handle": "london-undercover-tan-oak-solid-stick-umbrella",
-      "title": "London Undercover Tan Oak Solid Stick Umbrella"
-    },
-    {
-      "id": "15065535709561",
-      "handle": "british-woodland-camouflage-and-orange-double-cg-umbrella",
-      "title": "London Undercover British Woodland Camouflage and Orange Double CG Umbrella"
     },
     {
       "id": "15062232039801",
@@ -402,14 +372,49 @@
       "title": "London Undercover Navy W1 City Gent Umbrella"
     },
     {
-      "id": "15062274408825",
-      "handle": "aladdin-rain-double-cg-umbrella",
-      "title": "Aladdin Rain Double CG Umbrella"
+      "id": "15062437429625",
+      "handle": "navy-pinstripe-oak-solid-stick-umbrella",
+      "title": "London Undercover Navy Pinstripe Oak Solid Stick Umbrella"
+    },
+    {
+      "id": "15068479816057",
+      "handle": "london-undercover-e-gift-card",
+      "title": "London Undercover E-Gift Card"
+    },
+    {
+      "id": "15062192390521",
+      "handle": "navy-multibraid-city-gent-umbrella",
+      "title": "London Undercover Navy Multibraid City Gent Umbrella"
+    },
+    {
+      "id": "15372575342969",
+      "handle": "london-undercover-tan-oak-solid-stick-umbrella",
+      "title": "London Undercover Tan Oak Solid Stick Umbrella"
+    },
+    {
+      "id": "9432432050483",
+      "handle": "prince-of-wales-check-oak-solid-stick-umbrella",
+      "title": "London Undercover Prince of Wales Check Oak Solid Stick Umbrella"
     },
     {
       "id": "15062186590585",
       "handle": "orange-lifesaver-city-gent-umbrella",
       "title": "London Undercover Orange Lifesaver City Gent Umbrella"
+    },
+    {
+      "id": "15065535709561",
+      "handle": "british-woodland-camouflage-and-orange-double-cg-umbrella",
+      "title": "London Undercover British Woodland Camouflage and Orange Double CG Umbrella"
+    },
+    {
+      "id": "9432424677683",
+      "handle": "black-neon-city-gent-umbrella",
+      "title": "London Undercover Black Neon City Gent Umbrella"
+    },
+    {
+      "id": "15062274408825",
+      "handle": "aladdin-rain-double-cg-umbrella",
+      "title": "Aladdin Rain Double CG Umbrella"
     },
     {
       "id": "15062195732857",
@@ -427,14 +432,14 @@
       "title": "London Undercover Multicam Camouflage City Gent Umbrella"
     },
     {
-      "id": "9432424677683",
-      "handle": "black-neon-city-gent-umbrella",
-      "title": "London Undercover Black Neon City Gent Umbrella"
-    },
-    {
       "id": "9462036529459",
       "handle": "orange-w1-city-gent-umbrella",
       "title": "London Undercover Orange W1 City Gent Umbrella"
+    },
+    {
+      "id": "15062325887353",
+      "handle": "red-multi-cg-umbrella",
+      "title": "London Undercover Red Multi CG Umbrella"
     },
     {
       "id": "15062331752825",
@@ -445,11 +450,6 @@
       "id": "15062328836473",
       "handle": "yellow-multi-cg-umbrella",
       "title": "London Undercover Yellow Multi CG Umbrella"
-    },
-    {
-      "id": "15062325887353",
-      "handle": "red-multi-cg-umbrella",
-      "title": "London Undercover Red Multi CG Umbrella"
     },
     {
       "id": "14892925354361",
@@ -463,30 +463,6 @@
     }
   ],
   "cats": {
-    "14874104922489": [
-      "auto-compact"
-    ],
-    "15062573810041": [
-      "auto-compact"
-    ],
-    "15062567190905": [
-      "auto-compact"
-    ],
-    "15271729791353": [
-      "auto-compact"
-    ],
-    "15062570238329": [
-      "auto-compact"
-    ],
-    "15062571876729": [
-      "auto-compact"
-    ],
-    "15062569058681": [
-      "auto-compact"
-    ],
-    "15062560604537": [
-      "auto-compact"
-    ],
     "15062551953785": [
       "auto-compact"
     ],
@@ -499,6 +475,21 @@
     "15062576529785": [
       "auto-compact"
     ],
+    "15062573810041": [
+      "auto-compact"
+    ],
+    "15062567190905": [
+      "auto-compact"
+    ],
+    "15062570238329": [
+      "auto-compact"
+    ],
+    "15271729791353": [
+      "auto-compact"
+    ],
+    "15062571876729": [
+      "auto-compact"
+    ],
     "15062566338937": [
       "auto-compact"
     ],
@@ -509,6 +500,15 @@
       "auto-compact"
     ],
     "15062561948025": [
+      "auto-compact"
+    ],
+    "15062569058681": [
+      "auto-compact"
+    ],
+    "15062560604537": [
+      "auto-compact"
+    ],
+    "14874104922489": [
       "auto-compact"
     ],
     "15062563553657": [
@@ -556,10 +556,10 @@
     "15062514336121": [
       "telescopic"
     ],
-    "15062526132601": [
+    "15062542877049": [
       "telescopic"
     ],
-    "15062542877049": [
+    "15062526132601": [
       "telescopic"
     ],
     "15062516695417": [
@@ -595,10 +595,13 @@
     "15062360686969": [
       "full-length"
     ],
-    "15062369272185": [
+    "9432428511539": [
       "full-length"
     ],
-    "9432428511539": [
+    "15062408331641": [
+      "full-length"
+    ],
+    "15062369272185": [
       "full-length"
     ],
     "9462103638323": [
@@ -607,13 +610,13 @@
     "15062410789241": [
       "full-length"
     ],
-    "15062408331641": [
-      "full-length"
-    ],
     "15062261793145": [
       "full-length"
     ],
     "15062303998329": [
+      "full-length"
+    ],
+    "15275274076537": [
       "full-length"
     ],
     "15062255370617": [
@@ -625,49 +628,46 @@
     "15062412755321": [
       "full-length"
     ],
-    "15062348169593": [
-      "full-length"
-    ],
-    "15062247604601": [
-      "full-length"
-    ],
-    "15275274076537": [
-      "full-length"
-    ],
-    "15062433071481": [
+    "15062265528697": [
       "full-length"
     ],
     "15062420259193": [
       "full-length"
     ],
-    "15062272442745": [
-      "full-length"
-    ],
-    "15062265528697": [
-      "full-length"
-    ],
     "15062426550649": [
       "full-length"
     ],
-    "15062267953529": [
+    "15062247604601": [
+      "full-length"
+    ],
+    "15062272442745": [
       "full-length"
     ],
     "15062234497401": [
       "full-length"
     ],
-    "15062341812601": [
+    "15062433071481": [
+      "full-length"
+    ],
+    "15062348169593": [
+      "full-length"
+    ],
+    "15062267953529": [
       "full-length"
     ],
     "15062270902649": [
-      "full-length"
-    ],
-    "15062278209913": [
       "full-length"
     ],
     "15062204514681": [
       "full-length"
     ],
     "15062180626809": [
+      "full-length"
+    ],
+    "15062278209913": [
+      "full-length"
+    ],
+    "15062341812601": [
       "full-length"
     ],
     "15062301114745": [
@@ -679,34 +679,37 @@
     "15062177153401": [
       "full-length"
     ],
-    "15068479816057": [
-      "full-length"
-    ],
-    "15062437429625": [
-      "full-length"
-    ],
-    "15062192390521": [
-      "full-length"
-    ],
-    "9432432050483": [
-      "full-length"
-    ],
     "15062251929977": [
-      "full-length"
-    ],
-    "15372575342969": [
-      "full-length"
-    ],
-    "15065535709561": [
       "full-length"
     ],
     "15062232039801": [
       "full-length"
     ],
-    "15062274408825": [
+    "15062437429625": [
+      "full-length"
+    ],
+    "15068479816057": [
+      "full-length"
+    ],
+    "15062192390521": [
+      "full-length"
+    ],
+    "15372575342969": [
+      "full-length"
+    ],
+    "9432432050483": [
       "full-length"
     ],
     "15062186590585": [
+      "full-length"
+    ],
+    "15065535709561": [
+      "full-length"
+    ],
+    "9432424677683": [
+      "full-length"
+    ],
+    "15062274408825": [
       "full-length"
     ],
     "15062195732857": [
@@ -718,19 +721,16 @@
     "15062199009657": [
       "full-length"
     ],
-    "9432424677683": [
+    "9462036529459": [
       "full-length"
     ],
-    "9462036529459": [
+    "15062325887353": [
       "full-length"
     ],
     "15062331752825": [
       "full-length"
     ],
     "15062328836473": [
-      "full-length"
-    ],
-    "15062325887353": [
       "full-length"
     ],
     "14892925354361": [
