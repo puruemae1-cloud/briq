@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T21:05:50.233401+00:00",
+  "scrapedAt": "2026-12-04T21:31:09.040206+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/ready-to-wear/?nav=A001-VIEW-ALL",
   "family": "ce-women-rtw",
@@ -1708,7 +1708,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -1716,7 +1716,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -2273,7 +2273,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "44",
@@ -2383,7 +2383,7 @@
         "https://image.celine.com/asset/dedb942e-06bc-4067-9718-42bdfe46d67f/RV0ZW881T-GBQ4_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/2af685ed-c97d-472f-b49b-34bfa84df1d5/RV0ZW881T-GBQ4_4_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -2392,7 +2392,7 @@
         "trucker jacket IN corduroy"
       ],
       "categoryLabel": "JACKETS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -2408,7 +2408,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -3520,11 +3520,11 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -4505,7 +4505,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -4779,7 +4779,7 @@
         "https://image.celine.com/asset/04fd42bb-6523-4a17-b351-33f90153edaa/RV15A650D-38NO_3_SUM26_W_V1_OM.jpg?V2",
         "https://image.celine.com/asset/e5a70788-19db-439d-9f14-d0f578bf883f/RV15A650D-38NO_4_SUM26_W_V1_OM.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4788,7 +4788,7 @@
         "spencer tux jacket IN wool gabardine"
       ],
       "categoryLabel": "JACKETS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "34",
@@ -4796,7 +4796,7 @@
         },
         {
           "size": "36",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -5789,7 +5789,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -8386,7 +8386,7 @@
         },
         {
           "size": "38",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -8398,7 +8398,7 @@
         },
         {
           "size": "44",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -8527,7 +8527,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -8809,7 +8809,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -9093,11 +9093,11 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -9568,7 +9568,7 @@
         },
         {
           "size": "44",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -10267,7 +10267,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -11403,7 +11403,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -11831,7 +11831,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -12527,7 +12527,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -12805,7 +12805,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -13067,7 +13067,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -13777,7 +13777,7 @@
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -14030,7 +14030,7 @@
         "https://image.celine.com/asset/6b900dca-510b-461d-827e-3ad3361398d1/RM05S975C-38NO_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/0fcfe4e2-e344-4c05-99b9-1e6877b5d289/RM05S975C-38NO_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -14039,7 +14039,7 @@
         "tux coat IN cashmere"
       ],
       "categoryLabel": "COATS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "34",
@@ -14047,7 +14047,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -15308,7 +15308,7 @@
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
@@ -16390,7 +16390,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -17188,7 +17188,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -17580,19 +17580,19 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
@@ -17984,7 +17984,7 @@
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -18252,11 +18252,11 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -18264,7 +18264,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -20423,7 +20423,7 @@
         "https://image.celine.com/asset/4bc35081-aa7b-488b-8e7a-8ae5ef718920/RJ0DL4I41-07WR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/1fda3bd1-dc15-4fe8-bb1a-b4582eaf025b/RJ0DL4I41-07WR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -20432,23 +20432,23 @@
         "mini skirt IN FAIR ISLE WOOL AND CASHMERE"
       ],
       "categoryLabel": "SKIRTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -21438,7 +21438,7 @@
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "44",
@@ -21726,7 +21726,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "44",
@@ -22727,11 +22727,11 @@
       "sizeStock": [
         {
           "size": "24",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "25",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "26",
@@ -22747,7 +22747,7 @@
         },
         {
           "size": "29",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "30",
@@ -23045,7 +23045,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -23584,7 +23584,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -23867,7 +23867,7 @@
         "https://image.celine.com/asset/2048a973-6845-4922-9f67-e236e1633dd7/RP055881T-GBQ4_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/5937f0d4-c3c6-4dd3-a1fc-191cd74454fe/RP055881T-GBQ4_4_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -23876,7 +23876,7 @@
         "jolene jeans in corduroy"
       ],
       "categoryLabel": "DENIM",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "24",
@@ -23900,7 +23900,7 @@
         },
         {
           "size": "29",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "30",
@@ -24228,11 +24228,11 @@
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "44",
@@ -24528,7 +24528,7 @@
         },
         {
           "size": "27",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "28",
@@ -24668,11 +24668,11 @@
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -25496,7 +25496,7 @@
         "https://image.celine.com/asset/501dbaa9-240e-4586-a3f4-28290b9af5ba/RP0FP984C-02BG_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/3144b7e5-d0ca-4872-84eb-5f3af85ee1e8/RP0FP984C-02BG_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -25505,7 +25505,7 @@
         "montauk cropped trousers IN COTTON AND WOOL GABARDINE"
       ],
       "categoryLabel": "PANTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "34",
@@ -25521,7 +25521,7 @@
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
@@ -25665,7 +25665,7 @@
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "44",
@@ -26088,7 +26088,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -26224,7 +26224,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -27468,7 +27468,7 @@
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
@@ -28483,7 +28483,7 @@
         },
         {
           "size": "36",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -30348,7 +30348,7 @@
         "https://image.celine.com/asset/110305cf-1355-4f81-bc5b-389683ce37c2/RP0IU617R-GFV7_1_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/b711b2dd-3fa6-4740-bc13-dc8b7ffdb809/RP0IU617R-GFV7_2_FALL26_W_V1_OM.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -30357,7 +30357,7 @@
         "boyfriend jeans 002 IN heavy cotton twill"
       ],
       "categoryLabel": "DENIM",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "24",
@@ -30381,7 +30381,7 @@
         },
         {
           "size": "29",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "30",
@@ -30707,7 +30707,7 @@
         },
         {
           "size": "26",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "27",
@@ -30854,7 +30854,7 @@
         "https://image.celine.com/asset/4e272af8-e3d8-4566-ba38-504a71783bcd/RP0XJ617R-GQF1_1_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/d0052ae0-a91f-4d51-91ee-0b1e050f96e5/RP0XJ617R-GQF1_2_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -30863,7 +30863,7 @@
         "FLARE JEANS 006"
       ],
       "categoryLabel": "JEANS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "24",
@@ -30871,7 +30871,7 @@
         },
         {
           "size": "25",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "26",
@@ -31037,7 +31037,7 @@
       "sizeStock": [
         {
           "size": "24",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "25",
@@ -31554,7 +31554,7 @@
       "sizeStock": [
         {
           "size": "24",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "25",
@@ -31562,7 +31562,7 @@
         },
         {
           "size": "26",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "27",
@@ -32603,7 +32603,7 @@
         },
         {
           "size": "26",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "27",
@@ -33298,7 +33298,7 @@
         },
         {
           "size": "27",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "28",
@@ -33826,7 +33826,7 @@
         },
         {
           "size": "30",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "31",
@@ -35951,7 +35951,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -35959,7 +35959,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -36394,7 +36394,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -36779,10 +36779,10 @@
         "https://image.celine.com/asset/fd3620e1-74dc-4c11-a288-c44b920e9b91/RY11Q4G47-GGH2_2_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/d86c7183-285d-4f98-899b-823613de5e91/RY11Q4G47-GGH2_3_WI26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
@@ -36790,7 +36790,7 @@
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
@@ -37528,7 +37528,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -38344,15 +38344,15 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -38360,7 +38360,7 @@
         },
         {
           "size": "XL",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -38643,7 +38643,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -39922,7 +39922,7 @@
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
@@ -40172,7 +40172,7 @@
         "https://image.celine.com/asset/cb5251b8-24e0-488c-a5eb-421da8c9abd8/RX0HS2I93-GHO4_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/93f6df65-f59c-48aa-a585-341a86762e75/RX0HS2I93-GHO4_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -40181,23 +40181,23 @@
         "crewneck sweater IN wool cashmere"
       ],
       "categoryLabel": "KNITWEAR",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
@@ -40997,7 +40997,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -41721,7 +41721,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -42003,7 +42003,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -42845,7 +42845,7 @@
         "https://image.celine.com/asset/43689781-9c6c-49be-82e2-ae244ba7012c/RX0CK1086-38NO_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/3c84651b-f25b-402c-8c40-871799dd1dbb/RX0CK1086-38NO_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "scrapeBlocked": false,
       "breadcrumb": [
         "CELINE",
@@ -42855,7 +42855,7 @@
         "boatneck top IN cashmere and wool natté"
       ],
       "categoryLabel": "SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "34",
@@ -42867,11 +42867,11 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -45296,7 +45296,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -46161,7 +46161,7 @@
         },
         {
           "size": "XL",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -46435,7 +46435,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -47016,7 +47016,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -48016,7 +48016,7 @@
         },
         {
           "size": "44",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -49563,7 +49563,7 @@
         },
         {
           "size": "38",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -49988,7 +49988,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -49996,7 +49996,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -50151,7 +50151,7 @@
         },
         {
           "size": "44",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -51864,7 +51864,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -52132,7 +52132,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "S",
@@ -53206,7 +53206,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -53341,11 +53341,11 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -53462,7 +53462,7 @@
         "https://image.celine.com/asset/3b6111c9-caa2-42c9-8589-4df742ee93ee/RY0SD1233-38AW_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/727b0cd1-5d96-48a1-8529-5fe1d8efc5d4/RY0SD1233-38AW_4_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "scrapeBlocked": false,
       "breadcrumb": [
         "CELINE",
@@ -53472,7 +53472,7 @@
         "teddy jacket IN cotton fleece"
       ],
       "categoryLabel": "T-SHIRTS AND SWEATSHIRTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
@@ -53484,11 +53484,11 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
@@ -55203,7 +55203,7 @@
         "https://image.celine.com/asset/537989e0-39a0-46c5-a139-2cc016865b0b/RX0IA507Z-GHJ4_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/2248bcbe-3076-4444-87b2-54bb1780da5e/RX0IA507Z-GHJ4_4_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "scrapeBlocked": false,
       "breadcrumb": [
         "CELINE",
@@ -55213,19 +55213,19 @@
         "loose t-shirt IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND SWEATSHIRTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -55233,7 +55233,7 @@
         },
         {
           "size": "XL",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -57499,11 +57499,11 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
@@ -57905,7 +57905,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -59278,11 +59278,11 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -60142,7 +60142,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -60150,7 +60150,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -61782,7 +61782,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -61794,7 +61794,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -62878,7 +62878,7 @@
         },
         {
           "size": "36",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -63031,11 +63031,11 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "44",
@@ -64820,7 +64820,7 @@
       "sizeStock": [
         {
           "size": "34",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "36",
@@ -69589,15 +69589,15 @@
         "https://image.celine.com/asset/bd470bae-c012-4a4b-9cd8-52a7593222dc/RY14L5D33-19LE_2_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/f7538047-ad81-494c-92a2-609b3a0e7c92/RY14L5D33-19LE_3_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
-      "availabilityConfidence": "sfcc",
+      "availability": false,
+      "availabilityConfidence": "sfcc_oos",
       "scrapeBlocked": true,
       "breadcrumb": [],
       "categoryLabel": "",
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "S",

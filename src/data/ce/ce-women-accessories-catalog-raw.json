@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T21:10:53.426503+00:00",
+  "scrapedAt": "2026-12-04T21:36:05.945433+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/accessories/?nav=A007-VIEW-ALL",
   "family": "ce-women-accessories",
@@ -231,7 +231,7 @@
         },
         {
           "size": "95",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -489,7 +489,7 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -648,7 +648,7 @@
         },
         {
           "size": "105",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -706,7 +706,7 @@
         "https://image.celine.com/asset/c7d12294-455c-4961-b5f3-fa286927fd7b/B10A73APC-38TA-B10A96ATZ-35OR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/58c9404e-b546-4311-9d25-e5333f2677cc/B10A73APC-38TA-B10A96ATZ-35OR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -715,7 +715,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON AND NATURAL CALFSKIN"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "B10A73APD.04NR.B10A96ATZ.36SI",
@@ -900,7 +900,7 @@
         "https://image.celine.com/asset/920ebfeb-a18d-4add-9dd9-eb022e9e12bd/B10A73APD-28YR-B10A96ATZ-36SI_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/83db6053-2d5a-435b-8176-cb812e284754/B10A73APD-28YR-B10A96ATZ-36SI_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -909,7 +909,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "B10A73APD.28YR.B10A96ATZ.35OR",
@@ -965,7 +965,7 @@
         "https://image.celine.com/asset/afd2892b-dc97-4f18-9243-79a9d30d989a/B10A73APD-28YR-B10A96ATZ-35OR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/f83dbd0b-2686-4ef1-a7f6-0362fa45ac74/B10A73APD-28YR-B10A96ATZ-35OR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -974,7 +974,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "B10HY3A01.19RW",
@@ -2311,7 +2311,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -2441,7 +2441,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -2824,7 +2824,7 @@
         },
         {
           "size": "75",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "80",
@@ -3833,7 +3833,7 @@
         "https://image.celine.com/asset/768b254d-f05e-4eb3-943d-99e174aab05f/B10AD3A01-38NO_2_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/be00ebf8-81eb-4c28-84f5-f3d3cd84f23a/B10AD3A01-38NO_3_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3842,7 +3842,7 @@
         "TRIOMPHE CORE BELT 25 IN Taurillon Leather"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "75",
@@ -3850,7 +3850,7 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -4146,7 +4146,7 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
@@ -4306,7 +4306,7 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
@@ -4600,11 +4600,11 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -4724,7 +4724,7 @@
         "https://image.celine.com/asset/7241811b-bb23-454d-b5d3-a371199515f2/B10DP4U00-GMD8_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/df7e6c46-7f3a-4aae-b370-19e6498e8de3/B10DP4U00-GMD8_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4733,11 +4733,11 @@
         "MAISON CELINE BELT IN SMOOTH CALFSKIN"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "70",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "75",
@@ -5188,11 +5188,11 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -5346,7 +5346,7 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -5932,7 +5932,7 @@
         "https://image.celine.com/asset/e80900c4-7180-4bdc-8445-ab47396adb1b/B10A73APD-28YR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/dbb409da-6757-4383-bc16-cb3b5dc4940e/B10A73APD-28YR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -5941,7 +5941,7 @@
         "Reversible Strap 18 IN TAURILLON"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "70",
@@ -5949,7 +5949,7 @@
         },
         {
           "size": "75",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "80",
@@ -6234,7 +6234,7 @@
         "https://image.celine.com/asset/d5625e92-7af8-4c02-8138-828bacb393b0/B10A73AS2-38NO_5_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/07a95476-8e8a-4347-ad2e-e698e2ace63c/B10A73AS2-38NO_6_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -6243,7 +6243,7 @@
         "Reversible Strap 18 IN TAURILLON LEATHER AND CROCODILE EMBOSSED CALFSKIN"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "70",
@@ -6255,11 +6255,11 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
@@ -6397,7 +6397,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "70",
@@ -6429,7 +6429,7 @@
         },
         {
           "size": "105",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "110",
@@ -7350,11 +7350,11 @@
         },
         {
           "size": "85",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "90",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "95",
@@ -10795,7 +10795,7 @@
         "https://image.celine.com/asset/98d96ca3-6a1c-4374-9bc6-2e55f4ce76dc/AA0OS5O95-GPO8_2_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/11bec682-f8ef-473e-94ff-c056fea846f4/AA0OS5O95-GPO8_3_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -10804,11 +10804,11 @@
         "OCELOT PADDED TUBULAR SILK STOLE"
       ],
       "categoryLabel": "SCARVES AND GLOVES",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -10905,7 +10905,7 @@
         },
         {
           "size": "7",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "7,5",
@@ -11837,10 +11837,10 @@
         "https://image.celine.com/asset/023b3fe7-213a-4296-bd16-141c11da13c3/AA0GR3A55-19BR_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/22aa16e5-d0a3-49ae-9395-949303417e61/AA0GR3A55-19BR_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "6,5",
@@ -11848,11 +11848,11 @@
         },
         {
           "size": "7",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "7,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "8",
@@ -13389,7 +13389,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -13524,14 +13524,14 @@
         "https://image.celine.com/asset/7b5e07a4-9253-4467-aa38-c06bc701a7d7/2AUT6234X-09RE_4_SS24_P2_W.jpg?V2",
         "https://image.celine.com/asset/ea56e896-0f65-4bd1-b92c-bac9aa3cd64f/2AUT6234X-09RE_5_SS24_P2_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -13539,7 +13539,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -14435,14 +14435,14 @@
         "https://image.celine.com/asset/db9ce65b-c728-4880-99cf-a035fd6f0719/2AA32384D-38NO_2_FALL22.jpg?V2",
         "https://image.celine.com/asset/a5a0c980-29eb-4f50-ad0a-4d169be8d8b4/2AA32384D-38NO_3_FALL22.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -16613,10 +16613,10 @@
         "https://image.celine.com/asset/2bee5488-9f45-494c-81c3-3a9d5846f25b/B107U3F93-GJZ0_2_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/d801fb57-78e9-4a95-914b-afba9c75e10c/B107U3F93-GJZ0_3_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B107U3F93.01IG",
@@ -16665,10 +16665,10 @@
         "https://image.celine.com/asset/352b7784-58f4-49ca-94d9-9391e5d9f669/B107U3F93-01IG_2_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/b5fe6c81-25c5-47ec-9b83-c96115cd978d/B107U3F93-01IG_3_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B107U3F93.24PQ",
@@ -16717,10 +16717,10 @@
         "https://image.celine.com/asset/03fb6e68-c471-44a2-89ed-e6e9d41bbbe9/B107U3F93-24PQ_2_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/02039d2b-0a9d-4f98-9f90-cbfb4917a488/B107U3F93-24PQ_3_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B10E14U95.GJZ2",

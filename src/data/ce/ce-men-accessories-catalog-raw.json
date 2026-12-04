@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T21:00:22.498613+00:00",
+  "scrapedAt": "2026-12-04T21:25:46.996065+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/men/accessories/?nav=E007-VIEW-ALL",
   "family": "ce-men-accessories",
@@ -987,7 +987,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
@@ -1380,7 +1380,7 @@
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -3742,7 +3742,7 @@
       "sizeStock": [
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -4045,7 +4045,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "70",
@@ -4077,7 +4077,7 @@
         },
         {
           "size": "105",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "110",
@@ -8134,7 +8134,7 @@
       "sizeStock": [
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
@@ -8234,7 +8234,7 @@
         "https://image.celine.com/asset/4bfb515f-4532-4026-a70e-fabe0f8d2429/AA0IN2M89-25BB_4_SUM26_M_V1.jpg?V2",
         "https://image.celine.com/asset/3ea9e470-5489-493e-93c5-a5d37b69bd7e/AA0IN2M89-25BB_5_SUM26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -8243,7 +8243,7 @@
         "RICHELIEU CAP IN cotton"
       ],
       "categoryLabel": "HATS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",
@@ -8623,7 +8623,7 @@
         "https://image.celine.com/asset/1d6ef810-5705-4ffb-8239-5fef09bf8403/AA0O84Y68-38NO_4_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/6875e31e-d22b-4447-8692-6277e0d75046/AA0O84Y68-38NO_5_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -8632,7 +8632,7 @@
         "Harry’s Bar richelieu cap IN light cotton twill"
       ],
       "categoryLabel": "HATS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",

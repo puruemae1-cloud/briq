@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T20:56:51.134980+00:00",
+  "scrapedAt": "2026-12-04T21:22:23.858425+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/men/ready-to-wear/?nav=E001-VIEW-ALL",
   "family": "ce-men-rtw",
@@ -473,7 +473,7 @@
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -1325,7 +1325,7 @@
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -2520,7 +2520,7 @@
         "https://image.celine.com/asset/bbbe331b-a369-4c76-b4a8-4193eb7ef9a7/RC0AZ0T01-01BC_3_SUM26_M_V1.jpg?V2",
         "https://image.celine.com/asset/054824a2-19e6-4248-9773-f724a402dc33/RC0AZ0T01-01BC_4_SUM26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -2529,7 +2529,7 @@
         "shirt IN COTTON POPLIN"
       ],
       "categoryLabel": "SHIRTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "36",
@@ -2702,7 +2702,7 @@
         "https://image.celine.com/asset/b8374f98-4f49-4a28-8104-b898ab6a1876/RC0BZ2N91-07EU_3_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/d6eb0fb6-07ca-4b3c-a102-0a2c9f13270c/RC0BZ2N91-07EU_4_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -2711,7 +2711,7 @@
         "CLASSIC SHIRT IN cotton poplin"
       ],
       "categoryLabel": "SHIRTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "36",
@@ -4432,7 +4432,7 @@
       "sizeStock": [
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -8991,7 +8991,7 @@
         "https://image.celine.com/asset/9383326a-198a-4255-9f36-952eb70f500d/RX0HV1242-GDU0_2_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/8af32606-a4a1-4b51-afa7-e406407f8eab/RX0HV1242-GDU0_3_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -9000,7 +9000,7 @@
         "t-shirt IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -9154,7 +9154,7 @@
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
@@ -9283,7 +9283,7 @@
         "https://image.celine.com/asset/a6b62733-ffb1-47a2-a155-5b68a4189cb6/RX0UN1242-GML3_3_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/afda513b-a19f-4be2-9fe3-218559b752f9/RX0UN1242-GML3_4_FW26_M_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -9292,31 +9292,31 @@
         "t-shirt IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XXL",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -9571,7 +9571,7 @@
         "https://image.celine.com/asset/5e56e977-4c4e-4bff-805b-0ae63a3da34f/RX0VK1407-30RV_2_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/c9aff9d2-3f96-4f04-891d-deb3818d109b/RX0VK1407-30RV_3_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -9580,7 +9580,7 @@
         "HARRY’S BAR PARIS t-shirt IN ribbed cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -9734,7 +9734,7 @@
         },
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -9742,7 +9742,7 @@
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
@@ -11949,7 +11949,7 @@
         },
         {
           "size": "XXL",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -12518,7 +12518,7 @@
         "https://image.celine.com/asset/792670ac-c293-42b1-b5ff-29e39e0d3fde/RX0UP4Z02-GGN5_3_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/88aeb672-0a7a-4e41-b71b-3be088949d96/RX0UP4Z02-GGN5_4_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -12527,7 +12527,7 @@
         "t-shirt IN STRIPED COTTON JERSEY"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -13412,7 +13412,7 @@
         "https://image.celine.com/asset/771af83d-b434-4d63-b9da-fc4e0a7abdf3/RX0HV1242-GJL3_2_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/2b149407-1b16-4c1f-a3d6-4ea4a36cb7fa/RX0HV1242-GJL3_3_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -13421,7 +13421,7 @@
         "t-shirt IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -13996,7 +13996,7 @@
         "https://image.celine.com/asset/f793ae4f-245e-4fe8-9f73-7b52e2b598ee/RY0Y53B59-07MR_3_FALL26_M_V1.jpg?V2",
         "https://image.celine.com/asset/c2bc6f2d-8a18-4826-960f-6ae50a9ff09e/RY0Y53B59-07MR_4_FALL26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -14005,7 +14005,7 @@
         "POLO SWEATER IN FINE SILK AND COTTON"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -14288,7 +14288,7 @@
         "https://image.celine.com/asset/6da1a996-b578-4b2f-88a2-dbfee4e92bc4/RY0Y53B59-38NO_3_FALL26_M_V1.jpg?V2",
         "https://image.celine.com/asset/7e21851b-c95d-4a5f-bed8-8f2ddfe05287/RY0Y53B59-38NO_4_FALL26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -14297,7 +14297,7 @@
         "POLO SWEATER IN FINE SILK AND COTTON"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -14592,7 +14592,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -14600,15 +14600,15 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XXL",
@@ -14876,19 +14876,19 @@
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "XL",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XXL",
@@ -15429,7 +15429,7 @@
         "https://image.celine.com/asset/a8ed64b4-6309-4333-baab-f852de6fb8b1/RP0T9510Z-07RV_3_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/64835363-de4b-456b-8c87-1b4da0e5940f/RP0T9510Z-07RV_4_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -15438,7 +15438,7 @@
         "shorts IN cotton fleece"
       ],
       "categoryLabel": "SWEATSHIRTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -15721,7 +15721,7 @@
         "https://image.celine.com/asset/5b12f2b6-5c22-4376-9470-da0b061f29ea/RV1S6225S-01OK_3_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/a883f208-a415-48ab-b6f4-40adaa6c39cc/RV1S6225S-01OK_4_FW26_M_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -15730,7 +15730,7 @@
         "TRACKSUIT JACKET IN double-face jersey"
       ],
       "categoryLabel": "SWEATSHIRTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "XS",
@@ -15738,11 +15738,11 @@
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -16750,7 +16750,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -17299,7 +17299,7 @@
       "remoteImages": [
         "https://image.celine.com/asset/08dddef6-266b-4512-9077-2d658bd6b8a1/RY12L510Z-GNC6_1_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -17308,7 +17308,7 @@
         "HARRY’S BAR PARIS sweatshirt IN cotton fleece"
       ],
       "categoryLabel": "SWEATSHIRTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -17467,10 +17467,10 @@
         "/products/ce-pdp/ry0u01233-10pb/3.jpg"
       ],
       "remoteImages": [],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -17793,10 +17793,10 @@
         "/products/ce-pdp/ry0s2670q-gdu0/3.jpg"
       ],
       "remoteImages": [],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -18386,7 +18386,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -18394,7 +18394,7 @@
         },
         {
           "size": "XL",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XXL",
@@ -19115,11 +19115,11 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -19197,7 +19197,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -19209,7 +19209,7 @@
         },
         {
           "size": "XXL",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -19431,7 +19431,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -19952,7 +19952,7 @@
         "https://image.celine.com/asset/a526a140-215c-41ca-8454-9c1e733d3fbb/RY0T43G77-07MR_3_FALL26_M_V1.jpg?V2",
         "https://image.celine.com/asset/d506e9b2-6e06-47ce-8a4d-a4ef16503e5f/RY0T43G77-07MR_4_FALL26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -19961,7 +19961,7 @@
         "cardigan IN fine wool"
       ],
       "categoryLabel": "KNITWEAR",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -20043,10 +20043,10 @@
         "https://image.celine.com/asset/8df75d03-7bb4-4dac-8512-ec8ed56b61d6/RV1T2617R-GFV7_2_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/d251c258-4656-4f23-baf2-49b202545421/RV1T2617R-GFV7_3_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -20495,10 +20495,10 @@
         "https://image.celine.com/asset/01bf712f-0281-4e0d-84bf-a81116eb99dd/RV1402T28-38NO_7_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/1cdcd99a-777f-4e98-bf03-6df5b17a5c7e/RV1402T28-38NO_8_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "44",
@@ -20681,7 +20681,7 @@
         },
         {
           "size": "46",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "48",
@@ -21147,10 +21147,10 @@
         "https://image.celine.com/asset/74b53a88-d647-4594-8280-9f8c82d9cf2f/RV1790E17-38NO_2_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/c84008f8-b71a-46c4-8b23-d51b55278dc9/RV1790E17-38NO_3_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "44",
@@ -21246,7 +21246,7 @@
         },
         {
           "size": "50",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "52",
@@ -21400,7 +21400,7 @@
         },
         {
           "size": "46",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "48",
@@ -22001,10 +22001,10 @@
         "https://image.celine.com/asset/95759b7d-1254-4451-963b-59c218da0ee9/RP0IL670Q-38AB_3_SUM26_M_V1.jpg?V2",
         "https://image.celine.com/asset/5c97489e-c489-48d6-9d37-8925bc573380/RP0IL670Q-38AB_4_SUM26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -22261,7 +22261,7 @@
         },
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T21:14:33.454652+00:00",
+  "scrapedAt": "2026-12-04T21:39:41.814515+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/small-leather-goods/?nav=A004-VIEW-ALL",
   "family": "ce-women-slg",
@@ -3485,7 +3485,7 @@
         "https://image.celine.com/asset/f722b707-dcde-49bd-8a5f-4052e57ec992/10L833DPV-28LB_3_FW24_P1_W.jpg?V2",
         "https://image.celine.com/asset/9a032590-d1a5-413b-b5a8-eff6aef805df/10L833DPV-28LB_4_FW24_P1_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3494,7 +3494,7 @@
         "CARD HOLDER TRIOMPHE IN Shiny calfskin"
       ],
       "categoryLabel": "CARD HOLDERS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L10083FVO.28PO",
@@ -6374,10 +6374,10 @@
         "/products/ce-pdp/10l033dpv-38no/5.jpg"
       ],
       "remoteImages": [],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "10L033DPV.18CH",
@@ -6574,10 +6574,10 @@
         "/products/ce-pdp/10l033dpv-00wc/5.jpg"
       ],
       "remoteImages": [],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "M10082T45.GGY0",
@@ -6676,7 +6676,7 @@
         "https://image.celine.com/asset/138cf3b9-f9c1-4be5-9b28-e33d754ed83c/M10092T45-GGY0_4_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/f0bf081e-864d-4f21-8288-1d6e8ae33647/M10092T45-GGY0_5_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MAISON",
@@ -6684,7 +6684,7 @@
         "LARGE COSMETIC POUCH IN SMOOTH CALFSKIN"
       ],
       "categoryLabel": "TRAVEL",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "4M3433E05.GLA2",
@@ -6782,10 +6782,10 @@
         "/products/ce-pdp/10p625q18-gmu2/5.jpg"
       ],
       "remoteImages": [],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L100D2N92.11CU",
