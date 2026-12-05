@@ -1,7 +1,7 @@
 {
   "hub": "men-jewellery",
   "category": "accessories",
-  "scrapedAt": "2026-11-20T22:42:26.569870+00:00",
+  "scrapedAt": "2026-12-04T22:45:26.372758+00:00",
   "leaves": [
     "bv-men-jewellery-earrings",
     "bv-men-jewellery-rings",
@@ -19,8 +19,8 @@
       "scraped": 9
     },
     "bv-men-jewellery-bracelets": {
-      "official": 32,
-      "scraped": 32
+      "official": 33,
+      "scraped": 33
     },
     "bv-men-jewellery-necklaces": {
       "official": 11,
@@ -1120,7 +1120,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-ring-blood-stone-857485V5HU14514.html",
       "gbpPrice": 760.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Blood Stone"
       ],
@@ -1259,7 +1259,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -1267,7 +1267,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -1275,7 +1275,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         }
@@ -3091,7 +3091,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -4257,7 +4257,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -4265,7 +4265,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -4934,7 +4934,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -5437,7 +5437,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         },
@@ -5604,7 +5604,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -8994,7 +8994,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/prisma-necklace-silver-basalt-865972V507C8115.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver/Basalt"
       ],
@@ -9118,7 +9118,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -9147,7 +9147,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/rope-chain-necklace-espresso-876407V507C2006.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Espresso"
       ],
@@ -9269,7 +9269,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -10201,7 +10201,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-bracelet-silver-A005TNV50708117.html",
       "gbpPrice": 430.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -10333,7 +10333,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -11304,7 +11304,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         }
@@ -12312,7 +12312,7 @@
       "compactedLongDesc": "Ring with signature Intreccio pattern crafted in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-RINGS",
       "sizeGuide": {
@@ -12510,7 +12510,7 @@
       "compactedLongDesc": "Signet ring with signature Intreccio detailing crafted in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-RINGS",
       "sizeGuide": {
@@ -12705,7 +12705,7 @@
       "compactedLongDesc": "Necklace with T-bar closure and signature Intreccio detailing crafted in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
       "sizeModel": "• Length: 56 cm\n\n• T-bar diamenter: 12.5 mm\n\n• T-bar length: 24 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -12740,6 +12740,85 @@
       ],
       "leafId": "bv-men-jewellery-necklaces",
       "cgid": "men-necklaces",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "844784V50818682",
+      "sku": "844784V50818682",
+      "internalId": "844784V50818682",
+      "name": "Intreccio Bracelet",
+      "brand": "bottega veneta",
+      "color": "Black/emerald green",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intreccio-bracelet-black-emerald-green-844784V50818682.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intreccio-bracelet-black-emerald-green-844784V50818682.html",
+      "gbpPrice": 430.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Black/Emerald Green"
+      ],
+      "longDescription": [
+        "Sterling silver bracelet",
+        "Hand-enamelled",
+        "Custom-made push button closure"
+      ],
+      "compactedLongDesc": "Bracelet with signature Intreccio pattern crafted in sterling silver, featuring a hand-enamelled custom push closure.",
+      "composition": "• Material: Sterling silver",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis 925 sterling silver jewellery is the product of our handmade Italian crafts­manship. The silver is protected by \na special anti-tarnish treatment maintaining its beauty over time.\n\nStore and handle with care. Clean gently with a soft cloth and wash with mild soap and water. Avoid prolonged exposure to direct light and sources of heat.",
+      "sizeModel": "• Size S: 60 x 48 mm | 2.4 x 1.9\" \n\n• Size M: 63 x 51 mm | 2.5 x 2\" \n\n• Size L: 66 x 54 mm | 2.6 x 2.1\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/10f9d73d-b8c3-4d38-badf-c1f34e09676e/eCom/844784V50818682_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/eb2ad0f3-5539-45d9-8d9e-dd10e164a4ff/eCom/844784V50818682_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/fd581513-c0ce-4983-8090-79bd1072e337/eCom/844784V50818682_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/14eba57a-7762-4d68-8e15-a682d5a73444/eCom/844784V50818682_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/10f9d73d-b8c3-4d38-badf-c1f34e09676e/Small/844784V50818682_A.jpg?v=2"
+      ],
+      "localImages": [
+        "/products/bv-pdp/844784v50818682/1.jpg",
+        "/products/bv-pdp/844784v50818682/2.jpg",
+        "/products/bv-pdp/844784v50818682/3.jpg",
+        "/products/bv-pdp/844784v50818682/4.jpg",
+        "/products/bv-pdp/844784v50818682/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 430.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 430.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": false,
+          "gbpPrice": 430.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-men",
+        "bv-men-jewellery",
+        "bv-men-jewellery-bracelets"
+      ],
+      "leafId": "bv-men-jewellery-bracelets",
+      "cgid": "men-bracelets",
       "hubCategory": "accessories"
     }
   ]

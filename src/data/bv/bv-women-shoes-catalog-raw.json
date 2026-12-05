@@ -1,7 +1,7 @@
 {
   "hub": "women-shoes",
   "category": "shoes",
-  "scrapedAt": "2026-11-20T23:12:08.672514+00:00",
+  "scrapedAt": "2026-12-04T23:12:19.658217+00:00",
   "leaves": [
     "bv-women-shoes-sneakers",
     "bv-women-shoes-boots",
@@ -33,8 +33,8 @@
       "scraped": 52
     },
     "bv-women-shoes-loafers-laceups": {
-      "official": 32,
-      "scraped": 32
+      "official": 34,
+      "scraped": 34
     },
     "bv-women-shoes-ballerinas": {
       "official": 32,
@@ -53,8 +53,8 @@
       "scraped": 23
     },
     "bv-women-shoes-silenzio": {
-      "official": 12,
-      "scraped": 12
+      "official": 13,
+      "scraped": 13
     },
     "bv-women-shoes-astaire": {
       "official": 12,
@@ -1145,7 +1145,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -7721,7 +7721,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -7729,7 +7729,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -8881,7 +8881,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         }
@@ -10171,7 +10171,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -13819,7 +13819,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1250.0,
           "listGbpPrice": null
         },
@@ -22780,7 +22780,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 770.0,
           "listGbpPrice": null
         },
@@ -22804,7 +22804,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 770.0,
           "listGbpPrice": null
         },
@@ -24778,7 +24778,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -24842,7 +24842,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -27632,7 +27632,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 990.0,
           "listGbpPrice": null
         },
@@ -30321,7 +30321,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         }
@@ -31851,7 +31851,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -37489,7 +37489,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -37529,7 +37529,7 @@
           "id": "37_5",
           "value": "37_5",
           "displayValue": "37.5",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -37577,7 +37577,7 @@
           "id": "40_5",
           "value": "40_5",
           "displayValue": "40.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -37585,7 +37585,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -37601,7 +37601,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         }
@@ -44337,7 +44337,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -46342,7 +46342,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -47328,7 +47328,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in soft suede with merino shearling lining.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• True to size",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -47548,7 +47548,7 @@
       "compactedLongDesc": "Kitten heel slip-on pump in nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 5.5 cm | 2.2\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -47759,7 +47759,7 @@
       "compactedLongDesc": "Slip-on pump in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -48233,7 +48233,7 @@
       "compactedLongDesc": "Kitten heel slip-on pump in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 5.5 cm | 2.2\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -48378,7 +48378,7 @@
           "id": "36_5",
           "value": "36_5",
           "displayValue": "36.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -48394,7 +48394,7 @@
           "id": "37_5",
           "value": "37_5",
           "displayValue": "37.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -48426,7 +48426,7 @@
           "id": "39_5",
           "value": "39_5",
           "displayValue": "39.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -48490,7 +48490,7 @@
       "compactedLongDesc": "Slip-on pump in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -48708,7 +48708,7 @@
       "compactedLongDesc": "Mule sandal in soft suede, featuring a cushioned signature knot detail with all-over crystal embellishments.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -48919,7 +48919,7 @@
       "compactedLongDesc": "Mule sandal with Intrecciato strap in bi-colour laminated nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -49050,7 +49050,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -49058,7 +49058,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -49130,7 +49130,7 @@
       "compactedLongDesc": "Kitten heel mule sandal with Intrecciato strap in bi-colour laminated nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
       "sizeModel": "• Heel: 4 cm | 1.6\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -49269,7 +49269,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -49277,7 +49277,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -49293,7 +49293,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -49341,7 +49341,7 @@
       "compactedLongDesc": "Ankle strap sandal with twisted design in laminated lambskin leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -49546,7 +49546,7 @@
       "compactedLongDesc": "Mary-Jane ballerina in soft nappa leather, featuring a shearling-covered buckle and a foldable backstay.",
       "composition": "• Material: merino shearling, cotton, lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -49687,7 +49687,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -50240,7 +50240,7 @@
       "compactedLongDesc": "Ballerina in woven lambskin leather with supple construction and merino shearling lining.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -50411,7 +50411,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -50419,7 +50419,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -50460,7 +50460,7 @@
       "compactedLongDesc": "Ballerina in bi-colour laminated woven lambskin leather with supple construction and smooth piping detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -50623,7 +50623,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -50631,7 +50631,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -50671,7 +50671,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in smooth calfskin leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -50889,7 +50889,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in smooth calfskin leather and lightweight nylon.",
       "composition": "• Material: nylon, calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -51002,10 +51002,10 @@
         ]
       },
       "imageUrls": [
-        "https://bottega-veneta.dam.kering.com/asset/f8a3b63c-c847-41c8-9a69-387732f840fb/eCom/A009YMV5U225864_A.jpg?v=3",
-        "https://bottega-veneta.dam.kering.com/asset/9fca785f-ff6c-42de-80aa-246a6a4ca31a/eCom/A009YMV5U225864_D.jpg?v=2",
-        "https://bottega-veneta.dam.kering.com/asset/ce85a4be-8179-44ca-ac93-bfac90a3122d/eCom/A009YMV5U225864_E.jpg?v=2",
-        "https://bottega-veneta.dam.kering.com/asset/f8a3b63c-c847-41c8-9a69-387732f840fb/Small/A009YMV5U225864_A.jpg?v=3"
+        "https://bottega-veneta.dam.kering.com/asset/f8a3b63c-c847-41c8-9a69-387732f840fb/eCom/A009YMV5U225864_A.jpg?v=4",
+        "https://bottega-veneta.dam.kering.com/asset/9fca785f-ff6c-42de-80aa-246a6a4ca31a/eCom/A009YMV5U225864_D.jpg?v=3",
+        "https://bottega-veneta.dam.kering.com/asset/ce85a4be-8179-44ca-ac93-bfac90a3122d/eCom/A009YMV5U225864_E.jpg?v=3",
+        "https://bottega-veneta.dam.kering.com/asset/f8a3b63c-c847-41c8-9a69-387732f840fb/Small/A009YMV5U225864_A.jpg?v=4"
       ],
       "localImages": [
         "/products/bv-pdp/a009ymv5u225864/1.jpg",
@@ -51018,7 +51018,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -51103,7 +51103,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/shot-sneaker-indigo-A00CVGV4TL44018.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Indigo",
@@ -51115,7 +51115,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in Intrecciato denim bouclé and smooth calfskin leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -51244,7 +51244,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51252,7 +51252,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51260,7 +51260,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51268,7 +51268,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51284,7 +51284,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -51325,7 +51325,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in laminated leather and smooth calfskin.",
       "composition": "• Material: lambskin, calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -51531,7 +51531,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/shot-sneaker-new-butter-A00E6VV3QE69300.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: New Butter",
@@ -51543,7 +51543,7 @@
       "compactedLongDesc": "Low-top lace-up sneaker in Intrecciato suede and smooth calfskin leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -51674,7 +51674,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51682,7 +51682,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51690,7 +51690,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51698,7 +51698,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51706,7 +51706,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51714,7 +51714,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51722,7 +51722,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -51730,7 +51730,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -51771,7 +51771,7 @@
       "compactedLongDesc": "Runner sneaker in lightweight technical fabric and mesh.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• We recommend taking a size up",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -51989,7 +51989,7 @@
       "compactedLongDesc": "Runner sneaker in lightweight technical fabric and mesh.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• We recommend taking a size up",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -52118,7 +52118,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -52446,7 +52446,7 @@
       "compactedLongDesc": "Kitten heel ankle boot in supple Intrecciato nappa leather with back zip closure.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 4 cm | 1.6\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -52591,7 +52591,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         },
@@ -52672,7 +52672,7 @@
       "compactedLongDesc": "Ankle boot in supple Intrecciato nappa leather with back zip closure.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -52890,7 +52890,7 @@
       "compactedLongDesc": "Kitten heel ankle boot in soft Intrecciato suede with back zip closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 4 cm | 1.6\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -53116,7 +53116,7 @@
       "compactedLongDesc": "Ankle boot in soft Intrecciato suede with back zip closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5”",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -53549,7 +53549,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/snuggle-ankle-boot-obsidian-blue--black-black-A00J5RV7JE11687.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Technical fabric",
         "Colour: Obsidian Blue/Black/Black",
@@ -53563,7 +53563,7 @@
       "compactedLongDesc": "Ankle boot in quilted nylon and suede with fold-over Intrecciato leather collar.",
       "composition": "• Material: polyamide",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Double-size construction",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -53702,7 +53702,7 @@
           "id": "38_39",
           "value": "38_39",
           "displayValue": "38.39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -53746,7 +53746,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cherry-boot-dark-caramel-20-A00BKKV74J29866.html",
       "gbpPrice": 1700.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Dark Caramel",
@@ -53759,7 +53759,7 @@
       "compactedLongDesc": "Knee-high boot in soft Intrecciato suede with back zip closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 9 cm | 3.5\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -53888,7 +53888,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53896,7 +53896,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53904,7 +53904,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53912,7 +53912,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53920,7 +53920,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53936,7 +53936,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -53944,7 +53944,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         }
@@ -53986,7 +53986,7 @@
       "compactedLongDesc": "Knee-high boot in calfskin leather, featuring an adjustable Intrecciato strap with metal buckle.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -54213,7 +54213,7 @@
       "compactedLongDesc": "Mid-calf boot in calfskin leather, featuring an adjustable Intrecciato strap with metal buckle.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -54392,7 +54392,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1520.0,
           "listGbpPrice": null
         }
@@ -54420,7 +54420,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/snuggle-ankle-boot-light-cocoa-bark-bark-A00J5RV7JE12481.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Technical fabric",
         "Colour: Light Cocoa/Bark/Bark",
@@ -54434,7 +54434,7 @@
       "compactedLongDesc": "Ankle boot in quilted nylon and suede with fold-over Intrecciato leather collar.",
       "composition": "• Material: polyamide",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Double-size construction",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -54565,7 +54565,7 @@
           "id": "36_37",
           "value": "36_37",
           "displayValue": "36.37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -54573,7 +54573,7 @@
           "id": "38_39",
           "value": "38_39",
           "displayValue": "38.39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -54906,7 +54906,7 @@
       "compactedLongDesc": "Kitten heel slingback pump in nappa leather with double strap.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 5.5 cm | 2.2\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -55091,7 +55091,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -55132,7 +55132,7 @@
       "compactedLongDesc": "Kitten heel pump in smooth nappa leather with an elasticated ankle strap.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Heel: 5.5 cm | 2.2\"",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -56221,7 +56221,7 @@
       "compactedLongDesc": "Thong sandal in lightweight rubber with Intrecciato pattern on the insole.",
       "composition": "• Material: thermoplastic polyurethane",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Double-size construction",
       "sizeChartId": "default-M-SHOES",
       "sizeGuide": {
@@ -57272,7 +57272,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 990.0,
           "listGbpPrice": null
         },
@@ -57288,7 +57288,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 990.0,
           "listGbpPrice": null
         }
@@ -57480,7 +57480,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 990.0,
           "listGbpPrice": null
         },
@@ -57584,7 +57584,7 @@
       "compactedLongDesc": "Lace-up shoe with supple construction in shiny Intrecciato nappa leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -57731,7 +57731,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -57747,7 +57747,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -57763,7 +57763,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -57803,7 +57803,7 @@
       "compactedLongDesc": "Lace-up shoe with supple construction in soft nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -57948,7 +57948,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -58029,7 +58029,7 @@
       "compactedLongDesc": "Lace-up shoe with supple construction in soft nappa featuring coaxial leather tassel detailing.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -58166,7 +58166,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -58174,7 +58174,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -58198,7 +58198,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -58238,7 +58238,7 @@
       "compactedLongDesc": "Lace-up shoe with supple construction in shiny Intrecciato nappa leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -58385,7 +58385,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -58670,7 +58670,7 @@
       "compactedLongDesc": "Loafer made from supple nappa leather featuring Intrecciato detailing.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -58948,7 +58948,7 @@
       "compactedLongDesc": "Loafer realised in soft calfskin leather with signature metallic knot detail.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -59157,7 +59157,7 @@
           "id": "40_5",
           "value": "40_5",
           "displayValue": "40.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -59479,7 +59479,7 @@
       "compactedLongDesc": "Ballerina in woven lambskin leather with supple construction and smooth piping detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -59696,7 +59696,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         }
@@ -59737,7 +59737,7 @@
       "compactedLongDesc": "Ballerina in Intrecciato denim bouclé with supple construction and smooth piping detail.",
       "composition": "• Material: denim",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -59866,7 +59866,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         },
@@ -59978,7 +59978,7 @@
       "compactedLongDesc": "Ballerina in merino shearling with cloudy finish and supple construction.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -60131,7 +60131,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -60147,7 +60147,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -60204,7 +60204,7 @@
       "compactedLongDesc": "Ballerina with squared toe in Intrecciato suede, featuring a leather loop detail at the back.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -61091,7 +61091,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         },
@@ -61805,7 +61805,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -62036,7 +62036,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -62305,7 +62305,7 @@
       "compactedLongDesc": "Loafer realised in supple nappa leather with Intrecciato craft.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "",
       "sizeChartId": "default-W-SHOES",
       "sizeGuide": {
@@ -62548,6 +62548,1090 @@
         "bottega-veneta-shoes",
         "bv-women",
         "bv-women-shoes",
+        "bv-women-shoes-silenzio"
+      ],
+      "leafId": "bv-women-shoes-silenzio",
+      "cgid": "women-silenzio",
+      "hubCategory": "shoes"
+    },
+    {
+      "id": "A00H1UV1TR09300",
+      "sku": "A00H1UV1TR09300",
+      "internalId": "A00H1UV1TR09300",
+      "name": "Ravenna Ankle Boot",
+      "brand": "bottega veneta",
+      "color": "New butter",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/ravenna-ankle-boot-new-butter-A00H1UV1TR09300.html",
+      "url": "https://www.bottegaveneta.com/en-gb/ravenna-ankle-boot-new-butter-A00H1UV1TR09300.html",
+      "gbpPrice": 1340.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Lining: Lambskin",
+        "Colour: New Butter",
+        "Hardware: Brass finish",
+        "Rubber-injected leather outsole"
+      ],
+      "longDescription": [
+        "Leather kitten heel ankle boot",
+        "Detachable coaxial leather cord with metallic knot detail"
+      ],
+      "compactedLongDesc": "Kitten heel ankle boot in supple nappa leather, featuring a detachable coaxial cord with signature knot detail.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Heel: 5.5 cm | 2.2\"",
+      "sizeChartId": "default-W-SHOES",
+      "sizeGuide": {
+        "id": "default-W-SHOES",
+        "titleKo": "Women's Shoes",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "34",
+            "1",
+            "4",
+            "210"
+          ],
+          [
+            "34.5",
+            "1.5",
+            "4.5",
+            "215"
+          ],
+          [
+            "35",
+            "2",
+            "5",
+            "220"
+          ],
+          [
+            "35.5",
+            "2.5",
+            "5.5",
+            "225"
+          ],
+          [
+            "36",
+            "3",
+            "6",
+            "230"
+          ],
+          [
+            "36.5",
+            "3.5",
+            "6.5",
+            "235"
+          ],
+          [
+            "37",
+            "4",
+            "7",
+            "240"
+          ],
+          [
+            "37.5",
+            "4.5",
+            "7.5",
+            "245"
+          ],
+          [
+            "38",
+            "5",
+            "8",
+            "250"
+          ],
+          [
+            "38.5",
+            "5.5",
+            "8.5",
+            "255"
+          ],
+          [
+            "39",
+            "6",
+            "9",
+            "260"
+          ],
+          [
+            "39.5",
+            "6.5",
+            "9.5",
+            "265"
+          ],
+          [
+            "40",
+            "7",
+            "10",
+            "270"
+          ],
+          [
+            "40.5",
+            "7.5",
+            "10.5",
+            "275"
+          ],
+          [
+            "41",
+            "8",
+            "11",
+            "280"
+          ],
+          [
+            "42",
+            "9",
+            "12",
+            "290"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/4e5c70cf-2bcd-47d1-b5b9-2338965a21db/eCom/A00H1UV1TR09300_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d1b20e83-bc24-4100-836a-3bf0c0113089/eCom/A00H1UV1TR09300_D.jpg?v=3",
+        "https://bottega-veneta.dam.kering.com/asset/d4b2f202-6f83-4025-b569-9cebc824fd69/eCom/A00H1UV1TR09300_E.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/4e5c70cf-2bcd-47d1-b5b9-2338965a21db/Small/A00H1UV1TR09300_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00h1uv1tr09300/1.jpg",
+        "/products/bv-pdp/a00h1uv1tr09300/2.jpg",
+        "/products/bv-pdp/a00h1uv1tr09300/3.jpg",
+        "/products/bv-pdp/a00h1uv1tr09300/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "35",
+          "value": "35",
+          "displayValue": "35",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "36",
+          "value": "36",
+          "displayValue": "36",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "37",
+          "value": "37",
+          "displayValue": "37",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "38",
+          "value": "38",
+          "displayValue": "38",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "39",
+          "value": "39",
+          "displayValue": "39",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "40",
+          "value": "40",
+          "displayValue": "40",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "41",
+          "value": "41",
+          "displayValue": "41",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "42",
+          "value": "42",
+          "displayValue": "42",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-shoes",
+        "bv-women",
+        "bv-women-shoes",
+        "bv-women-shoes-boots"
+      ],
+      "leafId": "bv-women-shoes-boots",
+      "cgid": "women-boots",
+      "hubCategory": "shoes"
+    },
+    {
+      "id": "A00H2PV2ED01000",
+      "sku": "A00H2PV2ED01000",
+      "internalId": "A00H2PV2ED01000",
+      "name": "Ravenna Slingback Pump",
+      "brand": "bottega veneta",
+      "color": "Black",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/ravenna-slingback-pump-black-A00H2PV2ED01000.html",
+      "url": "https://www.bottegaveneta.com/en-gb/ravenna-slingback-pump-black-A00H2PV2ED01000.html",
+      "gbpPrice": 1070.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Lambskin",
+        "Colour: Black",
+        "Hardware: Silver finish",
+        "Rubber-injected leather outsole"
+      ],
+      "longDescription": [
+        "Intrecciato leather double-strap kitten heel slingback pump",
+        "Metallic buckle with coaxial pattern"
+      ],
+      "compactedLongDesc": "Kitten heel slingback pump in Intrecciato nappa leather with double strap.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Heel: 5.5 cm | 2.2\"",
+      "sizeChartId": "default-W-SHOES",
+      "sizeGuide": {
+        "id": "default-W-SHOES",
+        "titleKo": "Women's Shoes",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "34",
+            "1",
+            "4",
+            "210"
+          ],
+          [
+            "34.5",
+            "1.5",
+            "4.5",
+            "215"
+          ],
+          [
+            "35",
+            "2",
+            "5",
+            "220"
+          ],
+          [
+            "35.5",
+            "2.5",
+            "5.5",
+            "225"
+          ],
+          [
+            "36",
+            "3",
+            "6",
+            "230"
+          ],
+          [
+            "36.5",
+            "3.5",
+            "6.5",
+            "235"
+          ],
+          [
+            "37",
+            "4",
+            "7",
+            "240"
+          ],
+          [
+            "37.5",
+            "4.5",
+            "7.5",
+            "245"
+          ],
+          [
+            "38",
+            "5",
+            "8",
+            "250"
+          ],
+          [
+            "38.5",
+            "5.5",
+            "8.5",
+            "255"
+          ],
+          [
+            "39",
+            "6",
+            "9",
+            "260"
+          ],
+          [
+            "39.5",
+            "6.5",
+            "9.5",
+            "265"
+          ],
+          [
+            "40",
+            "7",
+            "10",
+            "270"
+          ],
+          [
+            "40.5",
+            "7.5",
+            "10.5",
+            "275"
+          ],
+          [
+            "41",
+            "8",
+            "11",
+            "280"
+          ],
+          [
+            "42",
+            "9",
+            "12",
+            "290"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/7c84d99c-a4c6-4e61-bcaf-b3c7cc8a6089/eCom/A00H2PV2ED01000_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ec5acd9d-014d-43c7-9e26-69207e5bee13/eCom/A00H2PV2ED01000_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/17ff1520-74fe-442a-b36f-388af722dfc2/eCom/A00H2PV2ED01000_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7c84d99c-a4c6-4e61-bcaf-b3c7cc8a6089/Small/A00H2PV2ED01000_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00h2pv2ed01000/1.jpg",
+        "/products/bv-pdp/a00h2pv2ed01000/2.jpg",
+        "/products/bv-pdp/a00h2pv2ed01000/3.jpg",
+        "/products/bv-pdp/a00h2pv2ed01000/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "36",
+          "value": "36",
+          "displayValue": "36",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "37",
+          "value": "37",
+          "displayValue": "37",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "38",
+          "value": "38",
+          "displayValue": "38",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "39",
+          "value": "39",
+          "displayValue": "39",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "40",
+          "value": "40",
+          "displayValue": "40",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "41",
+          "value": "41",
+          "displayValue": "41",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "42",
+          "value": "42",
+          "displayValue": "42",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-shoes",
+        "bv-women",
+        "bv-women-shoes",
+        "bv-women-shoes-pumps"
+      ],
+      "leafId": "bv-women-shoes-pumps",
+      "cgid": "women-pumps",
+      "hubCategory": "shoes"
+    },
+    {
+      "id": "A00H2PV2ED06176",
+      "sku": "A00H2PV2ED06176",
+      "internalId": "A00H2PV2ED06176",
+      "name": "Ravenna Slingback Pump",
+      "brand": "bottega veneta",
+      "color": "Deep mahogany",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/ravenna-slingback-pump-deep-mahogany-A00H2PV2ED06176.html",
+      "url": "https://www.bottegaveneta.com/en-gb/ravenna-slingback-pump-deep-mahogany-A00H2PV2ED06176.html",
+      "gbpPrice": 1070.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Lambskin",
+        "Colour: Deep Mahogany",
+        "Hardware: Silver finish",
+        "Rubber-injected leather outsole"
+      ],
+      "longDescription": [
+        "Intrecciato leather double-strap kitten heel slingback pump",
+        "Metallic buckle with coaxial pattern"
+      ],
+      "compactedLongDesc": "Kitten heel slingback pump in Intrecciato nappa leather with double strap.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Heel: 5.5 cm | 2.2\"",
+      "sizeChartId": "default-W-SHOES",
+      "sizeGuide": {
+        "id": "default-W-SHOES",
+        "titleKo": "Women's Shoes",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "34",
+            "1",
+            "4",
+            "210"
+          ],
+          [
+            "34.5",
+            "1.5",
+            "4.5",
+            "215"
+          ],
+          [
+            "35",
+            "2",
+            "5",
+            "220"
+          ],
+          [
+            "35.5",
+            "2.5",
+            "5.5",
+            "225"
+          ],
+          [
+            "36",
+            "3",
+            "6",
+            "230"
+          ],
+          [
+            "36.5",
+            "3.5",
+            "6.5",
+            "235"
+          ],
+          [
+            "37",
+            "4",
+            "7",
+            "240"
+          ],
+          [
+            "37.5",
+            "4.5",
+            "7.5",
+            "245"
+          ],
+          [
+            "38",
+            "5",
+            "8",
+            "250"
+          ],
+          [
+            "38.5",
+            "5.5",
+            "8.5",
+            "255"
+          ],
+          [
+            "39",
+            "6",
+            "9",
+            "260"
+          ],
+          [
+            "39.5",
+            "6.5",
+            "9.5",
+            "265"
+          ],
+          [
+            "40",
+            "7",
+            "10",
+            "270"
+          ],
+          [
+            "40.5",
+            "7.5",
+            "10.5",
+            "275"
+          ],
+          [
+            "41",
+            "8",
+            "11",
+            "280"
+          ],
+          [
+            "42",
+            "9",
+            "12",
+            "290"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/077ff13f-458b-4a05-92a2-372002bac7d3/eCom/A00H2PV2ED06176_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9c4829b4-875d-4458-8449-02fb854bfbf8/eCom/A00H2PV2ED06176_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7ca7b94b-ce03-4180-951c-b1b368d284c4/eCom/A00H2PV2ED06176_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/077ff13f-458b-4a05-92a2-372002bac7d3/Small/A00H2PV2ED06176_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00h2pv2ed06176/1.jpg",
+        "/products/bv-pdp/a00h2pv2ed06176/2.jpg",
+        "/products/bv-pdp/a00h2pv2ed06176/3.jpg",
+        "/products/bv-pdp/a00h2pv2ed06176/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "36",
+          "value": "36",
+          "displayValue": "36",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "37",
+          "value": "37",
+          "displayValue": "37",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "38",
+          "value": "38",
+          "displayValue": "38",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "39",
+          "value": "39",
+          "displayValue": "39",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "40",
+          "value": "40",
+          "displayValue": "40",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "41",
+          "value": "41",
+          "displayValue": "41",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "42",
+          "value": "42",
+          "displayValue": "42",
+          "inStock": true,
+          "gbpPrice": 1070.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-shoes",
+        "bv-women",
+        "bv-women-shoes",
+        "bv-women-shoes-pumps"
+      ],
+      "leafId": "bv-women-shoes-pumps",
+      "cgid": "women-pumps",
+      "hubCategory": "shoes"
+    },
+    {
+      "id": "A007AXV74O01546",
+      "sku": "A007AXV74O01546",
+      "internalId": "A007AXV74O01546",
+      "name": "Glaston Lace-Up Shoe",
+      "brand": "bottega veneta",
+      "color": "Moonlight",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/glaston-lace-up-shoe-moonlight-A007AXV74O01546.html",
+      "url": "https://www.bottegaveneta.com/en-gb/glaston-lace-up-shoe-moonlight-A007AXV74O01546.html",
+      "gbpPrice": 1340.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Calfskin",
+        "Colour: Moonlight",
+        "Leather outsole with Goodyear construction"
+      ],
+      "longDescription": [
+        "Goat shearling lace-up shoe"
+      ],
+      "compactedLongDesc": "Lace-up shoe with angular pointed toe in natural goat shearling.",
+      "composition": "• Material: Goat hair shearling",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made with our finest materials. Any variations or irregularities are unique characteristics we embrace. Contact a specialist for specific care instructions.\n\nStore and handle with care. Use your protective bag. Avoid contact with any liquids, moisture, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "",
+      "sizeChartId": "default-W-SHOES",
+      "sizeGuide": {
+        "id": "default-W-SHOES",
+        "titleKo": "Women's Shoes",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "34",
+            "1",
+            "4",
+            "210"
+          ],
+          [
+            "34.5",
+            "1.5",
+            "4.5",
+            "215"
+          ],
+          [
+            "35",
+            "2",
+            "5",
+            "220"
+          ],
+          [
+            "35.5",
+            "2.5",
+            "5.5",
+            "225"
+          ],
+          [
+            "36",
+            "3",
+            "6",
+            "230"
+          ],
+          [
+            "36.5",
+            "3.5",
+            "6.5",
+            "235"
+          ],
+          [
+            "37",
+            "4",
+            "7",
+            "240"
+          ],
+          [
+            "37.5",
+            "4.5",
+            "7.5",
+            "245"
+          ],
+          [
+            "38",
+            "5",
+            "8",
+            "250"
+          ],
+          [
+            "38.5",
+            "5.5",
+            "8.5",
+            "255"
+          ],
+          [
+            "39",
+            "6",
+            "9",
+            "260"
+          ],
+          [
+            "39.5",
+            "6.5",
+            "9.5",
+            "265"
+          ],
+          [
+            "40",
+            "7",
+            "10",
+            "270"
+          ],
+          [
+            "40.5",
+            "7.5",
+            "10.5",
+            "275"
+          ],
+          [
+            "41",
+            "8",
+            "11",
+            "280"
+          ],
+          [
+            "42",
+            "9",
+            "12",
+            "290"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/dbfa6362-0034-4e72-a716-758d30d918ff/eCom/A007AXV74O01546_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ef5e3e24-74cd-4fe5-9076-50d5964c9132/eCom/A007AXV74O01546_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d2384fbb-8d88-4f0d-a9e0-c79a056aefd5/eCom/A007AXV74O01546_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/dbfa6362-0034-4e72-a716-758d30d918ff/Small/A007AXV74O01546_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a007axv74o01546/1.jpg",
+        "/products/bv-pdp/a007axv74o01546/2.jpg",
+        "/products/bv-pdp/a007axv74o01546/3.jpg",
+        "/products/bv-pdp/a007axv74o01546/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "37",
+          "value": "37",
+          "displayValue": "37",
+          "inStock": false,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "38",
+          "value": "38",
+          "displayValue": "38",
+          "inStock": true,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "39",
+          "value": "39",
+          "displayValue": "39",
+          "inStock": true,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "40",
+          "value": "40",
+          "displayValue": "40",
+          "inStock": true,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-shoes",
+        "bv-women",
+        "bv-women-shoes",
+        "bv-women-shoes-loafers-laceups"
+      ],
+      "leafId": "bv-women-shoes-loafers-laceups",
+      "cgid": "loafers-and-lace-ups",
+      "hubCategory": "shoes"
+    },
+    {
+      "id": "867815V6X212006",
+      "sku": "867815V6X212006",
+      "internalId": "867815V6X212006",
+      "name": "Silenzio Loafer",
+      "brand": "bottega veneta",
+      "color": "Espresso",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/silenzio-loafer-espresso-867815V6X212006.html",
+      "url": "https://www.bottegaveneta.com/en-gb/silenzio-loafer-espresso-867815V6X212006.html",
+      "gbpPrice": 1110.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Lambskin",
+        "Colour: Espresso",
+        "Leather outsole"
+      ],
+      "longDescription": [
+        "Intrecciato suede supple loafer"
+      ],
+      "compactedLongDesc": "Loafer realised in supple suede with Intrecciato craft.",
+      "composition": "• Material: Calfskin leather",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made with our finest materials. Any variations or irregularities are unique characteristics we embrace. Contact a specialist for specific care instructions.\n\nStore and handle with care. Use your protective bag. Avoid contact with any liquids, moisture, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "",
+      "sizeChartId": "default-W-SHOES",
+      "sizeGuide": {
+        "id": "default-W-SHOES",
+        "titleKo": "Women's Shoes",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "34",
+            "1",
+            "4",
+            "210"
+          ],
+          [
+            "34.5",
+            "1.5",
+            "4.5",
+            "215"
+          ],
+          [
+            "35",
+            "2",
+            "5",
+            "220"
+          ],
+          [
+            "35.5",
+            "2.5",
+            "5.5",
+            "225"
+          ],
+          [
+            "36",
+            "3",
+            "6",
+            "230"
+          ],
+          [
+            "36.5",
+            "3.5",
+            "6.5",
+            "235"
+          ],
+          [
+            "37",
+            "4",
+            "7",
+            "240"
+          ],
+          [
+            "37.5",
+            "4.5",
+            "7.5",
+            "245"
+          ],
+          [
+            "38",
+            "5",
+            "8",
+            "250"
+          ],
+          [
+            "38.5",
+            "5.5",
+            "8.5",
+            "255"
+          ],
+          [
+            "39",
+            "6",
+            "9",
+            "260"
+          ],
+          [
+            "39.5",
+            "6.5",
+            "9.5",
+            "265"
+          ],
+          [
+            "40",
+            "7",
+            "10",
+            "270"
+          ],
+          [
+            "40.5",
+            "7.5",
+            "10.5",
+            "275"
+          ],
+          [
+            "41",
+            "8",
+            "11",
+            "280"
+          ],
+          [
+            "42",
+            "9",
+            "12",
+            "290"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/529baeba-7f62-47b1-922b-b016f7e63547/eCom/867815V6X212006_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/98006a13-1552-43d6-a7ab-55150834b04b/eCom/867815V6X212006_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ce199751-4db6-4dbe-9791-65dab8482d04/eCom/867815V6X212006_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/529baeba-7f62-47b1-922b-b016f7e63547/Small/867815V6X212006_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/867815v6x212006/1.jpg",
+        "/products/bv-pdp/867815v6x212006/2.jpg",
+        "/products/bv-pdp/867815v6x212006/3.jpg",
+        "/products/bv-pdp/867815v6x212006/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "35",
+          "value": "35",
+          "displayValue": "35",
+          "inStock": false,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "36",
+          "value": "36",
+          "displayValue": "36",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "37",
+          "value": "37",
+          "displayValue": "37",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "38",
+          "value": "38",
+          "displayValue": "38",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "39",
+          "value": "39",
+          "displayValue": "39",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "40",
+          "value": "40",
+          "displayValue": "40",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "41",
+          "value": "41",
+          "displayValue": "41",
+          "inStock": true,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "42",
+          "value": "42",
+          "displayValue": "42",
+          "inStock": false,
+          "gbpPrice": 1110.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-shoes",
+        "bv-women",
+        "bv-women-shoes",
+        "bv-women-shoes-loafers-laceups",
         "bv-women-shoes-silenzio"
       ],
       "leafId": "bv-women-shoes-silenzio",

@@ -1,7 +1,7 @@
 {
   "hub": "men-bags",
   "category": "bags",
-  "scrapedAt": "2026-11-20T22:08:50.481476+00:00",
+  "scrapedAt": "2026-12-04T22:11:45.017872+00:00",
   "leaves": [
     "bv-men-bags-intrecciato",
     "bv-men-bags-diago",
@@ -18,16 +18,16 @@
   ],
   "leafCounts": {
     "bv-men-bags-intrecciato": {
-      "official": 45,
-      "scraped": 45
+      "official": 48,
+      "scraped": 48
     },
     "bv-men-bags-diago": {
       "official": 27,
       "scraped": 27
     },
     "bv-men-bags-veneto": {
-      "official": 19,
-      "scraped": 19
+      "official": 20,
+      "scraped": 20
     },
     "bv-men-bags-andiamo": {
       "official": 10,
@@ -46,8 +46,8 @@
       "scraped": 61
     },
     "bv-men-bags-tote": {
-      "official": 51,
-      "scraped": 51
+      "official": 49,
+      "scraped": 49
     },
     "bv-men-bags-backpack": {
       "official": 12,
@@ -273,8 +273,8 @@
         "bv-men-bags-crossbody",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
       "hubCategory": "bags"
     },
     {
@@ -1107,8 +1107,8 @@
         "bv-men-bags-intrecciato",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
       "hubCategory": "bags"
     },
     {
@@ -1327,7 +1327,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-zipped-tote-black-795628V71Q08803.html",
       "gbpPrice": 3660.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -1369,7 +1369,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3660.0,
           "listGbpPrice": null
         }
@@ -1867,24 +1867,29 @@
       "id": "781053V2HL18803",
       "sku": "781053V2HL18803",
       "internalId": "813571098",
-      "name": "Intrecciato Duffle",
+      "name": "Medium Intrecciato Duffle",
       "brand": "bottega veneta",
       "color": "Black",
-      "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-duffle-black-781053V2HL18803.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-duffle-black-781053V2HL18803.html",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-black-781053V2HL18803.html",
+      "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-black-781053V2HL18803.html",
       "gbpPrice": 4370.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Canvas",
+        "Lining: Bonded suede",
         "Colour: Black",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 27 cm | 10.6\"",
+        "Width: 50 cm | 19.7\"",
+        "Depth: 24 cm | 9.4\"",
+        "Handle drop: 15 cm | 5.9\"",
+        "Strap drop: 55 cm | 21.6\""
       ],
       "longDescription": [
-        "Intrecciato duffle bag with detachable and adjustable strap",
+        "Medium intrecciato leather duffle bag with detachable strap",
         "Single exterior side zipped pocket",
-        "One interior zipped pocket, double phone pocket",
+        "Single detachable interior zipped pocket",
         "Zip closure"
       ],
       "compactedLongDesc": "Duffle bag in Intrecciato leather with adjustable and detachable strap.",
@@ -2163,24 +2168,29 @@
       "id": "781053V2HL12145",
       "sku": "781053V2HL12145",
       "internalId": "813354382",
-      "name": "Intrecciato Duffle",
+      "name": "Medium Intrecciato Duffle",
       "brand": "bottega veneta",
       "color": "Fondant",
       "gender": "E",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-duffle-fondant-781053V2HL12145.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-duffle-fondant-781053V2HL12145.html",
+      "link": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-fondant-781053V2HL12145.html",
+      "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-fondant-781053V2HL12145.html",
       "gbpPrice": 4370.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Canvas",
+        "Lining: Bonded suede",
         "Colour: Fondant",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 27 cm | 10.6\"",
+        "Width: 50 cm | 19.7\"",
+        "Depth: 24 cm | 9.4\"",
+        "Handle drop: 15 cm | 5.9\"",
+        "Strap drop: 55 cm | 21.6\""
       ],
       "longDescription": [
-        "Medium Intrecciato leather duffle bag with detachable strap",
+        "Medium intrecciato leather duffle bag with detachable strap",
         "Single exterior side zipped pocket",
-        "One interior zipped pocket, double phone pocket",
+        "Single detachable interior zipped pocket",
         "Zip closure"
       ],
       "compactedLongDesc": "Archetypal duffle bag realised with Intrecciato craftsmanship in soft calfskin leather.",
@@ -2239,7 +2249,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-black-795287V2HL18803.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -2277,7 +2287,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -2357,8 +2367,8 @@
         "bv-men-bags-crossbody",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
       "hubCategory": "bags"
     },
     {
@@ -2911,20 +2921,24 @@
       "name": "Small Intrecciato Camera Bag",
       "brand": "bottega veneta",
       "color": "Black",
-      "gender": "Men",
+      "gender": "E",
       "link": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-black-755923V2HL18803.html",
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-black-755923V2HL18803.html",
       "gbpPrice": 2140.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Canvas",
+        "Lining: Bonded suede",
         "Colour: Black",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 15 cm | 6\"",
+        "Width: 24.5 cm | 9.6\"",
+        "Depth: 6 cm | 2.3\"",
+        "Strap drop: 60 cm | 23.6\""
       ],
       "longDescription": [
-        "Small Intrecciato leather cross-body bag with detachable strap and metal D-ring",
-        "One interior flat pocket",
+        "Intrecciato leather cross-body bag",
+        "Single compartment",
         "Zip closure"
       ],
       "compactedLongDesc": "Cross-body bag in Intrecciato leather with detachable strap and metal D-ring.",
@@ -3112,7 +3126,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-black-755923V4G318803.html",
       "gbpPrice": 2140.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -3149,7 +3163,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2140.0,
           "listGbpPrice": null
         }
@@ -5446,7 +5460,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/diago-hobo-black-795125V4FV18803.html",
       "gbpPrice": 3030.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour:Black",
@@ -5487,7 +5501,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3030.0,
           "listGbpPrice": null
         }
@@ -5794,7 +5808,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger-black-843836V5KD08803.html",
       "gbpPrice": 2770.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Black",
@@ -5835,7 +5849,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2770.0,
           "listGbpPrice": null
         }
@@ -7874,7 +7888,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-messenger-fondant-807715V2HLD2364.html",
       "gbpPrice": 4640.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Fondant",
@@ -7917,7 +7931,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4640.0,
           "listGbpPrice": null
         }
@@ -8091,7 +8105,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-messenger-black-807715V2HLD1208.html",
       "gbpPrice": 4640.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -8138,7 +8152,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4640.0,
           "listGbpPrice": null
         }
@@ -8641,7 +8655,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/getaway-briefcase-black-766361V2HL18803.html",
       "gbpPrice": 3920.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -8684,7 +8698,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3920.0,
           "listGbpPrice": null
         }
@@ -12272,12 +12286,12 @@
       "id": "843836V71S22008",
       "sku": "843836V71S22008",
       "internalId": "814482604",
-      "name": "Veneto Messenger ",
+      "name": "Veneto Messenger",
       "brand": "bottega veneta",
       "color": "Espresso",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/veneto-messenger--espresso-843836V71S22008.html",
-      "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger--espresso-843836V71S22008.html",
+      "link": "https://www.bottegaveneta.com/en-gb/veneto-messenger-espresso-843836V71S22008.html",
+      "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger-espresso-843836V71S22008.html",
       "gbpPrice": 2940.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -12701,7 +12715,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-piega-tote-black-A006RYV74R08803.html",
       "gbpPrice": 8460.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Black",
@@ -12743,7 +12757,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 8460.0,
           "listGbpPrice": null
         }
@@ -12905,7 +12919,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/bauletto-black-A006SCV4RT08803.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Black",
@@ -12944,7 +12958,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -13614,7 +13628,7 @@
       "compactedLongDesc": "Cross-body bag in bi-colour Intrecciato leather with detachable strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 15 cm | 5.9\"\n\n• Width: 24.5 cm | 9.6\"\n\n• Depth: 6 cm | 2.3\"\n\n• Strap drop: 55 cm | 21.7\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -13682,7 +13696,7 @@
       "compactedLongDesc": "Backpack in bi-colour Intrecciato leather, featuring external pockets and flap closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 39 cm | 15.4\"\n\n• Width: 31 cm | 12.2\"\n\n• Depth: 14 cm | 5.5\"\n\n• Handle drop: 6 cm | 2.3”",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -13820,7 +13834,7 @@
       "compactedLongDesc": "Duffle bag in Intrecciato leather with adjustable and detachable strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 29 cm | 11.4\"\n\n• Width: 55 cm | 21.6\"\n\n• Depth: 24 cm | 9.4\"\n\n• Handle drop: 15 cm | 5.9\"\n\n• Strap drop: 53 cm | 20.9\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -13885,7 +13899,7 @@
       "compactedLongDesc": "Backpack made using Intrecciato craft in silky calfskin leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 44 cm | 17.3\"\n\n• Width: 32 cm | 12.6\"\n\n• Depth: 16 cm | 6.3\"\n\n• Handle drop: 8.5 cm | 3.3\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -13952,7 +13966,7 @@
       "compactedLongDesc": "Backpack in grained nubuck, featuring Intrecciato leather trims, external pockets and a flap closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 39 cm | 15.3\"\n\n• Width: 31 cm | 12.2\"\n\n• Depth: 14 cm | 5.5\"\n\n• Handle drop: 6 cm | 2.3\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14006,7 +14020,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71R08966.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -14021,7 +14035,7 @@
       "compactedLongDesc": "Backpack in matte Intrecciato leather, featuring external pockets and a flap closure.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 39 cm | 15.3\"\n\n• Width: 31 cm | 12.2\"\n\n• Depth: 14 cm | 5.5\"\n\n• Handle drop: 6 cm | 2.3\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14050,7 +14064,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -14094,7 +14108,7 @@
       "compactedLongDesc": "Zipped tote bag in Intrecciato leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 31 cm | 12.2\"\n\n• Width: 43 cm | 16.9\"\n\n• Depth: 15.5 cm | 6.1\"\n\n• Handle drop: 26.5 cm| 10.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14163,7 +14177,7 @@
       "compactedLongDesc": "Zipped tote bag in matte Intrecciato leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 31 cm | 12.2\"\n\n• Width: 43 cm | 16.9\"\n\n• Depth: 15.5 cm | 6.1\"\n\n• Handle drop: 26.5 cm| 10.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14228,7 +14242,7 @@
       "compactedLongDesc": "Mini bag with flap in Intrecciato calf leather, featuring an adjustable and detachable top handle and cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 12 cm | 4.7\"\n\n• Width: 20 cm | 7.9\"\n\n• Depth: 6.5 cm | 2.5\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14297,7 +14311,7 @@
       "compactedLongDesc": "Phone pouch in Intrecciato piccolo nappa leather, featuring an adjustable cross-body strap.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 13 cm | 5.1\"\n\n• Width: 21 cm | 8.2\"\n\n• Depth: 2.5 cm | 1\"\n\n• Strap drop: 53 cm | 20.9\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14362,7 +14376,7 @@
       "compactedLongDesc": "Phone pouch in Intrecciato piccolo nappa leather, featuring an adjustable cross-body strap.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 13 cm | 5.1\"\n\n• Width: 21 cm | 8.2\"\n\n• Depth: 2.5 cm | 1\"\n\n• Strap drop: 53 cm | 20.9\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14428,7 +14442,7 @@
       "compactedLongDesc": "Cross-body bag in Intrecciato leather with detachable strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 15 cm | 5.9\"\n\n• Width: 24.5 cm | 9.6\"\n\n• Depth: 6 cm | 2.3\"\n\n• Strap drop: 55 cm | 21.7\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14492,7 +14506,7 @@
       "compactedLongDesc": "Cross-body bag in grained Intreccio leather with adjustable strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 21.5 cm | 8.5\"\n\n• Width: 32 cm | 12.6\"\n\n• Depth: 5 cm | 2\"\n\n• Strap drop: 46.5 cm | 18.3\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14560,7 +14574,7 @@
       "compactedLongDesc": "Cross-body bag in grained Intreccio leather.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 16.5 cm | 6.5\"\n\n• Width: 22.5 cm | 8.9\"\n\n• Depth: 5.5 cm | 2.1\"\n\n• Strap drop: 57.5 cm | 22.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14628,7 +14642,7 @@
       "compactedLongDesc": "Tote bag in grained Intreccio leather with adjustable and detachable cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 25 cm | 9.8\"\n\n• Width: 22 cm | 8.6\"\n\n• Depth: 7 cm | 2.7\"\n\n• Handle drop: 13 cm | 5.1\"\n\n• Strap drop: 50 cm | 19.7\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14694,7 +14708,7 @@
       "compactedLongDesc": "Zipped cross-body bag in grained Intreccio leather with adjustable strap and contrasted stitching.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 15 cm | 5.9\"\n\n• Width: 25 cm | 9.8\"\n\n• Depth: 5 cm | 2\"\n\n• Strap drop: 50 cm | 19.7\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14760,7 +14774,7 @@
       "compactedLongDesc": "Messenger bag with flap and rounded shape in soft Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 24 cm | 9.4\"\n\n• Width: 36 cm | 14.1\"\n\n• Depth: 10 cm | 3.9\"\n\n• Strap drop: 50 cm | 19.7\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14829,7 +14843,7 @@
       "compactedLongDesc": "Weekender in grained nubuck and calf leather with signature knot detail, featuring an adjustable and detachable cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 39 cm | 15.3\"\n\n• Width: 43 cm | 16.9\"\n\n• Depth: 20 cm | 7.9\"\n\n• Handle drop: 9 cm | 3.5\"\n\n• Strap drop: 42 cm | 16.5\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14893,7 +14907,7 @@
       "compactedLongDesc": "Messenger in matte Intrecciato leather with signature knot detail, featuring an adjustable and detachable cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 20 cm | 7.9\"\n\n• Width: 29 cm | 11.4\"\n\n• Depth: 13 cm | 5.1\"\n\n• Strap drop: 58 cm | 22.8\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -14963,7 +14977,7 @@
       "compactedLongDesc": "Cross-body bag in Intrecciato piccolo leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 21.5 cm | 8.5\"\n\n• Width: 23 cm | 9\"\n\n• Depth: 6.5 cm | 2.5\"\n\n• Strap drop: 53 cm | 20.9\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15030,7 +15044,7 @@
       "compactedLongDesc": "Cross-body bag in Intrecciato piccolo leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 21.5 cm | 8.5\"\n\n• Width: 23 cm | 9\"\n\n• Depth: 6.5 cm | 2.5\"\n\n• Strap drop: 53 cm | 20.9\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15096,7 +15110,7 @@
       "compactedLongDesc": "Hobo bag in Intrecciato deer skin with adjustable strap.",
       "composition": "• Material: deerskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 29.5 cm | 11.6\"\n\n• Width: 35 cm | 13.8\"\n\n• Depth: 8.5 cm | 3.3\"\n\n• Strap drop: 46 cm| 18.1\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15163,7 +15177,7 @@
       "compactedLongDesc": "Phone pouch in Intrecciato calf leather with adjustable cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 12 cm | 4.7\"\n\n• Width: 20 cm | 7.9\"\n\n• Depth: 5.5 cm | 2.1\"\n\n• Strap drop: 52 cm | 20.5\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15228,7 +15242,7 @@
       "compactedLongDesc": "Hobo bag in Intrecciato deer skin with adjustable strap.",
       "composition": "• Material: deerskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 33 cm | 13\"\n\n• Width: 44 cm | 17.3\"\n\n• Depth: 9 cm | 3.5\"\n\n• Strap drop: 25 cm | 9.8\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15293,7 +15307,7 @@
       "compactedLongDesc": "Zipped tote bag in Intrecciato leather with adjustable and detachable cross-body strap.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 18 cm | 7.1\"\n\n• Width: 27 cm | 10.6\"\n\n• Depth: 10 cm | 3.9\"\n\n• Handle drop: 12 cm | 4.7\"\n\n• Strap drop: 47 cm | 18.5\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15429,7 +15443,7 @@
       "compactedLongDesc": "Tote bag in supple Intrecciato nappa leather, featuring a detachable leather tag with keyring.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 37 cm | 14.5\"\n\n• Width: 35 cm | 13.8\"\n\n• Depth: 21 cm | 8.3\"\n\n• Handle drop: 33 cm | 13\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -15456,6 +15470,399 @@
           "displayValue": "U",
           "inStock": false,
           "gbpPrice": 3740.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "844018V71Z02327",
+      "sku": "844018V71Z02327",
+      "internalId": "814446921",
+      "name": "Traveler Phone Pouch",
+      "brand": "bottega veneta",
+      "color": "Black/brown",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/traveler-phone-pouch-black-brown-844018V71Z02327.html",
+      "url": "https://www.bottegaveneta.com/en-gb/traveler-phone-pouch-black-brown-844018V71Z02327.html",
+      "gbpPrice": 1600.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [],
+      "longDescription": [
+        "Intrecciato calfskin leather phone pouch",
+        "Adjustable cross-body strap",
+        "One main compartment, one flat inside pocket",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "",
+      "composition": "• Material: Calfskin leather",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/eea982a6-79ea-4d83-8431-ff1d21c920c6/eCom/844018V71Z02327_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ff04fbde-1671-4140-b206-d4c725c790e7/eCom/844018V71Z02327_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/42b08533-fb76-4af5-a7f4-1a3d94e9effe/eCom/844018V71Z02327_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a4c429b3-6acf-49be-8df5-a57847af6348/eCom/844018V71Z02327_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/20feb611-076f-43cc-95b5-78931a75917a/eCom/844018V71Z02327_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/eea982a6-79ea-4d83-8431-ff1d21c920c6/Small/844018V71Z02327_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/844018v71z02327/1.jpg",
+        "/products/bv-pdp/844018v71z02327/2.jpg",
+        "/products/bv-pdp/844018v71z02327/3.jpg",
+        "/products/bv-pdp/844018v71z02327/4.jpg",
+        "/products/bv-pdp/844018v71z02327/5.jpg",
+        "/products/bv-pdp/844018v71z02327/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1600.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato"
+      ],
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "826877V71S22008",
+      "sku": "826877V71S22008",
+      "internalId": "814482603",
+      "name": "Veneto",
+      "brand": "bottega veneta",
+      "color": "Espresso",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/veneto-espresso-826877V71S22008.html",
+      "url": "https://www.bottegaveneta.com/en-gb/veneto-espresso-826877V71S22008.html",
+      "gbpPrice": 3120.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Espresso",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato check suede and goatskin cross-body bag",
+        "One interior zipped pocket",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Cross-body bag with rounded shape in Intrecciato checked suede and goatskin.",
+      "composition": "• Material: Goatskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 24 cm | 9.4”\n\n• Width: 38 cm | 15”\n\n• Depth: 2 cm | 0.8”\n\n• Strap drop: 50 cm | 19.7”",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/83f8ff45-bff9-4731-9129-e44a59cca13a/eCom/826877V71S22008_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5e167fcd-22fa-4843-9085-57400ef7337a/eCom/826877V71S22008_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/66eb6fad-1a04-497a-ae20-9516c95b2570/eCom/826877V71S22008_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2614f20f-66aa-4836-978b-da0cdb00780d/eCom/826877V71S22008_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f4338027-334d-43c6-ba4d-5b91d674bcdd/eCom/826877V71S22008_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/83f8ff45-bff9-4731-9129-e44a59cca13a/Small/826877V71S22008_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/826877v71s22008/1.jpg",
+        "/products/bv-pdp/826877v71s22008/2.jpg",
+        "/products/bv-pdp/826877v71s22008/3.jpg",
+        "/products/bv-pdp/826877v71s22008/4.jpg",
+        "/products/bv-pdp/826877v71s22008/5.jpg",
+        "/products/bv-pdp/826877v71s22008/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3120.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato",
+        "bv-men-bags-veneto"
+      ],
+      "leafId": "bv-men-bags-veneto",
+      "cgid": "men-veneto",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A005JHV71Z01415",
+      "sku": "A005JHV71Z01415",
+      "internalId": "814482559",
+      "name": "Intrecciato Cabin Duffle",
+      "brand": "bottega veneta",
+      "color": "Black/brown",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-black-brown-A005JHV71Z01415.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-black-brown-A005JHV71Z01415.html",
+      "gbpPrice": 5790.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Black/Brown",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato weathered leather duffle bag with adjustable and detachable strap",
+        "Single exterior side zipped pocket",
+        "One interior zipped pocket, double flat open pockets",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Duffle in weathered Intrecciato leather featuring an adjustable and detachbale strap.",
+      "composition": "• Material: Calfskin leather",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 29 cm | 11.4\"\n\n• Width: 55 cm | 21.7\"\n\n• Depth: 24 cm | 9.4\"\n\n• Handle drop: 15 cm | 5.9\"\n\n• Strap drop: 53 cm | 20.9”",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/92cd151e-858d-4031-8a66-df82ac9c44eb/eCom/A005JHV71Z01415_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/cc1b6ebd-9640-4064-9944-2260ab993d71/eCom/A005JHV71Z01415_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/22807bd7-60e8-418d-8645-00256ff8c94e/eCom/A005JHV71Z01415_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/92cd151e-858d-4031-8a66-df82ac9c44eb/Small/A005JHV71Z01415_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a005jhv71z01415/1.jpg",
+        "/products/bv-pdp/a005jhv71z01415/2.jpg",
+        "/products/bv-pdp/a005jhv71z01415/3.jpg",
+        "/products/bv-pdp/a005jhv71z01415/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 5790.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato"
+      ],
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "827066V2HLD4329",
+      "sku": "827066V2HLD4329",
+      "internalId": "814296655",
+      "name": "Andiamo Voyager",
+      "brand": "bottega veneta",
+      "color": "Midnight",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/andiamo-voyager-midnight-827066V2HLD4329.html",
+      "url": "https://www.bottegaveneta.com/en-gb/andiamo-voyager-midnight-827066V2HLD4329.html",
+      "gbpPrice": 6770.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Midnight",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato leather weekender with adjustable and detachable cross-body strap and two top handles",
+        "One interior zipped pocket, two flat open pockets and one key hook on strap",
+        "Magnet closure"
+      ],
+      "compactedLongDesc": "Weekender in Intrecciato leather with signature knot detail, featuring an adjustable and detachable cross-body strap.",
+      "composition": "• Material: Calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 39 cm | 15.3\"\n\n• Width: 43 cm | 17\"\n\n• Depth: 20 cm | 7.8\"\n\n• Handle drop: 9 cm | 3.5\"\n\n• Strap drop: 42 cm | 16.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/c8d9d186-0a2d-49ba-aa0a-f9c541fdfbf5/eCom/827066V2HLD4329_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5bbad24a-28b4-4fb4-91fc-bd38dd46246c/eCom/827066V2HLD4329_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/cdfabe7f-3773-4bc1-9e23-44a4e22bda0d/eCom/827066V2HLD4329_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7cfd10ad-7c9b-49f7-a954-52eb71b8ecd6/eCom/827066V2HLD4329_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c8d9d186-0a2d-49ba-aa0a-f9c541fdfbf5/Small/827066V2HLD4329_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/827066v2hld4329/1.jpg",
+        "/products/bv-pdp/827066v2hld4329/2.jpg",
+        "/products/bv-pdp/827066v2hld4329/3.jpg",
+        "/products/bv-pdp/827066v2hld4329/4.jpg",
+        "/products/bv-pdp/827066v2hld4329/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 6770.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A000R0V4RT01039",
+      "sku": "A000R0V4RT01039",
+      "internalId": "814314416",
+      "name": "Archivio Tote",
+      "brand": "bottega veneta",
+      "color": "Black",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/archivio-tote-black-A000R0V4RT01039.html",
+      "url": "https://www.bottegaveneta.com/en-gb/archivio-tote-black-A000R0V4RT01039.html",
+      "gbpPrice": 5790.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Calfskin bonded Intreccio",
+        "Colour: Black",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato silky calf tote bag with two top handles",
+        "Collapsible hidden handles for shoulder carry",
+        "One interior zipped pocket and one flat pocket with a magnet",
+        "Adjustable side buckles to close the bag"
+      ],
+      "compactedLongDesc": "Tote bag with expandable silhouette in silky Intrecciato calfskin leather, featuring collapsible hidden shoulder handles and adjustable side buckles.",
+      "composition": "• Material: Calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 32 cm | 12.5\"\n\n• Width: 47.5 cm | 18.7\"\n\n• Depth: 16 cm | 6.3\"\n\n• Handle drop: 8 cm | 2.8”",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/68a772d6-0670-4073-9e5d-1d7168650086/eCom/A000R0V4RT01039_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c89ba7a2-357c-42d4-8d4a-207122ac64df/eCom/A000R0V4RT01039_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a6b189f6-e75a-4a1b-8ee3-f9bcc6411545/eCom/A000R0V4RT01039_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/53b1f88e-b070-4c35-896e-47122d4ec7f1/eCom/A000R0V4RT01039_G.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/68a772d6-0670-4073-9e5d-1d7168650086/Small/A000R0V4RT01039_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a000r0v4rt01039/1.jpg",
+        "/products/bv-pdp/a000r0v4rt01039/2.jpg",
+        "/products/bv-pdp/a000r0v4rt01039/3.jpg",
+        "/products/bv-pdp/a000r0v4rt01039/4.jpg",
+        "/products/bv-pdp/a000r0v4rt01039/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 5790.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A006T4V4RT09890",
+      "sku": "A006T4V4RT09890",
+      "internalId": "814435260",
+      "name": "Small Bauletto",
+      "brand": "bottega veneta",
+      "color": "Dark caramel 20",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/small-bauletto-dark-caramel-20-A006T4V4RT09890.html",
+      "url": "https://www.bottegaveneta.com/en-gb/small-bauletto-dark-caramel-20-A006T4V4RT09890.html",
+      "gbpPrice": 3030.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Dark Caramel 20",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Small Intrecciato leather bauletto with adjustable and detachable cross-body strap",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Bauletto in Intrecciato leather with adjustable and detachable cross-body strap.",
+      "composition": "• Material: Calfskin leather",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 14 cm | 5.5\"\n\n• Width: 28 cm | 11\"\n\n• Depth: 13 cm | 5.1\"\n\n• Handle drop: 7 cm | 2.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/955999da-bd57-4f5a-842b-d98330ccbb1b/eCom/A006T4V4RT09890_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/68929a2a-eb57-445b-a04f-5ac51607b06b/eCom/A006T4V4RT09890_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/21c4484e-da82-4bb2-a425-5157cb61c394/eCom/A006T4V4RT09890_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/15496bde-d3e3-4337-ae38-5b09364ab52f/eCom/A006T4V4RT09890_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/81911bdc-7006-4f4a-b2e6-35298e7d35be/eCom/A006T4V4RT09890_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/955999da-bd57-4f5a-842b-d98330ccbb1b/Small/A006T4V4RT09890_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a006t4v4rt09890/1.jpg",
+        "/products/bv-pdp/a006t4v4rt09890/2.jpg",
+        "/products/bv-pdp/a006t4v4rt09890/3.jpg",
+        "/products/bv-pdp/a006t4v4rt09890/4.jpg",
+        "/products/bv-pdp/a006t4v4rt09890/5.jpg",
+        "/products/bv-pdp/a006t4v4rt09890/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3030.0,
           "listGbpPrice": null
         }
       ],

@@ -1,7 +1,7 @@
 {
   "hub": "men-eyewear",
   "category": "accessories",
-  "scrapedAt": "2026-11-20T22:41:13.059725+00:00",
+  "scrapedAt": "2026-12-04T22:44:13.664181+00:00",
   "leaves": [
     "bv-men-eyewear-sunglasses",
     "bv-men-eyewear-opticals",
@@ -49,7 +49,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sophia-ribbon-aviator-sunglasses-black-green-A009A1V2Q301000.html",
       "gbpPrice": 350.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black/Green"
       ],
@@ -86,7 +86,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 350.0,
           "listGbpPrice": null
         }
@@ -2457,7 +2457,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/classic-shield-sunglasses-black-brown-A002JNV2Q301136.html",
       "gbpPrice": 425.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black/Brown"
       ],
@@ -2493,7 +2493,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 425.0,
           "listGbpPrice": null
         }

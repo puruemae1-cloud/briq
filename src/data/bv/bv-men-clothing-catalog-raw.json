@@ -1,7 +1,7 @@
 {
   "hub": "men-clothing",
   "category": "luxury",
-  "scrapedAt": "2026-11-20T22:33:49.536224+00:00",
+  "scrapedAt": "2026-12-04T22:37:08.957253+00:00",
   "leaves": [
     "bv-men-clothing-coats",
     "bv-men-clothing-jackets",
@@ -24,28 +24,28 @@
       "scraped": 42
     },
     "bv-men-clothing-knitwear": {
+      "official": 18,
+      "scraped": 18
+    },
+    "bv-men-clothing-leather": {
       "official": 16,
       "scraped": 16
     },
-    "bv-men-clothing-leather": {
-      "official": 15,
-      "scraped": 15
-    },
     "bv-men-clothing-trousers": {
-      "official": 25,
-      "scraped": 25
+      "official": 29,
+      "scraped": 29
     },
     "bv-men-clothing-denim": {
-      "official": 9,
-      "scraped": 9
+      "official": 12,
+      "scraped": 12
     },
     "bv-men-clothing-shirts": {
-      "official": 25,
-      "scraped": 25
+      "official": 27,
+      "scraped": 27
     },
     "bv-men-clothing-tshirts": {
-      "official": 5,
-      "scraped": 5
+      "official": 8,
+      "scraped": 8
     },
     "bv-men-clothing-polos": {
       "official": 2,
@@ -959,12 +959,12 @@
       "id": "871198V6OR01010",
       "sku": "871198V6OR01010",
       "internalId": "871198V6OR01010",
-      "name": "Compact Cotton Moleskin Coat ",
+      "name": "Compact Cotton Moleskin Coat",
       "brand": "bottega veneta",
       "color": "Double black",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/compact-cotton-moleskin-coat--double-black-871198V6OR01010.html",
-      "url": "https://www.bottegaveneta.com/en-gb/compact-cotton-moleskin-coat--double-black-871198V6OR01010.html",
+      "link": "https://www.bottegaveneta.com/en-gb/compact-cotton-moleskin-coat-double-black-871198V6OR01010.html",
+      "url": "https://www.bottegaveneta.com/en-gb/compact-cotton-moleskin-coat-double-black-871198V6OR01010.html",
       "gbpPrice": 3920.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -1280,12 +1280,12 @@
       "id": "875219V6OE01010",
       "sku": "875219V6OE01010",
       "internalId": "875219V6OE01010",
-      "name": "Nylon And Cotton Coat ",
+      "name": "Nylon And Cotton Coat",
       "brand": "bottega veneta",
       "color": "Double black",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/nylon-and-cotton-coat--double-black-875219V6OE01010.html",
-      "url": "https://www.bottegaveneta.com/en-gb/nylon-and-cotton-coat--double-black-875219V6OE01010.html",
+      "link": "https://www.bottegaveneta.com/en-gb/nylon-and-cotton-coat-double-black-875219V6OE01010.html",
+      "url": "https://www.bottegaveneta.com/en-gb/nylon-and-cotton-coat-double-black-875219V6OE01010.html",
       "gbpPrice": 2940.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -1433,12 +1433,12 @@
       "id": "871316V6KO02549",
       "sku": "871316V6KO02549",
       "internalId": "871316V6KO02549",
-      "name": "Light Cotton Trench Coat ",
+      "name": "Light Cotton Trench Coat",
       "brand": "bottega veneta",
       "color": "Sahara",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/light-cotton-trench-coat--sahara-871316V6KO02549.html",
-      "url": "https://www.bottegaveneta.com/en-gb/light-cotton-trench-coat--sahara-871316V6KO02549.html",
+      "link": "https://www.bottegaveneta.com/en-gb/light-cotton-trench-coat-sahara-871316V6KO02549.html",
+      "url": "https://www.bottegaveneta.com/en-gb/light-cotton-trench-coat-sahara-871316V6KO02549.html",
       "gbpPrice": 3480.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -3258,7 +3258,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/wool-and-cashmere-blouson-sepia-brown-A007ENV6ZF02201.html",
       "gbpPrice": 3120.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Sepia Brown"
       ],
@@ -3373,7 +3373,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3120.0,
           "listGbpPrice": null
         },
@@ -3733,7 +3733,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -4066,7 +4066,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3390.0,
           "listGbpPrice": null
         },
@@ -5613,7 +5613,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         },
@@ -5629,7 +5629,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         },
@@ -5637,7 +5637,7 @@
           "id": "52",
           "value": "52",
           "displayValue": "52",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         },
@@ -5795,7 +5795,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         },
@@ -5822,15 +5822,15 @@
       "id": "871345V70W01010",
       "sku": "871345V70W01010",
       "internalId": "871345V70W01010",
-      "name": "Padded Leather Gilet ",
+      "name": "Padded Leather Gilet",
       "brand": "bottega veneta",
       "color": "Double black",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/padded-leather-gilet--double-black-871345V70W01010.html",
-      "url": "https://www.bottegaveneta.com/en-gb/padded-leather-gilet--double-black-871345V70W01010.html",
+      "link": "https://www.bottegaveneta.com/en-gb/padded-leather-gilet-double-black-871345V70W01010.html",
+      "url": "https://www.bottegaveneta.com/en-gb/padded-leather-gilet-double-black-871345V70W01010.html",
       "gbpPrice": 5260.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Double Black"
       ],
@@ -5927,7 +5927,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5260.0,
           "listGbpPrice": null
         },
@@ -5951,7 +5951,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5260.0,
           "listGbpPrice": null
         },
@@ -6414,7 +6414,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5170.0,
           "listGbpPrice": null
         },
@@ -6430,7 +6430,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5170.0,
           "listGbpPrice": null
         }
@@ -9368,7 +9368,7 @@
           "id": "52",
           "value": "52",
           "displayValue": "52",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2570.0,
           "listGbpPrice": null
         },
@@ -9519,7 +9519,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2480.0,
           "listGbpPrice": null
         },
@@ -9527,7 +9527,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2480.0,
           "listGbpPrice": null
         },
@@ -14970,7 +14970,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -15125,7 +15125,7 @@
           "id": "XS",
           "value": "XS",
           "displayValue": "XS",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2320.0,
           "listGbpPrice": null
         },
@@ -15149,7 +15149,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2320.0,
           "listGbpPrice": null
         },
@@ -15638,12 +15638,12 @@
       "id": "873778V6MT04121",
       "sku": "873778V6MT04121",
       "internalId": "873778V6MT04121",
-      "name": "Double Wool Hoodie ",
+      "name": "Double Wool Hoodie",
       "brand": "bottega veneta",
       "color": "Navy",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/double-wool-hoodie--navy-873778V6MT04121.html",
-      "url": "https://www.bottegaveneta.com/en-gb/double-wool-hoodie--navy-873778V6MT04121.html",
+      "link": "https://www.bottegaveneta.com/en-gb/double-wool-hoodie-navy-873778V6MT04121.html",
+      "url": "https://www.bottegaveneta.com/en-gb/double-wool-hoodie-navy-873778V6MT04121.html",
       "gbpPrice": 1960.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -15774,7 +15774,7 @@
           "id": "XL",
           "value": "XL",
           "displayValue": "XL",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1960.0,
           "listGbpPrice": null
         },
@@ -16210,7 +16210,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1430.0,
           "listGbpPrice": null
         },
@@ -18549,12 +18549,12 @@
       "id": "871348V64W03476",
       "sku": "871348V64W03476",
       "internalId": "871348V64W03476",
-      "name": "Leather Trousers ",
+      "name": "Leather Trousers",
       "brand": "bottega veneta",
       "color": "Wader green",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/leather-trousers--wader-green-871348V64W03476.html",
-      "url": "https://www.bottegaveneta.com/en-gb/leather-trousers--wader-green-871348V64W03476.html",
+      "link": "https://www.bottegaveneta.com/en-gb/leather-trousers-wader-green-871348V64W03476.html",
+      "url": "https://www.bottegaveneta.com/en-gb/leather-trousers-wader-green-871348V64W03476.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -22410,7 +22410,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 810.0,
           "listGbpPrice": null
         },
@@ -23747,12 +23747,12 @@
       "id": "854174V6OB04030",
       "sku": "854174V6OB04030",
       "internalId": "854174V6OB04030",
-      "name": "Technical Trousers ",
+      "name": "Technical Trousers",
       "brand": "bottega veneta",
       "color": "Dark navy",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/technical-trousers--dark-navy-854174V6OB04030.html",
-      "url": "https://www.bottegaveneta.com/en-gb/technical-trousers--dark-navy-854174V6OB04030.html",
+      "link": "https://www.bottegaveneta.com/en-gb/technical-trousers-dark-navy-854174V6OB04030.html",
+      "url": "https://www.bottegaveneta.com/en-gb/technical-trousers-dark-navy-854174V6OB04030.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -27887,7 +27887,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/medium-indigo-wide-leg-jeans-mid-blue-A00559V69P04300.html",
       "gbpPrice": 850.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Color: Mid Blue"
       ],
@@ -27991,7 +27991,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -29193,7 +29193,7 @@
           "id": "56",
           "value": "56",
           "displayValue": "56",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         }
@@ -30678,7 +30678,7 @@
           "id": "54",
           "value": "54",
           "displayValue": "54",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         }
@@ -30998,7 +30998,7 @@
           "id": "52",
           "value": "52",
           "displayValue": "52",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1610.0,
           "listGbpPrice": null
         },
@@ -32228,7 +32228,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         },
@@ -36213,7 +36213,7 @@
           "id": "54",
           "value": "54",
           "displayValue": "54",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -37840,12 +37840,12 @@
       "id": "871403V6MD04204",
       "sku": "871403V6MD04204",
       "internalId": "871403V6MD04204",
-      "name": " Silk Bouclé Polo",
+      "name": "Silk Bouclé Polo",
       "brand": "bottega veneta",
       "color": "Night residue",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/-silk-boucle-polo-night-residue-871403V6MD04204.html",
-      "url": "https://www.bottegaveneta.com/en-gb/-silk-boucle-polo-night-residue-871403V6MD04204.html",
+      "link": "https://www.bottegaveneta.com/en-gb/silk-boucle-polo-night-residue-871403V6MD04204.html",
+      "url": "https://www.bottegaveneta.com/en-gb/silk-boucle-polo-night-residue-871403V6MD04204.html",
       "gbpPrice": 1430.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -38721,7 +38721,7 @@
           "id": "XL",
           "value": "XL",
           "displayValue": "XL",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -38924,7 +38924,7 @@
       "compactedLongDesc": "Sweater in double wool and cashmere with embossed Intrecciato leather front patch.",
       "composition": "• Material: 50% Wool, 50% cashmere",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39087,7 +39087,7 @@
       "compactedLongDesc": "Trousers with straight leg in lightweight wool twill, featuring an Intrecciato silk band at the side.",
       "composition": "• Material: 100% Wool",
       "material": "",
-      "productCare": "#N/A",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron With A Cloth Between.\nIron Without Pressing.\nDry Cleaning With Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 187 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39247,7 +39247,7 @@
       "compactedLongDesc": "Elasticated trousers with straight leg in compact wool flannel.",
       "composition": "• Material: 100% Wool",
       "material": "",
-      "productCare": "#N/A",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 186 cm|6'1\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39400,7 +39400,7 @@
       "compactedLongDesc": "Trousers with straight leg in double wool and cashmere, featuring an embossed Intrecciato leather back patch.",
       "composition": "• Material: 50% Wool, 50% cashmere",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDo Not Iron The Leather.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39557,7 +39557,7 @@
       "compactedLongDesc": "Shirt in compact wool flannel, featuring house embroidery at the front.",
       "composition": "• Material: 52% viscose, 29% silk, 19% polyester",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 186 cm|6'1\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39656,7 +39656,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1520.0,
           "listGbpPrice": null
         },
@@ -39711,7 +39711,7 @@
       "compactedLongDesc": "Jacket realised in soft merino shearling.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDo Not Dry Clean.\nUse A Specialist Leather And Fur Cleaning Service Only.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39808,7 +39808,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 8550.0,
           "listGbpPrice": null
         }
@@ -39849,7 +39849,7 @@
       "compactedLongDesc": "Jacket in soft nappa leather, featuring an Intrecciato collar.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDo Not Dry Clean.\nUse A Specialist Leather And Fur Cleaning Service Only.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -39938,7 +39938,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5440.0,
           "listGbpPrice": null
         },
@@ -39954,7 +39954,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 5440.0,
           "listGbpPrice": null
         },
@@ -40026,7 +40026,7 @@
       "compactedLongDesc": "Reversible gilet in lightweight nylon and silk.",
       "composition": "• Material: 80% polyamide, 11% polyurethane, 9% silk",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDry Cleaning With Hydrocarbons - Mild Process.\nRemove All Detachable Leather Parts Before Washing.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40195,7 +40195,7 @@
       "compactedLongDesc": "Double breasted jacket in diagonal wool flannel.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 188 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40345,7 +40345,7 @@
       "compactedLongDesc": "Jacket in wool and mohair with Intrecciato silk lapels.",
       "composition": "• Material: 70% wool, 30% mohair",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nAvoid Strong Friction.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron With A Cloth Between.\nIron Without Pressing.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40444,7 +40444,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4280.0,
           "listGbpPrice": null
         },
@@ -40500,7 +40500,7 @@
       "compactedLongDesc": "Trousers with atraight leg in supple nappa leather, featuring an Intrecciato band at the sides.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDo Not Dry Clean.\nUse A Specialist Leather And Fur Cleaning Service Only.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40581,7 +40581,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         },
@@ -40589,7 +40589,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         },
@@ -40597,7 +40597,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         },
@@ -40646,7 +40646,7 @@
       "compactedLongDesc": "Trousers with straight leg made with small Intrecciato craftsmanship in supple lambskin leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDo Not Dry Clean.\nUse A Specialist Leather And Fur Cleaning Service Only.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40785,7 +40785,7 @@
       "compactedLongDesc": "Trousers with straight leg in wool and mohair.",
       "composition": "• Material: 70% wool, 30% mohair",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 187 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -40866,7 +40866,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -40945,7 +40945,7 @@
       "compactedLongDesc": "Trousers with wide leg in compact cotton toile.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41052,7 +41052,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 810.0,
           "listGbpPrice": null
         },
@@ -41107,7 +41107,7 @@
       "compactedLongDesc": "Trousers with wide leg in denim effect wool gabardine.",
       "composition": "• Material: 100% wool",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDo Not Iron The Leather.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41196,7 +41196,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -41220,7 +41220,7 @@
           "id": "52",
           "value": "52",
           "displayValue": "52",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -41264,7 +41264,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cotton-toile-cargo-shorts-frog-green-A00A22V7DD03330.html",
       "gbpPrice": 850.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Color: Frog Green"
       ],
@@ -41276,7 +41276,7 @@
       "compactedLongDesc": "Elasticated cargo shorts with wide leg in sporty cotton toile.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 188 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41367,7 +41367,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -41375,7 +41375,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -41383,7 +41383,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -41438,7 +41438,7 @@
       "compactedLongDesc": "Elasticated shorts with wide leg, made with Intrecciato craftsmanship in cotton gabardine.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nClean Inside Out.\nClean In Net Bag.\nAvoid Strong Friction.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron Inside Out.\nIron With A Cloth Between.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 187 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41592,7 +41592,7 @@
       "compactedLongDesc": "Shirt in denim effect wool gabardine.",
       "composition": "• Material: 100% wool",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 187 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41756,7 +41756,7 @@
       "compactedLongDesc": "Jeans with wide leg in washed sky bleached denim, featuring an embossed Intrecciato leather back patch.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Wash Max 30°C - Mild Process.\nClean Separately.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nLine Dry In The Shade.\nIron At Maximum Temperature 120°C.\nIron Inside Out.\nDo Not Iron The Leather.\nDo Not Dry Clean.",
       "sizeModel": "• Model is 188 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -41853,7 +41853,7 @@
           "id": "48",
           "value": "48",
           "displayValue": "48",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         },
@@ -41861,7 +41861,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         },
@@ -41917,7 +41917,7 @@
       "compactedLongDesc": "Shirt in compact cotton poplin with house embroidery.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nRemove All Detachable Accessories Before Washing.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "• Model is 188 cm|6'2\" and is wearing a Bottega Veneta size 46",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -42000,7 +42000,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -42016,7 +42016,7 @@
           "id": "50",
           "value": "50",
           "displayValue": "50",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -42024,7 +42024,7 @@
           "id": "52",
           "value": "52",
           "displayValue": "52",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -42072,7 +42072,7 @@
       "compactedLongDesc": "Shirt in compact cotton plastron poplin, featuring an embroidered collar.",
       "composition": "• Material: 100% cotton",
       "material": "",
-      "productCare": "",
+      "productCare": "Do Not Wash.\nClean In Net Bag.\nProtect Buttons Before Cleaning.\nRemove All Detachable Accessories Before Washing.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
       "sizeModel": "",
       "sizeChartId": "default-M-RTW",
       "sizeGuide": {
@@ -42157,7 +42157,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1250.0,
           "listGbpPrice": null
         },
@@ -42210,6 +42210,2208 @@
       ],
       "leafId": "bv-men-clothing-shirts",
       "cgid": "men-shirts",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A00DGLV71M04071",
+      "sku": "A00DGLV71M04071",
+      "internalId": "A00DGLV71M04071",
+      "name": "Wool Underpinning Sweater",
+      "brand": "bottega veneta",
+      "color": "Midnight blue",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/wool-underpinning-sweater-midnight-blue-A00DGLV71M04071.html",
+      "url": "https://www.bottegaveneta.com/en-gb/wool-underpinning-sweater-midnight-blue-A00DGLV71M04071.html",
+      "gbpPrice": 1210.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Midnight Blue"
+      ],
+      "longDescription": [
+        "Lightweight wool underpinning sweater",
+        "Intrecciato leather tab",
+        "Button closure",
+        "Regular fit"
+      ],
+      "compactedLongDesc": "Sweater in lightweight wool underpinning featuring an Intrecciato leather tab.",
+      "composition": "• Material: 100% wool",
+      "material": "",
+      "productCare": "Do Not Wash.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron Inside Out.\nDo Not Iron The Leather.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/b85f03c0-86ba-4362-b94f-ec3beaef2ebb/eCom/A00DGLV71M04071_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/bdbb828b-2d8e-45fe-923a-565f87cf817a/eCom/A00DGLV71M04071_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/dbd73130-dc3c-441f-b3b4-5a579490979e/eCom/A00DGLV71M04071_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b85f03c0-86ba-4362-b94f-ec3beaef2ebb/Small/A00DGLV71M04071_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00dglv71m04071/1.jpg",
+        "/products/bv-pdp/a00dglv71m04071/2.jpg",
+        "/products/bv-pdp/a00dglv71m04071/3.jpg",
+        "/products/bv-pdp/a00dglv71m04071/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "XS",
+          "value": "XS",
+          "displayValue": "XS",
+          "inStock": false,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XL",
+          "value": "XL",
+          "displayValue": "XL",
+          "inStock": false,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-knitwear"
+      ],
+      "leafId": "bv-men-clothing-knitwear",
+      "cgid": "men-knitwear",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A00DGLV71M09107",
+      "sku": "A00DGLV71M09107",
+      "internalId": "A00DGLV71M09107",
+      "name": "Wool Underpinning Sweater",
+      "brand": "bottega veneta",
+      "color": "Parchment",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/wool-underpinning-sweater-parchment-A00DGLV71M09107.html",
+      "url": "https://www.bottegaveneta.com/en-gb/wool-underpinning-sweater-parchment-A00DGLV71M09107.html",
+      "gbpPrice": 1210.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Parchment"
+      ],
+      "longDescription": [
+        "Lightweight wool underpinning sweater",
+        "Intrecciato leather tab",
+        "Button closure",
+        "Regular fit"
+      ],
+      "compactedLongDesc": "Sweater in lightweight wool underpinning featuring an Intrecciato leather tab.",
+      "composition": "• Material: 100% wool",
+      "material": "",
+      "productCare": "Do Not Wash.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron Inside Out.\nDo Not Iron The Leather.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/3ebedb80-6548-48fa-b430-090715832080/eCom/A00DGLV71M09107_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/42ca8ca2-8034-4090-a4f3-8bb1e26b1208/eCom/A00DGLV71M09107_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d4b88ab3-3c0d-49bf-b314-f49b6638be65/eCom/A00DGLV71M09107_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/13259c45-75be-4472-919b-7e419905c013/eCom/A00DGLV71M09107_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3ebedb80-6548-48fa-b430-090715832080/Small/A00DGLV71M09107_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00dglv71m09107/1.jpg",
+        "/products/bv-pdp/a00dglv71m09107/2.jpg",
+        "/products/bv-pdp/a00dglv71m09107/3.jpg",
+        "/products/bv-pdp/a00dglv71m09107/4.jpg",
+        "/products/bv-pdp/a00dglv71m09107/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "XS",
+          "value": "XS",
+          "displayValue": "XS",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": false,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XL",
+          "value": "XL",
+          "displayValue": "XL",
+          "inStock": true,
+          "gbpPrice": 1210.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-knitwear"
+      ],
+      "leafId": "bv-men-clothing-knitwear",
+      "cgid": "men-knitwear",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A005MHV4LG01163",
+      "sku": "A005MHV4LG01163",
+      "internalId": "A005MHV4LG01163",
+      "name": "Suede Leather Trousers",
+      "brand": "bottega veneta",
+      "color": "Herbal grey",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/suede-leather-trousers-herbal-grey-A005MHV4LG01163.html",
+      "url": "https://www.bottegaveneta.com/en-gb/suede-leather-trousers-herbal-grey-A005MHV4LG01163.html",
+      "gbpPrice": 4990.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Herbal Grey"
+      ],
+      "longDescription": [
+        "Full grain suede leather trousers",
+        "Straight leg",
+        "Intrecciato leather details",
+        "Zip and button closure",
+        "Half lined"
+      ],
+      "compactedLongDesc": "Trousers with straight leg in full grain suede, featuring Intrecciato leather detailing.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nDo Not Iron.\nDo Not Dry Clean.\nUse A Specialist Leather And Fur Cleaning Service Only.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/4413cfb4-4ff3-4071-afaf-953fc76654a7/eCom/A005MHV4LG01163_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5ef55463-3d69-4658-bdb9-ddb2510c2bd0/eCom/A005MHV4LG01163_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/92d24a3e-11ac-411a-8659-62c63be4394a/eCom/A005MHV4LG01163_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/303192e1-db6e-4cd4-9513-cd5051393dc2/eCom/A005MHV4LG01163_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4413cfb4-4ff3-4071-afaf-953fc76654a7/Small/A005MHV4LG01163_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a005mhv4lg01163/1.jpg",
+        "/products/bv-pdp/a005mhv4lg01163/2.jpg",
+        "/products/bv-pdp/a005mhv4lg01163/3.jpg",
+        "/products/bv-pdp/a005mhv4lg01163/4.jpg",
+        "/products/bv-pdp/a005mhv4lg01163/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 4990.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 4990.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 4990.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-leather",
+        "bv-men-clothing-trousers"
+      ],
+      "leafId": "bv-men-clothing-trousers",
+      "cgid": "men-trousers",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A008FSV6YC01010",
+      "sku": "A008FSV6YC01010",
+      "internalId": "A008FSV6YC01010",
+      "name": "Wool Twill Trousers",
+      "brand": "bottega veneta",
+      "color": "Double black",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/wool-twill-trousers-double-black-A008FSV6YC01010.html",
+      "url": "https://www.bottegaveneta.com/en-gb/wool-twill-trousers-double-black-A008FSV6YC01010.html",
+      "gbpPrice": 980.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Double Black"
+      ],
+      "longDescription": [
+        "Lightweight wool twill trousers",
+        "Wide tapered leg",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Trousers with wide tapered leg in lightweight wool twill.",
+      "composition": "• Material: 100% wool",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/e302c98c-62fe-45b7-accd-b01b5c2ca924/eCom/A008FSV6YC01010_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5cd65c1a-58c7-46bd-9249-0e479dd48a2d/eCom/A008FSV6YC01010_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a40342d8-b0f3-4431-9cb9-af36852f3b00/eCom/A008FSV6YC01010_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e302c98c-62fe-45b7-accd-b01b5c2ca924/Small/A008FSV6YC01010_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a008fsv6yc01010/1.jpg",
+        "/products/bv-pdp/a008fsv6yc01010/2.jpg",
+        "/products/bv-pdp/a008fsv6yc01010/3.jpg",
+        "/products/bv-pdp/a008fsv6yc01010/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-trousers"
+      ],
+      "leafId": "bv-men-clothing-trousers",
+      "cgid": "men-trousers",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A00DYCV7D904071",
+      "sku": "A00DYCV7D904071",
+      "internalId": "A00DYCV7D904071",
+      "name": "Uncut Cotton Corduroy Trousers",
+      "brand": "bottega veneta",
+      "color": "Midnight blue",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/uncut-cotton-corduroy-trousers-midnight-blue-A00DYCV7D904071.html",
+      "url": "https://www.bottegaveneta.com/en-gb/uncut-cotton-corduroy-trousers-midnight-blue-A00DYCV7D904071.html",
+      "gbpPrice": 1160.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Midnight Blue"
+      ],
+      "longDescription": [
+        "Lightweight cotton corduroy trousers",
+        "Straight leg",
+        "Intrecciato leather patch",
+        "Button closure"
+      ],
+      "compactedLongDesc": "Trousers with straight leg in lightweight cotton corduroy, featuring an Intrecciato leather patch.",
+      "composition": "• Material: 100% cotton",
+      "material": "",
+      "productCare": "Do Not Wash.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron With A Cloth Between.\nIron Without Pressing.\nDo Not Iron The Leather.\nDry Cleaning With Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/33bc4dc3-eee6-4505-bdfa-043269a2cd68/eCom/A00DYCV7D904071_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7ff99889-fb0b-40e3-a25c-bd595cc30e9e/eCom/A00DYCV7D904071_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2a2b6cd1-14ca-4533-bef7-8c16da545273/eCom/A00DYCV7D904071_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0aa0d233-86a1-4016-ad6a-43132debbfdd/eCom/A00DYCV7D904071_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/33bc4dc3-eee6-4505-bdfa-043269a2cd68/Small/A00DYCV7D904071_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00dycv7d904071/1.jpg",
+        "/products/bv-pdp/a00dycv7d904071/2.jpg",
+        "/products/bv-pdp/a00dycv7d904071/3.jpg",
+        "/products/bv-pdp/a00dycv7d904071/4.jpg",
+        "/products/bv-pdp/a00dycv7d904071/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": false,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": false,
+          "gbpPrice": 1160.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-trousers"
+      ],
+      "leafId": "bv-men-clothing-trousers",
+      "cgid": "men-trousers",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A003Y2V7BG03321",
+      "sku": "A003Y2V7BG03321",
+      "internalId": "A003Y2V7BG03321",
+      "name": "Cotton Gabardine Trousers",
+      "brand": "bottega veneta",
+      "color": "Dark juniper",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/cotton-gabardine-trousers-dark-juniper-A003Y2V7BG03321.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cotton-gabardine-trousers-dark-juniper-A003Y2V7BG03321.html",
+      "gbpPrice": 980.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Dark Juniper"
+      ],
+      "longDescription": [
+        "Lightweight cotton gabardine trousers",
+        "Wide leg",
+        "Zip and button closure"
+      ],
+      "compactedLongDesc": "Trousers with wide leg in lightweight cotton gabardine.",
+      "composition": "• Material: 100% Cotton",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/a982aa72-a73e-476f-9641-0641ddcd07ec/eCom/A003Y2V7BG03321_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/46f1b80c-deb5-4302-ac06-a2d0b15cbeff/eCom/A003Y2V7BG03321_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/092961ae-bc34-4dec-a639-ca82cb4b6f9f/eCom/A003Y2V7BG03321_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a982aa72-a73e-476f-9641-0641ddcd07ec/Small/A003Y2V7BG03321_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a003y2v7bg03321/1.jpg",
+        "/products/bv-pdp/a003y2v7bg03321/2.jpg",
+        "/products/bv-pdp/a003y2v7bg03321/3.jpg",
+        "/products/bv-pdp/a003y2v7bg03321/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-trousers"
+      ],
+      "leafId": "bv-men-clothing-trousers",
+      "cgid": "men-trousers",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A00559V70I04023",
+      "sku": "A00559V70I04023",
+      "internalId": "A00559V70I04023",
+      "name": "Dark Indigo Wide Leg Jeans",
+      "brand": "bottega veneta",
+      "color": "Dark indigo",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/dark-indigo-wide-leg-jeans-dark-indigo-A00559V70I04023.html",
+      "url": "https://www.bottegaveneta.com/en-gb/dark-indigo-wide-leg-jeans-dark-indigo-A00559V70I04023.html",
+      "gbpPrice": 900.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Dark Indigo"
+      ],
+      "longDescription": [
+        "Dark indigo washed jeans",
+        "Wide leg",
+        "Embossed Intrecciato leather back patch",
+        "Button closure"
+      ],
+      "compactedLongDesc": "Jeans with wide leg in dark indigo washed denim, featuring an embossed Intrecciato leather back patch.",
+      "composition": "• Material: 100% Cotton",
+      "material": "",
+      "productCare": "Wash Max 30°C - Mild Process.\nClean Separately.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nLine Dry In The Shade.\nIron At Maximum Temperature 120°C.\nIron Inside Out.\nDo Not Iron The Leather.\nDo Not Dry Clean.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/645efb8f-837a-4742-9984-99ed507ed2ff/eCom/A00559V70I04023_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f349c2ba-9445-47dd-860f-e90c714a4f2c/eCom/A00559V70I04023_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3441e7ae-f185-4571-8623-e396404b3c61/eCom/A00559V70I04023_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4c11aa29-c033-4e25-abf6-2159ba3633b3/eCom/A00559V70I04023_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/645efb8f-837a-4742-9984-99ed507ed2ff/Small/A00559V70I04023_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00559v70i04023/1.jpg",
+        "/products/bv-pdp/a00559v70i04023/2.jpg",
+        "/products/bv-pdp/a00559v70i04023/3.jpg",
+        "/products/bv-pdp/a00559v70i04023/4.jpg",
+        "/products/bv-pdp/a00559v70i04023/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": false,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "56",
+          "value": "56",
+          "displayValue": "56",
+          "inStock": false,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-denim"
+      ],
+      "leafId": "bv-men-clothing-denim",
+      "cgid": "men-denim",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A0055CV70I04023",
+      "sku": "A0055CV70I04023",
+      "internalId": "A0055CV70I04023",
+      "name": "Dark Indigo Straight Leg Jeans",
+      "brand": "bottega veneta",
+      "color": "Dark indigo",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/dark-indigo-straight-leg-jeans-dark-indigo-A0055CV70I04023.html",
+      "url": "https://www.bottegaveneta.com/en-gb/dark-indigo-straight-leg-jeans-dark-indigo-A0055CV70I04023.html",
+      "gbpPrice": 900.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Dark Indigo"
+      ],
+      "longDescription": [
+        "Dark indigo washed jeans",
+        "Straight leg",
+        "Embossed Intrecciato leather back patch",
+        "Button closure"
+      ],
+      "compactedLongDesc": "Jeans with straight leg in dark indigo washed denim, featuring an embossed Intrecciato leather back patch.",
+      "composition": "• Material: 100% Cotton",
+      "material": "",
+      "productCare": "Wash Max 30°C - Mild Process.\nClean Separately.\nClean Inside Out.\nDo Not Bleach.\nDo Not Tumble Dry.\nLine Dry In The Shade.\nIron At Maximum Temperature 120°C.\nIron Inside Out.\nDo Not Iron The Leather.\nDo Not Dry Clean.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/10faa455-6872-4ab1-9d9e-b4cda5b8891d/eCom/A0055CV70I04023_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/56589d26-7c6c-427d-9e25-e9713e15d815/eCom/A0055CV70I04023_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0d1a4105-eb95-48a9-99c0-47d4fbc4088f/eCom/A0055CV70I04023_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/10faa455-6872-4ab1-9d9e-b4cda5b8891d/Small/A0055CV70I04023_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a0055cv70i04023/1.jpg",
+        "/products/bv-pdp/a0055cv70i04023/2.jpg",
+        "/products/bv-pdp/a0055cv70i04023/3.jpg",
+        "/products/bv-pdp/a0055cv70i04023/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": true,
+          "gbpPrice": 900.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-denim"
+      ],
+      "leafId": "bv-men-clothing-denim",
+      "cgid": "men-denim",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A0055EV70I04023",
+      "sku": "A0055EV70I04023",
+      "internalId": "A0055EV70I04023",
+      "name": "Dark Indigo Quilted Denim Jacket",
+      "brand": "bottega veneta",
+      "color": "Dark indigo",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/dark-indigo-quilted-denim-jacket-dark-indigo-A0055EV70I04023.html",
+      "url": "https://www.bottegaveneta.com/en-gb/dark-indigo-quilted-denim-jacket-dark-indigo-A0055EV70I04023.html",
+      "gbpPrice": 3210.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Dark Indigo"
+      ],
+      "longDescription": [
+        "Dark indigo washed denim quilted jacket",
+        "Shearling collar",
+        "Embossed Intrecciato leather back patch",
+        "Button closure",
+        "Fully lined",
+        "Relaxed fit"
+      ],
+      "compactedLongDesc": "Quilted jacket in dark indigo washed denim, featuring a soft shearling collar and an embossed Intrecciato leather patch at the back.",
+      "composition": "• Material: 100% Cotton",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/d782fa34-9f85-454b-b5d5-ccd0269c40d0/eCom/A0055EV70I04023_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1af7a8c5-5406-486b-8886-fde21fbb3775/eCom/A0055EV70I04023_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7d505ced-b3bf-4b4d-a856-5909129c196b/eCom/A0055EV70I04023_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d1d9fd00-9c47-4064-aa3a-9453b61328bf/eCom/A0055EV70I04023_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d782fa34-9f85-454b-b5d5-ccd0269c40d0/Small/A0055EV70I04023_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a0055ev70i04023/1.jpg",
+        "/products/bv-pdp/a0055ev70i04023/2.jpg",
+        "/products/bv-pdp/a0055ev70i04023/3.jpg",
+        "/products/bv-pdp/a0055ev70i04023/4.jpg",
+        "/products/bv-pdp/a0055ev70i04023/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": false,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-denim"
+      ],
+      "leafId": "bv-men-clothing-denim",
+      "cgid": "men-denim",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A008JLV7DV09216",
+      "sku": "A008JLV7DV09216",
+      "internalId": "A008JLV7DV09216",
+      "name": "Cotton Poplin Shirt",
+      "brand": "bottega veneta",
+      "color": "White/grey/lime",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/cotton-poplin-shirt-white-grey-lime-A008JLV7DV09216.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cotton-poplin-shirt-white-grey-lime-A008JLV7DV09216.html",
+      "gbpPrice": 850.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Color: White/Grey/Lime"
+      ],
+      "longDescription": [
+        "Cotton poplin striped shirt",
+        "Button closure",
+        "Regular fit"
+      ],
+      "compactedLongDesc": "Shirt in striped cotton poplin.",
+      "composition": "• Material: 100% cotton",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/7a8a184a-6ee1-4488-9a84-5be8a3e93efa/eCom/A008JLV7DV09216_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1e297045-4751-47c3-9f81-46149d4bf44b/eCom/A008JLV7DV09216_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f8281d0a-517f-48b3-bca6-d310954b7530/eCom/A008JLV7DV09216_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/04442982-a40a-4fdd-822e-531162a65c7a/eCom/A008JLV7DV09216_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3132b29b-ced6-442e-b7d4-a825455982ea/eCom/A008JLV7DV09216_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7a8a184a-6ee1-4488-9a84-5be8a3e93efa/Small/A008JLV7DV09216_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a008jlv7dv09216/1.jpg",
+        "/products/bv-pdp/a008jlv7dv09216/2.jpg",
+        "/products/bv-pdp/a008jlv7dv09216/3.jpg",
+        "/products/bv-pdp/a008jlv7dv09216/4.jpg",
+        "/products/bv-pdp/a008jlv7dv09216/5.jpg",
+        "/products/bv-pdp/a008jlv7dv09216/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": false,
+          "gbpPrice": 850.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": false,
+          "gbpPrice": 850.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": false,
+          "gbpPrice": 850.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": false,
+          "gbpPrice": 850.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": false,
+          "gbpPrice": 850.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-shirts"
+      ],
+      "leafId": "bv-men-clothing-shirts",
+      "cgid": "men-shirts",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A008HRV6ND04372",
+      "sku": "A008HRV6ND04372",
+      "internalId": "A008HRV6ND04372",
+      "name": "Cotton Poplin Shirt",
+      "brand": "bottega veneta",
+      "color": "Morning sky",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/cotton-poplin-shirt-morning-sky-A008HRV6ND04372.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cotton-poplin-shirt-morning-sky-A008HRV6ND04372.html",
+      "gbpPrice": 980.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Morning Sky"
+      ],
+      "longDescription": [
+        "Compact cotton poplin shirt",
+        "Button closure",
+        "Regular fit"
+      ],
+      "compactedLongDesc": "Shirt in compact cotton poplin.",
+      "composition": "• Material: 100% cotton",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/9d7650f6-695d-435b-8778-ba0deab40baa/eCom/A008HRV6ND04372_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a1f74ba3-c100-42b1-9d1b-53a11317ffc8/eCom/A008HRV6ND04372_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/dc23060a-94aa-499d-abb7-f76c9c32d5a3/eCom/A008HRV6ND04372_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d91e5971-7c91-4545-a4dd-b2e6761047f5/eCom/A008HRV6ND04372_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9d7650f6-695d-435b-8778-ba0deab40baa/Small/A008HRV6ND04372_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a008hrv6nd04372/1.jpg",
+        "/products/bv-pdp/a008hrv6nd04372/2.jpg",
+        "/products/bv-pdp/a008hrv6nd04372/3.jpg",
+        "/products/bv-pdp/a008hrv6nd04372/4.jpg",
+        "/products/bv-pdp/a008hrv6nd04372/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "44",
+          "value": "44",
+          "displayValue": "44",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "46",
+          "value": "46",
+          "displayValue": "46",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "48",
+          "value": "48",
+          "displayValue": "48",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "50",
+          "value": "50",
+          "displayValue": "50",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "52",
+          "value": "52",
+          "displayValue": "52",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "54",
+          "value": "54",
+          "displayValue": "54",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-shirts"
+      ],
+      "leafId": "bv-men-clothing-shirts",
+      "cgid": "men-shirts",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A00D28V6F209071",
+      "sku": "A00D28V6F209071",
+      "internalId": "A00D28V6F209071",
+      "name": "Cotton Jersey T-Shirt",
+      "brand": "bottega veneta",
+      "color": "Chalk",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/cotton-jersey-t-shirt-chalk-A00D28V6F209071.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cotton-jersey-t-shirt-chalk-A00D28V6F209071.html",
+      "gbpPrice": 540.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Chalk"
+      ],
+      "longDescription": [
+        "Lightweight cotton jersey T-shirt",
+        "\"Bottega Veneta Artigiana\" embroidery at the back",
+        "Relaxed fit"
+      ],
+      "compactedLongDesc": "T-shirt in lightweight cotton jersey featuring house embroidery at the back.",
+      "composition": "• Material: 100% cotton",
+      "material": "",
+      "productCare": "Hand Wash Ambient Temperature.\nDo Not Bleach.\nDo Not Tumble Dry.\nLine Dry In The Shade.\nIron At Maximum Temperature 120°C - Without Steam.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/7bfdc3b0-d24b-4ef2-84aa-2031fa2fbb6e/eCom/A00D28V6F209071_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1978fa4a-7330-4d74-90eb-bfcb940018a5/eCom/A00D28V6F209071_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e3e39662-d13c-4324-a33d-534f079c0d61/eCom/A00D28V6F209071_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7bfdc3b0-d24b-4ef2-84aa-2031fa2fbb6e/Small/A00D28V6F209071_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00d28v6f209071/1.jpg",
+        "/products/bv-pdp/a00d28v6f209071/2.jpg",
+        "/products/bv-pdp/a00d28v6f209071/3.jpg",
+        "/products/bv-pdp/a00d28v6f209071/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "XS",
+          "value": "XS",
+          "displayValue": "XS",
+          "inStock": false,
+          "gbpPrice": 540.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 540.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 540.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": true,
+          "gbpPrice": 540.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XL",
+          "value": "XL",
+          "displayValue": "XL",
+          "inStock": true,
+          "gbpPrice": 540.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-tshirts"
+      ],
+      "leafId": "bv-men-clothing-tshirts",
+      "cgid": "men-tshirts",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "838924V4N509000",
+      "sku": "838924V4N509000",
+      "internalId": "838924V4N509000",
+      "name": "Cotton Jersey T-Shirt",
+      "brand": "bottega veneta",
+      "color": "White",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/cotton-jersey-t-shirt-white-838924V4N509000.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cotton-jersey-t-shirt-white-838924V4N509000.html",
+      "gbpPrice": 670.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: White"
+      ],
+      "longDescription": [
+        "Pima cotton jersey t-shirt",
+        "Washable Intrecciato suede front patch",
+        "Regular fit"
+      ],
+      "compactedLongDesc": "T-shirt in pima cotton jersey, featuring a washable Intrecciato suede patch at the front.",
+      "composition": "• Material: 100% Cotton",
+      "material": "",
+      "productCare": "#N/A",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/a158afe8-78f2-4a6d-b357-6b807ab78150/eCom/838924V4N509000_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/38176436-e624-4ab7-87b8-f92836024211/eCom/838924V4N509000_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/def77932-5dff-42f7-bc87-409495945ce0/eCom/838924V4N509000_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a158afe8-78f2-4a6d-b357-6b807ab78150/Small/838924V4N509000_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/838924v4n509000/1.jpg",
+        "/products/bv-pdp/838924v4n509000/2.jpg",
+        "/products/bv-pdp/838924v4n509000/3.jpg",
+        "/products/bv-pdp/838924v4n509000/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "XS",
+          "value": "XS",
+          "displayValue": "XS",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XL",
+          "value": "XL",
+          "displayValue": "XL",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XXL",
+          "value": "XXL",
+          "displayValue": "XXL",
+          "inStock": false,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-tshirts"
+      ],
+      "leafId": "bv-men-clothing-tshirts",
+      "cgid": "men-tshirts",
+      "hubCategory": "luxury"
+    },
+    {
+      "id": "A0020HV6UY09107",
+      "sku": "A0020HV6UY09107",
+      "internalId": "A0020HV6UY09107",
+      "name": "Wool Rib Underpinning T-Shirt",
+      "brand": "bottega veneta",
+      "color": "Parchment",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/wool-rib-underpinning-t-shirt-parchment-A0020HV6UY09107.html",
+      "url": "https://www.bottegaveneta.com/en-gb/wool-rib-underpinning-t-shirt-parchment-A0020HV6UY09107.html",
+      "gbpPrice": 980.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Color: Parchment"
+      ],
+      "longDescription": [
+        "Lightweight wool rib underpinning t-shirt",
+        "Slim fit"
+      ],
+      "compactedLongDesc": "Underpinning T-shirt in lightweight wool rib.",
+      "composition": "• Material: 100% Wool",
+      "material": "",
+      "productCare": "Do Not Wash.\nDo Not Bleach.\nDo Not Tumble Dry.\nIron At Maximum Temperature 120°C - Without Steam.\nIron Inside Out.\nDry Cleaning With Tetrachloroethene Or Hydrocarbons - Mild Process.",
+      "sizeModel": "",
+      "sizeChartId": "default-M-RTW",
+      "sizeGuide": {
+        "id": "default-M-RTW",
+        "titleKo": "Men's Clothing",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "UK",
+          "US",
+          "KR"
+        ],
+        "rows": [
+          [
+            "44",
+            "34",
+            "34",
+            "90"
+          ],
+          [
+            "46",
+            "36",
+            "36",
+            "95"
+          ],
+          [
+            "48",
+            "38",
+            "38",
+            "100"
+          ],
+          [
+            "50",
+            "40",
+            "40",
+            "100"
+          ],
+          [
+            "52",
+            "42",
+            "42",
+            "105"
+          ],
+          [
+            "54",
+            "44",
+            "44",
+            "110"
+          ],
+          [
+            "56",
+            "46",
+            "46",
+            "115"
+          ],
+          [
+            "58",
+            "48",
+            "48",
+            "125"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/31424f20-18d9-49dc-a2b4-ff6c63cc98d7/eCom/A0020HV6UY09107_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0886959e-8c3f-42b0-8dc9-3a7df555b037/eCom/A0020HV6UY09107_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b938388c-0777-4318-be65-09389ed042e7/eCom/A0020HV6UY09107_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/31424f20-18d9-49dc-a2b4-ff6c63cc98d7/Small/A0020HV6UY09107_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a0020hv6uy09107/1.jpg",
+        "/products/bv-pdp/a0020hv6uy09107/2.jpg",
+        "/products/bv-pdp/a0020hv6uy09107/3.jpg",
+        "/products/bv-pdp/a0020hv6uy09107/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "XS",
+          "value": "XS",
+          "displayValue": "XS",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "S",
+          "value": "S",
+          "displayValue": "S",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "M",
+          "value": "M",
+          "displayValue": "M",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "L",
+          "value": "L",
+          "displayValue": "L",
+          "inStock": true,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XL",
+          "value": "XL",
+          "displayValue": "XL",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "XXL",
+          "value": "XXL",
+          "displayValue": "XXL",
+          "inStock": false,
+          "gbpPrice": 980.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-men",
+        "bv-men-clothing",
+        "bv-men-clothing-tshirts"
+      ],
+      "leafId": "bv-men-clothing-tshirts",
+      "cgid": "men-tshirts",
       "hubCategory": "luxury"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "hub": "women-jewellery",
   "category": "accessories",
-  "scrapedAt": "2026-11-20T23:35:18.859285+00:00",
+  "scrapedAt": "2026-12-04T23:35:12.676861+00:00",
   "leaves": [
     "bv-women-jewellery-earrings",
     "bv-women-jewellery-rings",
@@ -11,8 +11,8 @@
   ],
   "leafCounts": {
     "bv-women-jewellery-earrings": {
-      "official": 90,
-      "scraped": 90
+      "official": 93,
+      "scraped": 93
     },
     "bv-women-jewellery-rings": {
       "official": 30,
@@ -810,7 +810,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-earrings-yellow-gold-876590VAHU08120.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -934,7 +934,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -1567,12 +1567,12 @@
       "id": "A005U1VAHU08120",
       "sku": "A005U1VAHU08120",
       "internalId": "814446560",
-      "name": "Claw Earcuff ",
+      "name": "Claw Earcuff",
       "brand": "bottega veneta",
       "color": "Yellow gold",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/claw-earcuff--yellow-gold-A005U1VAHU08120.html",
-      "url": "https://www.bottegaveneta.com/en-gb/claw-earcuff--yellow-gold-A005U1VAHU08120.html",
+      "link": "https://www.bottegaveneta.com/en-gb/claw-earcuff-yellow-gold-A005U1VAHU08120.html",
+      "url": "https://www.bottegaveneta.com/en-gb/claw-earcuff-yellow-gold-A005U1VAHU08120.html",
       "gbpPrice": 340.0,
       "listGbpPrice": null,
       "inStock": false,
@@ -5990,7 +5990,7 @@
           "value": "U",
           "displayValue": "U",
           "inStock": true,
-          "gbpPrice": null,
+          "gbpPrice": 720.0,
           "listGbpPrice": null
         }
       ],
@@ -12307,7 +12307,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-clip-earrings-silver-838156V50708117.html",
       "gbpPrice": 800.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -12429,7 +12429,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         }
@@ -13544,7 +13544,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-small-earrings-yellow-gold-795574VAHU08120.html",
       "gbpPrice": 350.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Colour: Yellow Gold",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -13665,7 +13665,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 350.0,
           "listGbpPrice": null
         }
@@ -16741,7 +16741,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sardine-ring-silver-844751V50708117.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -16872,7 +16872,7 @@
           "id": "11",
           "value": "11",
           "displayValue": "11",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -16880,7 +16880,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -16888,7 +16888,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -16896,7 +16896,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -17113,7 +17113,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sardine-ring-yellow-gold-844751VAHU08120.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -17262,7 +17262,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         },
@@ -19205,7 +19205,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-yellow-gold-876596VAHU08120.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -19354,7 +19354,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -19583,7 +19583,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-silver-857255V50708117.html",
       "gbpPrice": 230.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -19720,7 +19720,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 230.0,
           "listGbpPrice": null
         },
@@ -19728,7 +19728,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 230.0,
           "listGbpPrice": null
         },
@@ -19736,7 +19736,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 230.0,
           "listGbpPrice": null
         },
@@ -20883,7 +20883,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-drop-ring-silver-838162V50708117.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -21024,7 +21024,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -21032,7 +21032,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -21040,7 +21040,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         },
@@ -21652,7 +21652,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-silver-718670V50708117.html",
       "gbpPrice": 500.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -21777,7 +21777,7 @@
           "id": "11",
           "value": "11",
           "displayValue": "11",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -21785,7 +21785,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -21793,7 +21793,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -24983,7 +24983,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-bracelet-silver-857253V50708117.html",
       "gbpPrice": 380.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -25105,7 +25105,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -27858,7 +27858,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/adam-leather-bracelet-fondant-838282VAHUA2113.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Fondant"
       ],
@@ -27987,7 +27987,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -27995,7 +27995,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -28003,7 +28003,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -28032,7 +28032,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/adam-leather-bracelet-dark-apple-candy-838282VAHUA6244.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Dark Apple Candy"
       ],
@@ -28159,7 +28159,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -28167,7 +28167,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -31986,7 +31986,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-pendant-necklace-white-857257V0V159000.html",
       "gbpPrice": 850.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: White"
       ],
@@ -32104,7 +32104,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         }
@@ -32437,7 +32437,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-pendant-necklace-silver-yellow-gold-876586V507D8119.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver/Yellow Gold"
       ],
@@ -32561,7 +32561,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -38567,7 +38567,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/soft-knot-small-earrings-silver-A00FTXV50708117.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -38578,7 +38578,7 @@
       "compactedLongDesc": "Earrings with sleek signature knot crafted in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• External dimensions: 12 x 7,5 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -38599,7 +38599,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         }
@@ -38638,7 +38638,7 @@
       "compactedLongDesc": "Earrings with sleek signature knot crafted in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• External dimensions: 31 x 16 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -38689,7 +38689,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/amuleti-earrings-yellow-gold-A00E4ZVAHU08120.html",
       "gbpPrice": 630.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -38701,7 +38701,7 @@
       "compactedLongDesc": "Hoop earrings in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• External dimensions: 9.6 x 21.5 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -38722,7 +38722,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 630.0,
           "listGbpPrice": null
         }
@@ -38750,7 +38750,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/soft-knot-small-earrings-yellow-gold-A00FTXVAHU08120.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -38761,7 +38761,7 @@
       "compactedLongDesc": "Earrings with sleek signature knot crafted in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• External dimensions: 12 x 7,5 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -38784,7 +38784,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -38812,7 +38812,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/soft-knot-ring-silver-A00DWDV50708117.html",
       "gbpPrice": 560.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -38822,7 +38822,7 @@
       "compactedLongDesc": "Ring with sleek signature knot crafted in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: 9,2 mm\n\n• Width: 10,8 mm",
       "sizeChartId": "default-W-RINGS",
       "sizeGuide": {
@@ -38949,7 +38949,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -38993,7 +38993,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/soft-knot-ring-yellow-gold-A00DWDVAHU08120.html",
       "gbpPrice": 610.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -39003,7 +39003,7 @@
       "compactedLongDesc": "Ring with sleek signature knot crafted in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: 9,2 mm\n\n• Width: 10,8 mm",
       "sizeChartId": "default-W-RINGS",
       "sizeGuide": {
@@ -39122,7 +39122,7 @@
           "id": "11",
           "value": "11",
           "displayValue": "11",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 610.0,
           "listGbpPrice": null
         },
@@ -39130,7 +39130,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 610.0,
           "listGbpPrice": null
         },
@@ -39138,7 +39138,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 610.0,
           "listGbpPrice": null
         },
@@ -39146,7 +39146,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 610.0,
           "listGbpPrice": null
         },
@@ -39192,7 +39192,7 @@
       "compactedLongDesc": "Cuff bracelet with sleek signature knot crafted in sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: max 8 mm\n\n• Width: 11 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39257,7 +39257,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/amuleti-leather-bracelet-black-A00DVXVAHUA1000.html",
       "gbpPrice": 360.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black"
       ],
@@ -39269,7 +39269,7 @@
       "compactedLongDesc": "Bracelet in braided nappa leather and sterling silver.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• T-bar: 20 x 3.4 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39292,7 +39292,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         },
@@ -39300,7 +39300,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         },
@@ -39308,7 +39308,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         }
@@ -39336,7 +39336,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/soft-knot-cuff-bracelet-yellow-gold-A00DW5VAHU08120.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -39346,7 +39346,7 @@
       "compactedLongDesc": "Cuff bracelet with sleek signature knot crafted in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: max 8 mm\n\n• Width: 11 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39377,7 +39377,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -39385,7 +39385,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -39413,7 +39413,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/amuleti-bracelet-silver-A00DP6V50708117.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -39425,7 +39425,7 @@
       "compactedLongDesc": "Chain bracelet in classic sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: max 3.7 mm\n\n• Width: 9.15 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39448,7 +39448,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -39456,7 +39456,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -39492,7 +39492,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/amuleti-bracelet-yellow-gold-A00DP6VAHU08120.html",
       "gbpPrice": 760.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -39504,7 +39504,7 @@
       "compactedLongDesc": "Chain bracelet in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Thickness: max 3.7 mm\n\n• Width: 9.15 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39527,7 +39527,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -39535,7 +39535,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -39543,7 +39543,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         }
@@ -39582,7 +39582,7 @@
       "compactedLongDesc": "Necklace with sleek signature knot crafted in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Length: 39,5 cm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39631,7 +39631,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/amuleti-necklace-yellow-gold-A00DP3VAHU08120.html",
       "gbpPrice": 1700.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -39643,7 +39643,7 @@
       "compactedLongDesc": "Chain necklace in 18k gold-finished sterling silver.",
       "composition": "• Material: sterling silver",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Length: 45 cm\n\n• Thickness: max 3.7 mm\n\n• Width: 9.15 mm",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -39666,7 +39666,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         }
@@ -39680,6 +39680,190 @@
       ],
       "leafId": "bv-women-jewellery-necklaces",
       "cgid": "women-necklaces",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00DWCV50708117",
+      "sku": "A00DWCV50708117",
+      "internalId": "814525191",
+      "name": "Soft Knot Pendant Earrings",
+      "brand": "bottega veneta",
+      "color": "Silver",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/soft-knot-pendant-earrings-silver-A00DWCV50708117.html",
+      "url": "https://www.bottegaveneta.com/en-gb/soft-knot-pendant-earrings-silver-A00DWCV50708117.html",
+      "gbpPrice": 760.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Colour: Silver"
+      ],
+      "longDescription": [
+        "Sterling silver earrings",
+        "Pin butterfly closure"
+      ],
+      "compactedLongDesc": "Earrings with sleek signature knot crafted in sterling silver.",
+      "composition": "• Material: sterling silver",
+      "material": "",
+      "productCare": "",
+      "sizeModel": "• Length: 44 mm\n\n• Width: 9,8 mm",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/804c7b59-9126-4147-a83c-88f0173335f6/eCom/A00DWCV50708117_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0d178c59-a419-4818-88ce-bee961b0b116/eCom/A00DWCV50708117_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5c5d4782-52f8-405f-a6a0-4531a2dc8085/eCom/A00DWCV50708117_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/804c7b59-9126-4147-a83c-88f0173335f6/Small/A00DWCV50708117_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00dwcv50708117/1.jpg",
+        "/products/bv-pdp/a00dwcv50708117/2.jpg",
+        "/products/bv-pdp/a00dwcv50708117/3.jpg",
+        "/products/bv-pdp/a00dwcv50708117/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": false,
+          "gbpPrice": 760.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-jewellery",
+        "bv-women-jewellery-earrings"
+      ],
+      "leafId": "bv-women-jewellery-earrings",
+      "cgid": "women-earrings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00A0VV1A928340",
+      "sku": "A00A0VV1A928340",
+      "internalId": "814446078",
+      "name": "Blown Earrings",
+      "brand": "bottega veneta",
+      "color": "Transparent",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/blown-earrings-transparent-A00A0VV1A928340.html",
+      "url": "https://www.bottegaveneta.com/en-gb/blown-earrings-transparent-A00A0VV1A928340.html",
+      "gbpPrice": 2410.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Transparent"
+      ],
+      "longDescription": [
+        "Glass and sterling silver hoop earrings",
+        "Custom push button closure",
+        "18 individual elements"
+      ],
+      "compactedLongDesc": "Hoop earrings with spherical blown glass elements realised in classic sterling silver.",
+      "composition": "• Material: glass, sterling silver",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of exceptional artisanal craftsmanship made entirely or partially of glass. Be cautious of any accidental chips or sharp parts before use.\n \nHandle with extra care. Keep away from children. Do not expose to impact as the product may break into small pieces. In case of breakage mind sharp edges.",
+      "sizeModel": "",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/71e1ff76-1880-4078-b01b-a1cf4ebb09d5/eCom/A00A0VV1A928340_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b02a32d1-cf40-4316-bc9f-40d3ed7bfce3/eCom/A00A0VV1A928340_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2362047d-129a-4f3c-a6fd-3b2c37323962/eCom/A00A0VV1A928340_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/71e1ff76-1880-4078-b01b-a1cf4ebb09d5/Small/A00A0VV1A928340_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00a0vv1a928340/1.jpg",
+        "/products/bv-pdp/a00a0vv1a928340/2.jpg",
+        "/products/bv-pdp/a00a0vv1a928340/3.jpg",
+        "/products/bv-pdp/a00a0vv1a928340/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2410.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-jewellery",
+        "bv-women-jewellery-earrings"
+      ],
+      "leafId": "bv-women-jewellery-earrings",
+      "cgid": "women-earrings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00A0VV1A919203",
+      "sku": "A00A0VV1A919203",
+      "internalId": "814446077",
+      "name": "Blown Earrings",
+      "brand": "bottega veneta",
+      "color": "Taffy",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/blown-earrings-taffy-A00A0VV1A919203.html",
+      "url": "https://www.bottegaveneta.com/en-gb/blown-earrings-taffy-A00A0VV1A919203.html",
+      "gbpPrice": 2500.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Taffy"
+      ],
+      "longDescription": [
+        "Glass and 18k gold-finish sterling silver hoop earrings",
+        "Custom push button closure",
+        "18 individual elements"
+      ],
+      "compactedLongDesc": "Hoop earrings with spherical blown glass elements realised in 18k gold-finished sterling silver.",
+      "composition": "• Material: glass, sterling silver",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of exceptional artisanal craftsmanship made entirely or partially of glass. Be cautious of any accidental chips or sharp parts before use.\n \nHandle with extra care. Keep away from children. Do not expose to impact as the product may break into small pieces. In case of breakage mind sharp edges.",
+      "sizeModel": "",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/21fa5bf0-b3d2-4290-b753-0552b1f216f1/eCom/A00A0VV1A919203_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b777ff6c-9875-4acf-8343-67eafa99a0ba/eCom/A00A0VV1A919203_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/8757cd8a-b9ff-40fe-880d-bd234406d9f2/eCom/A00A0VV1A919203_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9d9b6b1d-bd40-4be4-bb74-f62851544c48/eCom/A00A0VV1A919203_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/21fa5bf0-b3d2-4290-b753-0552b1f216f1/Small/A00A0VV1A919203_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00a0vv1a919203/1.jpg",
+        "/products/bv-pdp/a00a0vv1a919203/2.jpg",
+        "/products/bv-pdp/a00a0vv1a919203/3.jpg",
+        "/products/bv-pdp/a00a0vv1a919203/4.jpg",
+        "/products/bv-pdp/a00a0vv1a919203/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2500.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-jewellery",
+        "bv-women-jewellery-earrings"
+      ],
+      "leafId": "bv-women-jewellery-earrings",
+      "cgid": "women-earrings",
       "hubCategory": "accessories"
     }
   ]

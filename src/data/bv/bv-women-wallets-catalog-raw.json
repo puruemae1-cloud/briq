@@ -1,7 +1,7 @@
 {
   "hub": "women-wallets",
   "category": "accessories",
-  "scrapedAt": "2026-11-20T23:26:56.461786+00:00",
+  "scrapedAt": "2026-12-04T23:27:25.102184+00:00",
   "leaves": [
     "bv-women-wallets-small",
     "bv-women-wallets-long",
@@ -24,8 +24,8 @@
       "scraped": 32
     },
     "bv-women-wallets-pouches": {
-      "official": 14,
-      "scraped": 14
+      "official": 15,
+      "scraped": 15
     },
     "bv-women-wallets-intrecciato": {
       "official": 48,
@@ -638,7 +638,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-petroleum-glacial-742330V2ZL34288.html",
       "gbpPrice": 560.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Petroleum/Glacial",
         "Hardware: Gold",
@@ -675,7 +675,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         }
@@ -905,11 +905,14 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 11.5 cm | 4.5 \"",
+        "Width: 9 cm | 3.5 \"",
+        "Depth: 1 cm | 0.4 \""
       ],
       "longDescription": [
-        "Intreccio nappa leather wallet",
-        "Six card slots, one note compartment, two additional pockets, one zipped coin purse",
+        "Intreccio leather wallet",
+        "Six card slots, one note compartment, one zipped coin purse",
         "Press stud closure"
       ],
       "compactedLongDesc": "Small bi-fold wallet in Intreccio nappa leather.\n\nMake it unique with a handmade customization by our artisans.",
@@ -967,11 +970,14 @@
       "url": "https://www.bottegaveneta.com/en-gb/cassette-tri-fold-wallet-emerald-green-814686VCQC13049.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Emerald Green",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 9 cm | 3.5\"",
+        "Width: 11.5 cm | 4.5\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
         "Intreccio nappa leather wallet",
@@ -1004,7 +1010,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -1025,19 +1031,22 @@
       "id": "814686VCQC18425",
       "sku": "814686VCQC18425",
       "internalId": "813744706",
-      "name": "Cassette Small Tri-Fold Wallet",
+      "name": "Cassette Tri-Fold Wallet",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/cassette-small-tri-fold-wallet-black-814686VCQC18425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/cassette-small-tri-fold-wallet-black-814686VCQC18425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/cassette-tri-fold-wallet-black-814686VCQC18425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/cassette-tri-fold-wallet-black-814686VCQC18425.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
       "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 9 cm | 3.5\"",
+        "Width: 11.5 cm | 4.5\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
         "Intreccio nappa leather wallet",
@@ -1416,23 +1425,26 @@
       "id": "749933VCPP38425",
       "sku": "749933VCPP38425",
       "internalId": "812996858",
-      "name": "Intrecciato Zipped Coin Purse",
+      "name": "Small Zip Around Wallet",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-zipped-coin-purse-black-749933VCPP38425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-zipped-coin-purse-black-749933VCPP38425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/small-zip-around-wallet-black-749933VCPP38425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/small-zip-around-wallet-black-749933VCPP38425.html",
       "gbpPrice": 470.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 7 cm | 2.8\"",
+        "Width: 10.5 cm | 4.1\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
-        "Intrecciato nappa leather coin purse",
-        "Three compartments with dividers, two external card slots",
+        "Intrecciato leather wallet",
+        "Three compartments with dividers, two external card slots, one central pocket",
         "Zip closure"
       ],
       "compactedLongDesc": "Zipped coin purse in Intrecciato nappa leather.",
@@ -1493,11 +1505,15 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Silver finish",
+        "Height: 7 cm | 2.8\"",
+        "Width: 9.5 cm | 3.7\"",
+        "Depth: 2.5 cm | 1\""
       ],
       "longDescription": [
-        "One bill compartment with three card slots, one flap coin purse",
-        "Press stud closure"
+        "Intrecciato nappa leather wallet",
+        "Three card slots, one note compartment, one flap coin purse",
+        "Press-stud closure"
       ],
       "compactedLongDesc": "Intrecciato nappa leather wallet.",
       "composition": "• Material: lambskin",
@@ -1546,23 +1562,27 @@
       "id": "750253VCQC18425",
       "sku": "750253VCQC18425",
       "internalId": "812996871",
-      "name": "Cassette Compact Zip Around Wallet",
+      "name": "Small Cassette Bi-Fold Zip Wallet",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/cassette-compact-zip-around-wallet-black-750253VCQC18425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/cassette-compact-zip-around-wallet-black-750253VCQC18425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/small-cassette-bi-fold-zip-wallet-black-750253VCQC18425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/small-cassette-bi-fold-zip-wallet-black-750253VCQC18425.html",
       "gbpPrice": 560.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 11 cm | 4.3\"",
+        "Width: 8.5 cm | 3.4\"",
+        "Depth: 2.5 cm | 1\""
       ],
       "longDescription": [
-        "Intreccio nappa leather wallet",
-        "Five card slots, one note compartment, one zipped coin purse"
+        "Intreccio leather wallet",
+        "Six card slots, one note compartment, one zipped coin purse",
+        "Zip closure"
       ],
       "compactedLongDesc": "Zip around wallet with compact silhouette in Intreccio nappa leather.\n\nMake it unique with a handmade customization by our artisans.",
       "composition": "Lamb Skin, Calf Skin",
@@ -1809,24 +1829,27 @@
       "id": "749940VCPP28425",
       "sku": "749940VCPP28425",
       "internalId": "812996861",
-      "name": "Intrecciato Medium Bi-Fold Wallet",
+      "name": "Medium Intrecciato Bi-Fold Zip Wallet",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-bi-fold-wallet-black-749940VCPP28425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-bi-fold-wallet-black-749940VCPP28425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-bi-fold-zip-wallet-black-749940VCPP28425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-bi-fold-zip-wallet-black-749940VCPP28425.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 9.3 cm | 3.6\"",
+        "Width: 14,5 cm | 5.7\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
-        "Intrecciato nappa leather wallet",
+        "Intrecciato leather wallet",
         "Ten card slots, one note compartment, four additional pockets, one zipped coin purse",
-        "Press stud closure"
+        "Press-stud closure"
       ],
       "compactedLongDesc": "Medium bi-fold wallet in Intrecciato nappa leather.\n\nMake it unique with a handmade customization by our artisans.",
       "composition": "• Material: lambskin",
@@ -2217,7 +2240,7 @@
         "Zip closure"
       ],
       "compactedLongDesc": "Woven zip around wallet crafted using a low-impact material made from mycelium.",
-      "composition": "• Material: calfskin",
+      "composition": "• Material: Mycelium",
       "material": "",
       "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 10 cm | 4\"\n\n• Width: 19 cm | 7.5\"\n\n• Depth: 2 cm | 0.8\"",
@@ -2270,7 +2293,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-long-wallet-with-flap-black-875474V0HW48425.html",
       "gbpPrice": 850.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Hardware: Brass finish",
@@ -2305,7 +2328,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         }
@@ -2598,7 +2621,10 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 9.5 cm | 3.7\"",
+        "Width: 19 cm | 7.5\"",
+        "Depth: 1.5 cm | 0.6\""
       ],
       "longDescription": [
         "Intrecciato leather wallet",
@@ -2664,8 +2690,9 @@
         "Hardware: Gold finish"
       ],
       "longDescription": [
-        "Twelve card slots, two bill compartments, one additional pocket, one zipped coin purse",
-        "Snap button closure"
+        "Intrecciato nappa leather wallet",
+        "Twelve card slots, two note compartments, one additional pocket, one zipped coin purse",
+        "Magnetic closure"
       ],
       "compactedLongDesc": "Intrecciato nappa leather wallet.",
       "composition": "• Material: lambskin, calfskin",
@@ -2855,10 +2882,14 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 11 cm | 4.3”",
+        "Width: 19.5 cm | 7.7”",
+        "Depth: 2.5 cm | 1”"
       ],
       "longDescription": [
-        "Eight card slots, four note compartments, two additional pockets, one zipped coin purse",
+        "Intrecciato nappa leather wallet",
+        "Eight card slots, two note compartments, two additional pockets, one zipped coin purse",
         "Zip closure"
       ],
       "compactedLongDesc": "Intrecciato nappa leather wallet.",
@@ -2918,7 +2949,10 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 11.4 cm | 4.5\"",
+        "Width: 19 cm | 1.5\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
         "Intreccio leather wallet",
@@ -2973,7 +3007,7 @@
       "name": "Cassette Zip Around Wallet",
       "brand": "bottega veneta",
       "color": "Black/parakeet",
-      "gender": "Women",
+      "gender": "Men",
       "link": "https://www.bottegaveneta.com/en-gb/cassette-zip-around-wallet-black-parakeet-814649VBWD51042.html",
       "url": "https://www.bottegaveneta.com/en-gb/cassette-zip-around-wallet-black-parakeet-814649VBWD51042.html",
       "gbpPrice": 770.0,
@@ -2982,7 +3016,10 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black/Parakeet",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 11.4 cm | 4.5”",
+        "Width: 19 cm | 7.5”",
+        "Depth: 2 cm | 0.8”"
       ],
       "longDescription": [
         "Twelve card slots, two note compartments, two additional pockets, one zipped coin purse",
@@ -3050,7 +3087,6 @@
         "Hardware: Gold finish"
       ],
       "longDescription": [
-        "Intreccio nappa leather wallet",
         "Ten card slots, one note compartment, four additional pockets, one zipped coin purse",
         "Press stud closure"
       ],
@@ -3186,7 +3222,7 @@
         "Six card slots, one central pocket"
       ],
       "compactedLongDesc": "Woven credit card case crafted using a low-impact material made from mycelium.",
-      "composition": "• Material: calfskin",
+      "composition": "• Material: Mycelium",
       "material": "",
       "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 10.5 cm | 4.1\"\n\n• Depth: 0.5 cm | 0.2\"",
@@ -3419,7 +3455,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-zipped-card-case-midnight-838846VCPP24338.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Midnight",
         "Hardware: Muse Brass finish",
@@ -3453,7 +3489,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -4603,7 +4639,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-fondant-814091VCPP32132.html",
       "gbpPrice": 440.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Fondant",
@@ -4638,7 +4674,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 440.0,
           "listGbpPrice": null
         }
@@ -4721,12 +4757,12 @@
       "id": "805825V6PD23808",
       "sku": "805825V6PD23808",
       "internalId": "814400280",
-      "name": "Intrecciato Piccolo Business Card Case ",
+      "name": "Intrecciato Piccolo Business Card Case",
       "brand": "bottega veneta",
       "color": "Bark green/olive oil",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-business-card-case--bark-green-olive-oil-805825V6PD23808.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-business-card-case--bark-green-olive-oil-805825V6PD23808.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-business-card-case-bark-green-olive-oil-805825V6PD23808.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-business-card-case-bark-green-olive-oil-805825V6PD23808.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
       "inStock": true,
@@ -4919,7 +4955,7 @@
         "Colour: Black"
       ],
       "longDescription": [
-        "Intreccio nappa leather card case",
+        "Intreccio leather card case",
         "Three card slots, one central pocket"
       ],
       "compactedLongDesc": "Credit card case in Intreccio nappa leather.",
@@ -4980,7 +5016,7 @@
         "Hardware: Gold finish"
       ],
       "longDescription": [
-        "Three card slots, one zipped coin purse"
+        "Three card slots, one additional pocket, one zipped coin purse with gusset"
       ],
       "compactedLongDesc": "Intreccio nappa card case.",
       "composition": "• Material: lambskin, calfskin",
@@ -5099,8 +5135,11 @@
       "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
-        "colour: Black",
-        "Hardware: Gold finish"
+        "Colour: Black",
+        "Hardware: Gold finish",
+        "Height: 7.5 cm | 2.95\"",
+        "Width: 12.5 cm | 4.9\"",
+        "Depth: 2.5 cm | 1\""
       ],
       "longDescription": [
         "Intreccio nappa leather card case",
@@ -5884,7 +5923,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-nodo-pouch-green-tweed-876510V0HW83785.html",
       "gbpPrice": 890.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Green Tweed",
         "Hardware: Brass finish",
@@ -5919,7 +5958,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         }
@@ -6603,22 +6642,24 @@
       "id": "742972VCPP98425",
       "sku": "742972VCPP98425",
       "internalId": "813001245",
-      "name": "Intrecciato Medium Flat Pouch",
+      "name": "Medium Pouch",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "E",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-flat-pouch-black-742972VCPP98425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-flat-pouch-black-742972VCPP98425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/medium-pouch-black-742972VCPP98425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/medium-pouch-black-742972VCPP98425.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Calfskin",
+        "Lining: Cotton",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold-Finish",
+        "Height: 19.5 cm | 7.7\"",
+        "Width: 29.5 cm | 11.6\""
       ],
       "longDescription": [
-        "Intrecciato nappa leather pouch",
+        "Medium intrecciato leather pouch",
         "Six card slots, one additional pocket",
         "Zip closure"
       ],
@@ -6678,7 +6719,7 @@
         "Hardware: Gold finish"
       ],
       "longDescription": [
-        "Intrecciato nappa leather pouch",
+        "Small intrecciato leather pouch",
         "Six card slots, one additional pocket",
         "Zip closure"
       ],
@@ -6934,16 +6975,16 @@
       "internalId": "813572996",
       "name": "Intrecciato Small Bi-Fold Wallet",
       "brand": "bottega veneta",
-      "color": "Barolo",
+      "color": "Deep mahogany",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-barolo-742330VCPP32247.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-barolo-742330VCPP32247.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-mahogany-742330VCPP32247.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-mahogany-742330VCPP32247.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Barolo",
+        "Colour: Deep Mahogany",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -6996,24 +7037,27 @@
       "id": "742330VCPP38425",
       "sku": "742330VCPP38425",
       "internalId": "812996724",
-      "name": "Intrecciato Small Bi-Fold Wallet",
+      "name": "Small Intrecciato Bi-Fold Zip Wallet",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-black-742330VCPP38425.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-black-742330VCPP38425.html",
+      "link": "https://www.bottegaveneta.com/en-gb/small-intrecciato-bi-fold-zip-wallet-black-742330VCPP38425.html",
+      "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-bi-fold-zip-wallet-black-742330VCPP38425.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 11.5 cm | 4.5\"",
+        "Width: 9 cm | 3.5\"",
+        "Depth: 1 cm | 0.4\""
       ],
       "longDescription": [
-        "Intrecciato nappa leather wallet",
+        "Intrecciato leather wallet",
         "Six card slots, one note compartment, one zipped coin purse",
-        "Press-stud closure"
+        "Press stud closure"
       ],
       "compactedLongDesc": "Small bi-fold wallet in Intrecciato nappa leather.\n\nMake it unique with a handmade customization by our artisans.",
       "composition": "• Material: lambskin",
@@ -7126,22 +7170,25 @@
       "id": "749441VCPQ48803",
       "sku": "749441VCPQ48803",
       "internalId": "812996833",
-      "name": "Intrecciato  Passport Case",
+      "name": "Passport Holder",
       "brand": "bottega veneta",
       "color": "Black",
       "gender": "Men",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato--passport-case-black-749441VCPQ48803.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato--passport-case-black-749441VCPQ48803.html",
+      "link": "https://www.bottegaveneta.com/en-gb/passport-holder-black-749441VCPQ48803.html",
+      "url": "https://www.bottegaveneta.com/en-gb/passport-holder-black-749441VCPQ48803.html",
       "gbpPrice": 410.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Calf leather",
-        "Colour: Black"
+        "Colour: Nero",
+        "Height: 13.3 cm | 5.2”",
+        "Width: 9.5 cm | 3.7”"
       ],
       "longDescription": [
-        "Intrecciato leather passport case",
-        "Five card slots, two additional pockets"
+        "Passport holder in the classic woven leather",
+        "Two compartments",
+        "Five card slots",
+        "Smooth nappa interior"
       ],
       "compactedLongDesc": "Intrecciato leather passport case. \n\nMake it unique with a handmade customization by our artisans.",
       "composition": "• Material: Calfskin",
@@ -7614,16 +7661,16 @@
       "internalId": "813483452",
       "name": "Intrecciato Small Bi-Fold Wallet",
       "brand": "bottega veneta",
-      "color": "Space",
+      "color": "Deep sea",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-space-742330VCPP38837.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-space-742330VCPP38837.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-sea-742330VCPP38837.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-sea-742330VCPP38837.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Space",
+        "Colour: Deep Sea",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -7657,7 +7704,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -7689,10 +7736,13 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 8 cm | 3.1”",
+        "Width: 10.5 cm | 4.1”",
+        "Depth: 0.5 cm | 0.2”"
       ],
       "longDescription": [
-        "Intrecciato nappa leather card case",
+        "Intrecciato leather card case",
         "Six card slots, one central pocket"
       ],
       "compactedLongDesc": "Credit card case in Intrecciato nappa leather.",
@@ -7805,16 +7855,16 @@
       "internalId": "813744635",
       "name": "Intrecciato Credit Card Case",
       "brand": "bottega veneta",
-      "color": "Barolo",
+      "color": "Deep mahogany",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-barolo-796324VCPP32247.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-barolo-796324VCPP32247.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-deep-mahogany-796324VCPP32247.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-deep-mahogany-796324VCPP32247.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Barolo",
+        "Colour: Deep Mahogany",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -7842,7 +7892,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 320.0,
           "listGbpPrice": null
         }
@@ -8341,11 +8391,13 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Gold finish"
+        "Hardware: Gold finish",
+        "Height: 7.8 cm | 3.1”",
+        "Width: 11 cm | 4.3”",
+        "Depth: 2.5 cm | 1”"
       ],
       "longDescription": [
-        "Intrecciato nappa leather card case",
-        "One compartment, one card slots, one back pocket",
+        "One compartment, one card slot, one back pocket",
         "Press stud closure"
       ],
       "compactedLongDesc": "Business card case in Intrecciato nappa leather.",
@@ -8401,7 +8453,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-travel-pouch-black-729295V5I508803.html",
       "gbpPrice": 1430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Nylon",
         "Colour: Black",
@@ -8438,7 +8490,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1430.0,
           "listGbpPrice": null
         }
@@ -8592,16 +8644,16 @@
       "internalId": "813784265",
       "name": "Intrecciato Business Card Case",
       "brand": "bottega veneta",
-      "color": "Barolo",
+      "color": "Deep mahogany",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-barolo-814091VCPP32247.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-barolo-814091VCPP32247.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-deep-mahogany-814091VCPP32247.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-deep-mahogany-814091VCPP32247.html",
       "gbpPrice": 440.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Barolo",
+        "Colour: Deep Mahogany",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -8633,7 +8685,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 440.0,
           "listGbpPrice": null
         }
@@ -8847,13 +8899,13 @@
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Calfskin",
+        "Lining: Lambskin",
         "Colour: Black",
         "Hardware: Gold finish"
       ],
       "longDescription": [
-        "Intreccio nappa leather card case",
-        "Three card slots, one additional pocket, one hook with lanyard",
+        "Intreccio leather key pouch",
+        "Three exterior card slots, one exterior pocket, one split ring",
         "Zip closure"
       ],
       "compactedLongDesc": "Zipped card case in Intreccio nappa leather with hook.",
@@ -9009,7 +9061,7 @@
       ],
       "longDescription": [
         "Intreccio nappa leather passport case",
-        "Five card slots, two additional pockets"
+        "Four card slots, two additional pockets"
       ],
       "compactedLongDesc": "Passport case in Intreccio nappa leather.\n\nMake it unique with a handmade customization by our artisans.",
       "composition": "• Material: lambskin",
@@ -9387,7 +9439,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-medium-bi-fold-wallet-with-flap-espresso-876331V0HW42028.html",
       "gbpPrice": 770.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Espresso",
         "Hardware: Gold",
@@ -9424,7 +9476,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 770.0,
           "listGbpPrice": null
         }
@@ -9977,7 +10029,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-phone-pouch-fondant-843890VCPP02190.html",
       "gbpPrice": 1520.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Nappa",
         "Colour: Fondant",
@@ -10017,7 +10069,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1520.0,
           "listGbpPrice": null
         }
@@ -10192,7 +10244,7 @@
       "compactedLongDesc": "Small bi-fold wallet in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 11.5 cm | 4.5\"\n\n• Width: 9 cm | 3.5\"\n\n• Depth: 1 cm | 0.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10257,7 +10309,7 @@
       "compactedLongDesc": "Small bi-fold wallet in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 11.5 cm | 4.5\"\n\n• Width: 9 cm | 3.5\"\n\n• Depth: 1 cm | 0.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10323,7 +10375,7 @@
       "compactedLongDesc": "Tri-fold wallet in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 10 cm | 3.9\"\n\n• Depth: 2 cm | 0.8\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10366,15 +10418,15 @@
       "id": "876346V4PJ28034",
       "sku": "876346V4PJ28034",
       "internalId": "814438678",
-      "name": "Andiamo Medium Bi-Fold Wallet ",
+      "name": "Andiamo Medium Bi-Fold Wallet",
       "brand": "bottega veneta",
       "color": "Supermoon/silver",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/andiamo-medium-bi-fold-wallet--supermoon-silver-876346V4PJ28034.html",
-      "url": "https://www.bottegaveneta.com/en-gb/andiamo-medium-bi-fold-wallet--supermoon-silver-876346V4PJ28034.html",
+      "link": "https://www.bottegaveneta.com/en-gb/andiamo-medium-bi-fold-wallet-supermoon-silver-876346V4PJ28034.html",
+      "url": "https://www.bottegaveneta.com/en-gb/andiamo-medium-bi-fold-wallet-supermoon-silver-876346V4PJ28034.html",
       "gbpPrice": 910.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Supermoon/Silver",
         "Hardware: Vintage Silver finish",
@@ -10388,7 +10440,7 @@
       "compactedLongDesc": "Medium bi-fold wallet in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 15 cm | 5.9\"\n\n• Width: 9 cm | 3.5\"\n\n• Depth: 1 cm | 0.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10411,7 +10463,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 910.0,
           "listGbpPrice": null
         }
@@ -10453,7 +10505,7 @@
       "compactedLongDesc": "Medium bi-fold wallet in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 14.5 cm | 5.7\"\n\n• Width: 9.3 cm | 3.6\"\n\n• Depth: 2 cm | 0.8\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10520,7 +10572,7 @@
       "compactedLongDesc": "Wallet organiser in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 11 cm | 4.3\"\n\n• Width: 24 cm | 9.4\"\n\n• Depth: 1 cm | 0.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10585,7 +10637,7 @@
       "compactedLongDesc": "Zipped card case in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
       "sizeModel": "• Height: 8.6 cm | 3.3\"\n\n• Width: 12.5 cm | 4.9\"\n\n• Depth: 1 cm | 0.4\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10646,7 +10698,7 @@
       "compactedLongDesc": "Credit card case in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 10.5 cm | 4.1\"\n\n• Depth: 0.5 cm | 0.2\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10710,7 +10762,7 @@
       "compactedLongDesc": "Pouch in bi-colour laminated Intrecciato nappa leather with signature knot detail.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 16 cm | 6.3\"\n\n• Width: 31 cm | 12.2\"\n\n• Depth: 8 cm | 3.1\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10775,7 +10827,7 @@
       "compactedLongDesc": "Passport case in Intrecciato calf leather with contrasted woven detail.",
       "composition": "• Material: calfskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 13.3 cm | 5.2\"\n\n• Width: 9.5 cm | 3.7\"\n\n• Depth: 0.5 cm | 0.2\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10837,7 +10889,7 @@
       "compactedLongDesc": "Passport case in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 13.3 cm | 5.2\"\n\n• Width: 9.5 cm | 3.7\"\n\n• Depth: 0.5 cm | 0.2\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -10880,16 +10932,16 @@
       "internalId": "814514294",
       "name": "Intrecciato Small Bi-Fold Wallet",
       "brand": "bottega veneta",
-      "color": "Deep sea",
+      "color": "Space",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-sea-742330VCPP34427.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-sea-742330VCPP34427.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-space-742330VCPP34427.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-space-742330VCPP34427.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Deep Sea",
+        "Colour: Space",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -10921,7 +10973,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -10949,7 +11001,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-mahogany-742330VCPP36146.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Deep Mahogany",
@@ -10985,7 +11037,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -11072,16 +11124,16 @@
       "internalId": "814514393",
       "name": "Intrecciato Credit Card Case",
       "brand": "bottega veneta",
-      "color": "Deep sea",
+      "color": "Space",
       "gender": "Women",
-      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-deep-sea-796324VCPP34398.html",
-      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-deep-sea-796324VCPP34398.html",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-space-796324VCPP34398.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-space-796324VCPP34398.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
         "Lining: Calfskin",
-        "Colour: Deep Sea",
+        "Colour: Space",
         "Hardware: Gold finish"
       ],
       "longDescription": [
@@ -11398,7 +11450,10 @@
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
-        "Hardware: Silver finish"
+        "Hardware: Silver finish",
+        "Height: 10 cm | 3.9\"",
+        "Width: 19 cm | 7.5\"",
+        "Depth: 2 cm | 0.8\""
       ],
       "longDescription": [
         "Intrecciato leather wallet",
@@ -11457,7 +11512,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-zip-around-wallet-deep-sea-814674VCPP24427.html",
       "gbpPrice": 730.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Deep Sea",
         "Hardware: Gold finish",
@@ -11494,7 +11549,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 730.0,
           "listGbpPrice": null
         }
@@ -11969,7 +12024,7 @@
       "compactedLongDesc": "Passport case in Intrecciato nappa leather.",
       "composition": "• Material: lambskin",
       "material": "",
-      "productCare": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
       "sizeModel": "• Height: 13.3 cm | 5.2\"\n\n• Width: 9.5 cm | 3.7\"\n\n• Depth: 0.5 cm | 0.2\"",
       "sizeChartId": "",
       "sizeGuide": null,
@@ -12004,6 +12059,68 @@
       ],
       "leafId": "bv-women-wallets-intrecciato",
       "cgid": "women-wallets-intrecciato",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "876344VCPP02190",
+      "sku": "876344VCPP02190",
+      "internalId": "814646303",
+      "name": "Andiamo Boat Pouch",
+      "brand": "bottega veneta",
+      "color": "Fondant/muse brass",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/andiamo-boat-pouch-fondant-muse-brass-876344VCPP02190.html",
+      "url": "https://www.bottegaveneta.com/en-gb/andiamo-boat-pouch-fondant-muse-brass-876344VCPP02190.html",
+      "gbpPrice": 1340.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [],
+      "longDescription": [
+        "Intrecciato nappa leather pouch with metal knot detail",
+        "One main compartment",
+        "Six card slots, one bill pocket",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "",
+      "sizeModel": "",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/2b71a922-fa32-4ded-932d-f8a462122b47/eCom/876344VCPP02190_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ad0ec227-535b-418e-ad8c-049ea55ca2e2/eCom/876344VCPP02190_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2716409d-cdd2-480b-b7b1-6c0cf85cc4a9/eCom/876344VCPP02190_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a1321a1f-7f40-4df3-80b0-48c74a59b908/eCom/876344VCPP02190_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2b71a922-fa32-4ded-932d-f8a462122b47/Small/876344VCPP02190_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/876344vcpp02190/1.jpg",
+        "/products/bv-pdp/876344vcpp02190/2.jpg",
+        "/products/bv-pdp/876344vcpp02190/3.jpg",
+        "/products/bv-pdp/876344vcpp02190/4.jpg",
+        "/products/bv-pdp/876344vcpp02190/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1340.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-wallets",
+        "bv-women-wallets-pouches"
+      ],
+      "leafId": "bv-women-wallets-pouches",
+      "cgid": "women-pouches",
       "hubCategory": "accessories"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "hub": "home",
   "category": "accessories",
-  "scrapedAt": "2026-11-20T23:35:51.503864+00:00",
+  "scrapedAt": "2026-12-04T23:35:48.541477+00:00",
   "leaves": [
     "bv-home-leather",
     "bv-home-textiles",
@@ -11,12 +11,12 @@
   ],
   "leafCounts": {
     "bv-home-leather": {
-      "official": 8,
-      "scraped": 8
+      "official": 9,
+      "scraped": 9
     },
     "bv-home-textiles": {
-      "official": 10,
-      "scraped": 10
+      "official": 14,
+      "scraped": 14
     },
     "bv-home-games": {
       "official": 6,
@@ -27,8 +27,8 @@
       "scraped": 3
     },
     "bv-home-decor": {
-      "official": 1,
-      "scraped": 1
+      "official": 2,
+      "scraped": 2
     }
   },
   "products": [
@@ -170,7 +170,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/perfume-holder-charm-alabaster-872493V5B719117.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Albaster",
         "Lining: Calfskin"
@@ -206,7 +206,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 320.0,
           "listGbpPrice": null
         }
@@ -4412,7 +4412,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/playing-cards-red-stone-779714VA9526566.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Poker set made in collaboration with Modiano",
         "Colour: Red Stone"
@@ -4452,7 +4452,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -6213,6 +6213,306 @@
       ],
       "leafId": "bv-home-leather",
       "cgid": "leather-accessories",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00F7AV68A09196",
+      "sku": "A00F7AV68A09196",
+      "internalId": "814518295",
+      "name": "Intreccio Leather Bowl",
+      "brand": "bottega veneta",
+      "color": "Sea salt",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/intreccio-leather-bowl-sea-salt-A00F7AV68A09196.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intreccio-leather-bowl-sea-salt-A00F7AV68A09196.html",
+      "gbpPrice": 2500.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Colour: Sea Salt"
+      ],
+      "longDescription": [
+        "Intreccio calfskin leather trinket bowl",
+        "Fringe detailing"
+      ],
+      "compactedLongDesc": "Trinket bowl realised in Intreccio calf leather.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "",
+      "sizeModel": "• Height: 7.5 cm | 2.9\"\n\n• Width: 21 cm | 8.3\"\n\n• Depth: 15 cm | 5.9\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/f52fc386-661d-4f06-a35f-79bd1fba728e/eCom/A00F7AV68A09196_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/0fa4bbab-c253-4994-8298-42d5d965e534/eCom/A00F7AV68A09196_B.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/8eede382-e307-4a8f-8db3-01042c252bf6/eCom/A00F7AV68A09196_C.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/f52fc386-661d-4f06-a35f-79bd1fba728e/Small/A00F7AV68A09196_A.jpg?v=2"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00f7av68a09196/1.jpg",
+        "/products/bv-pdp/a00f7av68a09196/2.jpg",
+        "/products/bv-pdp/a00f7av68a09196/3.jpg",
+        "/products/bv-pdp/a00f7av68a09196/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": false,
+          "gbpPrice": 2500.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-home",
+        "bv-home-leather",
+        "bv-home-decor"
+      ],
+      "leafId": "bv-home-decor",
+      "cgid": "decor",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00F90V7KG19611",
+      "sku": "A00F90V7KG19611",
+      "internalId": "814518322",
+      "name": "Mohair and Wool Cushion",
+      "brand": "bottega veneta",
+      "color": "Evergreen/white",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/mohair-and-wool-cushion-evergreen-white-A00F90V7KG19611.html",
+      "url": "https://www.bottegaveneta.com/en-gb/mohair-and-wool-cushion-evergreen-white-A00F90V7KG19611.html",
+      "gbpPrice": 890.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Evergreen/White"
+      ],
+      "longDescription": [
+        "Mohair and wool mélange cushion",
+        "Hand-stitched Bottega Veneta calfskin leather patch",
+        "Removable internal cushion"
+      ],
+      "compactedLongDesc": "Cushion realised in mohair and wool blend, featuring a calf leather house patch.",
+      "composition": "• Material: mohair, wool",
+      "material": "",
+      "productCare": "• Dry cleaning\n• Iron on a low heat setting \n• Professional wet cleaning is not permitted\n• Do not tumble dry\n• Professional dry cleaning with perchloroethylene\n• Do not bleach\n• Do not wash in water",
+      "sizeModel": "• Height: 50 cm | 19.7\"\n\n• Width: 30 cm | 19.7\"\n\n• Depth: 12 cm | 4.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/911179a0-30d3-40e9-80cf-d42ddd3ca9be/eCom/A00F90V7KG19611_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/4fa86e39-5e92-4af3-8e6f-967098f511c0/eCom/A00F90V7KG19611_B.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/911179a0-30d3-40e9-80cf-d42ddd3ca9be/Small/A00F90V7KG19611_A.jpg?v=2"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00f90v7kg19611/1.jpg",
+        "/products/bv-pdp/a00f90v7kg19611/2.jpg",
+        "/products/bv-pdp/a00f90v7kg19611/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 890.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-home",
+        "bv-home-textiles"
+      ],
+      "leafId": "bv-home-textiles",
+      "cgid": "textile",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00F89V7KF02006",
+      "sku": "A00F89V7KF02006",
+      "internalId": "814573106",
+      "name": "Intrecciato Leather Cushion",
+      "brand": "bottega veneta",
+      "color": "Espresso",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-cushion-espresso-A00F89V7KF02006.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-cushion-espresso-A00F89V7KF02006.html",
+      "gbpPrice": 1610.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Espresso"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo calfskin leather cushion",
+        "Leather covered button detail"
+      ],
+      "compactedLongDesc": "Cushion realised in Intrecciato piccolo calf leather.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "• Wipe with a damp cloth. Do not use cleaning products\n• Use an anti-static duster to remove dust",
+      "sizeModel": "• Height: 40 cm | 15.7\"\n\n• Width: 40 cm | 15.7\"\n\n• Depth: 12 cm | 4.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/2ff9c7e0-2497-46f8-9cb5-0e660bdcc39b/eCom/A00F89V7KF02006_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4fa5c9e3-c051-4bde-8f77-fddfd34a1bce/eCom/A00F89V7KF02006_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6f4a8188-f219-4562-90a3-5262e2d4a19a/eCom/A00F89V7KF02006_C.jpg?v=3",
+        "https://bottega-veneta.dam.kering.com/asset/55bb9a79-42f7-48ba-84f6-281fa87cb5c5/eCom/A00F89V7KF02006_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2ff9c7e0-2497-46f8-9cb5-0e660bdcc39b/Small/A00F89V7KF02006_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00f89v7kf02006/1.jpg",
+        "/products/bv-pdp/a00f89v7kf02006/2.jpg",
+        "/products/bv-pdp/a00f89v7kf02006/3.jpg",
+        "/products/bv-pdp/a00f89v7kf02006/4.jpg",
+        "/products/bv-pdp/a00f89v7kf02006/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1610.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-home",
+        "bv-home-textiles"
+      ],
+      "leafId": "bv-home-textiles",
+      "cgid": "textile",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00F8TV7KG19611",
+      "sku": "A00F8TV7KG19611",
+      "internalId": "814518303",
+      "name": "Mohair and Wool Blanket",
+      "brand": "bottega veneta",
+      "color": "Evergreen/white",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/mohair-and-wool-blanket-evergreen-white-A00F8TV7KG19611.html",
+      "url": "https://www.bottegaveneta.com/en-gb/mohair-and-wool-blanket-evergreen-white-A00F8TV7KG19611.html",
+      "gbpPrice": 2140.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Evergreen/White"
+      ],
+      "longDescription": [
+        "Mohair and wool mélange blanket",
+        "Hand-stitched Bottega Veneta calfskin leather patch",
+        "Fringe detailing"
+      ],
+      "compactedLongDesc": "Blanket realised in mohair and wool blend, featuring a calf leather house patch.",
+      "composition": "• Material: mohair, wool",
+      "material": "",
+      "productCare": "• Dry cleaning\n• Iron on a low heat setting \n• Professional wet cleaning is not permitted\n• Do not tumble dry\n• Professional dry cleaning with perchloroethylene\n• Do not bleach\n• Do not wash in water",
+      "sizeModel": "• Height: 180 cm | 70.9\"\n\n• Width: 120 cm | 47.2\"\n\n• Depth: 2 cm | 0.8\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/7b61c0c4-67a9-4561-b7d8-4e956f46ef56/eCom/A00F8TV7KG19611_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/40ddbc8d-f578-428f-b90a-7f87311206cb/eCom/A00F8TV7KG19611_B.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/f0812e2a-4f90-4e8e-9747-9a50fc5c5ce3/eCom/A00F8TV7KG19611_C.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/7b61c0c4-67a9-4561-b7d8-4e956f46ef56/Small/A00F8TV7KG19611_A.jpg?v=2"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00f8tv7kg19611/1.jpg",
+        "/products/bv-pdp/a00f8tv7kg19611/2.jpg",
+        "/products/bv-pdp/a00f8tv7kg19611/3.jpg",
+        "/products/bv-pdp/a00f8tv7kg19611/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2140.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-home",
+        "bv-home-textiles"
+      ],
+      "leafId": "bv-home-textiles",
+      "cgid": "textile",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00F89V7KF03143",
+      "sku": "A00F89V7KF03143",
+      "internalId": "814518320",
+      "name": "Intrecciato Leather Cushion",
+      "brand": "bottega veneta",
+      "color": "Emerald",
+      "gender": "E",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-cushion-emerald-A00F89V7KF03143.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-cushion-emerald-A00F89V7KF03143.html",
+      "gbpPrice": 1610.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Emerald"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo calfskin leather cushion",
+        "Leather covered button detail"
+      ],
+      "compactedLongDesc": "Cushion realised in Intrecciato piccolo calf leather.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "• Wipe with a damp cloth. Do not use cleaning products\n• Use an anti-static duster to remove dust",
+      "sizeModel": "• Height: 40 cm | 15.7\"\n\n• Width: 40 cm | 15.7\"\n\n• Depth: 12 cm | 4.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/6fc0a1a2-fff3-48b2-9df0-01002f40a194/eCom/A00F89V7KF03143_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/58304fda-d8cc-4907-988d-b169b91947e6/eCom/A00F89V7KF03143_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/68756e3e-d912-4cc1-b3ff-ad272f3156f4/eCom/A00F89V7KF03143_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5543107c-d33a-4a19-ab12-10662fa402ec/eCom/A00F89V7KF03143_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6fc0a1a2-fff3-48b2-9df0-01002f40a194/Small/A00F89V7KF03143_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00f89v7kf03143/1.jpg",
+        "/products/bv-pdp/a00f89v7kf03143/2.jpg",
+        "/products/bv-pdp/a00f89v7kf03143/3.jpg",
+        "/products/bv-pdp/a00f89v7kf03143/4.jpg",
+        "/products/bv-pdp/a00f89v7kf03143/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1610.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-home",
+        "bv-home-textiles"
+      ],
+      "leafId": "bv-home-textiles",
+      "cgid": "textile",
       "hubCategory": "accessories"
     }
   ]
