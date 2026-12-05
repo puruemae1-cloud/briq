@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T22:42:48Z",
+  "generatedAt": "2026-12-05T08:21:22Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "gc-784901zaquk2312",
-        "gc-805644zaqw01189",
-        "gc-837931xjhqv9733",
-        "gc-852796zaqw01179"
+        "bv-a003brv6zf02201",
+        "bv-871198v6or01010",
+        "bv-875219v6oe01010",
+        "bv-871316v6ko02549"
       ],
       "brands": [
-        "gucci",
-        "gucci",
-        "gucci",
-        "gucci"
+        "보테가-베네타",
+        "보테가-베네타",
+        "보테가-베네타",
+        "보테가-베네타"
       ]
     },
     "watches": {
@@ -46,30 +46,30 @@
     },
     "shoes": {
       "productIds": [
-        "ax-x000010504",
-        "ax-x000010502",
-        "ps-black-and-brown-dover-trainers",
-        "ps-brown-and-cream-dover-trainers"
+        "ce-356834582c-38no",
+        "ce-352193676c-38no",
+        "ce-352213886c-36ps",
+        "ce-352203886c-36ps"
       ],
       "brands": [
-        "arcteryx",
-        "arcteryx",
-        "paul-smith",
-        "paul-smith"
+        "celine",
+        "celine",
+        "celine",
+        "celine"
       ]
     },
     "accessories": {
       "productIds": [
-        "lu-london-undercover-e-gift-card",
-        "lu-toyo-steel-y350-toolbox-silver",
-        "lu-city-lux-umbrella",
-        "lu-w1-city-gent-umbrella"
+        "gc-223990j84008106",
+        "gc-4094170aaa51000",
+        "gc-443127aagje6406",
+        "gc-443127aagvk5739"
       ],
       "brands": [
-        "london-undercover",
-        "london-undercover",
-        "london-undercover",
-        "london-undercover"
+        "gucci",
+        "gucci",
+        "gucci",
+        "gucci"
       ]
     },
     "sports": {
@@ -88,7 +88,9 @@
     }
   },
   "brands": {
-    "arcteryx": [
+    "celine": [
+      "shoes",
+      "shoes",
       "shoes",
       "shoes"
     ],
@@ -105,12 +107,6 @@
       "sports"
     ],
     "gucci": [
-      "luxury",
-      "luxury",
-      "luxury",
-      "luxury"
-    ],
-    "london-undercover": [
       "accessories",
       "accessories",
       "accessories",
@@ -122,9 +118,11 @@
       "bags",
       "bags"
     ],
-    "paul-smith": [
-      "shoes",
-      "shoes"
+    "보테가-베네타": [
+      "luxury",
+      "luxury",
+      "luxury",
+      "luxury"
     ]
   },
   "overlaps": {},
