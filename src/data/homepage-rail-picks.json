@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T08:45:55Z",
+  "generatedAt": "2026-12-08T19:06:07Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bv-a003brv6zf02201",
-        "bv-871198v6or01010",
-        "bv-875219v6oe01010",
-        "bv-871316v6ko02549"
+        "fl-the-couture-club-mens-fluffy-knit-crew-sweater-331366",
+        "fl-barbour-pendle-crew-neck-jumper-322998",
+        "fl-gucci-womens-tweed-cardigan-500468",
+        "fl-givenchy-womens-cocoon-utility-cotton-cropped-long-sleeve-hybrid-jacket-661730"
       ],
       "brands": [
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타"
+        "flannels-(영국현지명품몰)",
+        "flannels-(영국현지명품몰)",
+        "gucci",
+        "flannels-(영국현지명품몰)"
       ]
     },
     "watches": {
@@ -46,30 +46,30 @@
     },
     "shoes": {
       "productIds": [
-        "ce-356834582c-38no",
-        "ce-352193676c-38no",
-        "ce-352213886c-36ps",
-        "ce-352203886c-36ps"
+        "bv-a009yhv5u221003",
+        "bv-a007byv6vc09063",
+        "bv-a009ygv7bb12782",
+        "bv-a007byv6vc09263"
+      ],
+      "brands": [
+        "보테가-베네타",
+        "보테가-베네타",
+        "보테가-베네타",
+        "보테가-베네타"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "ce-4s342cplb-38no",
+        "ce-4s342cplb-19sp",
+        "ce-4s342cplb-01av",
+        "ce-4s342cplb-19tr"
       ],
       "brands": [
         "celine",
         "celine",
         "celine",
         "celine"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "gc-223990j84008106",
-        "gc-4094170aaa51000",
-        "gc-443127aagje6406",
-        "gc-443127aagvk5739"
-      ],
-      "brands": [
-        "gucci",
-        "gucci",
-        "gucci",
-        "gucci"
       ]
     },
     "sports": {
@@ -89,16 +89,21 @@
   },
   "brands": {
     "celine": [
-      "shoes",
-      "shoes",
-      "shoes",
-      "shoes"
+      "accessories",
+      "accessories",
+      "accessories",
+      "accessories"
     ],
     "christopher-ward": [
       "watches",
       "watches",
       "watches",
       "watches"
+    ],
+    "flannels-(영국현지명품몰)": [
+      "luxury",
+      "luxury",
+      "luxury"
     ],
     "galvin-green": [
       "sports",
@@ -107,10 +112,7 @@
       "sports"
     ],
     "gucci": [
-      "accessories",
-      "accessories",
-      "accessories",
-      "accessories"
+      "luxury"
     ],
     "mulberry": [
       "bags",
@@ -119,10 +121,10 @@
       "bags"
     ],
     "보테가-베네타": [
-      "luxury",
-      "luxury",
-      "luxury",
-      "luxury"
+      "shoes",
+      "shoes",
+      "shoes",
+      "shoes"
     ]
   },
   "overlaps": {},
