@@ -113,8 +113,14 @@ export async function generateMetadata({
     description =
       "Briq 신상품 — 브랜드 주간 업데이트로 새로 등록된 최신 100개. 영국 명품직구·구매대행, 관부가세 포함.";
   } else if (brand) {
-    titleBare = `${brand.nameKo} ${brand.nameEn} 명품직구`;
-    description = `${brand.nameKo}(${brand.nameEn}) 영국 정품 셀렉션 — 관부가세·항공배송 포함 명품직구 Briq.`;
+    if (brand.key === "flannels") {
+      titleBare = "플라날스 세일 명품직구";
+      description =
+        "플라날스(Flannels) 영국 현지 세일. 구찌·오프화이트·톰포드 코트, 니트, 패딩. 배송비·관부가세 포함 Briq.";
+    } else {
+      titleBare = `${brand.nameKo} ${brand.nameEn} 명품직구`;
+      description = `${brand.nameKo}(${brand.nameEn}) 영국 정품 셀렉션 — 관부가세·항공배송 포함 명품직구 Briq.`;
+    }
   } else if (subNode && current) {
     titleBare = `${current.labelKo} · ${subNode.labelKo} 명품직구`;
     description = `${current.labelKo} ${subNode.labelKo} — 영국 셀렉트숍 Briq, 관부가세 포함 명품직구.`;

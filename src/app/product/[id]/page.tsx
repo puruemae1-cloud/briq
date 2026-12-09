@@ -3,15 +3,11 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductDetail } from "@/components/ProductDetail";
-import {
-  formatKrw,
-  getProduct,
-  isProductInStock,
-  productDisplayPrice,
-} from "@/data/products";
+import { getProduct, isProductInStock } from "@/data/products";
 import { mediaUrl } from "@/lib/product-image";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo-metadata";
-import { getSiteUrl, productSeoHeadline, seoTitle } from "@/lib/site";
+import { productSearchSnippet } from "@/lib/search-snippet";
+import { getSiteUrl } from "@/lib/site";
 
 /** Catalogue HTML is deploy-stable; edge-cache for Naver Yeti download time. */
 export const revalidate = 3600;
@@ -30,32 +26,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const name = product.nameKo || product.name;
-  const brand = product.brand || "Briq";
-  const headline = productSeoHeadline(brand, name);
-  const title = seoTitle(headline);
-  const listPrice = productDisplayPrice(product);
-  const description = [
-    `${headline}.`,
-    product.compareAtPrice
-      ? `판매가 ${formatKrw(listPrice)}.`
-      : `가격 ${formatKrw(listPrice)}.`,
-    "Briq 영국 명품직구·구매대행, 항공배송·관부가세 포함.",
-  ].join(" ");
+  const snippet = productSearchSnippet(product);
+  const title = snippet.title;
+  const description = snippet.description;
   const image = mediaUrl(product.image || product.images?.[0] || "");
   const url = `${getSiteUrl()}/product/${encodeURIComponent(product.id)}`;
 
   return {
     title,
     description,
-    keywords: [
-      brand,
-      name,
-      "명품직구",
-      "명품구매대행",
-      "명품의류",
-      product.category,
-    ].filter(Boolean) as string[],
+    keywords: snippet.keywords,
     alternates: { canonical: url },
     openGraph: {
       title: title.absolute,
@@ -64,11 +44,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       locale: "ko_KR",
       images: image
-        ? [{ url: image, alt: headline }]
+        ? [{ url: image, alt: snippet.searchName }]
         : [DEFAULT_OG_IMAGE],
     },
     other: {
-      "product:price:amount": String(listPrice),
+      "product:price:amount": String(snippet.price),
       "product:price:currency": "KRW",
     },
   };
@@ -93,10 +73,11 @@ export default async function ProductPage({ params }: Props) {
   const sizeId = pathVariant?.size;
 
   const site = getSiteUrl();
-  const name = product.nameKo || product.name;
-  const brand = product.brand || "Briq";
+  const snippet = productSearchSnippet(product);
+  const name = snippet.searchName;
+  const brand = snippet.brand;
   const image = mediaUrl(product.image || product.images?.[0] || "");
-  const listPrice = productDisplayPrice(product);
+  const listPrice = snippet.price;
   const productUrl = `${site}/product/${encodeURIComponent(product.id)}`;
   const inStock = isProductInStock(product);
   // Do not await listQa()/Blob or searchParams here — both forced private,
@@ -109,7 +90,7 @@ export default async function ProductPage({ params }: Props) {
       "@type": "Brand",
       name: brand,
     },
-    description: `${brand} ${name} — Briq 명품직구`.trim(),
+    description: snippet.description,
     sku: product.sku || product.id,
     image: image ? [image] : undefined,
     itemCondition: "https://schema.org/NewCondition",

@@ -11,6 +11,7 @@ import {
 } from "@/data/product-utils";
 import { needsChanelMobilePackshotZoom, needsChanelPcPackshotZoom } from "@/lib/ch-packshot-zoom";
 import { productCardBadgeText } from "@/lib/product-new-badge";
+import { productSearchSnippet } from "@/lib/search-snippet";
 
 function productCardPriceLabel(product: Product): string {
   const base = formatKrw(productDisplayPrice(product));
@@ -46,11 +47,12 @@ export function ProductCard({ product }: { product: Product }) {
   const chPackshotZoom = needsChanelMobilePackshotZoom(product);
   const chPackshotZoomPc = needsChanelPcPackshotZoom(product);
   const href = productHref(product);
+  const face = productSearchSnippet(product);
 
   return (
     <div className="product-card-shell">
       <ShareLinkButton
-        title={`${product.brand} · ${product.nameKo}`}
+        title={`${face.brand} · ${product.nameKo}`}
         url={href}
         compact
         className="product-card-shell__share"
@@ -85,7 +87,7 @@ export function ProductCard({ product }: { product: Product }) {
           ) : null}
         </ProductCardMedia>
         <div className="product-card__body">
-          <p className="product-card__brand">{product.brand}</p>
+          <p className="product-card__brand">{face.brand}</p>
           <h3 className="product-card__name">{product.nameKo}</h3>
           {soldOut ? (
             <p className="product-card__price">Sold Out</p>

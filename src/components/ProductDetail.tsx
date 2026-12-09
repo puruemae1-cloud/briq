@@ -26,6 +26,7 @@ import { cartUnitPrice } from "@/lib/cart-price";
 import { needsChanelMobilePackshotZoom, needsChanelPcPackshotZoom } from "@/lib/ch-packshot-zoom";
 import { resolveProductImage } from "@/lib/product-image";
 import { compareAxSizes } from "@/lib/ax-size-order";
+import { productShoppingFace } from "@/lib/search-snippet";
 
 type ColorGroup = {
   key: string;
@@ -343,6 +344,7 @@ export function ProductDetail({
     return [primaryImage];
   })();
   const soldOut = !selectedAvailable;
+  const face = productShoppingFace(product);
   const salePct = productSalePercent(product, selected);
   const displayCompareAt = selected?.compareAtPrice ?? (
     selected ? undefined : product.compareAtPrice
@@ -469,11 +471,11 @@ export function ProductDetail({
         />
 
         <div className="product-detail__info">
-          <p className="product-card__brand">{product.brand}</p>
+          <p className="product-card__brand">{face.brand}</p>
           <div className="product-detail__title-row">
             <h1>{product.nameKo}</h1>
             <ShareLinkButton
-              title={`${product.brand} · ${product.nameKo}`}
+              title={`${face.brand} · ${product.nameKo}`}
               url={`/product/${product.id}`}
               compact
               className="product-detail__share"
