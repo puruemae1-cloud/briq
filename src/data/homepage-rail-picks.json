@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T21:42:44Z",
+  "generatedAt": "2026-12-10T21:40:59Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "fl-the-couture-club-mens-fluffy-knit-crew-sweater-331366",
-        "fl-barbour-pendle-crew-neck-jumper-322998",
-        "fl-gucci-womens-tweed-cardigan-500468",
-        "fl-givenchy-womens-cocoon-utility-cotton-cropped-long-sleeve-hybrid-jacket-661730"
+        "fl-barbour-international-mens-endley-waterproof-hooded-long-sleeve-long-puffer-jacket-321573",
+        "fl-stone-island-mens-coach-jacket-601537",
+        "fl-bogner-mens-zoran-ski-jacket-433286",
+        "fl-pretty-boy-ugly-world-mens-world-full-zip-sherpa-jacket-605195"
       ],
       "brands": [
         "flannels-(영국현지명품몰)",
         "flannels-(영국현지명품몰)",
-        "gucci",
+        "flannels-(영국현지명품몰)",
         "flannels-(영국현지명품몰)"
       ]
     },
@@ -103,6 +103,7 @@
     "flannels-(영국현지명품몰)": [
       "luxury",
       "luxury",
+      "luxury",
       "luxury"
     ],
     "galvin-green": [
@@ -110,9 +111,6 @@
       "sports",
       "sports",
       "sports"
-    ],
-    "gucci": [
-      "luxury"
     ],
     "mulberry": [
       "bags",
