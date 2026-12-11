@@ -1,6 +1,10 @@
 import { ProductImage } from "@/components/ProductImage";
 import type {  ProductStorySection  } from "@/data/product-types";
 
+function isVimeoEmbed(url: string) {
+  return /(?:player\.)?vimeo\.com/i.test(url);
+}
+
 function vimeoEmbed(url: string) {
   // Accept full player URL or bare video id path
   if (url.includes("player.vimeo.com")) return url;
@@ -21,10 +25,25 @@ export function ProductStorySections({
 }) {
   if (!sections.length) return null;
 
+  const fallbackStoryImage =
+    sections.find((section) => section.image)?.image ?? null;
+
   return (
     <section className="product-story" aria-label="상품 스토리">
       {sections.map((section, idx) => {
-        const hasMedia = Boolean(section.image || section.videoUrl);
+        // Vimeo embeds can render a privacy/terms error panel
+        // ("죄송합니다. 약관의 문제가 생겼습니다.") instead of the film.
+        // Prefer the official still so that panel never appears on a PDP.
+        const vimeoBlocked = Boolean(
+          section.videoUrl &&
+            !isDirectVideo(section.videoUrl) &&
+            isVimeoEmbed(section.videoUrl),
+        );
+        const stillSrc = vimeoBlocked
+          ? section.image || fallbackStoryImage
+          : section.image;
+        const showVideo = Boolean(section.videoUrl) && !vimeoBlocked;
+        const hasMedia = Boolean(stillSrc || showVideo);
         const layout = section.layout ?? "default";
         return (
           <article
@@ -35,12 +54,12 @@ export function ProductStorySections({
               hasMedia ? "" : "product-story__block--text",
               layout === "wide" ? "product-story__block--wide" : "",
               layout === "caption" ? "product-story__block--caption" : "",
-              section.videoUrl ? "product-story__block--video" : "",
+              showVideo ? "product-story__block--video" : "",
             ]
               .filter(Boolean)
               .join(" ")}
           >
-            {section.videoUrl ? (
+            {showVideo && section.videoUrl ? (
               <div className="product-story__media product-story__media--video">
                 <div
                   className={
@@ -72,10 +91,10 @@ export function ProductStorySections({
                   )}
                 </div>
               </div>
-            ) : section.image ? (
+            ) : stillSrc ? (
               <div className="product-story__media">
                 <ProductImage
-                  src={section.image}
+                  src={stillSrc}
                   alt={section.imageAlt ?? section.titleKo}
                   tone="detail"
                 />
