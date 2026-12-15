@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { useLayoutEffect, useMemo, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { BraceletResizeControls } from "@/components/BraceletResizeControls";
 import { ProductEngagement } from "@/components/ProductEngagement";
 import { ProductGallery } from "@/components/ProductGallery";
@@ -165,6 +165,83 @@ export function ProductDetail({
     if (window.matchMedia("(max-width: 899px)").matches) {
       window.scrollTo(0, 0);
     }
+  }, [pathname]);
+
+  const dockPanelRef = useRef<HTMLDivElement>(null);
+  const dockCollapseRef = useRef<HTMLLabelElement>(null);
+
+  useEffect(() => {
+    const handle = dockCollapseRef.current;
+    const panel = dockPanelRef.current;
+    const input = document.getElementById("pdp-dock-options");
+    if (!handle || !panel || !(input instanceof HTMLInputElement)) return;
+
+    let startY = 0;
+    let dy = 0;
+    let dragging = false;
+
+    const onStart = (event: TouchEvent) => {
+      if (event.touches.length !== 1) return;
+      startY = event.touches[0].clientY;
+      dy = 0;
+      dragging = false;
+      panel.style.transition = "none";
+    };
+
+    const onMove = (event: TouchEvent) => {
+      if (event.touches.length !== 1) return;
+      const next = event.touches[0].clientY - startY;
+      if (next > 8) dragging = true;
+      if (!dragging) return;
+      dy = next;
+      event.preventDefault();
+      panel.style.transform = `translateY(${dy}px)`;
+    };
+
+    const finish = () => {
+      if (!dragging) {
+        panel.style.transition = "";
+        return;
+      }
+      const close = dy > 48;
+      dragging = false;
+      dy = 0;
+      panel.style.transition = "transform 0.22s ease";
+      panel.style.transform = close ? "translateY(100%)" : "translateY(0px)";
+      const blockClick = (event: Event) => {
+        event.preventDefault();
+        event.stopPropagation();
+      };
+      handle.addEventListener("click", blockClick, true);
+      window.setTimeout(() => handle.removeEventListener("click", blockClick, true), 500);
+      let settled = false;
+      const settle = () => {
+        if (settled) return;
+        settled = true;
+        panel.removeEventListener("transitionend", settle);
+        if (close) input.checked = false;
+        panel.style.transition = "none";
+        panel.style.transform = "";
+        window.requestAnimationFrame(() => {
+          panel.style.transition = "";
+        });
+      };
+      panel.addEventListener("transitionend", settle);
+      window.setTimeout(settle, 280);
+    };
+
+    handle.addEventListener("touchstart", onStart, { passive: true });
+    handle.addEventListener("touchmove", onMove, { passive: false });
+    handle.addEventListener("touchend", finish);
+    handle.addEventListener("touchcancel", finish);
+    return () => {
+      handle.removeEventListener("touchstart", onStart);
+      handle.removeEventListener("touchmove", onMove);
+      handle.removeEventListener("touchend", finish);
+      handle.removeEventListener("touchcancel", finish);
+      panel.style.transform = "";
+      panel.style.transition = "";
+    };
   }, [pathname]);
 
   useLayoutEffect(() => {
@@ -640,9 +717,10 @@ export function ProductDetail({
           tabIndex={-1}
         />
 
-        <div className="pdp-dock__panel">
+        <div className="pdp-dock__panel" ref={dockPanelRef}>
           <div className="pdp-dock__panel-inner">
             <label
+              ref={dockCollapseRef}
               htmlFor="pdp-dock-options"
               className="pdp-dock__collapse"
               aria-label="옵션 접기"

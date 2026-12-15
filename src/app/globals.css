@@ -5055,6 +5055,7 @@ html[data-shop-navigating] {
     background: transparent;
     color: rgba(11, 18, 16, 0.72);
     cursor: pointer;
+    touch-action: none;
   }
 
   .pdp-dock__collapse svg {
