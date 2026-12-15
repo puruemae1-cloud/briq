@@ -6539,6 +6539,8 @@ body:has(.pdp-dock) .back-to-top {
     width: 24.5rem;
     min-width: 24.5rem;
     max-width: 24.5rem;
+    /* Clear the fixed back-to-top arrow on the right. */
+    margin-right: 4.75rem;
   }
 }
 
