@@ -147,7 +147,15 @@ export default async function ProductPage({ params }: Props) {
   return (
     <>
       <JsonLd data={[productLd, breadcrumbLd]} />
-      <Suspense fallback={null}>
+      <Suspense
+        fallback={
+          <div
+            className="route-loading"
+            aria-hidden="true"
+            data-route-loading=""
+          />
+        }
+      >
         <ProductDetail product={product} colorId={colorId} sizeId={sizeId} />
       </Suspense>
     </>

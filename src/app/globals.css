@@ -6534,6 +6534,15 @@ body:has(.pdp-dock) .back-to-top {
   background: transparent;
 }
 
+@media (max-width: 759px) {
+  .npay-order-button--dock {
+    /* Clear the back-to-top arrow, which sits on the right of the dock. */
+    width: calc(100% - 3.5rem);
+    max-width: calc(100% - 3.5rem);
+    margin-right: 3.5rem;
+  }
+}
+
 @media (min-width: 760px) {
   .npay-order-button--dock {
     width: 24.5rem;
@@ -6750,6 +6759,9 @@ body:has(.pdp-dock) .back-to-top {
 }
 
 .site-footer {
+  /* A short product shell used to pin the view on the footer when the
+     detail streamed in above it. Keep the footer from becoming that anchor. */
+  overflow-anchor: none;
   margin-top: 2rem;
   border-top: 1px solid rgba(183, 161, 106, 0.22);
   background:

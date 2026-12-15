@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
-import { useMemo, useState } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { useLayoutEffect, useMemo, useState } from "react";
 import { BraceletResizeControls } from "@/components/BraceletResizeControls";
 import { ProductEngagement } from "@/components/ProductEngagement";
 import { ProductGallery } from "@/components/ProductGallery";
@@ -152,11 +152,20 @@ export function ProductDetail({
   // `cw-{primaryVariantId}`, so path props always looked like the default
   // strap and ignored every `?color=` click (options appeared stuck).
   const searchParams = useSearchParams();
+  const pathname = usePathname();
   const colorId =
     searchParams.get("color") ||
     colorIdProp ||
     undefined;
   const sizeId = searchParams.get("size") || sizeIdProp || undefined;
+
+  // Mobile used to keep the footer on screen: the detail arrives after a short
+  // shell, and the browser anchored the scroll there. Open on the product top.
+  useLayoutEffect(() => {
+    if (window.matchMedia("(max-width: 899px)").matches) {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname]);
 
   const allVariants = product.variants ?? [];
   const hasSizes = allVariants.some((v) => Boolean(v.size));
