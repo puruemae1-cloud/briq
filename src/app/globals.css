@@ -4538,6 +4538,12 @@ html[data-shop-navigating] {
   padding-bottom: 6.5rem;
 }
 
+@media (max-width: 759px) {
+  .product-page {
+    padding-bottom: 8.25rem;
+  }
+}
+
 .product-detail {
   max-width: none;
   margin: 0;
@@ -5066,6 +5072,18 @@ html[data-shop-navigating] {
   backdrop-filter: blur(12px);
 }
 
+@media (max-width: 759px) {
+  .pdp-dock__bar {
+    gap: 0.35rem 0.65rem;
+    padding-top: 0.45rem;
+    padding-bottom: calc(0.4rem + env(safe-area-inset-bottom));
+  }
+
+  .pdp-dock__official-name {
+    display: none;
+  }
+}
+
 @media (min-width: 760px) {
   .pdp-dock__bar {
     grid-template-columns: auto 1fr auto;
@@ -5237,6 +5255,16 @@ html[data-shop-navigating] {
 .product-page ~ .back-to-top,
 body:has(.pdp-dock) .back-to-top {
   bottom: 5.75rem;
+}
+
+@media (max-width: 759px) {
+  body:has(.pdp-dock) .back-to-top {
+    right: 0.55rem;
+    bottom: calc(0.7rem + env(safe-area-inset-bottom));
+    width: 2.15rem;
+    height: 2.15rem;
+    font-size: 0.95rem;
+  }
 }
 
 @media (min-width: 900px) {
@@ -6536,10 +6564,14 @@ body:has(.pdp-dock) .back-to-top {
 
 @media (max-width: 759px) {
   .npay-order-button--dock {
-    /* Clear the back-to-top arrow, which sits on the right of the dock. */
-    width: calc(100% - 3.5rem);
-    max-width: calc(100% - 3.5rem);
-    margin-right: 3.5rem;
+    /* Clear the smaller back-to-top arrow on the right of the dock. */
+    width: calc(100% - 2.35rem);
+    max-width: calc(100% - 2.35rem);
+    margin-right: 2.35rem;
+  }
+
+  .npay-order-button--dock .npay-order-button__mount {
+    min-height: 0;
   }
 }
 
