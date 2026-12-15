@@ -167,6 +167,22 @@ export function ProductDetail({
     }
   }, [pathname]);
 
+  useLayoutEffect(() => {
+    const bar = document.querySelector(".pdp-dock__bar");
+    if (!bar) return;
+    const root = document.documentElement;
+    const apply = () => {
+      root.style.setProperty("--pdp-dock-h", `${bar.getBoundingClientRect().height}px`);
+    };
+    apply();
+    const observer = new ResizeObserver(apply);
+    observer.observe(bar);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--pdp-dock-h");
+    };
+  }, [pathname]);
+
   const allVariants = product.variants ?? [];
   const hasSizes = allVariants.some((v) => Boolean(v.size));
   const isCw = product.brand === "Christopher Ward";

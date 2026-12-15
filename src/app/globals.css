@@ -5267,9 +5267,15 @@ body:has(.pdp-dock) .back-to-top {
   }
 }
 
+@media (min-width: 760px) {
+  body:has(.pdp-dock) .back-to-top {
+    bottom: calc((var(--pdp-dock-h, 5rem) - 2.85rem) / 2);
+  }
+}
+
 @media (min-width: 900px) {
   body:has(.pdp-dock) .back-to-top {
-    bottom: 1.55rem;
+    bottom: calc((var(--pdp-dock-h, 5rem) - 3.1rem) / 2);
   }
 }
 
@@ -6586,6 +6592,9 @@ body:has(.pdp-dock) .back-to-top {
 
   .npay-order-button--dock .npay-order-button__mount {
     min-height: 0;
+    /* Benefit bubble reserves 18px above the buttons. Half of that
+       puts the buy, wishlist, and TalkTalk row on the bar's midline. */
+    transform: translateY(-9px);
   }
 }
 
