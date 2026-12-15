@@ -224,7 +224,7 @@ def strip_html(raw: str) -> str:
 
 
 def krw_from_gbp(gbp: float) -> int:
-    return int(round((gbp * 1900 * 1.16) / 10000) * 10000)
+    return int(round((gbp * 1800 * 1.16) / 10000) * 10000)
 
 
 def slugify(handle: str) -> str:
@@ -692,7 +692,7 @@ def emit_catalog_ts(brand_key: str, products: list[dict]) -> str:
     lines = [
         'import type { Product } from "@/data/product-types";',
         "",
-        f"/** DMR {meta['brand']} watches — GBP×1900×1.16. */",
+        f"/** DMR {meta['brand']} watches — GBP×1800×1.16. */",
         "const _products: Product[] = [",
     ]
     for p in products:

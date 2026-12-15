@@ -3,7 +3,7 @@
 
 Colourways stay as the official site lists them (one product page per colour).
 Belts keep the size options on that same page. Gift cards are skipped.
-KRW = round(GBP × 2000 × 1.05) to the nearest 1,000.
+KRW = round(GBP × 1800 × 1.05) to the nearest 1,000.
 """
 
 from __future__ import annotations
@@ -60,7 +60,7 @@ def get_json(op, url: str):
 
 
 def krw(gbp: float) -> int:
-    return int(round(float(gbp) * 2000 * 1.05 / 1000.0) * 1000)
+    return int(round(float(gbp) * 1800 * 1.05 / 1000.0) * 1000)
 
 
 def plain(fragment: str) -> str:

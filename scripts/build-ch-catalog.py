@@ -16,7 +16,7 @@ Sources:
   - ch-other-acc-catalog-raw.json → category accessories (other accessories)
   - ch-watches-catalog-raw.json → category watches (J12 / Première / BOY·FRIEND / Monsieur / Code Coco)
 
-Pricing (same as Gucci): KRW = round_만원(GBP × 2100 × 1.05 × 1.15)
+Pricing (same as Gucci): KRW = round_만원(GBP × 1800 × 1.05 × 1.15)
 Korean copy via gtx + ch-translate-cache.json.
 RTW size chart: French FR 34–50. Handbags / SLG: One Size + dimensions in copy.
 Shoes: EU (French) sizes as shown on chanel.com GB PDPs.
@@ -409,10 +409,10 @@ CH_WOMEN_RTW_SIZE_CHART = {
 
 
 def gbp_to_krw(gbp: float | None) -> int:
-    """KRW = round_만원(GBP × 2100 × 1.05 × 1.15)."""
+    """KRW = round_만원(GBP × 1800 × 1.05 × 1.15)."""
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.05 * 1.15
+    base = float(gbp) * 1800 * 1.05 * 1.15
     return apply_site_price(int(round(base / 10_000) * 10_000))
 _KO: dict[str, str] = {}
 if CACHE_PATH.exists():

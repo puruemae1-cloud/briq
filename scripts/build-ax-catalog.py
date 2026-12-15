@@ -80,10 +80,10 @@ def colour_name_ko(cname: str) -> str:
 
 
 def gbp_to_krw(gbp: float | None) -> int:
-    """Arc'teryx: GBP × 2100 × 1.18 + ₩20,000 — round to 천원."""
+    """Arc'teryx: GBP × 1800 × 1.18 + ₩20,000 — round to 천원."""
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.18 + 20_000
+    base = float(gbp) * 1800 * 1.18 + 20_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 def slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")

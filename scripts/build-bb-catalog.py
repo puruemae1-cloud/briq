@@ -167,8 +167,8 @@ def is_trench_product(cols: list[str] | None) -> bool:
 
 def gbp_to_krw(gbp: float, cols: list[str] | None = None) -> int:
     """Burberry pricing.
-    ≤£110: GBP × 2100 × 1.06 + ₩20,000
-    >£110: GBP × 2100 × 1.18 × 1.05 + ₩20,000
+    ≤£110: GBP × 1800 × 1.06 + ₩20,000
+    >£110: GBP × 1800 × 1.18 × 1.05 + ₩20,000
     Trench coats (>£110): use 1.10 instead of 1.18.
     Round to 천원.
     """
@@ -176,10 +176,10 @@ def gbp_to_krw(gbp: float, cols: list[str] | None = None) -> int:
         return 0
     g = float(gbp)
     if g <= 110:
-        base = g * 2100 * 1.06 + 20_000
+        base = g * 1800 * 1.06 + 20_000
     else:
         markup = 1.10 if is_trench_product(cols) else 1.18
-        base = g * 2100 * markup * 1.05 + 20_000
+        base = g * 1800 * markup * 1.05 + 20_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 KIDS_PRICE_SURCHARGE_KRW = 100_000
 

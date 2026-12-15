@@ -2,7 +2,7 @@
 """Sync Christopher Ward watch straps → Briq cw-straps category.
 
 Source: https://www.christopherward.com/watch-straps?start=0&sz=60
-Pricing: KRW = round(GBP × 2100 / 1000) × 1000  (no 1.16 / no +200k / no 1.05)
+Pricing: KRW = round(GBP × 1800 / 1000) × 1000  (no 1.16 / no +200k / no 1.05)
 """
 
 from __future__ import annotations
@@ -139,8 +139,8 @@ def parse_price(product: dict) -> tuple[float | None, float | None]:
 
 
 def round_strap_krw(gbp: float) -> int:
-    """SRP × 2100, round to nearest 1,000원. No VAT/markup add-ons."""
-    return apply_site_price(int(round(float(gbp) * 2100 / 1000.0) * 1000))
+    """SRP × 1800, round to nearest 1,000원. No VAT/markup add-ons."""
+    return apply_site_price(int(round(float(gbp) * 1800 / 1000.0) * 1000))
 def to_ko(s: str) -> str:
     if not s:
         return ""
@@ -460,7 +460,7 @@ def build_product(row: dict, idx: int) -> dict | None:
 
 def emit_ts(products: list[dict]) -> None:
     lines = [
-        "/** Auto-generated CW straps — SRP×2100 / 천원 반올림 · subcategory cw-straps. */",
+        "/** Auto-generated CW straps — SRP×1800 / 천원 반올림 · subcategory cw-straps. */",
         'import type { Product } from "@/data/products";',
         "",
         "export const cwStrapProducts: Product[] = [",

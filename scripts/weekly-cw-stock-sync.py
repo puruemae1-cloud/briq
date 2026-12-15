@@ -776,7 +776,7 @@ def main() -> int:
         print("7) Syncing CW watch straps… skip (--clearance-only)")
         print("8) Refreshing homepage rail picks… skip (--clearance-only)")
     else:
-        print("7) Syncing CW watch straps (SRP×2100)…")
+        print("7) Syncing CW watch straps (SRP×1800)…")
         subprocess.check_call([sys.executable, str(ROOT / "scripts/sync-cw-straps.py")], cwd=str(ROOT))
 
         print("8) Refreshing homepage rail picks (watches → CW New Releases)…")

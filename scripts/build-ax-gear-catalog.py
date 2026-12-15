@@ -66,7 +66,7 @@ def parse_gbp(val) -> float:
 def gbp_to_krw(gbp: float | None) -> int:
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.18 + 20_000
+    base = float(gbp) * 1800 * 1.18 + 20_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 def slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")

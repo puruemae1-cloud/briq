@@ -27,11 +27,11 @@ API = "https://www.christopherward.com/on/demandware.store/Sites-cwgross-Site/en
 
 
 def gbp_product(gbp: float) -> int:
-    return int(round((gbp * 2100 * 1.05 + 200_000) / 10_000) * 10_000)
+    return int(round((gbp * 1800 * 1.05 + 200_000) / 10_000) * 10_000)
 
 
 def gbp_addon(gbp: float) -> int:
-    return int(round((gbp * 2100 * 1.05) / 10_000) * 10_000)
+    return int(round((gbp * 1800 * 1.05) / 10_000) * 10_000)
 
 
 def slugify(s: str) -> str:

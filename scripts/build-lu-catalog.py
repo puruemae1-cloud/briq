@@ -16,11 +16,11 @@ CACHE_PATH = ROOT / "src/data/lu/lu-translate-cache.json"
 OUT_PATH = ROOT / "src/data/lu/lu-catalog.ts"
 IMG_ROOT = ROOT / "public/products/lu-pdp"
 
-# GBP × 2100 × 1.06 + ₩50,000 → round to 천원
+# GBP × 1800 × 1.06 + ₩50,000 → round to 천원
 def gbp_to_krw(gbp: float | None) -> int:
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.06 + 50_000
+    base = float(gbp) * 1800 * 1.06 + 50_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 ACCENTS = [
     "#1A2E28",

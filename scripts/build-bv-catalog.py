@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build Bottega Veneta catalogue from scraped raw JSON.
 
-Pricing: KRW = round_만원(GBP × 2100 × 1.05 × 1.15) — same as Gucci.
+Pricing: KRW = round_만원(GBP × 1800 × 1.05 × 1.15) — same as Gucci.
 """
 from __future__ import annotations
 

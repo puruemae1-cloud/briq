@@ -1551,7 +1551,7 @@ PARENT_COLS = [
 def gbp_to_krw(gbp: float | None) -> int:
     if gbp is None:
         return 0
-    raw = float(gbp) * 2100 * 1.05 * 1.15
+    raw = float(gbp) * 1800 * 1.05 * 1.15
     return apply_site_price(int(round(raw / 10_000) * 10_000))
 def algolia_variant_gbp(price_obj: dict | None, fallback_gbp: float) -> float:
     """Resolve variant list GBP — ignore KRW amounts from the KO Algolia index."""

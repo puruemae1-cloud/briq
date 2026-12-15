@@ -50,10 +50,10 @@ def load_prev_registered(ts_path: Path) -> dict[str, str]:
 
 
 def gbp_to_krw(gbp: float | None) -> int:
-    """GBP × 2100 × 1.06 + ₩50,000 — round to 천원."""
+    """GBP × 1800 × 1.06 + ₩50,000 — round to 천원."""
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.06 + 50_000
+    base = float(gbp) * 1800 * 1.06 + 50_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 def t(text: str | None) -> str:
     if not text:

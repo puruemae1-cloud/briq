@@ -34,15 +34,15 @@ export function discountProductPrices<T extends Product>(list: T[]): T[] {
   });
 }
 
-/** KRW = applySitePrice(round_만원(GBP × 2100 × 1.05 + 200,000)) */
+/** KRW = applySitePrice(round_만원(GBP × 1800 × 1.05 + 200,000)) */
 export function gbpToBriqKrw(gbp: number) {
-  const base = Math.round((gbp * 2100 * 1.05 + 200_000) / 10_000) * 10_000;
+  const base = Math.round((gbp * 1800 * 1.05 + 200_000) / 10_000) * 10_000;
   return applySitePrice(base);
 }
 
 /** Addon fees (bracelet resize etc.) — no +200,000 base; still site 5% + 천원. */
 export function gbpToBriqAddonKrw(gbp: number) {
-  const base = Math.round((gbp * 2100 * 1.05) / 10_000) * 10_000;
+  const base = Math.round((gbp * 1800 * 1.05) / 10_000) * 10_000;
   return applySitePrice(base);
 }
 

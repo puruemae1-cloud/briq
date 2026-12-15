@@ -28,9 +28,9 @@ def gbp_to_krw(gbp: float | None) -> int:
         return 0
     g = float(gbp)
     if g <= 110:
-        base = g * 2100 * 1.06 + 20_000
+        base = g * 1800 * 1.06 + 20_000
     else:
-        base = g * 2100 * 1.10 * 1.05 + 20_000
+        base = g * 1800 * 1.10 * 1.05 + 20_000
     return apply_site_price(int(round(base / 1_000) * 1_000))
 CLOTHING_TYPE_MAP = {
     "All in One": ("ps-men-all-in-one", "올인원"),

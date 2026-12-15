@@ -2,7 +2,7 @@
 """Build Briq Prada women's handbags catalog from scrape raw.
 
 Pricing matches Chanel/Gucci luxury bags:
-  KRW = round_만원(GBP × 2100 × 1.05 × 1.15)
+  KRW = round_만원(GBP × 1800 × 1.05 × 1.15)
 """
 from __future__ import annotations
 
@@ -413,7 +413,7 @@ _GLOSSARY = {
 def gbp_to_krw(gbp: float | None) -> int:
     if gbp is None:
         return 0
-    base = float(gbp) * 2100 * 1.05 * 1.15
+    base = float(gbp) * 1800 * 1.05 * 1.15
     return apply_site_price(int(round(base / 10_000) * 10_000))
 _KO: dict[str, str] = {}
 if CACHE_PATH.exists():
