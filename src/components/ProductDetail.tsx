@@ -642,6 +642,22 @@ export function ProductDetail({
 
         <div className="pdp-dock__panel">
           <div className="pdp-dock__panel-inner">
+            <label
+              htmlFor="pdp-dock-options"
+              className="pdp-dock__collapse"
+              aria-label="옵션 접기"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 9.5 12 16.5 19 9.5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.35"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </label>
             <p className="pdp-dock__panel-title">
               옵션 선택
               {selected ? (

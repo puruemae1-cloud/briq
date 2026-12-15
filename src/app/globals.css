@@ -5035,6 +5035,34 @@ html[data-shop-navigating] {
   padding: 1.15rem 1.25rem 1rem;
 }
 
+.pdp-dock__collapse {
+  display: none;
+}
+
+@media (max-width: 759px) {
+  .pdp-dock__panel-inner {
+    padding-top: 0.2rem;
+  }
+
+  .pdp-dock__collapse {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 2.35rem;
+    margin: 0 0 0.15rem;
+    border: 0;
+    background: transparent;
+    color: rgba(11, 18, 16, 0.72);
+    cursor: pointer;
+  }
+
+  .pdp-dock__collapse svg {
+    width: 1.35rem;
+    height: 1.35rem;
+  }
+}
+
 .pdp-dock__panel-title {
   margin: 0 0 0.85rem;
   font-size: 0.95rem;
