@@ -6520,14 +6520,13 @@ body:has(.pdp-dock) .back-to-top {
   align-items: center;
   background: transparent;
   box-sizing: border-box;
-  line-height: 0;
 }
 
 .npay-order-button--dock .npay-order-button__mount {
   position: relative;
   width: 100%;
-  min-width: 0;
-  min-height: 0;
+  min-width: 200px;
+  min-height: 150px;
   height: auto;
   overflow: visible;
   display: flex;
