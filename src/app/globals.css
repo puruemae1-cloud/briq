@@ -5087,7 +5087,7 @@ html[data-shop-navigating] {
 @media (min-width: 760px) {
   .pdp-dock__bar {
     grid-template-columns: auto 1fr auto;
-    padding: 0.8rem 1.5rem calc(0.8rem + env(safe-area-inset-bottom));
+    padding: 0.4rem 1.5rem calc(0.4rem + env(safe-area-inset-bottom));
   }
 }
 
@@ -5251,10 +5251,10 @@ html[data-shop-navigating] {
   }
 }
 
-/* Lift back-to-top above the dock */
+/* Sit the arrow in the slim dock, clear of the product. */
 .product-page ~ .back-to-top,
 body:has(.pdp-dock) .back-to-top {
-  bottom: 5.75rem;
+  bottom: 1.35rem;
 }
 
 @media (max-width: 759px) {
@@ -5269,7 +5269,7 @@ body:has(.pdp-dock) .back-to-top {
 
 @media (min-width: 900px) {
   body:has(.pdp-dock) .back-to-top {
-    bottom: 6.25rem;
+    bottom: 1.55rem;
   }
 }
 
@@ -6582,6 +6582,10 @@ body:has(.pdp-dock) .back-to-top {
     max-width: 24.5rem;
     /* Clear the fixed back-to-top arrow on the right. */
     margin-right: 4.75rem;
+  }
+
+  .npay-order-button--dock .npay-order-button__mount {
+    min-height: 0;
   }
 }
 
