@@ -49,6 +49,7 @@ type Props = {
 };
 
 type NpayBuyResult = { key: string; merchantNo: string };
+type NpayWishlistResult = { merchantId: string; payProductId: string };
 
 type NpaySdk = {
   order: {
@@ -116,9 +117,11 @@ function waitForLayout(el: HTMLElement, minWidth = 120, timeoutMs = 5000) {
 }
 
 /**
- * 주문형 V2.1 template button — buy only (wishlist / talkTalk optional per Naver).
+ * 주문형 V2.1 template button from the Naver Pay partner center.
+ * Buy, wishlist, TalkTalk, and the benefit line are all shown.
  * onBuyClick → POST /api/naverpay/order → { key, merchantNo }.
- * Mobile uses the same APIs; SDK opens order sheet via location (not a popup).
+ * onWishlistClick → POST /api/naverpay/wishlist → { merchantId, payProductId }.
+ * TalkTalk opens the channel linked on the pay merchant account.
  */
 export function NaverPayOrderButton({
   page,
@@ -133,6 +136,8 @@ export function NaverPayOrderButton({
   itemsRef.current = items;
   const itemsKey = JSON.stringify(items);
   const testerAccess = useNaverPayTesterAccess();
+  const backUrlRef = useRef(backUrl);
+  backUrlRef.current = backUrl;
 
   const show =
     testerAccess &&
@@ -144,8 +149,6 @@ export function NaverPayOrderButton({
   useEffect(() => {
     if (!show) return;
     let cancelled = false;
-    let sideObs: MutationObserver | undefined;
-    const timers: number[] = [];
     const mountEl = document.getElementById(containerId);
     if (mountEl) mountEl.innerHTML = "";
 
@@ -163,12 +166,12 @@ export function NaverPayOrderButton({
       if (!root || cancelled) return;
 
       // SDK sizes from container width. Give it room so the buy image is not clipped.
-      root.style.minWidth = "168px";
+      root.style.minWidth = "200px";
       root.style.width = "100%";
       root.style.height = "auto";
       root.style.display = "block";
       root.style.overflow = "visible";
-      await waitForLayout(root, 168);
+      await waitForLayout(root, 200);
       if (cancelled) return;
 
       try {
@@ -181,11 +184,7 @@ export function NaverPayOrderButton({
       }
 
       const origin = getNaverPaySiteOrigin();
-      const resolvedBack =
-        backUrl ||
-        (typeof window !== "undefined" ? window.location.href : `${origin}/cart`);
 
-      // Buy only — SDK defaults wishlist/talkTalk to true unless explicitly false.
       await Promise.resolve(
         window.Npay.order.create({
           buttonKey,
@@ -195,12 +194,17 @@ export function NaverPayOrderButton({
           colorTheme: "green",
           enable: true,
           components: {
-            wishlist: false,
-            talkTalk: false,
-            benefitMessage: false,
-            benefitCoachMark: false,
+            talkTalk: true,
+            wishlist: true,
+            benefitMessage: true,
+            benefitCoachMark: true,
           },
           onBuyClick: async (): Promise<NpayBuyResult | null> => {
+            const resolvedBack =
+              backUrlRef.current ||
+              (typeof window !== "undefined"
+                ? window.location.href
+                : `${origin}/cart`);
             try {
               const res = await fetch("/api/naverpay/order", {
                 method: "POST",
@@ -226,54 +230,54 @@ export function NaverPayOrderButton({
               return null;
             }
           },
+          onWishlistClick: async (): Promise<NpayWishlistResult | null> => {
+            const item = itemsRef.current[0];
+            if (!item) {
+              alert("찜할 상품이 없습니다.");
+              return null;
+            }
+            if (itemsRef.current.length > 1) {
+              alert("상품 페이지에서 하나씩 찜할 수 있습니다.");
+              return null;
+            }
+            try {
+              const res = await fetch("/api/naverpay/wishlist", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  productId: item.productId,
+                  variantId: item.variantId,
+                  braceletCm: item.braceletCm,
+                }),
+              });
+              const data = (await res.json()) as {
+                ok?: boolean;
+                merchantId?: string;
+                payProductId?: string;
+                message?: string;
+              };
+              if (!res.ok || !data.ok || !data.merchantId || !data.payProductId) {
+                alert(data.message || "네이버 찜 등록에 실패했습니다.");
+                return null;
+              }
+              return {
+                merchantId: data.merchantId,
+                payProductId: data.payProductId,
+              };
+            } catch {
+              alert("네이버 찜 등록 중 오류가 발생했습니다.");
+              return null;
+            }
+          },
         }),
       );
-
-      if (cancelled) return;
-      const stripSideButtons = () => {
-        root
-          .querySelectorAll(
-            [
-              ".npay_side_cell",
-              ".npay_link_wishlist",
-              ".npay_wishlist",
-              ".npay_talktalk",
-              ".npay_link_talktalk",
-              '[data-npay-component="wishlist"]',
-              '[data-npay-component="talktalk"]',
-            ].join(", "),
-          )
-          .forEach((el) => el.remove());
-      };
-
-      const fitBuyOnly = () => {
-        stripSideButtons();
-        // SDK keeps type_three_button even when wishlist/talkTalk are false,
-        // which locks the buy image to about 60% width.
-        root.querySelectorAll(".npay_button_sdk_wrapper").forEach((node) => {
-          const el = node as HTMLElement;
-          el.classList.remove("type_three_button", "type_two_button");
-          el.classList.add("type_one_button");
-        });
-      };
-
-      fitBuyOnly();
-      timers.push(
-        window.setTimeout(fitBuyOnly, 250),
-        window.setTimeout(fitBuyOnly, 800),
-        window.setTimeout(fitBuyOnly, 1600),
-      );
-      sideObs = new MutationObserver(fitBuyOnly);
-      sideObs.observe(root, { childList: true, subtree: true });
     }
 
     void mount();
     return () => {
       cancelled = true;
-      sideObs?.disconnect();
-      timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [show, containerId, itemsKey, backUrl, page]);
+  }, [show, containerId, itemsKey, page]);
 
   if (!show) return null;
 

@@ -6483,43 +6483,25 @@ body:has(.pdp-dock) .back-to-top {
 
 .npay-order-button {
   width: 100%;
-  max-width: 22rem;
-  min-width: 12.5rem;
+  max-width: 28rem;
+  min-width: 200px;
 }
 
 .npay-order-button__mount {
   min-width: 200px;
-  min-height: 52px;
+  min-height: 150px;
   width: 100%;
-}
-
-/* Buy-only: hide wishlist / TalkTalk if SDK still injects them. */
-.npay-order-button__mount .npay_side_cell,
-.npay-order-button__mount .npay_link_wishlist,
-.npay-order-button__mount .npay_wishlist,
-.npay-order-button__mount .npay_talktalk,
-.npay-order-button__mount .npay_link_talktalk,
-.npay-order-button__mount [data-npay-component="wishlist"],
-.npay-order-button__mount [data-npay-component="talktalk"] {
-  display: none !important;
-  width: 0 !important;
-  min-width: 0 !important;
-  max-width: 0 !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  overflow: hidden !important;
-  border: 0 !important;
 }
 
 .npay-order-button--pdp {
   flex: 1 1 100%;
   width: 100%;
-  max-width: 22rem;
+  max-width: 28rem;
   margin-top: 0;
 }
 
 .npay-order-button--cart {
-  max-width: 18rem;
+  max-width: 28rem;
 }
 
 /* Dock: official Npay button at its own size, not cropped into the old CTA slot. */
@@ -6553,43 +6535,11 @@ body:has(.pdp-dock) .back-to-top {
   background: transparent;
 }
 
-/* SDK reserves space above the buy image for a message we do not show. */
-.npay-order-button--dock .npay_button_sdk_wrapper {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-  margin: 0 !important;
-}
-
-.npay-order-button--dock .npay_side_cell,
-.npay-order-button--dock .npay_wishlist,
-.npay-order-button--dock .npay_talktalk,
-.npay-order-button--dock .npay_link_wishlist,
-.npay-order-button--dock .npay_link_talktalk,
-.npay-order-button--dock [data-npay-component="wishlist"],
-.npay-order-button--dock [data-npay-component="talktalk"] {
-  display: none !important;
-  width: 0 !important;
-  min-width: 0 !important;
-  max-width: 0 !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  overflow: hidden !important;
-  pointer-events: none !important;
-}
-
-.npay-order-button--dock .type_three_button .npay_main_cell,
-.npay-order-button--dock .type_two_button .npay_main_cell,
-.npay-order-button--dock .npay_main_cell {
-  width: 100% !important;
-  max-width: none !important;
-}
-
 @media (min-width: 760px) {
   .npay-order-button--dock {
-    width: 17.5rem;
-    min-width: 17.5rem;
-    max-width: 17.5rem;
+    width: 24.5rem;
+    min-width: 24.5rem;
+    max-width: 24.5rem;
   }
 }
 
