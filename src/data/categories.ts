@@ -1582,6 +1582,7 @@ export type SubcategoryId =
   | "bv-gifts-him-jewellery"
   | "bv-gifts-him-accessories"
   | "moncler"
+  | "bicester"
   | "flannels"
   | "fl-women"
   | "fl-men"
@@ -5648,6 +5649,7 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "bv-gifts-him-wallets": ["bv-gifts-him-wallets"],
   "bv-gifts-him-jewellery": ["bv-gifts-him-jewellery"],
   "bv-gifts-him-accessories": ["bv-gifts-him-accessories"],
+  bicester: ["bicester"],
   flannels: ["fl-women", "fl-men"],
   norqain: ["nq-wild-one", "nq-independence", "nq-adventure", "nq-freedom", "nq-manufacture", "nq-limited", "nq-gents", "nq-ladies"],
   "nq-wild-one": ["nq-wild-one"],
@@ -6168,6 +6170,11 @@ export const navCategories: NavCategory[] = [
             ],
           },
         ],
+      },
+      {
+        id: "bicester",
+        labelKo: "영국 비스터빌리지아울렛",
+        href: "/shop?category=luxury&sub=bicester",
       },
       {
         id: "flannels",

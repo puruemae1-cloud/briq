@@ -26,6 +26,7 @@ export const HOMEPAGE_DEPLOY_KEY =
 export const HOMEPAGE_DATA_TAG = "home-data";
 const EMPTY: HomepageData = {
   rails: {},
+  bicester: [],
   flannels: [],
   signature: [],
   newItems: [],

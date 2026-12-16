@@ -33,6 +33,7 @@ export type BrandCatalogKey =
   | "ms"
   | "mc"
   | "fl"
+  | "bo"
   | "nq"
   | "om"
   | "th"
@@ -63,6 +64,7 @@ const ALL_KEYS: BrandCatalogKey[] = [
   "ms",
   "mc",
   "fl",
+  "bo",
   "nq",
   "om",
   "th",
@@ -221,6 +223,9 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
   },
   fl: () => {
     return readCatalogJson("fl/fl-catalog.json");
+  },
+  bo: () => {
+    return readCatalogJson("bo/bo-catalog.json");
   },
   nq: () => {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
@@ -437,6 +442,7 @@ export function brandCatalogKeyFromNavId(
   if (x === "mismo" || x.startsWith("ms-") || x.includes("mismo")) return "ms";
   if (x.startsWith("mc-") || x.includes("moncler")) return "mc";
   if (x === "flannels" || x.startsWith("fl-") || x.includes("flannels")) return "fl";
+  if (x === "bicester" || x.startsWith("bo-")) return "bo";
   if (x === "norqain" || x.startsWith("nq-") || x.includes("norqain")) return "nq";
   if (x === "omega" || x.startsWith("om-") || x.includes("omega")) return "om";
   if (x === "tag-heuer" || x.startsWith("th-") || x.includes("tag-heuer")) return "th";
@@ -480,6 +486,7 @@ export function brandCatalogKeyFromProductId(
   if (x.startsWith("ms-")) return "ms";
   if (x.startsWith("mc-")) return "mc";
   if (x.startsWith("fl-")) return "fl";
+  if (x.startsWith("bo-")) return "bo";
   if (x.startsWith("nq-")) return "nq";
   if (x.startsWith("om-") || x === "omega") return "om";
   if (x.startsWith("th-")) return "th";

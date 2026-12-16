@@ -16,6 +16,8 @@ const STRUCTURAL_IDS = new Set([
 
 /** Lower = further left / higher in the list. */
 const FAMILY_RANK: Record<string, number> = {
+  /** Bicester Village outlet — above the Flannels category. */
+  bicester: 5,
   /** Featured UK multi-brand clearance mall — pin to top of category nav. */
   flannels: 10,
   /** Watches: Christopher Ward before Chanel. */
@@ -155,6 +157,9 @@ function brandFamily(id: string): string | null {
   if (x === "moncler" || x.startsWith("moncler-") || x.startsWith("mc-")) {
     return "moncler";
   }
+  if (x === "bicester" || x.startsWith("bicester-")) {
+    return "bicester";
+  }
   if (x === "flannels" || x.startsWith("flannels-") || x.startsWith("fl-")) {
     return "flannels";
   }
@@ -220,6 +225,7 @@ export function sortNavChildrenByBrandOrder<T extends { id: string }>(
 
 /** Preferred slug order for SEO brand hub pages. */
 export const SEO_BRAND_SLUG_ORDER = [
+  "bicester",
   "flannels",
   "christopher-ward",
   "rolex",

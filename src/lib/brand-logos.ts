@@ -36,6 +36,7 @@ const FAMILY_DISPLAY: Record<string, string> = {
   prada: "Prada",
   "all-saints": "AllSaints",
   moncler: "Moncler",
+  bicester: "영국 비스터빌리지아울렛",
   flannels: "FLANNELS",
   hermes: "Hermès",
 };

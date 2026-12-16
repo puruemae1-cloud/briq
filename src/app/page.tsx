@@ -38,8 +38,12 @@ export default async function HomePage() {
 
   // Cross-rail brand exclusivity: a brand on 시그니처 cannot also fill 슈즈/악세서리 등.
   // Watches rail is locked to Christopher Ward New Releases (+ HOME_FEATURED).
-  const { rails: railProducts, flannels: flannelsProducts = [], deployKey } =
-    await getHomepageData();
+  const {
+    rails: railProducts,
+    bicester: bicesterProducts = [],
+    flannels: flannelsProducts = [],
+    deployKey,
+  } = await getHomepageData();
 
   return (
     <>
@@ -163,6 +167,25 @@ export default async function HomePage() {
 
               {banner.id === "luxury" ? (
                 <>
+                  {bicesterProducts.length > 0 ? (
+                    <section className="section lookbook__rail lookbook__rail--bleed">
+                      <div className="lookbook__rail-inner">
+                        <div className="section__head">
+                          <div>
+                            <h2>영국 비스터빌리지아울렛</h2>
+                          </div>
+                          <Link href="/shop?category=luxury&sub=bicester">
+                            전체 보기
+                          </Link>
+                        </div>
+                        <div className="product-grid product-grid--lookbook">
+                          {bicesterProducts.map((p) => (
+                            <ProductCard key={p.id} product={p} />
+                          ))}
+                        </div>
+                      </div>
+                    </section>
+                  ) : null}
                   <FlannelsHomeBanner />
                   {flannelsProducts.length > 0 ? (
                     <section className="section lookbook__rail lookbook__rail--bleed">

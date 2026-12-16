@@ -27,6 +27,7 @@ export async function GET() {
         list.map(toCardProduct),
       ]),
     ),
+    bicester: (built.bicester ?? []).map(toCardProduct),
     flannels: (built.flannels ?? []).map(toCardProduct),
     signature: built.signature.map(toCardProduct),
     newItems: built.newItems.map(toCardProduct),
