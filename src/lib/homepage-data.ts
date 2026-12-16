@@ -256,6 +256,7 @@ export function buildHomepageData(): HomepageData {
     bicester: getHomepageCategoryProducts("luxury", "bicester")
       .filter(isProductInStock)
       .sort(compareProductsByNewest)
+      .slice(0, 24)
       .map(toProductCardProduct),
     flannels: getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT),
     signature: curated.signature.map(toProductCardProduct),
