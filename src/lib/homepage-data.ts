@@ -33,6 +33,33 @@ export type HomepageData = {
 /** Homepage Flannels rail size — highest-discount winter layers. */
 export const FLANNELS_HOME_LIMIT = 140;
 
+/**
+ * Latest winter clearance drop. The homepage rail shows these, in this order,
+ * instead of the automatic high-discount mix.
+ */
+export const FLANNELS_HOME_FEATURED_IDS = [
+  "fl-tom-ford-womens-leather-jacket-661987",
+  "fl-balenciaga-womens-structured-field-jacket-661613",
+  "fl-balenciaga-womens-crew-neck-jumper-327100",
+  "fl-comme-des-garcons-girl-embroidered-bow-sweatshirt-320202",
+  "fl-diesel-womens--structured-tailored-overcoat-661893",
+  "fl-magda-butrym-womens-knitted-crew-neck-jumper-320493",
+  "fl-gallery-dept-mens-cotton-oversized-fit-cardigan-477351",
+  "fl-off-white-chain-arrow-skate-sweatshirt-522128",
+  "fl-off-white-mens-skate-crewneck-sweatshirt-523085",
+  "fl-gallery-dept-mens-music-lives-on-atk-over-the-head-cotton-hoodie-532671",
+  "fl-magda-butrym-womens-fine-knit-crew-neck-jumper-320691",
+  "fl-arctic-army-womens-arktos-short-puffer-jacket-663962",
+  "fl-arctic-army-womens-arctic-ocean-wool-quilted-funnel-neck-cardigan-663964",
+  "fl-anine-bing-womens-logan-wool-long-sleeve-blazer-614504",
+  "fl-undercover-mens-standard-fit-cardigan-327109",
+  "fl-boss-mens-j-ronnie-01--green-short-puffer-jacket-613934",
+  "fl-mm6-maison-margiela-mens-2-in-1-varsity-cardigan-322265",
+  "fl-gucci-mens-mohair-cardigan-331213",
+  "fl-balmain-mens-stripe-knit-crew-neck-jumper-320166",
+  "fl-rick-owens-mens-temple-sheer-sweat-crew-neck-jumper-336433",
+] as const;
+
 
 function discountRatio(p: Product): number {
   const price = p.price ?? 0;
@@ -172,7 +199,15 @@ function pickFlannelsDiverse(pool: Product[], limit: number): Product[] {
 function getFlannelsHomepageProducts(
   limit = FLANNELS_HOME_LIMIT,
 ): Product[] {
-  const scored = getHomepageCategoryProducts("luxury", "flannels").filter(
+  const pool = getHomepageCategoryProducts("luxury", "flannels");
+  const byId = new Map(pool.map((p) => [p.id, p]));
+  const featured = FLANNELS_HOME_FEATURED_IDS.map((id) => byId.get(id)).filter(
+    (p): p is Product => Boolean(p && isProductInStock(p)),
+  );
+  if (featured.length > 0) {
+    return featured.slice(0, limit).map(toProductCardProduct);
+  }
+  const scored = pool.filter(
     (p) => {
       if (!isProductInStock(p)) return false;
       const t = flannelsText(p);
