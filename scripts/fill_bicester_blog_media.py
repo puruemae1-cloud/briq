@@ -15,6 +15,9 @@ product.images. Keep sourceUrl on the blog post so that section stays.
 Size chips are sellable options only. A note under the size line (배송, 착용,
 충전재, 사이즈 확인 안내) stays in the description and is not an option.
 
+Card thumbnails are always 1600×2000 (4:5), the catalog frame. Gallery and
+detail-body photos keep their original crop.
+
   python3 scripts/fill_bicester_blog_media.py
   python3 scripts/fill_bicester_blog_media.py --sink-only
 """
@@ -229,6 +232,7 @@ def main() -> None:
     sunk = sink_size_charts(catalog)
     print("size charts moved off the thumbnail", sunk)
     print("non-option sizes removed", drop_non_option_sizes(catalog))
+    apply_card_thumbs(catalog)
     CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
     sample = next(p for p in catalog if p["id"] == "bo-montblanc-13207507372")
     print("montblanc images", len(sample["images"]))
@@ -316,6 +320,65 @@ def drop_non_option_sizes(catalog: list) -> int:
     return removed
 
 
+CARD_W, CARD_H = 1600, 2000
+
+
+def write_card_thumb(src: Path, dest: Path) -> None:
+    """Center-crop onto the shared 4:5 card size."""
+    with Image.open(src) as image:
+        image = image.convert("RGB")
+        scale = max(CARD_W / image.width, CARD_H / image.height)
+        resized = image.resize(
+            (max(CARD_W, round(image.width * scale)), max(CARD_H, round(image.height * scale))),
+            Image.Resampling.LANCZOS,
+        )
+        left = (resized.width - CARD_W) // 2
+        top = (resized.height - CARD_H) // 2
+        cropped = resized.crop((left, top, left + CARD_W, top + CARD_H))
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        cropped.save(dest, format="JPEG", quality=86, optimize=True, progressive=True)
+
+
+def apply_card_thumbs(catalog: list) -> int:
+    """Point card image fields at a 4:5 thumb. Leave gallery arrays alone."""
+    written = 0
+    for product in catalog:
+        folder = PUBLIC / product["id"]
+        mapping: dict[str, str] = {}
+
+        def ensure(rel: str) -> str:
+            nonlocal written
+            if not rel or "/bo-pdp/" not in rel:
+                return rel
+            name = Path(rel).name
+            if name.startswith("thumb-"):
+                return rel
+            if rel in mapping:
+                return mapping[rel]
+            src = folder / name
+            if not src.is_file():
+                return rel
+            dest_rel = f"/products/bo-pdp/{product['id']}/thumb-{Path(name).stem}.jpg"
+            dest = folder / Path(dest_rel).name
+            if not dest.is_file() or dest.stat().st_mtime < src.stat().st_mtime:
+                write_card_thumb(src, dest)
+                written += 1
+            mapping[rel] = dest_rel
+            return dest_rel
+
+        if product.get("image"):
+            product["image"] = ensure(product["image"])
+        if product.get("hoverImage"):
+            product["hoverImage"] = ensure(product["hoverImage"])
+        for variant in product.get("variants") or []:
+            if variant.get("image"):
+                variant["image"] = ensure(variant["image"])
+            if variant.get("hoverImage"):
+                variant["hoverImage"] = ensure(variant["hoverImage"])
+    print("card thumbs", written, flush=True)
+    return written
+
+
 def is_size_chart_text(text: str) -> bool:
     """True only for a size guide, not a care label or a shop sign."""
     upper = text.upper()
@@ -391,7 +454,12 @@ def sink_size_charts(catalog: list) -> int:
 
 
 if __name__ == "__main__":
-    if "--sizes-only" in sys.argv:
+    if "--thumbs" in sys.argv:
+        catalog = json.loads(CAT.read_text())
+        apply_card_thumbs(catalog)
+        CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        print("DONE thumbs")
+    elif "--sizes-only" in sys.argv:
         catalog = json.loads(CAT.read_text())
         removed = drop_non_option_sizes(catalog)
         CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
