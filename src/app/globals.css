@@ -4538,9 +4538,17 @@ html[data-shop-navigating] {
   padding-bottom: 6.5rem;
 }
 
+.product-page--npay-customs {
+  padding-bottom: 10rem;
+}
+
 @media (max-width: 759px) {
   .product-page {
     padding-bottom: 8.25rem;
+  }
+
+  .product-page--npay-customs {
+    padding-bottom: 12.5rem;
   }
 }
 
@@ -6625,6 +6633,54 @@ body:has(.pdp-dock) .back-to-top {
        puts the buy, wishlist, and TalkTalk row on the bar's midline. */
     transform: translateY(-9px);
   }
+
+  .npay-order-button--dock:has(.npay-customs) .npay-order-button__mount {
+    transform: none;
+  }
+}
+
+.npay-order-button:has(.npay-customs) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.4rem;
+}
+
+.npay-customs {
+  display: grid;
+  gap: 0.2rem;
+  width: 100%;
+  margin: 0;
+}
+
+.npay-customs__label {
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: rgba(11, 18, 16, 0.72);
+}
+
+.npay-order-button--dock .npay-customs__label {
+  color: rgba(247, 244, 236, 0.82);
+}
+
+.npay-customs input {
+  width: 100%;
+  height: 2.25rem;
+  box-sizing: border-box;
+  border: 1px solid rgba(11, 18, 16, 0.22);
+  border-radius: 0.35rem;
+  padding: 0 0.65rem;
+  font: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  background: #fff;
+  color: #111815;
+}
+
+.npay-order-button--dock:has(.npay-customs) {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
 }
 
 .cart-item {

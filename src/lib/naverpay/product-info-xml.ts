@@ -20,6 +20,10 @@ import {
   toNaverProductId,
   variantManageCode,
 } from "@/lib/naverpay/order-xml";
+import {
+  NAVERPAY_CUSTOMS_OPTION_NAME,
+  productRequiresNaverCustoms,
+} from "@/lib/naverpay/customs";
 
 export type ProductInfoQuery = {
   id: string;
@@ -197,6 +201,17 @@ function optionBlockXml(
           (c) =>
             `<value><id>${escapeXml(c.id)}</id><text>${cdata(c.text)}</text><status>${c.status}</status></value>`,
         ),
+        "</optionItem>",
+      ].join(""),
+    );
+  }
+
+  if (productRequiresNaverCustoms(product.id)) {
+    optionItems.push(
+      [
+        "<optionItem>",
+        "<type>INPUT</type>",
+        `<name>${cdata(NAVERPAY_CUSTOMS_OPTION_NAME)}</name>`,
         "</optionItem>",
       ].join(""),
     );

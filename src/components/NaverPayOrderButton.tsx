@@ -10,6 +10,11 @@ import {
   NAVERPAY_TEST_COOKIE,
   NAVERPAY_TEST_PARAM,
 } from "@/lib/naverpay/config";
+import {
+  customsCodeForNaver,
+  isNaverCustomsCode,
+  productRequiresNaverCustoms,
+} from "@/lib/naverpay/customs";
 
 /** False until mounted so SSR never renders the button for the public. */
 function useNaverPayTesterAccess(): boolean {
@@ -46,6 +51,9 @@ type Props = {
   /** Prefer current page as backUrl. */
   backUrl?: string;
   className?: string;
+  /** Shared across the inline and dock buttons on a product page. */
+  customsCode?: string;
+  onCustomsCodeChange?: (value: string) => void;
 };
 
 type NpayBuyResult = { key: string; merchantNo: string };
@@ -129,6 +137,8 @@ export function NaverPayOrderButton({
   enabled = true,
   backUrl,
   className,
+  customsCode,
+  onCustomsCodeChange,
 }: Props) {
   const reactId = useId().replace(/:/g, "");
   const containerId = `npay-btn-${page}-${reactId}`;
@@ -138,6 +148,21 @@ export function NaverPayOrderButton({
   const testerAccess = useNaverPayTesterAccess();
   const backUrlRef = useRef(backUrl);
   backUrlRef.current = backUrl;
+  const needsCustoms = items.some((item) =>
+    productRequiresNaverCustoms(item.productId),
+  );
+  const controlled = customsCode !== undefined;
+  const [internalCustoms, setInternalCustoms] = useState("");
+  const customsValue = controlled ? customsCode || "" : internalCustoms;
+  const customsRef = useRef(customsValue);
+  customsRef.current = customsValue;
+  const customsInputRef = useRef<HTMLInputElement>(null);
+
+  function setCustomsValue(next: string) {
+    const cleaned = next.replace(/\s+/g, "").toUpperCase().slice(0, 13);
+    onCustomsCodeChange?.(cleaned);
+    if (!controlled) setInternalCustoms(cleaned);
+  }
 
   const show =
     testerAccess &&
@@ -205,6 +230,19 @@ export function NaverPayOrderButton({
               (typeof window !== "undefined"
                 ? window.location.href
                 : `${origin}/cart`);
+            const orderNeedsCustoms = itemsRef.current.some((item) =>
+              productRequiresNaverCustoms(item.productId),
+            );
+            const customs = orderNeedsCustoms
+              ? customsCodeForNaver(customsRef.current)
+              : undefined;
+            if (orderNeedsCustoms && !isNaverCustomsCode(customs)) {
+              customsInputRef.current?.focus();
+              alert(
+                "개인통관고유부호는 P로 시작하는 13자리(예: P123456789012)로 입력해 주세요.",
+              );
+              return null;
+            }
             try {
               const res = await fetch("/api/naverpay/order", {
                 method: "POST",
@@ -212,6 +250,7 @@ export function NaverPayOrderButton({
                 body: JSON.stringify({
                   items: itemsRef.current,
                   backUrl: resolvedBack,
+                  customsCode: customs,
                 }),
               });
               const data = (await res.json()) as {
@@ -283,6 +322,23 @@ export function NaverPayOrderButton({
 
   return (
     <div className={className ?? "npay-order-button"}>
+      {needsCustoms ? (
+        <label className="npay-customs">
+          <span className="npay-customs__label">개인통관고유부호</span>
+          <input
+            ref={customsInputRef}
+            value={customsValue}
+            onChange={(event) => setCustomsValue(event.target.value)}
+            inputMode="text"
+            autoCapitalize="characters"
+            autoComplete="off"
+            spellCheck={false}
+            maxLength={13}
+            placeholder="P123456789012"
+            aria-label="개인통관고유부호"
+          />
+        </label>
+      ) : null}
       <div
         id={containerId}
         className="npay-order-button__mount"
