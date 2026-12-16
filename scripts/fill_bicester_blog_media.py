@@ -261,12 +261,26 @@ _NOT_A_SIZE = (
 )
 
 
+# A chip has to look like a size. A sentence under the size heading does not.
+_SIZE_SHAPE = re.compile(
+    r"^(?:"
+    r"ONE\s*SIZE|FREE|프리(?:사이즈)?"
+    r"|(?:여성|남성|남녀공용)?\s*(?:IT|UK|EU|US|JP)\s*\d"
+    r"|(?:XXS|XS|S|M|L|XL|XXL|[2-5]XL|[34]XS)\b"
+    r"|스몰|미듐|미디엄|라지|엑스"
+    r"|가로|세로|폭|높이"
+    r"|\d"
+    r")",
+    re.I,
+)
+
+
 def is_sellable_size(text: str) -> bool:
     """True when a blog line is a size the customer can buy."""
     size = (text or "").strip().strip(",").strip()
-    if not size:
+    if not size or not _SIZE_SHAPE.match(size):
         return False
-    if any(mark in size for mark in (":)", ":-)", "^_^")):
+    if any(mark in size for mark in (":)", ":-)", "^_^", "http")):
         return False
     if any(word in size for word in _NOT_A_SIZE):
         return False
@@ -274,14 +288,28 @@ def is_sellable_size(text: str) -> bool:
 
 
 def drop_non_option_sizes(catalog: list) -> int:
-    """Remove variants whose size is a sentence, not a size option."""
+    """Remove sentence chips, and the same size listed twice on one color."""
     removed = 0
     for product in catalog:
         variants = product.get("variants") or []
-        kept = [v for v in variants if is_sellable_size(v.get("size") or "")]
+        kept = []
+        seen: set[tuple[str, str]] = set()
+        gone: list[str] = []
+        for variant in variants:
+            size = variant.get("size") or ""
+            if not is_sellable_size(size):
+                gone.append(size)
+                continue
+            key = (variant.get("colorKey") or "", size)
+            if key in seen:
+                gone.append(size)
+                continue
+            seen.add(key)
+            kept.append(variant)
         if not kept or len(kept) == len(variants):
+            if gone and not kept:
+                print("sizes left untouched", product["id"], gone, flush=True)
             continue
-        gone = [v.get("size") for v in variants if v not in kept]
         product["variants"] = kept
         removed += len(gone)
         print("sizes", product["id"], "drop", gone, flush=True)
