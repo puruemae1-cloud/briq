@@ -443,6 +443,10 @@ export function ProductDetail({
   const officialEnglishName = productOfficialEnglishName(product);
   const sizeChartImages = (product.sizeChartImages ?? []).filter(Boolean);
   const sizeChartSet = new Set(sizeChartImages);
+  const blogDetail = /blog\.naver\.com/i.test(product.sourceUrl ?? "");
+  const blogPhotos = blogDetail
+    ? (product.images ?? []).filter((src) => src && !sizeChartSet.has(src))
+    : [];
   const primaryImage = resolveProductImage(product.image, selected?.image);
   const galleryImages = (() => {
     // Keep the watch packshot gallery on option change. Buckle/hardware
@@ -714,6 +718,33 @@ export function ProductDetail({
           )}
         </div>
       </article>
+
+      {blogPhotos.length ? (
+        <section className="product-blog-detail" aria-label="상품 상세">
+          {product.descriptionKo ? (
+            <div className="product-detail__desc product-blog-detail__copy">
+              {product.descriptionKo
+                .split(/\n\n+/)
+                .map((para) => para.trim())
+                .filter(Boolean)
+                .map((para, idx) => (
+                  <p key={`blog-desc-${idx}`} style={{ whiteSpace: "pre-line" }}>
+                    {para}
+                  </p>
+                ))}
+            </div>
+          ) : null}
+          {blogPhotos.map((src) => (
+            <img
+              key={src}
+              className="product-blog-detail__img"
+              src={mediaUrl(src)}
+              alt={product.nameKo}
+              loading="lazy"
+            />
+          ))}
+        </section>
+      ) : null}
 
       {product.storySections?.length ? (
         <ProductStorySections sections={product.storySections} />

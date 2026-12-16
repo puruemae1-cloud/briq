@@ -9,6 +9,9 @@ size, material, and composition lines to the description.
 A size chart (US MEN / UK+EURO / 사이즈 표) is never the thumbnail. It is
 stored on sizeChartImages and shown at the bottom of the product page.
 
+The detail body under the buy box reprints descriptionKo and every image in
+product.images. Keep sourceUrl on the blog post so that section stays.
+
   python3 scripts/fill_bicester_blog_media.py
   python3 scripts/fill_bicester_blog_media.py --sink-only
 """

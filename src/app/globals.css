@@ -7939,6 +7939,28 @@ body:has(.pdp-dock) .back-to-top {
   }
 }
 
+.product-blog-detail {
+  margin: 0.5rem 1.25rem 2rem;
+}
+
+.product-blog-detail__copy {
+  max-width: 42rem;
+  margin: 0 auto 1.5rem;
+}
+
+.product-blog-detail__img {
+  display: block;
+  width: min(100%, 960px);
+  height: auto;
+  margin: 0 auto 0.85rem;
+}
+
+@media (min-width: 900px) {
+  .product-blog-detail {
+    margin: 0.25rem 2rem 3rem;
+  }
+}
+
 .product-size-sheet {
   margin: 0.5rem 1.25rem 2rem;
   padding: 0 0 0.5rem;
