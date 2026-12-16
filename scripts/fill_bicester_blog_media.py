@@ -12,6 +12,9 @@ stored on sizeChartImages and shown at the bottom of the product page.
 The detail body under the buy box reprints descriptionKo and every image in
 product.images. Keep sourceUrl on the blog post so that section stays.
 
+Size chips are sellable options only. A note under the size line (배송, 착용,
+충전재, 사이즈 확인 안내) stays in the description and is not an option.
+
   python3 scripts/fill_bicester_blog_media.py
   python3 scripts/fill_bicester_blog_media.py --sink-only
 """
@@ -225,6 +228,7 @@ def main() -> None:
 
     sunk = sink_size_charts(catalog)
     print("size charts moved off the thumbnail", sunk)
+    print("non-option sizes removed", drop_non_option_sizes(catalog))
     CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
     sample = next(p for p in catalog if p["id"] == "bo-montblanc-13207507372")
     print("montblanc images", len(sample["images"]))
@@ -232,6 +236,56 @@ def main() -> None:
     print("tiny", tiny, "failed", failed)
     Path("/tmp/bo-photo-fill-ids.txt").write_text("\n".join(plan) + "\n")
     print("DONE", len(plan))
+
+
+_NOT_A_SIZE = (
+    "모델",
+    "데일리",
+    "포인트",
+    "완성",
+    "활용",
+    "배송",
+    "주문",
+    "확인",
+    "정확",
+    "가지고",
+    "착용",
+    "충전재",
+    "다운",
+    "페더",
+    "가슴둘레",
+    "소요",
+    "입니다",
+    "하세요",
+    "해주세요",
+)
+
+
+def is_sellable_size(text: str) -> bool:
+    """True when a blog line is a size the customer can buy."""
+    size = (text or "").strip().strip(",").strip()
+    if not size:
+        return False
+    if any(mark in size for mark in (":)", ":-)", "^_^")):
+        return False
+    if any(word in size for word in _NOT_A_SIZE):
+        return False
+    return True
+
+
+def drop_non_option_sizes(catalog: list) -> int:
+    """Remove variants whose size is a sentence, not a size option."""
+    removed = 0
+    for product in catalog:
+        variants = product.get("variants") or []
+        kept = [v for v in variants if is_sellable_size(v.get("size") or "")]
+        if not kept or len(kept) == len(variants):
+            continue
+        gone = [v.get("size") for v in variants if v not in kept]
+        product["variants"] = kept
+        removed += len(gone)
+        print("sizes", product["id"], "drop", gone, flush=True)
+    return removed
 
 
 def is_size_chart_text(text: str) -> bool:
@@ -309,7 +363,12 @@ def sink_size_charts(catalog: list) -> int:
 
 
 if __name__ == "__main__":
-    if "--sink-only" in sys.argv:
+    if "--sizes-only" in sys.argv:
+        catalog = json.loads(CAT.read_text())
+        removed = drop_non_option_sizes(catalog)
+        CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        print("DONE removed", removed)
+    elif "--sink-only" in sys.argv:
         catalog = json.loads(CAT.read_text())
         sunk = sink_size_charts(catalog)
         CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
