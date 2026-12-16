@@ -8,6 +8,9 @@ import { resolveShopBrand } from "@/lib/shop-brand";
  */
 const shopHeroImages: Record<string, string[]> = {
   luxury: ["/banners/shop-luxury-signature.jpg"],
+  "luxury:bicester": ["/banners/bicester-village-gucci.jpg"],
+  "luxury:bicester-women": ["/banners/bicester-village-gucci.jpg"],
+  "luxury:bicester-men": ["/banners/bicester-village-gucci.jpg"],
   "luxury:womens": ["/banners/rot-luxury-1.jpg"],
   "luxury:mens": ["/banners/rot-luxury-2.jpg"],
   "luxury:bottega-veneta": ["/banners/brand-bottega-veneta-clothing.jpg"],

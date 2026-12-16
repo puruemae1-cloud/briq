@@ -11,6 +11,7 @@ import {
   assignHomepageCategoryRails,
   seoulRotationDay,
 } from "@/lib/homepage-rails";
+import { compareProductsByNewest } from "@/lib/product-sort";
 
 /**
  * Builds the homepage product cards from the full brand catalogues.
@@ -254,6 +255,7 @@ export function buildHomepageData(): HomepageData {
     ),
     bicester: getHomepageCategoryProducts("luxury", "bicester")
       .filter(isProductInStock)
+      .sort(compareProductsByNewest)
       .map(toProductCardProduct),
     flannels: getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT),
     signature: curated.signature.map(toProductCardProduct),

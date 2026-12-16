@@ -728,6 +728,25 @@ a.chip[href*="sub=gg-sale"].is-active {
   }
 }
 
+/* Bicester Village — 4:3 on wide screens, 1:1 on phones, matching the banner files
+   so the two shoppers and the Gucci facade are not cover-cropped away. */
+.shop-hero--bicester {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 1 / 1;
+}
+
+.shop-hero--bicester .shop-hero__img {
+  object-position: center center;
+}
+
+@media (min-width: 900px) {
+  .shop-hero--bicester {
+    aspect-ratio: 4 / 3;
+  }
+}
+
 /* ~5.7:1 panorama (watches PLP Christopher Ward): match the frame ratio so both
    watches at the edges stay whole instead of cover-cropping the sides. */
 @media (min-width: 900px) {
@@ -2757,17 +2776,21 @@ body:has(.nav-drawer-toggle:checked) {
   border-color: #f7f4ec;
 }
 
-.look-banner--flannels .look-banner__eyebrow {
+.look-banner--flannels .look-banner__eyebrow,
+.look-banner--bicester .look-banner__eyebrow {
   font-size: 1.44rem;
   letter-spacing: 0.22em;
 }
 
-/* Flannels interstitial — Option 3 concise chic under 시그니처 의류 rail */
-.look-banner--flannels {
+/* Flannels interstitial — Option 3 concise chic under 시그니처 의류 rail.
+   Bicester uses the same frame so the village photo stays whole on every device. */
+.look-banner--flannels,
+.look-banner--bicester {
   margin-top: 0.35rem;
 }
 
-.look-banner--flannels .look-banner__title-en {
+.look-banner--flannels .look-banner__title-en,
+.look-banner--bicester .look-banner__title-en {
   font-style: normal;
   font-size: clamp(1.85rem, 4.2vw, 3rem);
   font-weight: 500;
@@ -2775,25 +2798,29 @@ body:has(.nav-drawer-toggle:checked) {
   color: #f7f4ec;
 }
 
-.look-banner--flannels .look-banner__title-ko {
+.look-banner--flannels .look-banner__title-ko,
+.look-banner--bicester .look-banner__title-ko {
   margin-top: 0.55rem;
   font-weight: 600;
   color: rgba(247, 244, 236, 0.92);
 }
 
-.look-banner--flannels .look-banner__support {
+.look-banner--flannels .look-banner__support,
+.look-banner--bicester .look-banner__support {
   max-width: 38rem;
   white-space: nowrap;
 }
 
 @media (max-width: 899px) {
-  .look-banner--flannels .look-banner__support {
+  .look-banner--flannels .look-banner__support,
+  .look-banner--bicester .look-banner__support {
     max-width: min(38rem, 92vw);
     white-space: normal;
   }
 }
 
-.look-banner--flannels .look-banner__shade {
+.look-banner--flannels .look-banner__shade,
+.look-banner--bicester .look-banner__shade {
   background: linear-gradient(
     90deg,
     rgba(12, 10, 8, 0.78) 0%,
@@ -2805,11 +2832,13 @@ body:has(.nav-drawer-toggle:checked) {
 
 @media (max-width: 899px) {
   /* Liberty store interior — square crop on mobile asset, stage 1:1 */
-  .look-banner--flannels.look-banner--fullframe {
+  .look-banner--flannels.look-banner--fullframe,
+  .look-banner--bicester.look-banner--fullframe {
     aspect-ratio: 1 / 1;
   }
 
-  .look-banner--flannels .look-banner__shade {
+  .look-banner--flannels .look-banner__shade,
+  .look-banner--bicester .look-banner__shade {
     background: linear-gradient(
       180deg,
       rgba(12, 10, 8, 0.28) 0%,

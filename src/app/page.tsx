@@ -6,6 +6,7 @@ import { BannerImage } from "@/components/BannerImage";
 import {
   Collection100,
 } from "@/components/Collection100";
+import { BicesterHomeBanner } from "@/components/BicesterHomeBanner";
 import { FlannelsHomeBanner } from "@/components/FlannelsHomeBanner";
 import { LookBannerBlock } from "@/components/LookBanner";
 import { ProductCard } from "@/components/ProductCard";
@@ -167,6 +168,7 @@ export default async function HomePage() {
 
               {banner.id === "luxury" ? (
                 <>
+                  <BicesterHomeBanner />
                   {bicesterProducts.length > 0 ? (
                     <section className="section lookbook__rail lookbook__rail--bleed">
                       <div className="lookbook__rail-inner">
