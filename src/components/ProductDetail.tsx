@@ -719,6 +719,8 @@ export function ProductDetail({
         </div>
       </article>
 
+      {/* Blog imports: the buy box stays the summary. The detail body below
+          repeats the description and every product photo, in blog order. */}
       {blogPhotos.length ? (
         <section className="product-blog-detail" aria-label="상품 상세">
           {product.descriptionKo ? (
