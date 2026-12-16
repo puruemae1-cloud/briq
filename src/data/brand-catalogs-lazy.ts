@@ -40,7 +40,8 @@ export type BrandCatalogKey =
   | "iw"
   | "rx"
   | "pp"
-  | "bm";
+  | "bm"
+  | "gd";
 
 const ALL_KEYS: BrandCatalogKey[] = [
   "cw",
@@ -71,6 +72,7 @@ const ALL_KEYS: BrandCatalogKey[] = [
   "rx",
   "pp",
   "bm",
+  "gd",
 ];
 
 type Loader = () => Product[];
@@ -114,6 +116,7 @@ const SHOES_BRAND_KEYS: BrandCatalogKey[] = [
   "di",
   "mc",
   "fl",
+  "gd",
 ];
 
 /** Wrap a loader so its output carries the extra site discount (cached once per key). */
@@ -250,6 +253,11 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     const mod = require("./bm/bm-products") as typeof import("./bm/bm-products");
     return dropMissingImages(mod.bmProducts);
   },
+  gd: () => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const mod = require("./gd/gd-products") as typeof import("./gd/gd-products");
+    return dropMissingImages(mod.gdProducts);
+  },
 };
 
 export function loadBrandCatalog(key: BrandCatalogKey): Product[] {
@@ -353,6 +361,11 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   },
   mc: () =>
     readCatalogJson("mc/mc-catalog.json").filter((p) => p.category === "shoes"),
+  gd: () => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const mod = require("./gd/gd-products") as typeof import("./gd/gd-products");
+    return dropMissingImages(mod.gdProducts);
+  },
 };
 
 export function loadBrandShoesCatalog(key: BrandCatalogKey): Product[] {
@@ -443,6 +456,13 @@ export function brandCatalogKeyFromNavId(
   if (x === "tudor" || x.startsWith("td-") || x.includes("tudor")) return "td";
   if (x === "iwc" || x.startsWith("iw-") || x.includes("iwc")) return "iw";
   if (x === "bremont" || x.startsWith("bm-") || x.includes("bremont")) return "bm";
+  if (
+    x === "golden-goose" ||
+    x.startsWith("gd-") ||
+    x.includes("golden-goose")
+  ) {
+    return "gd";
+  }
   if (x === "rolex" || x.startsWith("rx-") || x.includes("rolex")) return "rx";
   if (x === "patek-philippe" || x.startsWith("pp-") || x.includes("patek")) return "pp";
   return null;
@@ -486,6 +506,7 @@ export function brandCatalogKeyFromProductId(
   if (x.startsWith("td-")) return "td";
   if (x.startsWith("iw-")) return "iw";
   if (x.startsWith("bm-")) return "bm";
+  if (x.startsWith("gd-")) return "gd";
   if (x.startsWith("rx-")) return "rx";
   if (x.startsWith("pp-")) return "pp";
   return null;

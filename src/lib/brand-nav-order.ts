@@ -46,6 +46,8 @@ const FAMILY_RANK: Record<string, number> = {
   "all-saints": 270,
   moncler: 272,
   "galvin-green": 275,
+  /** Golden Goose sneakers — after Galvin Green, before Burberry. */
+  "golden-goose": 278,
   /** Slot for newly added brands — always after known houses, before Burberry. */
   _new: 280,
   burberry: 300,
@@ -152,6 +154,13 @@ function brandFamily(id: string): string | null {
   if (x === "galvin-green" || x.startsWith("galvin-green") || x.startsWith("gg-")) {
     return "galvin-green";
   }
+  if (
+    x === "golden-goose" ||
+    x.startsWith("golden-goose") ||
+    x.startsWith("gd-")
+  ) {
+    return "golden-goose";
+  }
   if (x === "moncler" || x.startsWith("moncler-") || x.startsWith("mc-")) {
     return "moncler";
   }
@@ -246,6 +255,7 @@ export const SEO_BRAND_SLUG_ORDER = [
   "hermes",
   "london-undercover",
   "galvin-green",
+  "golden-goose",
   "burberry",
   "paul-smith",
   "arcteryx",
