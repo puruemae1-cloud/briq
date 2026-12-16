@@ -442,7 +442,7 @@ export function brandCatalogKeyFromNavId(
   if (x === "mismo" || x.startsWith("ms-") || x.includes("mismo")) return "ms";
   if (x.startsWith("mc-") || x.includes("moncler")) return "mc";
   if (x === "flannels" || x.startsWith("fl-") || x.includes("flannels")) return "fl";
-  if (x === "bicester" || x.startsWith("bo-")) return "bo";
+  if (x === "bicester" || x.startsWith("bicester-") || x.startsWith("bo-")) return "bo";
   if (x === "norqain" || x.startsWith("nq-") || x.includes("norqain")) return "nq";
   if (x === "omega" || x.startsWith("om-") || x.includes("omega")) return "om";
   if (x === "tag-heuer" || x.startsWith("th-") || x.includes("tag-heuer")) return "th";
