@@ -161,12 +161,13 @@ export function ProductDetail({
     undefined;
   const sizeId = searchParams.get("size") || sizeIdProp || undefined;
 
-  // Mobile used to keep the footer on screen: the detail arrives after a short
-  // shell, and the browser anchored the scroll there. Open on the product top.
+  // A click from a long listing keeps the old scroll offset. On a shorter
+  // product page that offset lands on the footer. Open on the product top.
   useLayoutEffect(() => {
-    if (window.matchMedia("(max-width: 899px)").matches) {
-      window.scrollTo(0, 0);
-    }
+    const toTop = () => window.scrollTo(0, 0);
+    toTop();
+    const id = requestAnimationFrame(toTop);
+    return () => cancelAnimationFrame(id);
   }, [pathname]);
 
   const dockPanelRef = useRef<HTMLDivElement>(null);
