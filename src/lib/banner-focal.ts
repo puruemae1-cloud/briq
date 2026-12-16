@@ -11,6 +11,7 @@ type Manifest = {
 /** Locked creatives with a preferred object-position (head/product framing). */
 const FOCAL_OVERRIDES: Record<string, string> = {
   /* Burberry RTW — scarf hood; eyes to mouth on 1920 PC */
+  "bicester-village-gucci.jpg": "50% 50%",
   "brand-flannels.jpg": "center 42%",
   "brand-flannels.webp": "center 42%",
   "brand-burberry-scarf.jpg": "center 46%",

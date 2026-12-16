@@ -11,6 +11,7 @@ import {
   assignHomepageCategoryRails,
   seoulRotationDay,
 } from "@/lib/homepage-rails";
+import { compareProductsByNewest } from "@/lib/product-sort";
 
 /**
  * Builds the homepage product cards from the full brand catalogues.
@@ -22,6 +23,8 @@ import {
  */
 export type HomepageData = {
   rails: Record<string, Product[]>;
+  /** Bicester Village outlet, shown above the Flannels rail. */
+  bicester: Product[];
   /** Top winter Flannels clearance picks under the Flannels interstitial. */
   flannels: Product[];
   signature: Product[];
@@ -250,6 +253,11 @@ export function buildHomepageData(): HomepageData {
     rails: Object.fromEntries(
       Object.entries(rails).map(([id, list]) => [id, list.map(toProductCardProduct)]),
     ),
+    bicester: getHomepageCategoryProducts("luxury", "bicester")
+      .filter(isProductInStock)
+      .sort(compareProductsByNewest)
+      .slice(0, 24)
+      .map(toProductCardProduct),
     flannels: getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT),
     signature: curated.signature.map(toProductCardProduct),
     newItems: curated.newItems.map(toProductCardProduct),

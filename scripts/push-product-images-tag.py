@@ -598,6 +598,8 @@ def main() -> int:
         "axo-pdp",
         # Lifestyle / story photography — never studio-mat
         "cw-editorial",
+        # Bicester blog photos include models and store interiors
+        "bo-pdp",
     }
     product_dirs = [n for n, _ in src_roots if n not in skip_greymat]
     if not args.skip_whiten and product_dirs:
