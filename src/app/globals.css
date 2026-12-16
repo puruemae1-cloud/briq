@@ -7939,6 +7939,31 @@ body:has(.pdp-dock) .back-to-top {
   }
 }
 
+.product-size-sheet {
+  margin: 0.5rem 1.25rem 2rem;
+  padding: 0 0 0.5rem;
+}
+
+.product-size-sheet__title {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-display), serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.product-size-sheet__img {
+  display: block;
+  width: min(100%, 720px);
+  height: auto;
+  margin: 0 auto 0.75rem;
+}
+
+@media (min-width: 900px) {
+  .product-size-sheet {
+    margin: 0.25rem 2rem 3rem;
+  }
+}
+
 .product-tech__inner {
   max-width: none;
   margin: 0;

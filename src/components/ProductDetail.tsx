@@ -26,7 +26,7 @@ import { cartUnitPrice } from "@/lib/cart-price";
 import { loadCheckoutProfile } from "@/lib/checkout-profile";
 import { productRequiresNaverCustoms } from "@/lib/naverpay/customs";
 import { needsChanelMobilePackshotZoom, needsChanelPcPackshotZoom } from "@/lib/ch-packshot-zoom";
-import { resolveProductImage } from "@/lib/product-image";
+import { mediaUrl, resolveProductImage } from "@/lib/product-image";
 import { compareAxSizes } from "@/lib/ax-size-order";
 import { productShoppingFace } from "@/lib/search-snippet";
 
@@ -441,19 +441,24 @@ export function ProductDetail({
   }, [needsNaverCustoms]);
   const unitPrice = cartUnitPrice(product, selected, braceletCm);
   const officialEnglishName = productOfficialEnglishName(product);
+  const sizeChartImages = (product.sizeChartImages ?? []).filter(Boolean);
+  const sizeChartSet = new Set(sizeChartImages);
   const primaryImage = resolveProductImage(product.image, selected?.image);
   const galleryImages = (() => {
     // Keep the watch packshot gallery on option change. Buckle/hardware
     // distinction lives in the option chips via `swatchImage`, not the hero.
+    // Size charts stay off this strip; they render at the bottom of the page.
     const variantGallery = selected?.images?.filter(Boolean) ?? [];
-    if (variantGallery.length > 0) return variantGallery;
     const productGallery = product.images?.filter(Boolean) ?? [];
-    if (selected?.image) {
+    let list: string[];
+    if (variantGallery.length > 0) list = variantGallery;
+    else if (selected?.image) {
       const rest = productGallery.filter((src) => src !== selected.image);
-      return [selected.image, ...rest];
-    }
-    if (productGallery.length > 0) return productGallery;
-    return [primaryImage];
+      list = [selected.image, ...rest];
+    } else if (productGallery.length > 0) list = productGallery;
+    else list = [primaryImage];
+    const photos = list.filter((src) => src && !sizeChartSet.has(src));
+    return photos.length ? photos : list;
   })();
   const soldOut = !selectedAvailable;
   const face = productShoppingFace(product);
@@ -715,6 +720,20 @@ export function ProductDetail({
       ) : null}
 
       <ProductTechSpecs specs={product.techSpecs} features={product.featuresKo} />
+
+      {sizeChartImages.length ? (
+        <section className="product-size-sheet" aria-label="사이즈 표">
+          <h2 className="product-size-sheet__title">사이즈 표</h2>
+          {sizeChartImages.map((src) => (
+            <img
+              key={src}
+              className="product-size-sheet__img"
+              src={mediaUrl(src)}
+              alt="사이즈 표"
+            />
+          ))}
+        </section>
+      ) : null}
 
       <ProductPurchaseNotice />
 

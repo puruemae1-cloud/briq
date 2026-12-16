@@ -6,13 +6,19 @@ A 4-photo cap used to drop those, and the detail page then showed the short
 variant gallery. This keeps every se-image, in blog order, and adds the
 size, material, and composition lines to the description.
 
+A size chart (US MEN / UK+EURO / 사이즈 표) is never the thumbnail. It is
+stored on sizeChartImages and shown at the bottom of the product page.
+
   python3 scripts/fill_bicester_blog_media.py
+  python3 scripts/fill_bicester_blog_media.py --sink-only
 """
 from __future__ import annotations
 
 import html
 import json
 import re
+import subprocess
+import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from io import BytesIO
 from pathlib import Path
@@ -214,6 +220,8 @@ def main() -> None:
             if number.isdigit() and int(number) > len(kept):
                 extra.unlink()
 
+    sunk = sink_size_charts(catalog)
+    print("size charts moved off the thumbnail", sunk)
     CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
     sample = next(p for p in catalog if p["id"] == "bo-montblanc-13207507372")
     print("montblanc images", len(sample["images"]))
@@ -223,5 +231,85 @@ def main() -> None:
     print("DONE", len(plan))
 
 
+def is_size_chart_text(text: str) -> bool:
+    """True only for a size guide, not a care label or a shop sign."""
+    upper = text.upper()
+    if "US MEN" in upper or "US WOMEN" in upper:
+        return True
+    if "SIZE CHART" in upper or "SIZE GUIDE" in upper:
+        return True
+    if "EURO" in upper and re.search(r"\bUK\b", upper):
+        return True
+    if "사이즈" in text and ("차트" in text or "사이즈표" in text or "사이즈 표" in text):
+        return True
+    return False
+
+
+def size_chart_files() -> set[Path]:
+    script = ROOT / "scripts/ocr_gallery.swift"
+    proc = subprocess.run(
+        ["swift", str(script), str(PUBLIC)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    found: set[Path] = set()
+    for line in proc.stdout.splitlines():
+        path, _, text = line.partition("\t")
+        if path and is_size_chart_text(text):
+            found.add(Path(path).resolve())
+    if proc.returncode != 0 and not found:
+        print("ocr failed", proc.returncode, proc.stderr[-400:], flush=True)
+    return found
+
+
+def sink_size_charts(catalog: list) -> int:
+    """Move size-chart stills off image / images and onto sizeChartImages."""
+    charts = size_chart_files()
+    print("size chart files", len(charts), flush=True)
+    moved = 0
+    for product in catalog:
+        folder = PUBLIC / product["id"]
+
+        def chart_path(rel: str) -> bool:
+            return (folder / Path(rel).name).resolve() in charts
+
+        images = [p for p in (product.get("images") or []) if p]
+        already = [p for p in (product.get("sizeChartImages") or []) if p]
+        tail = [p for p in images if chart_path(p)]
+        kept_tail: list[str] = []
+        seen: set[str] = set()
+        for rel in tail + already:
+            if rel in seen:
+                continue
+            if chart_path(rel):
+                seen.add(rel)
+                kept_tail.append(rel)
+        head = [p for p in images if p not in seen]
+        if not head or not kept_tail:
+            continue
+        product["images"] = head
+        product["image"] = head[0]
+        product["hoverImage"] = head[1] if len(head) > 1 else head[0]
+        product["sizeChartImages"] = kept_tail
+        for variant in product.get("variants") or []:
+            variant["images"] = head
+            if not variant.get("image") or chart_path(variant.get("image") or ""):
+                variant["image"] = head[0]
+            hover = variant.get("hoverImage") or ""
+            variant["hoverImage"] = head[1] if (not hover or chart_path(hover)) and len(head) > 1 else (
+                head[0] if not hover or chart_path(hover) else hover
+            )
+        moved += 1
+        print("chart to bottom", product["id"], "->", Path(head[0]).name, flush=True)
+    return moved
+
+
 if __name__ == "__main__":
-    main()
+    if "--sink-only" in sys.argv:
+        catalog = json.loads(CAT.read_text())
+        sunk = sink_size_charts(catalog)
+        CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        print("DONE sunk", sunk)
+    else:
+        main()

@@ -175,6 +175,11 @@ export type Product = {
   image: string;
   images?: string[];
   /**
+   * Size-chart stills from the blog. Shown at the bottom of the product page.
+   * Never used as the card or gallery thumbnail.
+   */
+  sizeChartImages?: string[];
+  /**
    * Official brand PLP hover/swap photo (model / wrist / Hover.jpg).
    * When omitted, cards use the first gallery frame that differs from `image`.
    */

@@ -176,6 +176,14 @@ function uniqueGallery(paths: Array<string | undefined | null>): string[] {
 }
 
 function colourwayGallery(product: Product): string[] {
+  const charts = new Set(product.sizeChartImages ?? []);
+  const gallery = colourwayGalleryRaw(product);
+  if (!charts.size) return gallery;
+  const photos = gallery.filter((src) => !charts.has(src));
+  return photos.length ? photos : gallery;
+}
+
+function colourwayGalleryRaw(product: Product): string[] {
   if (product.shopColorKey && product.variants?.length) {
     const colour = product.variants.find(
       (v) => v.colorKey === product.shopColorKey,
