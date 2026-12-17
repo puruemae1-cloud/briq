@@ -559,7 +559,6 @@ export function ProductDetail({
   const sizeBlock =
     hasSizes && sizeOptions.length > 0 && (selectedColor || isCw) ? (
       <div className="variant-block">
-        {dutyNote}
         <p className="variant-block__label">
           {sizeAxisLabel} · <strong>{selected?.size ?? "선택"}</strong>
           {selected && !selected.inStock ? (
@@ -703,7 +702,7 @@ export function ProductDetail({
             </div>
           ) : null}
 
-          {sizeBlock ? null : dutyNote}
+          {dutyNote}
           {optionBlocks}
 
           {!soldOut ? braceletBlock : null}
