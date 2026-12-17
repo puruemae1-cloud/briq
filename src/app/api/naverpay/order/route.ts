@@ -9,11 +9,6 @@ import {
   NAVERPAY_NAPM_COOKIE,
 } from "@/lib/naverpay/config";
 import {
-  customsCodeForNaver,
-  isNaverCustomsCode,
-  productRequiresNaverCustoms,
-} from "@/lib/naverpay/customs";
-import {
   buildOrderRegisterXml,
   parseOrderRegisterResponse,
   resolveOrderLines,
@@ -25,7 +20,6 @@ export const runtime = "nodejs";
 type Body = {
   items?: NaverPayOrderLineInput[];
   backUrl?: string;
-  customsCode?: string;
 };
 
 function cookieValue(jar: Awaited<ReturnType<typeof cookies>>, name: string) {
@@ -64,27 +58,7 @@ export async function POST(req: Request) {
   }
 
   const items = Array.isArray(body.items) ? body.items : [];
-  const needsCustoms = items.some((item) =>
-    productRequiresNaverCustoms(item?.productId || ""),
-  );
-  const customsCode = customsCodeForNaver(body.customsCode);
-  if (needsCustoms && !isNaverCustomsCode(customsCode)) {
-    return NextResponse.json(
-      {
-        ok: false,
-        message:
-          "개인통관고유부호는 P로 시작하는 13자리(예: P123456789012)로 입력해 주세요.",
-      },
-      { status: 400 },
-    );
-  }
-  const lines = resolveOrderLines(
-    items.map((item) =>
-      productRequiresNaverCustoms(item?.productId || "")
-        ? { ...item, customsCode }
-        : item,
-    ),
-  );
+  const lines = resolveOrderLines(items);
   if (lines.length === 0) {
     return NextResponse.json(
       { ok: false, message: "주문할 상품이 없습니다." },

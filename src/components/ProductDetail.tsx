@@ -23,8 +23,6 @@ import {
   productSalePercent,
 } from "@/data/product-utils";
 import { cartUnitPrice } from "@/lib/cart-price";
-import { loadCheckoutProfile } from "@/lib/checkout-profile";
-import { productRequiresNaverCustoms } from "@/lib/naverpay/customs";
 import { needsChanelMobilePackshotZoom, needsChanelPcPackshotZoom } from "@/lib/ch-packshot-zoom";
 import { mediaUrl, resolveProductImage } from "@/lib/product-image";
 import { compareAxSizes } from "@/lib/ax-size-order";
@@ -432,13 +430,6 @@ export function ProductDetail({
     : productAvailable;
 
   const [braceletCm, setBraceletCm] = useState("no");
-  const needsNaverCustoms = productRequiresNaverCustoms(product.id);
-  const [customsCode, setCustomsCode] = useState("");
-  useEffect(() => {
-    if (!needsNaverCustoms) return;
-    const saved = loadCheckoutProfile();
-    if (saved?.customsCode) setCustomsCode(saved.customsCode);
-  }, [needsNaverCustoms]);
   const unitPrice = cartUnitPrice(product, selected, braceletCm);
   const officialEnglishName = productOfficialEnglishName(product);
   const sizeChartImages = (product.sizeChartImages ?? []).filter(Boolean);
@@ -571,9 +562,7 @@ export function ProductDetail({
     <div
       className={`product-page${soldOut ? " product-page--sold-out" : ""}${
         chPackshotZoom ? " product-page--ch-packshot-zoom" : ""
-      }${chPackshotZoomPc ? " product-page--ch-packshot-zoom-pc" : ""}${
-        needsNaverCustoms ? " product-page--npay-customs" : ""
-      }`}
+      }${chPackshotZoomPc ? " product-page--ch-packshot-zoom-pc" : ""}`}
     >
       <article className="product-detail">
         <ProductGallery
@@ -698,10 +687,6 @@ export function ProductDetail({
                 page="product"
                 enabled={!soldOut}
                 className="npay-order-button npay-order-button--pdp"
-                customsCode={needsNaverCustoms ? customsCode : undefined}
-                onCustomsCodeChange={
-                  needsNaverCustoms ? setCustomsCode : undefined
-                }
                 items={[
                   {
                     productId: product.id,
@@ -900,10 +885,6 @@ export function ProductDetail({
                 page="dock"
                 enabled={!soldOut}
                 className="npay-order-button npay-order-button--dock"
-                customsCode={needsNaverCustoms ? customsCode : undefined}
-                onCustomsCodeChange={
-                  needsNaverCustoms ? setCustomsCode : undefined
-                }
                 items={[
                   {
                     productId: product.id,

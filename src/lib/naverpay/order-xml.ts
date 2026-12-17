@@ -10,12 +10,6 @@ import {
   NAVERPAY_TAX_TYPE,
 } from "@/lib/naverpay/config";
 import { resolveProductImage, mediaUrl } from "@/lib/product-image";
-import {
-  customsCodeForNaver,
-  isNaverCustomsCode,
-  NAVERPAY_CUSTOMS_OPTION_NAME,
-  productRequiresNaverCustoms,
-} from "@/lib/naverpay/customs";
 
 const NAVER_ID_RE = /^[A-Za-z0-9!+\-/=_|]+$/;
 
@@ -121,8 +115,6 @@ export type NaverPayOrderLineInput = {
   variantId?: string;
   braceletCm?: string;
   qty: number;
-  /** P + 12 digits. Only sent for products that require it. */
-  customsCode?: string;
 };
 
 export type ResolvedNaverPayLine = {
@@ -133,7 +125,6 @@ export type ResolvedNaverPayLine = {
   naverProductId: string;
   manageCode?: string;
   supplement?: NaverSupplement;
-  customsCode?: string;
 };
 
 /** manageCode must match product-info `<combination><manageCode>` (variant id only). */
@@ -161,9 +152,6 @@ export function resolveOrderLines(
       product.braceletResize && isBraceletResizeSelected(row.braceletCm)
         ? braceletSupplement(product, row.braceletCm!)
         : undefined;
-    const customsCode = productRequiresNaverCustoms(product.id)
-      ? customsCodeForNaver(row.customsCode)
-      : undefined;
     out.push({
       product,
       variant,
@@ -172,7 +160,6 @@ export function resolveOrderLines(
       naverProductId: toNaverProductId(product.id),
       manageCode: variant ? variantManageCode(variant.id) : undefined,
       supplement: resize,
-      customsCode: isNaverCustomsCode(customsCode) ? customsCode : undefined,
     });
   }
   return out;
@@ -214,11 +201,6 @@ function optionXml(line: ResolvedNaverPayLine): string {
     const isCw = line.product.brand === "Christopher Ward";
     selected.push(
       `<selectedItem><type>SELECT</type><name>${cdata(isCw ? "스트랩" : "옵션")}</name><value><id>${escapeXml(toNaverManageCode(v.id))}</id><text>${cdata(v.nameKo || v.name || v.id)}</text></value></selectedItem>`,
-    );
-  }
-  if (line.customsCode) {
-    selected.push(
-      `<selectedItem><type>INPUT</type><name>${cdata(NAVERPAY_CUSTOMS_OPTION_NAME)}</name><value><id>${escapeXml(line.customsCode)}</id><text>${cdata(line.customsCode)}</text></value></selectedItem>`,
     );
   }
   return [
