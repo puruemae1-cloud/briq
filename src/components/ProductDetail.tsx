@@ -135,6 +135,28 @@ function SizePicker({
  * Product detail with optional bracelet resize + multi-image gallery.
  * Add-to-cart / buy-now use Server Actions.
  */
+const DUTY_INCLUDED = "관부가세가 포함된 제품입니다.";
+const DUTY_EXCLUDED = "관부가세가 미포함된 제품입니다.";
+
+function productDutyKind(description?: string): "in" | "out" | null {
+  if (!description) return null;
+  if (description.includes(DUTY_EXCLUDED)) return "out";
+  if (description.includes(DUTY_INCLUDED)) return "in";
+  return null;
+}
+
+function withoutDutyLine(description: string): string {
+  return description
+    .split("\n")
+    .filter((line) => {
+      const text = line.trim();
+      return text !== DUTY_INCLUDED && text !== DUTY_EXCLUDED;
+    })
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
 export function ProductDetail({
   product,
   colorId: colorIdProp,
@@ -523,9 +545,21 @@ export function ProductDetail({
       </div>
     ) : null;
 
+  const dutyKind = productDutyKind(product.descriptionKo);
+  const dutyNote =
+    dutyKind === "in" || dutyKind === "out" ? (
+      <p className={`product-duty-note product-duty-note--${dutyKind}`}>
+        {dutyKind === "in" ? DUTY_INCLUDED : DUTY_EXCLUDED}
+      </p>
+    ) : null;
+  const buyDescription = product.descriptionKo
+    ? withoutDutyLine(product.descriptionKo)
+    : "";
+
   const sizeBlock =
     hasSizes && sizeOptions.length > 0 && (selectedColor || isCw) ? (
       <div className="variant-block">
+        {dutyNote}
         <p className="variant-block__label">
           {sizeAxisLabel} · <strong>{selected?.size ?? "선택"}</strong>
           {selected && !selected.inStock ? (
@@ -639,9 +673,9 @@ export function ProductDetail({
             </p>
           ) : null}
 
-          {product.descriptionKo ? (
+          {buyDescription ? (
             <div className="product-detail__desc">
-              {product.descriptionKo
+              {buyDescription
                 .split(/\n\n+/)
                 .map((para) => para.trim())
                 .filter(Boolean)
@@ -669,6 +703,7 @@ export function ProductDetail({
             </div>
           ) : null}
 
+          {sizeBlock ? null : dutyNote}
           {optionBlocks}
 
           {!soldOut ? braceletBlock : null}

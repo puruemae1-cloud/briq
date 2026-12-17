@@ -96,9 +96,9 @@ def story(lines: list[str], duty_excluded: bool) -> tuple[str, list[str]]:
             continue
         paras.append(cleaned)
     duty = (
-        "블로그 기준 관부가세 미포함 가격입니다."
+        "관부가세가 미포함된 제품입니다."
         if duty_excluded
-        else "배송비 및 관부가세 모두 포함 상품입니다."
+        else "관부가세가 포함된 제품입니다."
     )
     return "\n".join([*paras, duty]), feats
 

@@ -6246,6 +6246,28 @@ body:has(.pdp-dock) .back-to-top {
   position: relative;
 }
 
+.product-duty-note {
+  margin: 0 0 0.85rem;
+  padding: 0.72rem 0.9rem;
+  border: 1px solid transparent;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.product-duty-note--in {
+  background: #eef3ea;
+  border-color: #c5d4b8;
+  color: #1c3a22;
+}
+
+.product-duty-note--out {
+  background: #f8efe4;
+  border-color: #e2c7a4;
+  color: #6d3d10;
+}
+
 .variant-block__label {
   margin: 0 0 0.75rem;
   padding: 0;
