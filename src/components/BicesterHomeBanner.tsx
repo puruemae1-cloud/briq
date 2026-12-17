@@ -48,7 +48,10 @@ export function BicesterHomeBanner() {
             <span className="look-banner__title-ko">영국 비스터빌리지아울렛</span>
           </h2>
           <p className="look-banner__support">
-            영국 아울렛 정품을 배송비와 관부가세 포함 가격으로 만나보세요.
+            <span className="look-banner__support-lead">
+              관부가세 포함 여부는 상품마다 다릅니다.
+            </span>
+            <span>각 상품 설명에서 확인해 주세요.</span>
           </p>
           <span className="look-banner__cta">비스터빌리지 쇼핑하러 가기</span>
         </div>

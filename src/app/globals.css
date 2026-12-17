@@ -2805,10 +2805,22 @@ body:has(.nav-drawer-toggle:checked) {
   color: rgba(247, 244, 236, 0.92);
 }
 
-.look-banner--flannels .look-banner__support,
-.look-banner--bicester .look-banner__support {
+.look-banner--flannels .look-banner__support {
   max-width: 38rem;
   white-space: nowrap;
+}
+
+.look-banner--bicester .look-banner__support {
+  max-width: 34rem;
+  white-space: normal;
+  display: grid;
+  gap: 0.18rem;
+  color: rgba(247, 244, 236, 0.92);
+}
+
+.look-banner--bicester .look-banner__support-lead {
+  color: #f7f4ec;
+  font-weight: 600;
 }
 
 @media (max-width: 899px) {
