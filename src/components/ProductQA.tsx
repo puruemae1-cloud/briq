@@ -100,7 +100,7 @@ export function ProductQA({
       const mailed = authorEmail ? " 답글이 등록되면 입력하신 이메일로 보내 드립니다." : "";
       setNotice(
         secret
-          ? `비밀 문의로 등록되었습니다. 다른 고객에게는 보이지 않고 Briq만 확인합니다.${mailed}`
+          ? `비밀 문의로 등록되었습니다. 내용은 Briq만 확인하고, 다른 고객에게는 문의가 있다는 사실만 표시됩니다.${mailed}`
           : `질문이 등록되었습니다. 이 페이지를 보는 누구나 확인할 수 있습니다.${mailed}`,
       );
     } catch {
@@ -184,7 +184,7 @@ export function ProductQA({
               checked={secret}
               onChange={(e) => setSecret(e.target.checked)}
             />
-            <span>비밀 문의로 남기기. 다른 고객에게는 보이지 않습니다.</span>
+            <span>비밀 문의로 남기기. 내용은 숨기고, 문의가 있다는 사실만 표시됩니다.</span>
           </label>
 
           <p className="engage-form__note">
@@ -216,7 +216,7 @@ export function ProductQA({
 
           {secret ? (
             <p className="engage-form__hint">
-              비밀 문의는 상품 페이지에 공개되지 않습니다. Briq만 확인합니다.
+              비밀 문의는 내용은 공개되지 않고, 등록 여부만 상품 페이지에 표시됩니다.
             </p>
           ) : null}
 
@@ -231,11 +231,13 @@ export function ProductQA({
           <li className="engage-empty">아직 등록된 문의가 없습니다.</li>
         ) : (
           list.map((item) => {
-            const shownEmail = item.authorEmail
-              ? isAdmin
-                ? item.authorEmail
-                : maskInquiryEmail(item.authorEmail)
-              : undefined;
+            const isPrivate = item.visibility === "private";
+            const shownEmail =
+              item.authorEmail && (!isPrivate || isAdmin)
+                ? isAdmin
+                  ? item.authorEmail
+                  : maskInquiryEmail(item.authorEmail)
+                : undefined;
             return (
             <li key={item.id} className="engage-item">
               <div className="engage-item__meta">
@@ -248,7 +250,7 @@ export function ProductQA({
                 <time dateTime={item.createdAt}>
                   {formatDate(item.createdAt)}
                 </time>
-                {isAdmin && item.visibility === "private" ? (
+                {isPrivate ? (
                   <span className="engage-pill">비밀</span>
                 ) : null}
               </div>
@@ -264,7 +266,7 @@ export function ProductQA({
                 <div className="engage-answer">
                   <p className="engage-answer__label">
                     Briq 답변
-                    {item.answeredBy ? ` · ${item.answeredBy}` : ""}
+                    {isAdmin && item.answeredBy ? ` · ${item.answeredBy}` : ""}
                   </p>
                   <p>{item.answer}</p>
                   {isAdmin ? (

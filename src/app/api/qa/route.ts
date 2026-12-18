@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { mailDocument, sendMail } from "@/lib/email";
 import { mailCustomerReply } from "@/lib/qa-reply-mail";
 import { addQa, answerQa, listQa } from "@/lib/qa-inbox";
-import { maskInquiryEmail } from "@/lib/qa-privacy";
+import { maskInquiryEmail, redactPrivateQaForPublic } from "@/lib/qa-privacy";
 import { isStaffRequest } from "@/lib/qa-staff";
 import type { QaItem, QaVisibility } from "@/lib/qa-store";
 import { getSiteUrl } from "@/lib/site";
@@ -10,9 +10,11 @@ import { getSiteUrl } from "@/lib/site";
 export const runtime = "nodejs";
 export const maxDuration = 30;
 
-function viewItem(item: QaItem, staff: boolean): QaItem | null {
+function viewItem(item: QaItem, staff: boolean): QaItem {
   const visibility: QaVisibility = item.visibility === "private" ? "private" : "public";
-  if (visibility === "private" && !staff) return null;
+  if (visibility === "private" && !staff) {
+    return redactPrivateQaForPublic({ ...item, visibility });
+  }
   return {
     id: item.id,
     productId: item.productId,
@@ -45,10 +47,7 @@ function cleanEmail(value: unknown): string | undefined | null {
 export async function GET(req: Request) {
   const staff = isStaffRequest(req);
   const productId = new URL(req.url).searchParams.get("productId")?.trim();
-  const items = (await listQa()).flatMap((item) => {
-    const view = viewItem(item, staff);
-    return view ? [view] : [];
-  });
+  const items = (await listQa()).map((item) => viewItem(item, staff));
   const filtered = productId
     ? items.filter((item) => item.productId === productId)
     : items;
@@ -125,10 +124,7 @@ export async function POST(req: Request) {
   });
 
   const staff = isStaffRequest(req);
-  const items = (await listQa()).flatMap((row) => {
-    const view = viewItem(row, staff);
-    return view ? [view] : [];
-  });
+  const items = (await listQa()).map((row) => viewItem(row, staff));
   return NextResponse.json({
     ok: true,
     item: viewItem(item, staff),
@@ -180,9 +176,6 @@ export async function PATCH(req: Request) {
     const mailed = await mailCustomerReply(updated, updated.answer);
     customerMail = mailed.ok ? { ok: true } : { ok: false, message: mailed.message };
   }
-  const items = (await listQa()).flatMap((row) => {
-    const view = viewItem(row, true);
-    return view ? [view] : [];
-  });
+  const items = (await listQa()).map((row) => viewItem(row, true));
   return NextResponse.json({ ok: true, item: viewItem(updated, true), items, customerMail });
 }
