@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T10:04:48Z",
+  "generatedAt": "2026-12-18T12:11:45Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-montblanc-13207507372",
-        "bo-dolce-gabbana-13956316110",
-        "bo-cp-company-13956316111",
-        "bo-ps-mens-floral-crew-m1r-555z-t02837"
+        "ps-signature-stripe-argyle-knit-sweater",
+        "ps-a-suit-to-travel-in-navy-wool-waistcoat-blue",
+        "ps-a-suit-to-travel-in-men-s-navy-drawstring-waist-wool-trousers",
+        "ps-a-suit-to-travel-in-women-s-slim-fit-navy-wool-trousers"
       ],
       "brands": [
-        "몽블랑",
-        "돌체앤가바나",
-        "씨피컴퍼니",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
         "paul-smith"
       ]
     },
@@ -113,12 +113,9 @@
       "bags"
     ],
     "paul-smith": [
-      "luxury"
-    ],
-    "돌체앤가바나": [
-      "luxury"
-    ],
-    "몽블랑": [
+      "luxury",
+      "luxury",
+      "luxury",
       "luxury"
     ],
     "보테가-베네타": [
@@ -126,9 +123,6 @@
       "shoes",
       "shoes",
       "shoes"
-    ],
-    "씨피컴퍼니": [
-      "luxury"
     ]
   },
   "overlaps": {},
