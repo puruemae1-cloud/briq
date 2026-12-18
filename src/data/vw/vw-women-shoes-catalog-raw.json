@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-20T21:54:33.092279+00:00",
+  "scrapedAt": "2026-12-18T19:09:44.891272+00:00",
   "brand": "Vivienne Westwood",
   "hub": "https://www.viviennewestwood.com/en-gb/women/shoes/",
   "family": "vw-women-shoes",
@@ -3330,6 +3330,386 @@
         "Shoes",
         "Trainers",
         "Hammerhead Trainer"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "74050002W-L0098--RADISH-RED",
+      "sku": "74050002W-L0098--RADISH-RED",
+      "title": "Elevated Ghillie Platform",
+      "gbpPrice": 1215.0,
+      "url": "https://www.viviennewestwood.com/en-us/women/shoes/platforms/elevated-ghillie-platform-radish-red/74050002W-L0098--RADISH-RED.html",
+      "leafId": "vw-women-platforms",
+      "leafLabel": "Platforms",
+      "leafLabelKo": "플랫폼",
+      "collections": [
+        "vivienne-westwood-shoes",
+        "vw-shoes",
+        "vw-women-shoes",
+        "vw-women-shoes-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Inspired by Scottish Highland regalia, our Elevated Ghille platforms reinterpret the classic ghillie brogue, offered with a croc-effect embossed motif across the design. The piece features a short, rounded front with signature cut-out accents, complete with long tassel laces that wrap around the ankle. Features internal embossingFit true to size, please take your normal sizeFinished with an open, tongue-less constructionPlatform height: 6.5cmHeel Height: 12.3cmArtisanal leather outsoleMade in Italy Code: 74050002W-L0098--RADISH-RED",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Inspired by Scottish Highland regalia, our Elevated Ghille platforms reinterpret the classic ghillie brogue, offered with a croc-effect embossed motif across the design. The piece features a short, rounded front with signature cut-out accents, complete with long tassel laces that wrap around the ankle.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features internal embossing</li><li>Fit true to size, please take your normal size</li><li>Finished with an open, tongue-less construction</li><li>Platform height: 6.5cm</li><li>Heel Height: 12.3cm</li><li>Artisanal leather outsole</li><li>Made in Italy</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">74050002W-L0098--RADISH-RED</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "Main material: 100% calf leather",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Main material: 100% calf leather</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Our shoes may have natural leather marks and variations, adding to their unique look.Print irregularities can also occur and are part of the product's character.Handle fabric and delicate materials with care. Avoid direct heat or sunlight to prevent fading.If shoes get wet, gently dry with a cloth, stuff with paper, and let them air dry away from heat sources.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Our shoes may have natural leather marks and variations, adding to their unique look.</li><li>Print irregularities can also occur and are part of the product's character.</li><li>Handle fabric and delicate materials with care. Avoid direct heat or sunlight to prevent fading.</li><li>If shoes get wet, gently dry with a cloth, stuff with paper, and let them air dry away from heat sources.</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "sizeStock": {},
+      "sizeGuideUrl": "/en-us/size-charts-assets/sizechart-womens-shoes.html",
+      "sizeChart": {
+        "id": "sizechart-womens-shoes",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "US/AUS",
+          "UK",
+          "EU"
+        ],
+        "rows": [
+          [
+            "225.84",
+            "4",
+            "2",
+            "34"
+          ],
+          [
+            "229.17",
+            "",
+            "",
+            "34.5"
+          ],
+          [
+            "232.50",
+            "5",
+            "2.5",
+            "35"
+          ],
+          [
+            "235.83",
+            "",
+            "",
+            "35.5"
+          ],
+          [
+            "239.16",
+            "6",
+            "3",
+            "36"
+          ],
+          [
+            "242.49",
+            "",
+            "",
+            "36.5"
+          ],
+          [
+            "245.82",
+            "7",
+            "4",
+            "37"
+          ],
+          [
+            "249.15",
+            "",
+            "",
+            "37.5"
+          ],
+          [
+            "252.48",
+            "8",
+            "5",
+            "38"
+          ],
+          [
+            "255.81",
+            "",
+            "",
+            "38.5"
+          ],
+          [
+            "259.14",
+            "8.5",
+            "6",
+            "39"
+          ],
+          [
+            "262.47",
+            "",
+            "",
+            "39.5"
+          ],
+          [
+            "265.80",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "269.13",
+            "",
+            "",
+            "40.5"
+          ],
+          [
+            "272.46",
+            "10",
+            "7.5/8",
+            "41"
+          ],
+          [
+            "275.79",
+            "",
+            "",
+            "41.5"
+          ],
+          [
+            "279.12",
+            "11",
+            "8",
+            "42"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/sizechart-womens-shoes.html"
+      },
+      "images": [
+        "/products/vw-pdp/74050002w-l0098-radish-red/1.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/2.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/3.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/4.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/5.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/6.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/7.jpg",
+        "/products/vw-pdp/74050002w-l0098-radish-red/8.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw75d7ae15/images/74050002W-L0098-_RADISH-RED_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwef16e3e3/images/74050002W-L0098-_RADISH-RED_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw96d29cf4/images/74050002W-L0098-_RADISH-RED_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwb5a1a976/images/74050002W-L0098-_RADISH-RED_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw3d962170/images/74050002W-L0098-_RADISH-RED_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw72d59d03/images/74050002W-L0098-_RADISH-RED_006_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw9936e8a8/images/74050002W-L0098-_RADISH-RED_007_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw1661ca6c/images/74050002W-L0098-_RADISH-RED_008_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Women",
+        "Shoes",
+        "Platforms",
+        "Elevated Ghillie Platform"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "74090009W-L00GL--BLACK",
+      "sku": "74090009W-L00GL--BLACK",
+      "title": "Paw Slingback",
+      "gbpPrice": 780.0,
+      "url": "https://www.viviennewestwood.com/en-us/women/shoes/platforms/paw-slingback-black/74090009W-L00GL--BLACK.html",
+      "leafId": "vw-women-platforms",
+      "leafLabel": "Platforms",
+      "leafLabelKo": "플랫폼",
+      "collections": [
+        "vivienne-westwood-shoes",
+        "vw-shoes",
+        "vw-women-shoes",
+        "vw-women-shoes-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Our Paw slingback shoes feature the house’s signature animal-shaped toe, drawing inspiration from the archival ‘Animal Toe’ shoes first introduced in the Spring-Summer 2002 ‘Summertime’ collection. This season, the distinctive shape has been reimagined in a sleek slingback silhouette, crafted in a supple black leather profile. Features a polished finish'Animal toe' shapeElastic slingback silhouetteSculptural heel designInsole brandingHeel height: 9cmMade in Italy Code: 74090009W-L00GL--BLACK",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Our Paw slingback shoes feature the house’s signature animal-shaped toe, drawing inspiration from the archival ‘Animal Toe’ shoes first introduced in the Spring-Summer 2002 ‘Summertime’ collection. This season, the distinctive shape has been reimagined in a sleek slingback silhouette, crafted in a supple black leather profile.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features a polished finish</li><li>'Animal toe' shape</li><li>Elastic slingback silhouette</li><li>Sculptural heel design</li><li>Insole branding</li><li>Heel height: 9cm</li><li>Made in Italy</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">74090009W-L00GL--BLACK</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "Main material: 100% calf leatherLining: 100% lambskin",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Main material: 100% calf leather</li><li>Lining: 100% lambskin</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Our shoes may have natural leather marks and variations, adding to their unique look.Print irregularities can also occur and are part of the product's character.Handle fabric and delicate materials with care. Avoid direct heat or sunlight to prevent fading.If shoes get wet, gently dry with a cloth, stuff with paper, and let them air dry away from heat sources.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Our shoes may have natural leather marks and variations, adding to their unique look.</li><li>Print irregularities can also occur and are part of the product's character.</li><li>Handle fabric and delicate materials with care. Avoid direct heat or sunlight to prevent fading.</li><li>If shoes get wet, gently dry with a cloth, stuff with paper, and let them air dry away from heat sources.</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "sizeStock": {},
+      "sizeGuideUrl": "/en-us/size-charts-assets/sizechart-womens-shoes.html",
+      "sizeChart": {
+        "id": "sizechart-womens-shoes",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "US/AUS",
+          "UK",
+          "EU"
+        ],
+        "rows": [
+          [
+            "225.84",
+            "4",
+            "2",
+            "34"
+          ],
+          [
+            "229.17",
+            "",
+            "",
+            "34.5"
+          ],
+          [
+            "232.50",
+            "5",
+            "2.5",
+            "35"
+          ],
+          [
+            "235.83",
+            "",
+            "",
+            "35.5"
+          ],
+          [
+            "239.16",
+            "6",
+            "3",
+            "36"
+          ],
+          [
+            "242.49",
+            "",
+            "",
+            "36.5"
+          ],
+          [
+            "245.82",
+            "7",
+            "4",
+            "37"
+          ],
+          [
+            "249.15",
+            "",
+            "",
+            "37.5"
+          ],
+          [
+            "252.48",
+            "8",
+            "5",
+            "38"
+          ],
+          [
+            "255.81",
+            "",
+            "",
+            "38.5"
+          ],
+          [
+            "259.14",
+            "8.5",
+            "6",
+            "39"
+          ],
+          [
+            "262.47",
+            "",
+            "",
+            "39.5"
+          ],
+          [
+            "265.80",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "269.13",
+            "",
+            "",
+            "40.5"
+          ],
+          [
+            "272.46",
+            "10",
+            "7.5/8",
+            "41"
+          ],
+          [
+            "275.79",
+            "",
+            "",
+            "41.5"
+          ],
+          [
+            "279.12",
+            "11",
+            "8",
+            "42"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/sizechart-womens-shoes.html"
+      },
+      "images": [
+        "/products/vw-pdp/74090009w-l00gl-black/1.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/2.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/3.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/4.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/5.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/6.jpg",
+        "/products/vw-pdp/74090009w-l00gl-black/7.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw5300d4f8/images/74090009W-L00GL-_BLACK_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwdaf08811/images/74090009W-L00GL-_BLACK_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwc3cae323/images/74090009W-L00GL-_BLACK_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwa7312a34/images/74090009W-L00GL-_BLACK_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwd0e02fca/images/74090009W-L00GL-_BLACK_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwd7f368a8/images/74090009W-L00GL-_BLACK_006_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw941bc29d/images/74090009W-L00GL-_BLACK_007_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Women",
+        "Shoes",
+        "Platforms",
+        "Paw Slingback"
       ],
       "categoryLabel": ""
     }
