@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T12:11:45Z",
+  "generatedAt": "2026-12-18T19:52:09Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "ps-signature-stripe-argyle-knit-sweater",
-        "ps-a-suit-to-travel-in-navy-wool-waistcoat-blue",
-        "ps-a-suit-to-travel-in-men-s-navy-drawstring-waist-wool-trousers",
-        "ps-a-suit-to-travel-in-women-s-slim-fit-navy-wool-trousers"
+        "gc-a009grxkfvz1078",
+        "gc-a00al6xkfwz4330",
+        "gc-a00amlzav7d1000",
+        "gc-a00avczav7a1000"
       ],
       "brands": [
-        "paul-smith",
-        "paul-smith",
-        "paul-smith",
-        "paul-smith"
+        "gucci",
+        "gucci",
+        "gucci",
+        "gucci"
       ]
     },
     "watches": {
@@ -46,30 +46,30 @@
     },
     "shoes": {
       "productIds": [
-        "bv-a009yhv5u221003",
-        "bv-a007byv6vc09063",
-        "bv-a009ygv7bb12782",
-        "bv-a007byv6vc09263"
+        "bs-belstaff-x-grenson-walton-boot-dark-brown",
+        "bs-belstaff-x-grenson-walton-boot-black",
+        "bs-belstaff-x-grenson-jack-boot-black",
+        "bs-belstaff-x-grenson-jack-boot-tan"
       ],
       "brands": [
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타"
+        "belstaff",
+        "belstaff",
+        "belstaff",
+        "belstaff"
       ]
     },
     "accessories": {
       "productIds": [
-        "ce-4s342cplb-38no",
-        "ce-4s342cplb-19sp",
-        "ce-4s342cplb-01av",
-        "ce-4s342cplb-19tr"
+        "bb-logo-cotton-nylon-socks",
+        "bb-city-check-slim-bifold-wallet",
+        "bb-rose-and-violet-blossom-small-candle",
+        "bb-check-cashmere-happy-scarf"
       ],
       "brands": [
-        "celine",
-        "celine",
-        "celine",
-        "celine"
+        "burberry",
+        "burberry",
+        "burberry",
+        "burberry"
       ]
     },
     "sports": {
@@ -88,7 +88,13 @@
     }
   },
   "brands": {
-    "celine": [
+    "belstaff": [
+      "shoes",
+      "shoes",
+      "shoes",
+      "shoes"
+    ],
+    "burberry": [
       "accessories",
       "accessories",
       "accessories",
@@ -106,23 +112,17 @@
       "sports",
       "sports"
     ],
-    "mulberry": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
-    ],
-    "paul-smith": [
+    "gucci": [
       "luxury",
       "luxury",
       "luxury",
       "luxury"
     ],
-    "보테가-베네타": [
-      "shoes",
-      "shoes",
-      "shoes",
-      "shoes"
+    "mulberry": [
+      "bags",
+      "bags",
+      "bags",
+      "bags"
     ]
   },
   "overlaps": {},
