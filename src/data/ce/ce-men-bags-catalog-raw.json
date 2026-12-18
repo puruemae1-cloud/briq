@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:23:54.229373+00:00",
+  "scrapedAt": "2026-12-18T18:03:18.004352+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/men/bags/?nav=E003-VIEW-ALL",
   "family": "ce-men-bags",
@@ -2295,7 +2295,7 @@
         "https://image.celine.com/asset/5349c2c0-02ef-406d-b0a4-43eb153dde69/118553GST-19SI_3_FALL25_M.jpg?V2",
         "https://image.celine.com/asset/4ef85d29-e977-49dc-901b-7b497d5dfeda/118553GST-19SI_4_FALL25_M.tif?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -2304,7 +2304,7 @@
         "LARGE BOSTON IN SUEDE CALFSKIN WAXED EFFECT"
       ],
       "categoryLabel": "TRAVEL BAGS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "118553GT7.07QI",

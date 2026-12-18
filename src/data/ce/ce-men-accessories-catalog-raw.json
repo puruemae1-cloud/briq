@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:25:46.996065+00:00",
+  "scrapedAt": "2026-12-18T18:05:13.393034+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/men/accessories/?nav=E007-VIEW-ALL",
   "family": "ce-men-accessories",
@@ -179,7 +179,7 @@
         },
         {
           "size": "95",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -722,7 +722,7 @@
         "https://image.celine.com/asset/e5791ae2-4cdd-432b-b1d1-b4a142f4f152/B10A73APD-GHI4-B10A96ATZ-36SI_4_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/07ab9391-5d7c-4947-8905-b46e587bd189/B10A73APD-GHI4-B10A96ATZ-36SI_5_WI26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -731,7 +731,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "B10CX3A01.38SI",
@@ -991,7 +991,7 @@
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -1372,7 +1372,7 @@
       "sizeStock": [
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -2472,7 +2472,7 @@
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -3446,7 +3446,7 @@
         },
         {
           "size": "90",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "95",
@@ -3729,7 +3729,7 @@
         "https://image.celine.com/asset/f87c9f2b-b963-475a-b1be-89b3f718d953/B10A33APC-38TA_5_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/41482bf6-adec-4917-afe2-e2f29992a8b7/B10A33APC-38TA_6_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -3738,7 +3738,7 @@
         "Reversible Strap 30 IN TAURILLON AND NATURAL CALFSKIN"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "80",
@@ -3762,7 +3762,7 @@
         },
         {
           "size": "105",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -4045,7 +4045,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "70",
@@ -4388,7 +4388,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
@@ -7506,7 +7506,7 @@
         "https://image.celine.com/asset/9b26852d-82a4-4912-9f65-63a576c8f1e6/AA0AG4U25-38NO_4_FALL25_M_V1.jpg?V2",
         "https://image.celine.com/asset/2759a686-8fa7-4894-8edf-f5916d5b605c/AA0AG4U25-38NO_5_FALL25_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -7515,7 +7515,7 @@
         "vivienne cap IN light gabardine"
       ],
       "categoryLabel": "HATS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",
@@ -7527,7 +7527,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -8008,7 +8008,7 @@
         "https://image.celine.com/asset/908b3f5a-e933-48bb-a3ce-b79dc2453cb5/AA0N64Y68-07EE_4_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/ec1b22d9-1000-4709-9274-c35b4d33711f/AA0N64Y68-07EE_5_FW26_M_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -8017,7 +8017,7 @@
         "richelieu cap IN light cotton twill"
       ],
       "categoryLabel": "HATS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "S",
