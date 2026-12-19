@@ -10,7 +10,8 @@ import { seoTitle } from "@/lib/site";
 /**
  * Naver snippets were leading with "FLANNELS (영국현지명품몰)", so the designer
  * and the price fell off the mobile title. Clicks stayed near 0.4% while
- * impressions climbed. Titles now lead with the price and the designer.
+ * impressions climbed. Titles lead with the product name. The price stays
+ * in the description, not in front of the name.
  */
 
 const MALL_BRAND = /flannels/i;
@@ -245,27 +246,6 @@ export function productShoppingFace(
   };
 }
 
-function shortLabel(face: ShoppingFace, nameKo: string): string {
-  const model = nameKo.trim() || face.name;
-  const noisy = /여성용|남성용|품번/.test(model);
-  if (!noisy && chars(model) <= 24) {
-    if (
-      face.brand &&
-      face.brand !== "Briq" &&
-      !mentions(model, face.brand) &&
-      chars(face.brand) + 1 + chars(model) <= 26
-    ) {
-      return `${face.brand} ${model}`;
-    }
-    return model;
-  }
-  if (face.brand && face.brand !== "Briq" && face.garment) {
-    return `${face.brand} ${face.garment}`;
-  }
-  if (face.brand && face.brand !== "Briq") return face.brand;
-  return [...model].slice(0, 18).join("");
-}
-
 export function productSearchSnippet(product: Product) {
   const face = productShoppingFace(product);
   const nameKo = (product.nameKo || product.name || "").trim();
@@ -278,8 +258,9 @@ export function productSearchSnippet(product: Product) {
   const salePct = productSalePercent(product);
   const discount = salePct != null && salePct >= 15 ? salePct : null;
   const priceLabel = price > 0 ? formatKrw(price) : "";
-  const label = shortLabel(face, nameKo);
-  let left = [priceLabel, label].filter(Boolean).join(" ");
+  // Tab and search titles lead with the product name. Price stays in the
+  // description and on the page, not in front of the name.
+  let left = searchName;
   if (discount) {
     const withSale = `${left} ${discount}%할인`;
     if (chars(withSale) <= 42) left = withSale;

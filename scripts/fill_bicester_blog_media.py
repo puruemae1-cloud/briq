@@ -16,7 +16,8 @@ Size chips are sellable options only. A note under the size line (배송, 착용
 충전재, 사이즈 확인 안내) stays in the description and is not an option.
 
 Card thumbnails are always 1600×2000 (4:5), the catalog frame. Gallery and
-detail-body photos keep their original crop.
+detail-body photos keep the blog file: same pixels, no second JPEG compress.
+The product page must not stretch those photos past their own width.
 
   python3 scripts/fill_bicester_blog_media.py
   python3 scripts/fill_bicester_blog_media.py --sink-only
@@ -56,7 +57,7 @@ def lines_of(raw: str) -> list[str]:
 
 
 def image_urls(raw: str) -> list[str]:
-    """Every content photo, including fileSize 0 official-site stills."""
+    """Every content photo, using the URL the blog itself displays."""
     body = raw[raw.find("se-main-container") :] if "se-main-container" in raw else raw
     parts = re.split(r'<div class="se-component ', body)
     urls: list[str] = []
@@ -64,10 +65,19 @@ def image_urls(raw: str) -> list[str]:
         kind = part.split('"', 1)[0]
         if "se-image" not in kind:
             continue
-        match = re.search(r'https://(?:post|blog)files\.pstatic\.net/[^"\\?]+', part)
-        if not match:
-            continue
-        url = match.group(0)
+        lazy = re.search(
+            r'data-lazy-src="(https://(?:post|blog)files\.pstatic\.net/[^"]+)"',
+            part,
+        )
+        if lazy:
+            url = lazy.group(1)
+        else:
+            match = re.search(r'https://(?:post|blog)files\.pstatic\.net/[^"\\?\s]+', part)
+            if not match:
+                continue
+            url = match.group(0) + "?type=w773"
+        if "w80_blur" in url:
+            url = url.split("?")[0] + "?type=w773"
         if url not in urls:
             urls.append(url)
     return urls
@@ -104,27 +114,41 @@ def story(lines: list[str], duty_excluded: bool) -> tuple[str, list[str]]:
 
 
 def save_jpg(url: str, dest: Path) -> tuple[bool, str]:
-    big = url.split("?")[0] + "?type=w2000"
+    """Keep the blog file. Do not shrink it or recompress a JPEG."""
+    candidates = [url]
+    bare = url.split("?")[0]
+    if "?type=w773" not in url:
+        candidates.append(bare + "?type=w773")
+    if bare not in candidates:
+        candidates.append(bare)
     last = "download failed"
     for attempt in range(2):
-        try:
-            response = requests.get(
-                big,
-                impersonate="chrome",
-                timeout=50,
-                headers={"Referer": "https://blog.naver.com/"},
-            )
-            response.raise_for_status()
-            image = Image.open(BytesIO(response.content)).convert("RGB")
-            if max(image.size) < 280:
-                return False, "tiny"
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            image.save(dest, format="JPEG", quality=82, optimize=True, progressive=True)
-            return True, "ok"
-        except Exception as exc:
-            last = f"{exc.__class__.__name__}"
-            if attempt == 0:
-                continue
+        for candidate in candidates:
+            try:
+                response = requests.get(
+                    candidate,
+                    impersonate="chrome",
+                    timeout=50,
+                    headers={"Referer": "https://blog.naver.com/"},
+                )
+                response.raise_for_status()
+                data = response.content
+                image = Image.open(BytesIO(data))
+                image.load()
+                if max(image.size) < 280:
+                    return False, "tiny"
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                if image.format == "JPEG" and image.mode in ("RGB", "L"):
+                    dest.write_bytes(data)
+                else:
+                    image.convert("RGB").save(
+                        dest, format="JPEG", quality=95, optimize=True
+                    )
+                return True, "ok"
+            except Exception as exc:
+                last = f"{exc.__class__.__name__}"
+        if attempt == 0:
+            continue
     return False, last
 
 

@@ -7928,9 +7928,20 @@ body:has(.pdp-dock) .back-to-top {
 
 .product-blog-detail__img {
   display: block;
-  width: min(100%, 960px);
+  width: auto;
+  max-width: 100%;
   height: auto;
   margin: 0 auto 0.85rem;
+}
+
+/* Blog photos are often narrower than the gallery. Do not stretch them
+   past the pixels the blog itself shows. */
+.product-page--blog .product-frame--detail .product-frame__img,
+.product-page--blog .product-gallery-thumbs .product-frame__img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
 }
 
 @media (min-width: 900px) {

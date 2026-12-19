@@ -594,6 +594,8 @@ export function ProductDetail({
   return (
     <div
       className={`product-page${soldOut ? " product-page--sold-out" : ""}${
+        blogDetail ? " product-page--blog" : ""
+      }${
         chPackshotZoom ? " product-page--ch-packshot-zoom" : ""
       }${chPackshotZoomPc ? " product-page--ch-packshot-zoom-pc" : ""}`}
     >
