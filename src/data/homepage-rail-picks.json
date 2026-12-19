@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T19:52:09Z",
+  "generatedAt": "2026-12-19T08:36:03Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "gc-a009grxkfvz1078",
-        "gc-a00al6xkfwz4330",
-        "gc-a00amlzav7d1000",
-        "gc-a00avczav7a1000"
+        "al-w019ed-10106",
+        "al-w058pd-5",
+        "al-w126lb-8113",
+        "al-w009da-10365"
       ],
       "brands": [
-        "gucci",
-        "gucci",
-        "gucci",
-        "gucci"
+        "all-saints",
+        "all-saints",
+        "all-saints",
+        "all-saints"
       ]
     },
     "watches": {
@@ -32,44 +32,44 @@
     },
     "bags": {
       "productIds": [
-        "mb-xl-delilah",
-        "mb-woven-tote",
-        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
-        "mb-tree-tote-raffia"
+        "vw-4e010002-w00wg-burnt-orange",
+        "vw-4a02000eu-w01qr-black",
+        "vw-4d03000ju-l00bx-black",
+        "vw-4d01000su-j00cc-black-red"
+      ],
+      "brands": [
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood"
+      ]
+    },
+    "shoes": {
+      "productIds": [
+        "ce-352193676c-38no",
+        "ce-352213886c-36ps",
+        "ce-352203886c-36ps",
+        "ce-366415268c-11vy"
+      ],
+      "brands": [
+        "celine",
+        "celine",
+        "celine",
+        "celine"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "mb-zipped-trinket-pouch",
+        "mb-zipped-flat-pouch",
+        "mb-zipped-credit-card-slip",
+        "mb-xs-leather-dog-collar"
       ],
       "brands": [
         "mulberry",
         "mulberry",
         "mulberry",
         "mulberry"
-      ]
-    },
-    "shoes": {
-      "productIds": [
-        "bs-belstaff-x-grenson-walton-boot-dark-brown",
-        "bs-belstaff-x-grenson-walton-boot-black",
-        "bs-belstaff-x-grenson-jack-boot-black",
-        "bs-belstaff-x-grenson-jack-boot-tan"
-      ],
-      "brands": [
-        "belstaff",
-        "belstaff",
-        "belstaff",
-        "belstaff"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "bb-logo-cotton-nylon-socks",
-        "bb-city-check-slim-bifold-wallet",
-        "bb-rose-and-violet-blossom-small-candle",
-        "bb-check-cashmere-happy-scarf"
-      ],
-      "brands": [
-        "burberry",
-        "burberry",
-        "burberry",
-        "burberry"
       ]
     },
     "sports": {
@@ -88,17 +88,17 @@
     }
   },
   "brands": {
-    "belstaff": [
+    "all-saints": [
+      "luxury",
+      "luxury",
+      "luxury",
+      "luxury"
+    ],
+    "celine": [
       "shoes",
       "shoes",
       "shoes",
       "shoes"
-    ],
-    "burberry": [
-      "accessories",
-      "accessories",
-      "accessories",
-      "accessories"
     ],
     "christopher-ward": [
       "watches",
@@ -112,13 +112,13 @@
       "sports",
       "sports"
     ],
-    "gucci": [
-      "luxury",
-      "luxury",
-      "luxury",
-      "luxury"
-    ],
     "mulberry": [
+      "accessories",
+      "accessories",
+      "accessories",
+      "accessories"
+    ],
+    "vivienne-westwood": [
       "bags",
       "bags",
       "bags",
