@@ -14,11 +14,11 @@ import json
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from io import BytesIO
 from pathlib import Path
 
 from curl_cffi import requests
-from PIL import Image
+
+from blog_photo_bytes import download_blog_photo, save_blog_photo
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -73,41 +73,22 @@ def fetch_post(log: str) -> str:
 
 
 def download(url: str) -> bytes:
-    last = None
-    candidates = [url]
-    bare = url.split("?")[0]
-    if bare + "?type=w773" not in candidates:
-        candidates.append(bare + "?type=w773")
-    # Some blogfiles originals 404 on ?type=w773 and only open as the bare file.
-    if bare not in candidates:
-        candidates.append(bare)
-    for candidate in candidates:
-        try:
-            response = requests.get(
-                candidate,
-                impersonate="chrome",
-                timeout=50,
-                headers={"Referer": "https://blog.naver.com/"},
-            )
-            response.raise_for_status()
-            data = response.content
-            image = Image.open(BytesIO(data))
-            image.load()
-            if max(image.size) < 80:
-                raise RuntimeError("tiny")
-            return data
-        except Exception as exc:
-            last = exc
-    raise RuntimeError(str(last))
+    return download_blog_photo(url)
 
 
 def save_blog_bytes(data: bytes, dest: Path) -> None:
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    image = Image.open(BytesIO(data))
-    if image.format == "JPEG" and image.mode in ("RGB", "L"):
-        dest.write_bytes(data)
-        return
-    image.convert("RGB").save(dest, format="JPEG", quality=95, optimize=True)
+    save_blog_photo(data, dest)
+
+
+def gallery_names(product: dict) -> list[str]:
+    names: list[str] = []
+    for rel in [*(product.get("images") or []), *(product.get("sizeChartImages") or [])]:
+        name = Path(rel).name
+        if name.startswith("thumb-"):
+            continue
+        if name not in names:
+            names.append(name)
+    return names
 
 
 def main() -> None:
@@ -128,15 +109,11 @@ def main() -> None:
         urls = blog_photo_urls(raw)
         folder = PUBLIC / product["id"]
         # Keep catalog order. Blog order matches the numbered gallery files.
-        names = []
-        for rel in [*(product.get("images") or []), *(product.get("sizeChartImages") or [])]:
-            name = Path(rel).name
-            if name.startswith("thumb-"):
-                continue
-            if name not in names:
-                names.append(name)
-        if len(urls) < len(names):
-            print("fewer blog photos", product["id"], len(urls), len(names), flush=True)
+        names = gallery_names(product)
+        if len(urls) != len(names):
+            print("blog photo count", product["id"], len(urls), len(names), flush=True)
+            missing_html += 1
+            continue
         for index, name in enumerate(names):
             if index >= len(urls):
                 break
@@ -168,8 +145,8 @@ def main() -> None:
                 print("FAIL", dest.parent.name, dest.name, why, flush=True)
             if done % 40 == 0:
                 print(f"  {done}/{len(jobs)}", flush=True)
-    print("wrote", wrote, "failed", failed)
-    if failed:
+    print("wrote", wrote, "failed", failed, "post-fail", missing_html)
+    if failed or missing_html:
         sys.exit(1)
 
 

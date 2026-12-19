@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Fail if a Bicester detail photo is not the file the blog shows.
+
+Card thumbs stay on the 4:5 files. Gallery and detail JPEGs must match the
+blog display bytes. A leftover numbered photo that the blog no longer shows
+is also a failure.
+
+  python3 scripts/verify_bicester_blog_photos.py
+  python3 scripts/verify_bicester_blog_photos.py --ids bo-lacoste-13955890551
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from io import BytesIO
+from pathlib import Path
+
+from curl_cffi import requests
+from PIL import Image
+
+from blog_photo_bytes import download_blog_photo
+
+ROOT = Path(__file__).resolve().parents[1]
+CAT = ROOT / "src/data/bo/bo-catalog.json"
+PUBLIC = ROOT / "public/products/bo-pdp"
+
+
+def log_no(product: dict) -> str | None:
+    match = re.search(r"(\d+)$", product.get("sourceUrl") or "")
+    return match.group(1) if match else None
+
+
+def blog_photo_urls(raw: str) -> list[str]:
+    body = raw[raw.find("se-main-container") :] if "se-main-container" in raw else raw
+    parts = re.split(r'<div class="se-component ', body)
+    urls: list[str] = []
+    for part in parts[1:]:
+        kind = part.split('"', 1)[0]
+        if "se-image" not in kind:
+            continue
+        lazy = re.search(
+            r'data-lazy-src="(https://(?:post|blog)files\.pstatic\.net/[^"]+)"',
+            part,
+        )
+        if lazy:
+            url = lazy.group(1)
+        else:
+            match = re.search(
+                r'https://(?:post|blog)files\.pstatic\.net/[^"\\?\s]+',
+                part,
+            )
+            if not match:
+                continue
+            url = match.group(0) + "?type=w773"
+        if "w80_blur" in url:
+            url = url.split("?")[0] + "?type=w773"
+        if url not in urls:
+            urls.append(url)
+    return urls
+
+
+def fetch_post(log: str) -> str:
+    url = f"https://blog.naver.com/PostView.naver?blogId=europenewlove&logNo={log}"
+    response = requests.get(
+        url,
+        impersonate="chrome",
+        timeout=40,
+        headers={"Referer": "https://blog.naver.com/"},
+    )
+    response.raise_for_status()
+    return response.text
+
+
+def gallery_names(product: dict) -> list[str]:
+    names: list[str] = []
+    for rel in [*(product.get("images") or []), *(product.get("sizeChartImages") or [])]:
+        name = Path(rel).name
+        if name.startswith("thumb-"):
+            continue
+        if name not in names:
+            names.append(name)
+    return names
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ids", nargs="*", default=[])
+    args = parser.parse_args()
+    wanted = set(args.ids)
+    catalog = json.loads(CAT.read_text())
+    jobs: list[tuple[str, Path, str]] = []
+    problems = 0
+    for product in catalog:
+        if wanted and product["id"] not in wanted:
+            continue
+        number = log_no(product)
+        if not number or "blog.naver.com" not in (product.get("sourceUrl") or ""):
+            continue
+        try:
+            urls = blog_photo_urls(fetch_post(number))
+        except Exception as exc:
+            print("FAIL post", product["id"], exc.__class__.__name__)
+            problems += 1
+            continue
+        names = gallery_names(product)
+        if len(urls) != len(names):
+            print("COUNT", product["id"], "blog", len(urls), "catalog", len(names))
+            problems += 1
+        folder = PUBLIC / product["id"]
+        for index, name in enumerate(names):
+            if index >= len(urls):
+                break
+            jobs.append((urls[index], folder / name, product["id"]))
+
+    def check(job: tuple[str, Path, str]) -> str | None:
+        url, dest, pid = job
+        if not dest.is_file():
+            return f"MISSING {pid} {dest.name}"
+        blog = download_blog_photo(url)
+        saved = dest.read_bytes()
+        blog_image = Image.open(BytesIO(blog))
+        saved_image = Image.open(BytesIO(saved))
+        if blog_image.format == "JPEG" and blog_image.mode in ("RGB", "L"):
+            if saved != blog:
+                return f"BYTES {pid} {dest.name} saved={len(saved)} blog={len(blog)}"
+            return None
+        if saved_image.size != blog_image.size:
+            return f"SIZE {pid} {dest.name} saved={saved_image.size} blog={blog_image.size}"
+        return None
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = [pool.submit(check, job) for job in jobs]
+        for future in as_completed(futures):
+            problem = future.result()
+            if problem:
+                print(problem)
+                problems += 1
+    print("checked", len(jobs), "problems", problems)
+    if problems:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

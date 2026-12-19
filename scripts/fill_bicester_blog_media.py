@@ -30,11 +30,12 @@ import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from io import BytesIO
 from pathlib import Path
 
 from curl_cffi import requests
 from PIL import Image
+
+from blog_photo_bytes import download_blog_photo, save_blog_photo
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -114,42 +115,13 @@ def story(lines: list[str], duty_excluded: bool) -> tuple[str, list[str]]:
 
 
 def save_jpg(url: str, dest: Path) -> tuple[bool, str]:
-    """Keep the blog file. Do not shrink it or recompress a JPEG."""
-    candidates = [url]
-    bare = url.split("?")[0]
-    if "?type=w773" not in url:
-        candidates.append(bare + "?type=w773")
-    if bare not in candidates:
-        candidates.append(bare)
-    last = "download failed"
-    for attempt in range(2):
-        for candidate in candidates:
-            try:
-                response = requests.get(
-                    candidate,
-                    impersonate="chrome",
-                    timeout=50,
-                    headers={"Referer": "https://blog.naver.com/"},
-                )
-                response.raise_for_status()
-                data = response.content
-                image = Image.open(BytesIO(data))
-                image.load()
-                if max(image.size) < 280:
-                    return False, "tiny"
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                if image.format == "JPEG" and image.mode in ("RGB", "L"):
-                    dest.write_bytes(data)
-                else:
-                    image.convert("RGB").save(
-                        dest, format="JPEG", quality=95, optimize=True
-                    )
-                return True, "ok"
-            except Exception as exc:
-                last = f"{exc.__class__.__name__}"
-        if attempt == 0:
-            continue
-    return False, last
+    """Keep the blog display file. Do not shrink it or recompress a JPEG."""
+    try:
+        save_blog_photo(download_blog_photo(url), dest)
+    except Exception as exc:
+        why = str(exc) if str(exc) == "tiny" else exc.__class__.__name__
+        return False, why
+    return True, "ok"
 
 
 def log_no(product: dict) -> str | None:
