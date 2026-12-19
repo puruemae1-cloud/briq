@@ -324,6 +324,15 @@ const SEO_BRANDS_BY_SLUG: Record<string, SeoBrand> = {
     keywords: ["갈빈그린", "Galvin Green"],
     blurb: "갈빈 그린 골프웨어를 Briq에서 쇼핑하세요.",
   },
+  "golden-goose": {
+    slug: "golden-goose",
+    nameEn: "Golden Goose",
+    nameKo: "골든구스",
+    shopHref: "/shop?category=shoes&sub=golden-goose",
+    keywords: ["골든구스", "Golden Goose", "볼스타", "골든구스 스니커즈"],
+    blurb:
+      "골든구스 볼스타 리미티드 에디션을 관부가세·항공배송 포함 가격으로 만나보세요.",
+  },
   burberry: {
     slug: "burberry",
     nameEn: "Burberry",

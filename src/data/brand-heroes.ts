@@ -72,7 +72,8 @@ export type BrandKey =
   | "flannels"
   | "moncler-shoes"
   | "moncler-accessories"
-  | "mismo";
+  | "mismo"
+  | "golden-goose";
 
 export type BrandHeroDef = {
   key: BrandKey;
@@ -453,6 +454,13 @@ export const brandHeroes: Record<BrandKey, BrandHeroDef> = {
     images: [
       "/products/bm-pdp/supermarine-43mm-full-ceramic-deep-blue-leather-strap-watch/1.jpg",
     ],
+  },
+  "golden-goose": {
+    key: "golden-goose",
+    nameEn: "Golden Goose",
+    nameKo: "골든구스",
+    logoSrc: "/brands/golden-goose.svg",
+    images: ["/products/gd-pdp/ball-star-ltd-snake/1.jpg"],
   },
   "norqain": {
     key: "norqain",
@@ -942,6 +950,10 @@ export const brandRootToKey: Record<string, BrandKey> = {
   golf: "galvin-green",
   "christopher-ward": "christopher-ward",
   bremont: "bremont",
+  "golden-goose": "golden-goose",
+  "gd-shoes": "golden-goose",
+  "gd-shoes-men": "golden-goose",
+  "gd-shoes-women": "golden-goose",
   "bm-supermarine": "bremont",
   "bm-pilot": "bremont",
   "bm-field": "bremont",

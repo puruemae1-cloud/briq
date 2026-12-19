@@ -1654,7 +1654,11 @@ export type SubcategoryId =
   | "mc-w-acc-sunglasses"
   | "mc-w-acc-perfume"
   | "mc-w-acc-helmets"
-  | "mc-w-acc-bags";
+  | "mc-w-acc-bags"
+  | "golden-goose"
+  | "gd-shoes"
+  | "gd-shoes-men"
+  | "gd-shoes-women";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -5809,6 +5813,10 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "mc-women-rtw": [...MC_W_RTW_LEAF_IDS],
   "mc-women-grenoble": [...MC_W_GREN_LEAF_IDS],
   "moncler-shoes": ["mc-shoes-men", ...MC_SHOE_LEAF_IDS, "mc-shoes-women", ...MC_W_SHOE_LEAF_IDS],
+  "golden-goose": ["gd-shoes", "gd-shoes-men", "gd-shoes-women"],
+  "gd-shoes": ["gd-shoes"],
+  "gd-shoes-men": ["gd-shoes"],
+  "gd-shoes-women": ["gd-shoes"],
   "mc-shoes-men": [...MC_SHOE_LEAF_IDS],
   "mc-shoes-women": [...MC_W_SHOE_LEAF_IDS],
   "moncler-accessories": ["mc-acc-men", ...MC_ACC_LEAF_IDS, "mc-acc-women", ...MC_W_ACC_LEAF_IDS],
@@ -8398,6 +8406,25 @@ export const navCategories: NavCategory[] = [
     labelKo: "슈즈",
     href: "/shop?category=shoes",
     children: [
+      {
+        id: "golden-goose",
+        labelKo: "골든구스",
+        href: "/shop?category=shoes&sub=golden-goose",
+        children: [
+          {
+            id: "gd-shoes-men",
+            labelKo: "남성용",
+            href: "/shop?category=shoes&sub=gd-shoes-men",
+            navLeaf: true,
+          },
+          {
+            id: "gd-shoes-women",
+            labelKo: "여성용",
+            href: "/shop?category=shoes&sub=gd-shoes-women",
+            navLeaf: true,
+          },
+        ],
+      },
       {
         id: "moncler-shoes",
         labelKo: "몽클레어",
