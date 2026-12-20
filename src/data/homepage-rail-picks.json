@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-19T08:36:03Z",
+  "generatedAt": "2026-12-20T05:43:11Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "al-w019ed-10106",
-        "al-w058pd-5",
-        "al-w126lb-8113",
-        "al-w009da-10365"
+        "bo-tods-13825962818",
+        "bo-tods-13116903979",
+        "bo-tods-11383726698",
+        "bo-tods-12432396957"
       ],
       "brands": [
-        "all-saints",
-        "all-saints",
-        "all-saints",
-        "all-saints"
+        "토즈",
+        "토즈",
+        "토즈",
+        "토즈"
       ]
     },
     "watches": {
@@ -32,44 +32,44 @@
     },
     "bags": {
       "productIds": [
-        "vw-4e010002-w00wg-burnt-orange",
-        "vw-4a02000eu-w01qr-black",
-        "vw-4d03000ju-l00bx-black",
-        "vw-4d01000su-j00cc-black-red"
-      ],
-      "brands": [
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood"
-      ]
-    },
-    "shoes": {
-      "productIds": [
-        "ce-352193676c-38no",
-        "ce-352213886c-36ps",
-        "ce-352203886c-36ps",
-        "ce-366415268c-11vy"
-      ],
-      "brands": [
-        "celine",
-        "celine",
-        "celine",
-        "celine"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "mb-zipped-trinket-pouch",
-        "mb-zipped-flat-pouch",
-        "mb-zipped-credit-card-slip",
-        "mb-xs-leather-dog-collar"
+        "mb-soft-amberley-satchel",
+        "mb-marlborough",
+        "mb-xl-delilah",
+        "mb-woven-tote"
       ],
       "brands": [
         "mulberry",
         "mulberry",
         "mulberry",
         "mulberry"
+      ]
+    },
+    "shoes": {
+      "productIds": [
+        "al-w149ff-5",
+        "al-w116fc-4068",
+        "al-w119fb-5571",
+        "al-w138ff-4061"
+      ],
+      "brands": [
+        "all-saints",
+        "all-saints",
+        "all-saints",
+        "all-saints"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "vw-3g01003p-c006f-flag",
+        "vw-1f020001-w012o-giant-mac-andy-blue",
+        "vw-3101000h-c006d-sex",
+        "vw-8102002b-j009m-black"
+      ],
+      "brands": [
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood"
       ]
     },
     "sports": {
@@ -89,12 +89,6 @@
   },
   "brands": {
     "all-saints": [
-      "luxury",
-      "luxury",
-      "luxury",
-      "luxury"
-    ],
-    "celine": [
       "shoes",
       "shoes",
       "shoes",
@@ -113,16 +107,22 @@
       "sports"
     ],
     "mulberry": [
+      "bags",
+      "bags",
+      "bags",
+      "bags"
+    ],
+    "vivienne-westwood": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
     ],
-    "vivienne-westwood": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
+    "토즈": [
+      "luxury",
+      "luxury",
+      "luxury",
+      "luxury"
     ]
   },
   "overlaps": {},
