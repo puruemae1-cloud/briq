@@ -81,6 +81,10 @@ BRANDS = [
     ("리저브드", "reserved"),
     ("더 잭슨스", "the-jacksons"),
     ("잭슨스", "the-jacksons"),
+    ("이자벨마랑", "isabel-marant"),
+    ("이자벨 마랑", "isabel-marant"),
+    ("클락스", "clarks"),
+    ("디젤", "diesel"),
 ]
 
 SIZE_TOKEN = re.compile(
@@ -104,7 +108,9 @@ def fetch(url: str) -> str:
 
 def post_list() -> list[dict]:
     rows = []
-    for page in range(1, 20):
+    # Catalog already holds more posts than the old 450-row cap, so keep
+    # paging until the feed ends or every uploaded log is in view.
+    for page in range(1, 80):
         url = (
             "https://m.blog.naver.com/api/blogs/europenewlove/post-list"
             f"?categoryNo=0&itemCount=30&page={page}"
@@ -114,7 +120,7 @@ def post_list() -> list[dict]:
         if not items:
             break
         rows.extend(items)
-        if len(rows) >= 450:
+        if len(rows) >= 2400:
             break
     return rows
 
@@ -210,6 +216,18 @@ def gender_of(name: str) -> str:
     return "bicester-unisex"
 
 
+def _price_in(text: str) -> int | None:
+    """Read 229,000원 or 71만원 / 145만 원 from a short blog window."""
+    compact = re.sub(r"\s+", "", text)
+    man = re.search(r"(\d+(?:\.\d+)?)만(?:원)?", compact)
+    if man:
+        return int(round(float(man.group(1)) * 10_000))
+    won = re.search(r"([\d,]+)원", compact)
+    if won:
+        return int(won.group(1).replace(",", ""))
+    return None
+
+
 def blog_price(lines: list[str]) -> int | None:
     found = None
     for index, line in enumerate(lines):
@@ -219,11 +237,13 @@ def blog_price(lines: list[str]) -> int | None:
             or "판매가" in line
             or "모든비용" in compact
             or re.fullmatch(r"[\d,]+원", compact)
+            or re.fullmatch(r"\d+(?:\.\d+)?만원", compact)
         ):
-            window = " ".join(lines[index : index + 2])
-            match = re.search(r"([\d,]+)\s*원", window)
-            if match:
-                found = int(match.group(1).replace(",", ""))
+            # Price can sit two lines below 가격 / 모든비용 포함.
+            window = " ".join(lines[index : index + 4])
+            parsed = _price_in(window)
+            if parsed:
+                found = parsed
     return found
 
 
@@ -299,12 +319,13 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
             mode = False
             continue
         if (
-            compact in {"사이즈", "사이즈:", "사이즈：", "구매가능사이즈"}
+            compact in {"사이즈", "사이즈:", "사이즈：", "구매가능사이즈", "국내배송사이즈"}
             or line.startswith("사이즈")
             or line.startswith("구매가능사이즈")
+            or line.startswith("국내배송사이즈")
         ):
             mode = True
-            rest = re.sub(r"^(?:구매가능)?사이즈\s*[:：]?\s*", "", line).strip()
+            rest = re.sub(r"^(?:구매가능|국내배송)?사이즈\s*[:：]?\s*", "", line).strip()
             if rest:
                 sizes.extend(split_sizes(rest))
             continue
@@ -431,9 +452,9 @@ def story(lines: list[str], excluded: bool) -> tuple[str, list[str]]:
         if line.startswith("가격") or "briq.kr" in line or "브릭" in line:
             continue
         compact = re.sub(r"\s+", "", line)
-        if re.fullmatch(r"[\d,]+원", compact):
+        if re.fullmatch(r"[\d,]+원", compact) or re.fullmatch(r"\d+(?:\.\d+)?만원", compact):
             continue
-        if "관부가세" in line or "배송비" in line or "추가비용" in line:
+        if "관부가세" in line or "배송비" in line or "추가비용" in line or "모든비용" in line:
             continue
         if line.startswith(("사이즈", "색상", "소재", "상품코드")):
             cleaned = line.rstrip("✨").strip()
