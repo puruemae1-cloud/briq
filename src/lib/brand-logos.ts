@@ -33,6 +33,7 @@ const FAMILY_DISPLAY: Record<string, string> = {
   mulberry: "Mulberry",
   mismo: "Mismo",
   "galvin-green": "Galvin Green",
+  "golden-goose": "Golden Goose",
   prada: "Prada",
   "all-saints": "AllSaints",
   moncler: "Moncler",
@@ -68,6 +69,7 @@ const FAMILY_LOGO: Record<string, string> = {
   "vivienne-westwood": "/brands/vivienne-westwood.svg",
   mulberry: "/brands/mulberry.svg",
   "galvin-green": "/brands/galvin-green.svg",
+  "golden-goose": "/brands/golden-goose.svg",
   prada: "/brands/prada.svg",
   "all-saints": "/brands/all-saints.svg",
 };
@@ -110,6 +112,13 @@ export function brandLogoSrcForNavId(id: string): string | null {
   }
   if (x === "galvin-green" || x.startsWith("galvin-green") || x.startsWith("gg-")) {
     return FAMILY_LOGO["galvin-green"];
+  }
+  if (
+    x === "golden-goose" ||
+    x.startsWith("golden-goose") ||
+    x.startsWith("gd-")
+  ) {
+    return FAMILY_LOGO["golden-goose"];
   }
 
   const family = navBrandFamily(id);

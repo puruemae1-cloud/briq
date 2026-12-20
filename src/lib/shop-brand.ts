@@ -46,6 +46,7 @@ const PREFIX_RULES: { re: RegExp; key: BrandKey }[] = [
   { re: /^(ps-|paul-smith)/i, key: "paul-smith" },
   { re: /^(belstaff-shoes|bs-shoes)/i, key: "belstaff-shoes" },
   { re: /^(bs-|belstaff)/i, key: "belstaff" },
+  { re: /^(gd-|golden-goose)/i, key: "golden-goose" },
   { re: /^(gg-|galvin)/i, key: "galvin-green" },
   { re: /^(cw-|christopher-ward)/i, key: "christopher-ward" },
   { re: /^(bm-|bremont)/i, key: "bremont" },
