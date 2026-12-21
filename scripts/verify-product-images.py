@@ -53,6 +53,7 @@ BRAND_CATALOGS: dict[str, list[Path]] = {
         ROOT / "src/data/lu/lu-catalog.ts",
         ROOT / "src/data/lu/lu-lifestyle-catalog.ts",
     ],
+    "ba": [ROOT / "src/data/ba/ba-catalog.json"],
 }
 
 # Include CW story/editorial assets — they ship on the same product-images tag

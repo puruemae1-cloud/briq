@@ -24,6 +24,7 @@ export function isHomepageSwimwearProduct(product: Product): boolean {
     ...(product.luCollections || []),
     ...(product.psCollections || []),
     ...(product.bsCollections || []),
+    ...(product.baCollections || []),
     ...(product.gcCollections || []),
     ...(product.bvCollections || []),
     ...(product.chCollections || []),

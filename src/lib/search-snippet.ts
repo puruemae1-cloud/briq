@@ -28,7 +28,7 @@ const FL_DESIGNER_KO: Record<string, string> = {
   "adidas-originals": "아디다스",
   "palm-angels": "팜엔젤스",
   barbour: "바버",
-  "barbour-international": "바버",
+  "barbour-international": "바버 인터내셔널",
   "fear-of-god-essentials": "피어오브갓",
   "polo-ralph-lauren": "폴로랄프로렌",
   "lauren-by-ralph-lauren": "로렌랄프로렌",

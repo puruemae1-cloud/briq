@@ -139,6 +139,14 @@ function brandFamily(id: string): string | null {
     return "london-undercover";
   }
   if (x === "belstaff" || x.startsWith("belstaff-") || x.startsWith("bb-")) return "belstaff";
+  if (
+    x === "barbour" ||
+    x.startsWith("barbour-") ||
+    x.startsWith("ba-") ||
+    x.startsWith("bi-")
+  ) {
+    return "barbour";
+  }
   if (x === "louis-vuitton" || x.startsWith("louis-vuitton") || x.startsWith("lv-")) {
     return "louis-vuitton";
   }

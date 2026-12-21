@@ -173,6 +173,8 @@ _WHITELIST_TOKENS = (
     "New Balance",
     "DKNY",
     "Barbour",
+    "Barbour International",
+    "Sylkoil",
     "Lululemon",
     "Maniere De Voir",
     "SKIMS",
@@ -317,6 +319,7 @@ CATALOG_PATHS: dict[str, list[Path]] = {
     "al": [ROOT / "src/data/al/al-catalog.json"],
     "bv": [ROOT / "src/data/bv/bv-catalog.json"],
     "fl": [ROOT / "src/data/fl/fl-catalog.json"],
+    "ba": [ROOT / "src/data/ba/ba-catalog.json"],
 }
 
 

@@ -17,6 +17,11 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "ba-international-original-waxed-jacket-mwx0004bk51",
+    featuredAt: "2026-12-21T15:48:32Z",
+    note: "Barbour International official UK sample",
+  },
+  {
     id: "bo-burberry-13404390226",
     featuredAt: "2026-12-20T22:08:51Z",
     note: "Bicester blog product",
