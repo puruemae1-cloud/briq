@@ -17,6 +17,151 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-hogan-13968062622",
+    featuredAt: "2026-12-21T22:31:18Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13968062621",
+    featuredAt: "2026-12-21T22:31:17Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13968062620",
+    featuredAt: "2026-12-21T22:31:16Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13968062619",
+    featuredAt: "2026-12-21T22:31:15Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062618",
+    featuredAt: "2026-12-21T22:31:14Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062617",
+    featuredAt: "2026-12-21T22:31:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062616",
+    featuredAt: "2026-12-21T22:31:12Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062615",
+    featuredAt: "2026-12-21T22:31:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-boss-13968062554",
+    featuredAt: "2026-12-21T22:31:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-boss-13968062553",
+    featuredAt: "2026-12-21T22:31:09Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-boss-13968062552",
+    featuredAt: "2026-12-21T22:31:08Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062551",
+    featuredAt: "2026-12-21T22:31:07Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062550",
+    featuredAt: "2026-12-21T22:31:06Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062549",
+    featuredAt: "2026-12-21T22:31:05Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lacoste-13968062548",
+    featuredAt: "2026-12-21T22:31:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lacoste-13968062547",
+    featuredAt: "2026-12-21T22:31:03Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lacoste-13968062546",
+    featuredAt: "2026-12-21T22:31:02Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lacoste-13968062545",
+    featuredAt: "2026-12-21T22:31:01Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lacoste-13968062544",
+    featuredAt: "2026-12-21T22:31:00Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13968062543",
+    featuredAt: "2026-12-21T22:30:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13968062542",
+    featuredAt: "2026-12-21T22:30:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13968062541",
+    featuredAt: "2026-12-21T22:30:57Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ugg-13968062540",
+    featuredAt: "2026-12-21T22:30:56Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ugg-13968062539",
+    featuredAt: "2026-12-21T22:30:55Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ugg-13968062538",
+    featuredAt: "2026-12-21T22:30:54Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062537",
+    featuredAt: "2026-12-21T22:30:53Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13968062536",
+    featuredAt: "2026-12-21T22:30:52Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13968062535",
+    featuredAt: "2026-12-21T22:30:51Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ugg-13968093124",
+    featuredAt: "2026-12-21T22:30:50Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-hogan-13967756509",
     featuredAt: "2026-12-21T17:24:57Z",
     note: "Bicester blog product",

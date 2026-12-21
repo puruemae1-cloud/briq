@@ -445,7 +445,17 @@ def fast_import_onto(
             )
             return 1
 
-    new_rev = squash_tag(f"refs/tags/{TAG}")
+    # Keep the parented commit for --only / fast-import pushes. Squashing to a
+    # parentless snapshot made GitHub HTTP 500 on thin-pack negotiation even
+    # for a handful of new files (repo is near size quota). Full worktree
+    # publishes still call squash_tag() separately where needed.
+    new_rev = subprocess.run(
+        ["git", "rev-parse", f"refs/tags/{TAG}"],
+        cwd=str(ROOT),
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
     print(f"local tag {TAG} → {new_rev[:12]}", flush=True)
     return 0
 

@@ -171,8 +171,11 @@ def image_urls(raw: str) -> list[str]:
 def clean_title(title: str) -> str:
     text = html.unescape(title or "").strip()
     text = re.sub(r"^#+\s*", "", text)
-    text = re.sub(r"^\[(?:재고확보|국내배송)\]\s*", "", text)
-    text = re.sub(r"^\[?-?\d+%\]?\s*", "", text)
+    text = re.sub(r"^\[(?:재고확보|국내배송|영국아울렛)\]\s*", "", text)
+    # [-50%], [50%세일], [50%off], and partial leftovers like "세일]"
+    text = re.sub(r"^\[?-?\d+%\s*(?:세일|off|OFF)?\]?\s*", "", text)
+    text = re.sub(r"^세일\]\s*", "", text)
+    text = re.sub(r"^off\]\s*", "", text, flags=re.I)
     text = re.sub(r"\s*\(-?\d+%\)\s*$", "", text)
     text = re.sub(r"\s*\(\d+%세일\)\s*$", "", text)
     return text.strip(" -")
@@ -515,9 +518,38 @@ def load_post(log: str) -> str:
     return raw
 
 
+def parse_report_list(blob: str | list[str]) -> list[str]:
+    if isinstance(blob, list):
+        parts = blob
+    else:
+        parts = [p.strip() for p in re.split(r"[,，]", blob or "") if p.strip()]
+    out: list[str] = []
+    for part in parts:
+        item = part.strip().strip(",").strip()
+        if not item or item == "-":
+            continue
+        if len(item) > 64:
+            continue
+        if item not in out:
+            out.append(item)
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--targets-json",
+        help=(
+            "JSON rows with logNo, salePrice, storeId, dutyExcluded; "
+            "optional colors/sizes/title/storeUrl. Imports those posts only."
+        ),
+    )
+    parser.add_argument(
+        "--refresh-html",
+        action="store_true",
+        help="Re-fetch PostView HTML even when /tmp cache exists.",
+    )
     args = parser.parse_args()
 
     catalog = json.loads(CAT.read_text())
@@ -530,40 +562,82 @@ def main() -> None:
         if product.get("sku"):
             known_skus[str(product["sku"])] = product["id"]
 
-    posts = post_list()
-    uploaded_times = [
-        int(item["addDate"])
-        for item in posts
-        if str(item["logNo"]) in known_logs
-    ]
-    if len(uploaded_times) < len(known_logs):
-        raise SystemExit(
-            f"feed only matched {len(uploaded_times)} of {len(known_logs)} uploaded posts"
+    targets_by_log: dict[str, dict] = {}
+    if args.targets_json:
+        targets = json.loads(Path(args.targets_json).read_text())
+        todo = []
+        for row in targets:
+            log = str(row["logNo"])
+            targets_by_log[log] = row
+            if args.refresh_html:
+                cached = HTML / f"{log}.html"
+                if cached.exists():
+                    cached.unlink()
+            if log in known_logs:
+                continue
+            store_id = str(row.get("storeId") or "")
+            if store_id and store_id in known_skus:
+                continue
+            todo.append(
+                {
+                    "logNo": log,
+                    "titleWithInspectMessage": row.get("title") or "",
+                    "addDate": 0,
+                }
+            )
+        print(
+            "targets",
+            len(targets),
+            "todo",
+            len(todo),
+            "skipped",
+            len(targets) - len(todo),
+            flush=True,
         )
-    cutoff = max(uploaded_times)
-    todo = []
-    for item in posts:
-        log = str(item["logNo"])
-        if log in known_logs:
-            continue
-        if int(item["addDate"]) <= cutoff:
-            continue
-        todo.append(item)
-    todo.sort(key=lambda item: int(item["addDate"]))
-    print("cutoff", cutoff, "new posts", len(todo), flush=True)
+    else:
+        posts = post_list()
+        uploaded_times = [
+            int(item["addDate"])
+            for item in posts
+            if str(item["logNo"]) in known_logs
+        ]
+        if len(uploaded_times) < len(known_logs):
+            raise SystemExit(
+                f"feed only matched {len(uploaded_times)} of {len(known_logs)} uploaded posts"
+            )
+        cutoff = max(uploaded_times)
+        todo = []
+        for item in posts:
+            log = str(item["logNo"])
+            if log in known_logs:
+                continue
+            if int(item["addDate"]) <= cutoff:
+                continue
+            todo.append(item)
+        todo.sort(key=lambda item: int(item["addDate"]))
+        print("cutoff", cutoff, "new posts", len(todo), flush=True)
 
     parsed = []
     problems = []
 
     def work(item: dict) -> dict:
         log = str(item["logNo"])
+        target = targets_by_log.get(log) or {}
         raw = load_post(log)
         lines = lines_of(raw)
-        title = clean_title(item.get("titleWithInspectMessage") or "")
-        price = blog_price(lines)
+        title = clean_title(
+            item.get("titleWithInspectMessage") or target.get("title") or ""
+        )
+        price = target.get("salePrice") or blog_price(lines)
         pairs = color_size_pairs(lines)
         sizes = sizes_of(lines, title)
         colors = colors_of(lines, title)
+        report_sizes = parse_report_list(target.get("sizes") or [])
+        report_colors = parse_report_list(target.get("colors") or [])
+        if report_sizes and (not sizes or sizes == ["ONE SIZE"]):
+            sizes = report_sizes
+        if report_colors and (not colors or colors == ["기본"]):
+            colors = report_colors
         if pairs:
             colors = []
             sizes = []
@@ -573,8 +647,13 @@ def main() -> None:
                 if size not in sizes:
                     sizes.append(size)
         photos = image_urls(raw)
-        sku = smartstore_sku(raw)
+        sku = str(target.get("storeId") or "") or smartstore_sku(raw)
         brand, slug = brand_of(title)
+        duty = (
+            bool(target["dutyExcluded"])
+            if "dutyExcluded" in target
+            else duty_excluded(lines)
+        )
         row = {
             "logNo": log,
             "title": title,
@@ -587,9 +666,10 @@ def main() -> None:
             "photos": len(photos),
             "photoUrls": photos,
             "pairs": pairs,
-            "dutyExcluded": duty_excluded(lines),
+            "dutyExcluded": duty,
             "lines": lines,
             "existingId": known_skus.get(sku or ""),
+            "storeUrl": target.get("storeUrl") or "",
         }
         missing = []
         if not title:
@@ -729,6 +809,10 @@ def main() -> None:
                 "blogPrice": row["price"],
                 "display": display,
                 "stored": stored,
+                "photos": row["photos"],
+                "storeUrl": row.get("storeUrl") or "",
+                "briqUrl": f"https://www.briq.kr/products/{product_id}",
+                "dutyExcluded": row["dutyExcluded"],
             }
         )
         print("added", product_id, row["title"][:40], flush=True)
