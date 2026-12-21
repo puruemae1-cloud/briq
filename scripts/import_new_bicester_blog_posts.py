@@ -811,7 +811,7 @@ def main() -> None:
                 "stored": stored,
                 "photos": row["photos"],
                 "storeUrl": row.get("storeUrl") or "",
-                "briqUrl": f"https://www.briq.kr/products/{product_id}",
+                "briqUrl": f"https://www.briq.kr/product/{product_id}",
                 "dutyExcluded": row["dutyExcluded"],
             }
         )
