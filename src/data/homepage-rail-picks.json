@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-20T05:43:11Z",
+  "generatedAt": "2026-12-21T06:15:16Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-tods-13825962818",
-        "bo-tods-13116903979",
-        "bo-tods-11383726698",
-        "bo-tods-12432396957"
+        "bo-barbour-13871051127",
+        "bo-burberry-11070507589",
+        "bo-burberry-10067651134",
+        "bo-burberry-13888853141"
       ],
       "brands": [
-        "토즈",
-        "토즈",
-        "토즈",
-        "토즈"
+        "바버",
+        "burberry",
+        "burberry",
+        "burberry"
       ]
     },
     "watches": {
@@ -32,10 +32,10 @@
     },
     "bags": {
       "productIds": [
-        "mb-soft-amberley-satchel",
-        "mb-marlborough",
         "mb-xl-delilah",
-        "mb-woven-tote"
+        "mb-woven-tote",
+        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
+        "mb-tree-tote-raffia"
       ],
       "brands": [
         "mulberry",
@@ -46,14 +46,14 @@
     },
     "shoes": {
       "productIds": [
+        "ps-brown-leather-rook-boots",
+        "ps-brown-suede-atlanta-trainers",
         "al-w149ff-5",
-        "al-w116fc-4068",
-        "al-w119fb-5571",
-        "al-w138ff-4061"
+        "al-w116fc-4068"
       ],
       "brands": [
-        "all-saints",
-        "all-saints",
+        "paul-smith",
+        "paul-smith",
         "all-saints",
         "all-saints"
       ]
@@ -90,9 +90,12 @@
   "brands": {
     "all-saints": [
       "shoes",
-      "shoes",
-      "shoes",
       "shoes"
+    ],
+    "burberry": [
+      "luxury",
+      "luxury",
+      "luxury"
     ],
     "christopher-ward": [
       "watches",
@@ -112,16 +115,17 @@
       "bags",
       "bags"
     ],
+    "paul-smith": [
+      "shoes",
+      "shoes"
+    ],
     "vivienne-westwood": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
     ],
-    "토즈": [
-      "luxury",
-      "luxury",
-      "luxury",
+    "바버": [
       "luxury"
     ]
   },
