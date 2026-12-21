@@ -600,6 +600,8 @@ def main() -> int:
         "cw-editorial",
         # Bicester blog photos include models and store interiors
         "bo-pdp",
+        # Official Barbour UK packshots — keep source bytes
+        "ba-pdp",
     }
     product_dirs = [n for n, _ in src_roots if n not in skip_greymat]
     if not args.skip_whiten and product_dirs:
