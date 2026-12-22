@@ -17,6 +17,131 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-polo-ralph-lauren-13970805032",
+    featuredAt: "2026-12-22T20:32:43Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805033",
+    featuredAt: "2026-12-22T20:32:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805034",
+    featuredAt: "2026-12-22T20:32:41Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805035",
+    featuredAt: "2026-12-22T20:32:40Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805036",
+    featuredAt: "2026-12-22T20:32:39Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805037",
+    featuredAt: "2026-12-22T20:32:38Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805038",
+    featuredAt: "2026-12-22T20:32:37Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805039",
+    featuredAt: "2026-12-22T20:32:36Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805040",
+    featuredAt: "2026-12-22T20:32:35Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805041",
+    featuredAt: "2026-12-22T20:32:34Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805042",
+    featuredAt: "2026-12-22T20:32:33Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13970805043",
+    featuredAt: "2026-12-22T20:32:32Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13970805044",
+    featuredAt: "2026-12-22T20:32:31Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13970805045",
+    featuredAt: "2026-12-22T20:32:30Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13970805046",
+    featuredAt: "2026-12-22T20:32:29Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805047",
+    featuredAt: "2026-12-22T20:32:28Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805048",
+    featuredAt: "2026-12-22T20:32:27Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805049",
+    featuredAt: "2026-12-22T20:32:26Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805051",
+    featuredAt: "2026-12-22T20:32:25Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805052",
+    featuredAt: "2026-12-22T20:32:24Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805068",
+    featuredAt: "2026-12-22T20:32:23Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805069",
+    featuredAt: "2026-12-22T20:32:22Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805071",
+    featuredAt: "2026-12-22T20:32:21Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13970805072",
+    featuredAt: "2026-12-22T20:32:20Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13970805073",
+    featuredAt: "2026-12-22T20:32:19Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "fl-max-mara-womens-madame-icon-wool-cashmere-long-oversized-fit-overcoat-670747",
     featuredAt: "2026-12-22T11:06:14Z",
     note: "Flannels winter clearance",
