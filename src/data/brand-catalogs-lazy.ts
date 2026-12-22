@@ -100,6 +100,7 @@ const BAGS_BRAND_KEYS: BrandCatalogKey[] = [
   "di",
   "mb",
   "ms",
+  "ba",
 ];
 
 /** Brands with a shoes-only JSON slice (shoes PLPs must not parse full catalogues). */
@@ -307,11 +308,18 @@ const BAGS_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   ms: () => {
     return readCatalogJson("ms/ms-catalog.json");
   },
+  ba: () => {
+    return readCatalogJson("ba/ba-catalog.json").filter(
+      (product) => product.category === "bags",
+    );
+  },
 };
 
 export function loadBrandBagsCatalog(key: BrandCatalogKey): Product[] {
   const loader = BAGS_LOADERS[key];
   if (!loader) return [];
+  // Barbour prices already include the customer formula. Do not apply the extra 5%.
+  if (key === "ba") return cached(bagsCache, key, loader);
   return cached(bagsCache, key, discounted(loader));
 }
 
