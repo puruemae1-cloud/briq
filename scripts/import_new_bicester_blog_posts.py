@@ -58,10 +58,12 @@ BRANDS = [
     ("테드베이커", "ted-baker"),
     ("테드 베이커", "ted-baker"),
     ("스와로브스키", "swarovski"),
+    ("스와치", "swatch"),
     ("록시땅", "loccitane"),
     ("롱샴", "longchamp"),
     ("버버리", "burberry"),
     ("라코스테", "lacoste"),
+    ("바버 인터내셔널", "barbour-international"),
     ("바버", "barbour"),
     ("가니", "ganni"),
     ("겐조", "kenzo"),
@@ -203,6 +205,8 @@ def brand_of(name: str) -> tuple[str, str]:
                 canon = "테드베이커"
             elif label.startswith("스톤"):
                 canon = "스톤아일랜드"
+            elif label.startswith("바버 인터내셔널"):
+                canon = "바버 인터내셔널"
             return canon, slug
     first = name.split()[0] if name.split() else "브릭"
     slug = re.sub(r"[^a-z0-9]+", "-", first.lower()).strip("-") or "blog"
