@@ -264,7 +264,7 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
 
 export function loadBrandCatalog(key: BrandCatalogKey): Product[] {
   // Barbour UK prices are already the customer price:
-  // round_1000(GBP × 1850 × 1.05 + 20,000). Do not apply the extra 5%.
+  // round_1000(GBP × 1800 × 1.05 + 20,000). Do not apply the extra 5%.
   if (key === "ba") return cached(cache, key, LOADERS[key]);
   return cached(cache, key, discounted(LOADERS[key]));
 }
