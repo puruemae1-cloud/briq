@@ -17,6 +17,156 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "fl-max-mara-womens-madame-icon-wool-cashmere-long-oversized-fit-overcoat-670747",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-parajumpers-mens-pharrell-duck-down-short-puffer-jacket-604273",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-cp-company-mens-opal-goggle-parka-605889",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-tom-ford-mens-wool-bomber-jacket-602442",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-max-mara-womens-cashmere-cape-oversized-fit-hybrid-jacket-615702",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barbour-international-womens-brantley-long-puffer-jacket-663776",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-moose-knuckles-mens-elington-wool-bomber-jacket-607677",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-ami-paris-mens-adc-full-zip-wool-harrington-jacket-606257",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-weekend-max-mara-womens-insulated-short-puffer-jacket-662090",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-amiri-mens-bones-wool-long-sleeve-varsity-jacket-612663",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-emporio-armani-womens-c-parka-oversized-fit-hooded-coat-668475",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-off-white-off-puf-jacket-ld99-661090",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-the-north-face-mens-mountain-insulated-water-repellent-short-puffer-jacket-323490",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-boss-womens-classin-boss-tailored-long-overcoat-661873",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-cp-company-mens-goggle-full-zip-detachable-hood-parka-605888",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barbour-international-womens-sawyer-wool-jacket-full-zip-oversized-fit-overcoat-660902",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-off-white-off-wool-varsity-jkt-ld99-660670",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barbour-mens-corden-modern-heritage-quilted-jacket-606183",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-the-north-face-womens-ex-pile-water-resistant-jacket-663699",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barbour-international-womens-water-resistant-windproof-waxed-cotton-long-sleeve-wax-jacket-668881",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-hugo-mens-micha2241-overcoat-605076",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barbour-international-womens-polar-windproof-long-sleeve-slim-fit-quilted-jacket-692051",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-wrstbhvr-womens-worst-b-hega-bomber-jacket-661669",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-ted-baker-mens-long-sleeve-quilted-hybrid-jacket-604656",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-boss-mens-hyde-slim-fit-overcoat-296001",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-kangol-womens-water-and-wind-resistant-hooded-short-puffer-jacket-662210",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-adidas-originals-womens-hooded-mid-length-long-sleeve-parka-689548",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-hugo-mens-nalomat-short-puffer-jacket-602840",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-barena-mens-borgo-long-sleeve-harrington-jacket-614356",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
+    id: "fl-fear-of-god-essentials-mens-trench-coat-604634",
+    featuredAt: "2026-12-22T11:06:14Z",
+    note: "Flannels winter clearance",
+  },
+  {
     id: "bo-ganni-13969031261",
     featuredAt: "2026-12-22T08:00:49Z",
     note: "Bicester blog product",

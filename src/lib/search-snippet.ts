@@ -63,6 +63,14 @@ const FL_DESIGNER_KO: Record<string, string> = {
   "pretty-lavish": "프리티래비시",
   "nobodys-child": "노바디스차일드",
   on: "온러닝",
+  "max-mara": "막스마라",
+  "weekend-max-mara": "위크엔드 막스마라",
+  parajumpers: "파라점퍼스",
+  "moose-knuckles": "무스너클스",
+  kangol: "캉골",
+  "the-north-face": "노스페이스",
+  wrstbhvr: "WRSTBHVR",
+  barena: "바레나",
 };
 
 /** Catalogue brand string → Korean, when the stored brand is still English. */
