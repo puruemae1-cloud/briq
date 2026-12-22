@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-21T06:15:16Z",
+  "generatedAt": "2026-12-22T08:40:17Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-barbour-13871051127",
-        "bo-burberry-11070507589",
-        "bo-burberry-10067651134",
-        "bo-burberry-13888853141"
+        "bo-ugg-13969031269",
+        "bo-ugg-13969031268",
+        "bo-ugg-13969031267",
+        "bo-ugg-13969031266"
       ],
       "brands": [
-        "바버",
-        "burberry",
-        "burberry",
-        "burberry"
+        "어그",
+        "어그",
+        "어그",
+        "어그"
       ]
     },
     "watches": {
@@ -32,10 +32,10 @@
     },
     "bags": {
       "productIds": [
+        "mb-mini-iris",
+        "mb-crochet-crossbody-bag",
         "mb-xl-delilah",
-        "mb-woven-tote",
-        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
-        "mb-tree-tote-raffia"
+        "mb-woven-tote"
       ],
       "brands": [
         "mulberry",
@@ -92,11 +92,6 @@
       "shoes",
       "shoes"
     ],
-    "burberry": [
-      "luxury",
-      "luxury",
-      "luxury"
-    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -125,7 +120,10 @@
       "accessories",
       "accessories"
     ],
-    "바버": [
+    "어그": [
+      "luxury",
+      "luxury",
+      "luxury",
       "luxury"
     ]
   },
