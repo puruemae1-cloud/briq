@@ -17,6 +17,156 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "hb-50577239",
+    featuredAt: "2026-12-23T19:41:32Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50570366",
+    featuredAt: "2026-12-23T19:41:31Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50572289",
+    featuredAt: "2026-12-23T19:41:30Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50571557",
+    featuredAt: "2026-12-23T19:41:29Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50571845",
+    featuredAt: "2026-12-23T19:41:28Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50572290",
+    featuredAt: "2026-12-23T19:41:27Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50578084",
+    featuredAt: "2026-12-23T19:41:26Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50571226",
+    featuredAt: "2026-12-23T19:41:25Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50548693",
+    featuredAt: "2026-12-23T19:41:24Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50578181",
+    featuredAt: "2026-12-23T19:41:23Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565113",
+    featuredAt: "2026-12-23T19:41:22Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565656",
+    featuredAt: "2026-12-23T19:41:21Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565779",
+    featuredAt: "2026-12-23T19:41:20Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565108",
+    featuredAt: "2026-12-23T19:41:19Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50567817",
+    featuredAt: "2026-12-23T19:41:18Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50581618",
+    featuredAt: "2026-12-23T19:41:17Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50563881",
+    featuredAt: "2026-12-23T19:41:16Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565943",
+    featuredAt: "2026-12-23T19:41:15Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50565555",
+    featuredAt: "2026-12-23T19:41:14Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50568967",
+    featuredAt: "2026-12-23T19:41:13Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50561423",
+    featuredAt: "2026-12-23T19:41:12Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50571914",
+    featuredAt: "2026-12-23T19:41:11Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50570616",
+    featuredAt: "2026-12-23T19:41:10Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50527573",
+    featuredAt: "2026-12-23T19:41:09Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50474174",
+    featuredAt: "2026-12-23T19:41:08Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50576726",
+    featuredAt: "2026-12-23T19:41:07Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50564601",
+    featuredAt: "2026-12-23T19:41:06Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50509314",
+    featuredAt: "2026-12-23T19:41:05Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50569779",
+    featuredAt: "2026-12-23T19:41:04Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
+    id: "hb-50567951",
+    featuredAt: "2026-12-23T19:41:03Z",
+    note: "Hugo Boss UK sale winter men",
+  },
+  {
     id: "bo-barbour-13972219971",
     featuredAt: "2026-12-23T12:01:49Z",
     note: "Bicester blog product",

@@ -20,6 +20,7 @@ const FAMILY_RANK: Record<string, number> = {
   bicester: 5,
   /** Featured UK multi-brand clearance mall — pin to top of category nav. */
   flannels: 10,
+  "hugo-boss": 280,
   /** Watches: Christopher Ward before Chanel. */
   "christopher-ward": 50,
   /** Watches: DMR houses between CW and NORQAIN. */
@@ -170,6 +171,9 @@ function brandFamily(id: string): string | null {
   }
   if (x === "flannels" || x.startsWith("flannels-") || x.startsWith("fl-")) {
     return "flannels";
+  }
+  if (x === "hugo-boss" || x.startsWith("hugo-boss-") || x.startsWith("hb-")) {
+    return "hugo-boss";
   }
   return null;
 }

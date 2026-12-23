@@ -1589,6 +1589,8 @@ export type SubcategoryId =
   | "flannels"
   | "fl-women"
   | "fl-men"
+  | "hugo-boss"
+  | "hb-men"
   | "mc-men"
   | "mc-men-outerwear"
   | "mc-outer-short-down"
@@ -6004,6 +6006,8 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "pp-other": ["pp-other"],
   "fl-women": ["fl-women"],
   "fl-men": ["fl-men"],
+  "hugo-boss": ["hb-men"],
+  "hb-men": ["hb-men"],
   moncler: [
     "mc-men",
     "mc-men-outerwear",
@@ -6443,6 +6447,18 @@ export const navCategories: NavCategory[] = [
             id: "fl-men",
             labelKo: "남성용",
             href: "/shop?category=luxury&sub=fl-men",
+          },
+        ],
+      },
+      {
+        id: "hugo-boss",
+        labelKo: "휴고 보스",
+        href: "/shop?category=luxury&sub=hugo-boss",
+        children: [
+          {
+            id: "hb-men",
+            labelKo: "남성용",
+            href: "/shop?category=luxury&sub=hb-men",
           },
         ],
       },
