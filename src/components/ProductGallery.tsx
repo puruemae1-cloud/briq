@@ -8,6 +8,7 @@ import {
   type TouchEvent,
 } from "react";
 import { LiveViewersBadge } from "@/components/LiveViewersBadge";
+import { PurchaseCountBadge } from "@/components/ProductSocial";
 import { ProductImage } from "@/components/ProductImage";
 import { mediaUrl, mediaUrlFallback, isUsableCatalogImage } from "@/lib/product-image";
 
@@ -146,8 +147,11 @@ export function ProductGallery({
                 {safeIndex + 1} / {list.length}
               </span>
             ) : null}
-            {!soldOut && productId ? (
-              <LiveViewersBadge productId={productId} />
+            {productId ? (
+              <div className="pdp-proof">
+                {!soldOut ? <LiveViewersBadge productId={productId} /> : null}
+                <PurchaseCountBadge productId={productId} />
+              </div>
             ) : null}
           </ProductImage>
         </button>
