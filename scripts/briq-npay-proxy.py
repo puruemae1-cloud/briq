@@ -61,6 +61,15 @@ def fmt(dt: datetime) -> str:
     return dt.astimezone(KST).strftime("%Y-%m-%dT%H:%M:%S.000+09:00")
 
 
+def scan_end() -> datetime:
+    # Naver rejects a window whose formatted start and end fall in the same second.
+    return kst_now() - timedelta(seconds=2)
+
+
+def window_too_short(start: datetime, end: datetime) -> bool:
+    return end <= start or fmt(start) == fmt(end)
+
+
 def sign(timestamp: str) -> str:
     raw = f"{ENV['NAVERPAY_APP_ID']}_{timestamp}".encode()
     hashed = bcrypt.hashpw(raw, ENV["NAVERPAY_APP_SECRET"].encode())
@@ -162,10 +171,12 @@ def https_url(value: str) -> str:
 def scan_orders(start: datetime | None = None) -> dict[str, set[str]]:
     buyers: dict[str, set[str]] = {}
     start = start or parse_kst(SCAN_FROM)
-    end = kst_now()
+    end = scan_end()
     cursor = start
     while cursor < end:
         window_end = min(cursor + timedelta(hours=24), end)
+        if window_too_short(cursor, window_end):
+            break
         page = 1
         while True:
             payload = naver_get(
@@ -201,11 +212,13 @@ def scan_orders(start: datetime | None = None) -> dict[str, set[str]]:
 def scan_reviews(start: datetime | None = None) -> dict[str, list[dict]]:
     grouped: dict[str, list[dict]] = {}
     start = start or parse_kst(SCAN_FROM)
-    end = kst_now()
+    end = scan_end()
     for review_type in ("TEXT", "PHOTOVIDEO"):
         cursor = start
         while cursor < end:
             window_end = min(cursor + timedelta(hours=24), end)
+            if window_too_short(cursor, window_end):
+                break
             query = {
                 "from": fmt(cursor),
                 "to": fmt(window_end),
