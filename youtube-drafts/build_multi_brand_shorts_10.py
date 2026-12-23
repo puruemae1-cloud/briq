@@ -29,7 +29,35 @@ FONT = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
 DISPLAY = "/Users/jeonghyunlee/Documents/briq/instagram-drafts/fonts/Fraunces-500.ttf"
 if not Path(DISPLAY).exists():
     DISPLAY = "/tmp/briq-font/Fraunces-500.ttf"
-BGM_DIR = Path(__file__).resolve().parent / "bgm" / "rotate"
+else:
+    try:
+        with open(DISPLAY, "rb") as _font_probe:
+            _font_probe.read(16)
+    except OSError:
+        DISPLAY = "/tmp/briq-font/Fraunces-500.ttf"
+# iCloud placeholders in Documents raise errno 11. Prefer a full local copy.
+_BGM_CANDIDATES = (
+    Path("/tmp/briq-bgm"),
+    Path(__file__).resolve().parent / "bgm" / "rotate",
+)
+
+
+def _usable_bgm_dir() -> Path:
+    for folder in _BGM_CANDIDATES:
+        if not folder.is_dir():
+            continue
+        tracks = [p for p in folder.glob("*.mp3") if p.is_file() and p.stat().st_size > 100_000]
+        if len(tracks) >= 8:
+            try:
+                with tracks[0].open("rb") as probe:
+                    probe.read(16)
+            except OSError:
+                continue
+            return folder
+    return _BGM_CANDIDATES[-1]
+
+
+BGM_DIR = _usable_bgm_dir()
 # Real Mixkit rhythm beds (not sine drones). Keep audible under VO without burying speech.
 BGM_VOLUME = 0.26
 BGM_FADE_IN_SEC = 0.8
@@ -296,6 +324,30 @@ FEATURE_BEAT: dict[str, dict[str, tuple[str, str, str]]] = {
             "평소에도 읽기 편한",
         ),
     },
+    "cw_c60": {
+        "male": (
+            "다이버 스펙인데도 데일리로 차기 좋아서, 활용도가 분명합니다.",
+            "데일리로 쓰기 좋은 다이버",
+            "활용도가 분명한",
+        ),
+        "female": (
+            "다이버인데도 과하지 않아서, 평소 룩에도 잘 어울려요.",
+            "과하지 않은 다이버",
+            "평소 룩에도 잘 어울림",
+        ),
+    },
+    "cw_c65": {
+        "male": (
+            "샌디 다이얼이 선명해서, 야외에서도 시간 읽기가 편합니다.",
+            "선명한 샌디 다이얼",
+            "야외에서도 읽기 편한",
+        ),
+        "female": (
+            "필드 워치인데도 과하지 않아서, 평소 룩에도 잘 어울려요.",
+            "과하지 않은 필드 워치",
+            "평소 룩에도 잘 어울림",
+        ),
+    },
     "om_seamaster": {
         "male": (
             "다이버 스펙인데도 데일리로 차기 좋아서, 활용도가 분명합니다.",
@@ -440,6 +492,18 @@ FEATURE_BEAT: dict[str, dict[str, tuple[str, str, str]]] = {
             "자주 차게 되는 밸런스",
         ),
     },
+    "fl": {
+        "male": (
+            "실루엣이 과하지 않아서, 평소 룩에도 바로 넣기 좋습니다.",
+            "과하지 않은 실루엣",
+            "평소 룩에 바로 넣는",
+        ),
+        "female": (
+            "비율이 안정적이라, 코디에 넣어도 부담이 적어요.",
+            "안정적인 비율",
+            "코디에 넣기 쉬운",
+        ),
+    },
 }
 
 BRAND_META = {
@@ -456,7 +520,121 @@ BRAND_META = {
     "ms": ("ms-pdp", "미스모", "Mismo", "가방"),
     "pp": ("pp-pdp", "파텍필립", "Patek Philippe", "시계"),
     "rx": ("rx-pdp", "롤렉스", "Rolex", "시계"),
+    # Designer label is overridden per SKU in pick_topics (Off-White, Gucci, …).
+    "fl": ("fl-pdp", "플라날스", "Flannels", "의류"),
+    # Blog Bicester imports. Korean/English label is overridden per SKU.
+    "bo": ("bo-pdp", "비스터빌리지", "Bicester Village", "의류"),
 }
+
+FL_GENERIC_TAGS = {
+    "flannels",
+    "fl-women",
+    "fl-men",
+    "women",
+    "men",
+    "sale",
+    "clothing",
+    "shoes",
+    "sandals",
+    "accessories",
+    "bags",
+    "jackets",
+    "knitwear",
+    "hoodies",
+    "boots",
+    "coats",
+    "jeans",
+    "trousers",
+}
+
+FL_DESIGNER_NAMES: dict[str, tuple[str, str]] = {
+    "off-white": ("오프화이트", "Off-White"),
+    "gucci": ("구찌", "Gucci"),
+    "diesel": ("디젤", "Diesel"),
+    "boss": ("보스", "BOSS"),
+    "moschino": ("모스키노", "Moschino"),
+    "arctic-army": ("아크틱 아미", "Arctic Army"),
+    "casablanca": ("카사블랑카", "Casablanca"),
+    "palm-angels": ("팜 엔젤스", "Palm Angels"),
+    "emporio-armani": ("엠포리오 아르마니", "Emporio Armani"),
+    "stone-island": ("스톤 아일랜드", "Stone Island"),
+    "lacoste": ("라코스테", "Lacoste"),
+    "ami": ("아미", "AMI"),
+    "ami-paris": ("아미", "AMI"),
+    "anine-bing": ("아닌 빙", "Anine Bing"),
+    "aries": ("아리에스", "Aries"),
+    "barbour": ("바버", "Barbour"),
+    "barbour-international": ("바버 인터내셔널", "Barbour International"),
+    "belstaff": ("벨스타프", "Belstaff"),
+    "cp-company": ("씨피 컴퍼니", "C.P. Company"),
+    "weekend-max-mara": ("위켄드 막스마라", "Weekend Max Mara"),
+    "comme-des-garcons": ("꼼데가르송", "Comme des Garcons"),
+    "dr-martens": ("닥터마틴", "Dr. Martens"),
+    "represent": ("레프리젠트", "Represent"),
+    "canada-goose": ("캐나다 구스", "Canada Goose"),
+    "moncler": ("몽클레르", "Moncler"),
+    "gallery-dept": ("갤러리 뎁트", "Gallery Dept"),
+    "tom-ford": ("톰 포드", "Tom Ford"),
+    "balenciaga": ("발렌시아가", "Balenciaga"),
+    "dsquared2": ("디스퀘어드2", "DSquared2"),
+    "donna-karan": ("도나 카란", "Donna Karan"),
+    "jack1t": ("재킷원티", "Jack1t"),
+    "gant": ("간트", "Gant"),
+    "ted-baker": ("테드 베이커", "Ted Baker"),
+    "pyrenex": ("피레넥스", "Pyrenex"),
+}
+
+BO_BRAND_EN = {
+    "몽블랑": "Montblanc",
+    "폴스미스": "Paul Smith",
+    "발망": "Balmain",
+    "벨스타프": "Belstaff",
+    "롱샴": "Longchamp",
+    "폴로 랄프로렌": "Polo Ralph Lauren",
+    "구찌": "Gucci",
+    "버버리": "Burberry",
+    "골든구스": "Golden Goose",
+    "겐조": "Kenzo",
+    "라코스테": "Lacoste",
+    "꼼데가르송": "Comme des Garcons",
+    "스톤아일랜드": "Stone Island",
+    "씨피컴퍼니": "C.P. Company",
+    "몽클레르": "Moncler",
+    "막스마라": "Max Mara",
+    "토리버치": "Tory Burch",
+    "멀버리": "Mulberry",
+    "바버": "Barbour",
+}
+
+
+def fl_designer_key(product: dict) -> str:
+    tags = [
+        t
+        for t in (product.get("tags") or [])
+        if t not in FL_GENERIC_TAGS and not str(t).startswith("fl-")
+    ]
+    for t in tags:
+        if t in FL_DESIGNER_NAMES:
+            return str(t)
+    pid = str(product.get("id") or "")
+    m = re.match(r"fl-(.+?)-(?:womens?|mens?)-", pid)
+    if m:
+        return m.group(1)
+    m = re.match(r"fl-([a-z0-9-]+?)-", pid)
+    return tags[0] if tags else (m.group(1) if m else "flannels")
+
+
+def fl_designer_brands(product: dict) -> tuple[str, str]:
+    key = fl_designer_key(product)
+    if key in FL_DESIGNER_NAMES:
+        return FL_DESIGNER_NAMES[key]
+    label = key.replace("-", " ").strip().title() or "Flannels"
+    return (label, label)
+
+
+def fl_folder_name(product_id: str) -> str:
+    pid = str(product_id or "")
+    return pid[3:] if pid.startswith("fl-") else pid
 
 DEFAULT_ORDER = ["ys", "bv", "al", "mc", "gg", "cw", "td", "th", "iw", "om"]
 BATCH2_ORDER = ["ms", "pp", "rx", "ys", "bv", "al", "mc", "cw", "gg", "om"]
@@ -488,9 +666,6 @@ def infer_product_kind(code: str, product: dict, default_kind: str) -> str:
     Root cause of IG DferSy1lWD5: AllSaints brand default was 의류, so shoe photos
     got outerwear VO (아우터/데님/티 위에도).
     """
-    hint = product.get("_catalogKind")
-    if hint in {"신발", "가방"}:
-        return str(hint)
     cat = str(product.get("category") or "").strip().lower()
     blob = f"{product.get('name') or ''} {product.get('nameKo') or ''} {cat}".lower()
     shoe_keys = (
@@ -530,12 +705,69 @@ def infer_product_kind(code: str, product: dict, default_kind: str) -> str:
         "숄더",
         "크로스백",
         "배니티",
+        "지갑",
+        "월렛",
+        "wallet",
+        "쇼퍼",
+        "핸드백",
+        "호보",
+        "크로스바디",
+        "키 케이스",
+        "키케이스",
     )
+    # Outerwear/knit wins over bag-catalog _catalogKind (YS puffer lived in bags JSON).
+    outerwear_keys = (
+        "puffer",
+        "퍼퍼",
+        "down jacket",
+        "down coat",
+        "패딩",
+        "다운 재킷",
+        "다운재킷",
+        "parka",
+        "파카",
+        "anorak",
+        "gilet",
+        "질레",
+    )
+    clothing_keys = (
+        "jacket",
+        "재킷",
+        "자켓",
+        "coat",
+        "코트",
+        "knit",
+        "니트",
+        "sweater",
+        "스웨터",
+        "cardigan",
+        "가디건",
+        "hoodie",
+        "후드",
+        "fleece",
+        "플리스",
+        "jumper",
+        "점퍼",
+        "blazer",
+        "트렌치",
+        "trench",
+        "bomber",
+        "봄버",
+    )
+    # "파카" sits inside "알파카" (alpaca knit) — that is not a parka.
+    if any(k in blob for k in outerwear_keys if k != "파카") or (
+        "파카" in blob and "알파카" not in blob
+    ):
+        return "패딩"
+    if any(k in blob for k in clothing_keys):
+        return "의류"
+    hint = product.get("_catalogKind")
+    if hint in {"신발", "가방"}:
+        return str(hint)
     if cat in {"shoes", "shoe", "footwear"} or any(k in blob for k in shoe_keys):
         return "신발"
-    if cat in {"bags", "bag", "handbags"} or (
-        code in {"al", "bv", "ys", "ms"} and any(k in blob for k in bag_keys)
-    ):
+    # Any brand can sell bags (Moncler Carlo backpack etc.) — never keep jacket/패딩 default.
+    if cat in {"bags", "bag", "handbags"} or any(k in blob for k in bag_keys):
         return "가방"
     return default_kind
 
@@ -565,6 +797,9 @@ def assert_vo_matches_kind(kind: str, lines: list[str], cards: list[str], label:
             "아우터",
             "재킷",
             "자켓",
+            "패딩",
+            "다운 재킷",
+            "겨울 패딩",
             "신으면",
             "발볼",
             "아웃솔",
@@ -656,14 +891,17 @@ def assert_vo_matches_sku(
             banned.extend(("씨마스터", "플래닛 오션", "아쿠아 테라", "다이버"))
     if code == "cw":
         is_twelve = any(k in blob for k in ("트웰브", "Twelve", "twelve", "C12"))
-        is_sealander = any(k in blob for k in ("시랜더", "Sealander", "sealander"))
+        is_sealander = any(k in blob for k in ("시랜더", "Sealander", "sealander", "C63"))
         is_c60 = "C60" in blob
+        is_c65 = any(k in blob for k in ("C65", "듄", "Dune", "dune"))
         if is_twelve and not is_sealander:
             banned.extend(("시랜더", "GMT 핸즈", "GMT 대비"))
-        if is_c60:
+        if is_c60 or is_c65 or not is_sealander:
             banned.extend(("시랜더",))
         if is_sealander and not is_twelve:
             banned.extend(("트웰브",))
+        if is_c65:
+            banned.extend(("C60", "트라이던트", "아톨"))
     hits = [b for b in banned if b in joined]
     if hits:
         raise RuntimeError(
@@ -752,6 +990,10 @@ def load_products(code: str) -> list[dict]:
         paths = [d / "pp-catalog.ts", d / "pp-catalog.json"]
     elif code == "rx":
         paths = [d / "rx-catalog.ts", d / "rx-catalog.json"]
+    elif code == "fl":
+        paths = [d / "fl-catalog.json"]
+    elif code == "bo":
+        paths = [d / "bo-catalog.json"]
 
     out: list[dict] = []
     seen: set[str] = set()
@@ -912,31 +1154,51 @@ def pick_topics(
     order: list[str] | None = None,
     exclude_ids: set[str] | None = None,
     pick_shift: int = 0,
-    force_ids: dict[str, str] | None = None,
+    force_ids: dict[str, str | list[str]] | None = None,
     platform: str = "shorts",
 ) -> list[dict]:
     topics = []
     order = order or DEFAULT_ORDER
     exclude_ids = exclude_ids or set()
     force_ids = force_ids or {}
+    # Allow repeated brand codes (e.g. fl,fl,fl) via queued force ids.
+    force_queues: dict[str, list[str]] = {}
+    force_all: set[str] = set()
+    for k, v in force_ids.items():
+        if isinstance(v, list):
+            q = [str(x) for x in v if x]
+        elif v:
+            q = [str(v)]
+        else:
+            q = []
+        force_queues[k] = list(q)
+        force_all.update(q)
     platform = "instagram" if platform == "instagram" else "shorts"
     seen_name_keys: set[str] = set()
     for i, code in enumerate(order, 1):
         pdp, brand_ko, brand_en, kind = BRAND_META[code]
         prods = load_products(code)
-        local = {
-            d.name
-            for d in (PUBLIC / pdp).iterdir()
-            if d.is_dir() and len(folder_images(pdp, d.name)) >= 3
-        } if (PUBLIC / pdp).exists() else set()
+        local = set()
+        if (PUBLIC / pdp).exists():
+            for d in (PUBLIC / pdp).iterdir():
+                if not d.is_dir():
+                    continue
+                n = len(folder_images(pdp, d.name))
+                # A forced SKU can use the two frames the brand actually published.
+                if n >= 3 or (n >= 2 and d.name in force_all):
+                    local.add(d.name)
         usable = []
         for p in prods:
             pid = str(p.get("id") or "")
-            if pid in exclude_ids and pid != force_ids.get(code):
+            if pid in exclude_ids and pid not in force_all:
                 continue
             img = str(p.get("image") or "")
             m = re.search(r"/products/[a-z0-9-]+-pdp/([^/]+)/", img)
             folder = m.group(1) if m else None
+            if not folder and code == "fl":
+                cand = fl_folder_name(pid)
+                if cand in local:
+                    folder = cand
             if not folder and pid.startswith(f"{code}-"):
                 cand = pid[len(code) + 1 :]
                 if cand in local:
@@ -950,10 +1212,20 @@ def pick_topics(
             if not folder or folder not in local:
                 continue
             shots = folder_images(pdp, folder)
-            if len(shots) < 3:
+            min_shots = 2 if (pid in force_all or folder in force_all) else 3
+            if len(shots) < min_shots:
                 continue
             price = int(p.get("price") or 0)
-            if price < 200000:
+            # Flannels clearance SKUs often land under ₩200k after deep UK markdowns.
+            # Blog/Bicester (bo) has no minimum price.
+            if code != "bo":
+                min_price = 150000 if code == "fl" else 200000
+                if price < min_price:
+                    continue
+            elif price <= 0:
+                continue
+            # Shorts/IG: no ₩5M+ hero SKUs (force-ids also cannot override).
+            if price >= 5_000_000:
                 continue
             # Never feature sold-out SKUs (force-ids also cannot override).
             variants = p.get("variants") or []
@@ -990,15 +1262,16 @@ def pick_topics(
         # diversify pick index per brand / batch
         idx = min(len(pick_pool) // 2 + (i % 3) + pick_shift, len(pick_pool) - 1)
         chosen = pick_pool[idx]
-        if force_ids.get(code):
-            forced = next((x for x in usable if x["id"] == force_ids[code]), None)
+        want_id = force_queues[code].pop(0) if force_queues.get(code) else None
+        if want_id:
+            forced = next((x for x in usable if x["id"] == want_id), None)
             if forced:
                 chosen = forced
             else:
-                raw = next((p for p in prods if p.get("id") == force_ids[code]), None)
+                raw = next((p for p in prods if p.get("id") == want_id), None)
                 why = "sold out / filtered" if raw is not None else "not in catalog"
-                raise SystemExit(f"Forced id not usable for {code} ({why}): {force_ids[code]}")
-        if code == "bv" and code not in force_ids:
+                raise SystemExit(f"Forced id not usable for {code} ({why}): {want_id}")
+        if code == "bv" and not want_id and code not in force_ids:
             bags = [
                 x
                 for x in usable
@@ -1009,7 +1282,7 @@ def pick_topics(
             ]
             if bags:
                 chosen = bags[min(len(bags) // 2 + pick_shift, len(bags) - 1)]
-        if code == "ms" and code not in force_ids:
+        if code == "ms" and not want_id and code not in force_ids:
             bags = [
                 x
                 for x in usable
@@ -1020,7 +1293,7 @@ def pick_topics(
             ]
             if bags:
                 chosen = bags[min(len(bags) // 3 + pick_shift, len(bags) - 1)]
-        if code == "mc" and code not in force_ids:
+        if code == "mc" and not want_id and code not in force_ids:
             jackets = [
                 x
                 for x in usable
@@ -1031,11 +1304,20 @@ def pick_topics(
             ]
             if jackets:
                 chosen = jackets[min(len(jackets) // 2 + pick_shift, len(jackets) - 1)]
-        if code in {"cw", "td", "th", "om", "iw", "pp", "rx"} and code not in force_ids:
+        if code in {"cw", "td", "th", "om", "iw", "pp", "rx"} and not want_id and code not in force_ids:
+            strap_keys = ("스트랩", "브레이슬릿", "고무", "러버", "leather strap", "rubber", "bracelet")
             watches = [
                 x
                 for x in usable
-                if not any(k in str(x.get("nameKo") or "") for k in ("스트랩", "브레이슬릿"))
+                if str(x.get("id") or "").startswith(f"{code}-")
+                and not any(
+                    k in f"{x.get('nameKo') or ''} {x.get('name') or ''} {x.get('id') or ''}".lower()
+                    for k in strap_keys
+                )
+            ] or [
+                x
+                for x in usable
+                if str(x.get("id") or "").startswith(f"{code}-")
             ] or usable
             chosen = watches[min(len(watches) // 3 + i + pick_shift, len(watches) - 1)]
 
@@ -1057,6 +1339,36 @@ def pick_topics(
             name_ko = "Dean 골프 미드레이어"
         if code == "gg" and "donnie" in str(chosen.get("id") or "").lower():
             name_ko = "Donnie 골프 스웨트"
+        if code == "fl":
+            brand_ko, brand_en = fl_designer_brands(chosen)
+            # Drop noisy catalog prefixes / gender fillers from search labels.
+            name_ko = re.sub(
+                r"^(오프\s*화이트|Off-White|디젤|Diesel|모스키노|Moschino|아틱아미|아크틱\s*아미|"
+                r"카사블랑카|Casablanca|팜\s*엔젤스|Palm Angels|보스|BOSS|간트|Gant|"
+                r"아미|AMI|Ami Paris|도나\s*카란|Donna Karan|디스퀘어드2|DSquared2|"
+                r"재킷원티|Jack1t)\s*",
+                "",
+                name_ko,
+                flags=re.I,
+            ).strip(" -")
+            name_ko = re.sub(r"^(여성용|남성용|여성|남성)\s*", "", name_ko).strip(" -")
+            name_ko = sanitize_slide_text(name_ko) or sanitize_slide_text(
+                chosen.get("nameKo") or chosen.get("name") or ""
+            )
+        if code == "bo":
+            brand_ko = sanitize_slide_text(str(chosen.get("brand") or "").strip()) or brand_ko
+            brand_en = BO_BRAND_EN.get(brand_ko, brand_ko)
+            for _ in range(3):
+                name_ko = re.sub(
+                    rf"^(?:{re.escape(brand_ko)}|남성용|여성용|남성|여성)\s*",
+                    "",
+                    name_ko,
+                ).strip(" -")
+            # "후드" is stripped as filler later, which would leave only "티".
+            name_ko = name_ko.replace("후드티", "후디")
+            name_ko = sanitize_slide_text(name_ko) or sanitize_slide_text(
+                chosen.get("nameKo") or chosen.get("name") or ""
+            )
         # Per-SKU kind (shoes/bags) overrides brand default (e.g. AllSaints 의류).
         kind = infer_product_kind(code, chosen, kind)
         price = int(chosen["price"])
@@ -1117,7 +1429,7 @@ def pick_topics(
             "search": search_name,
             "productUrl": f"https://www.briq.kr/product/{chosen['id']}",
             # VO: tensed 빽 + price 때(떼); on-screen cards keep normal Hangul.
-            "lines": [prepare_vo_line(x) for x in lines],
+            "lines": [prepare_vo_line(x, name_ko) for x in lines],
             "cards": [
                 tuple(sanitize_slide_text(x) if x else x for x in card) for card in cards
             ],
@@ -1212,7 +1524,8 @@ def simplify_search_name(name_ko: str, brand_ko: str, brand_en: str, kind: str) 
     text = re.sub(r"\s*후드\s*", " ", text)
     text = re.sub(r"\s+", " ", text).strip(" ·/-")
     # Named model shortcuts
-    if re.search(r"NEW\s*KATE|케이트", text, re.I):
+    # 스케이트 contains 케이트; don't rewrite skatewear as the YSL Kate bag.
+    if re.search(r"NEW\s*KATE|(?<!스)케이트", text, re.I):
         text = "NEW KATE 스몰백"
     if re.search(r"드롭백|Drop\s*Bag", text, re.I):
         text = "드롭백"
@@ -1264,8 +1577,16 @@ def simplify_search_name(name_ko: str, brand_ko: str, brand_en: str, kind: str) 
         text = "아쿠아레이서 프로페셔널 300"
     if "블랙 베이" in text:
         text = re.sub(r"^(블랙 베이(?:\s*원)?(?:\s*\d+)?).*$", r"\1", text)
+    # Long "model · colour" watch labels: keep the model name, not a cut-off colour word.
+    if len(text) > 22 and " · " in text:
+        head = text.split(" · ")[0].strip()
+        if len(head) >= 6:
+            text = head
     if len(text) > 22:
-        text = text[:21].rstrip() + "…"
+        # Break at a word boundary; a spoken search phrase must not end mid-word or with “…”.
+        cut = text[:22]
+        sp = cut.rfind(" ")
+        text = cut[:sp].rstrip() if sp >= 8 else cut.rstrip()
     return text or sanitize_slide_text(brand_ko)
 
 
@@ -1337,15 +1658,131 @@ def tts_price_pronunciation(text: str) -> str:
     return out
 
 
-def prepare_vo_line(text: str) -> str:
-    """Final VO string for TTS: bag 빽 + price 때/까 locks."""
-    out = tts_price_pronunciation(tts_bag_pronunciation(sanitize_slide_text(text or "")))
+_VO_NAME_STOP = {
+    "여성",
+    "남성",
+    "남녀공용",
+    "유니섹스",
+    "키즈",
+    "주니어",
+    "체크",
+    "가죽",
+    "로고",
+    "왁스",
+    "퀼팅",
+    "자켓",
+    "재킷",
+    "코트",
+    "맥",
+    "워터프루프",
+    "샤워프루프",
+    "파리",
+    "런던",
+    "블루",
+    "블랙",
+    "화이트",
+    "네이비",
+    "브라운",
+    "그레이",
+    "핑크",
+    "레드",
+    "그린",
+}
+def _hangul_token(word: str) -> bool:
+    return bool(word) and all("가" <= ch <= "힣" for ch in word)
+
+
+def _latin_model_token(word: str) -> bool:
+    return bool(re.fullmatch(r"[A-Za-z][A-Za-z\-']{3,}", word or ""))
+
+
+def _model_readings(name_ko: str) -> list[tuple[str, str]]:
+    """Pair a Latin model word with the Korean reading already in the title."""
+    tokens = [t for t in re.split(r"\s+", sanitize_slide_text(name_ko or "")) if t]
+    pairs: list[tuple[str, str]] = []
+    i = 0
+    while i < len(tokens):
+        if _latin_model_token(tokens[i]):
+            j = i
+            while j < len(tokens) and _latin_model_token(tokens[j]):
+                j += 1
+            latin = tokens[i:j]
+            prev = i - 1
+            hangul_before: list[str] = []
+            while prev >= 0 and _hangul_token(tokens[prev]) and tokens[prev] not in _VO_NAME_STOP:
+                hangul_before.append(tokens[prev])
+                prev -= 1
+            hangul_before.reverse()
+            nxt = j
+            hangul_after: list[str] = []
+            while nxt < len(tokens) and _hangul_token(tokens[nxt]) and tokens[nxt] not in _VO_NAME_STOP:
+                hangul_after.append(tokens[nxt])
+                nxt += 1
+            if len(hangul_before) == len(latin):
+                pairs.extend(zip(latin, hangul_before))
+            elif len(hangul_after) == len(latin):
+                pairs.extend(zip(latin, hangul_after))
+            elif len(latin) == 1 and len(hangul_after) == 1:
+                pairs.append((latin[0], hangul_after[0]))
+            elif len(latin) == 1 and len(hangul_before) == 1:
+                pairs.append((latin[0], hangul_before[0]))
+            i = j
+            continue
+        i += 1
+    # Longer Latin first so BEADNELL is not cut by a shorter neighbour.
+    pairs.sort(key=lambda item: len(item[0]), reverse=True)
+    return pairs
+
+
+def tts_product_name_pronunciation(text: str, name_ko: str = "") -> str:
+    """VO-only: speak the Korean model reading, and spell style codes.
+
+    On-screen search cards keep the catalogue phrase. Beat order is unchanged.
+    """
+    out = text or ""
+    for latin, korean in _model_readings(name_ko):
+        if korean and korean in out:
+            out = re.sub(rf"(?<![A-Za-z]){re.escape(latin)}(?![A-Za-z])", " ", out, flags=re.I)
+        else:
+            out = re.sub(rf"(?<![A-Za-z]){re.escape(latin)}(?![A-Za-z])", korean, out, flags=re.I)
+    out = re.sub(r"\s+", " ", out).strip()
+    out = re.sub(r"\s+([,.])", r"\1", out)
+    out = re.sub(r"\s+(입니다|이에요|예요)", r"\1", out)
+
+    # Style codes are unreadable in Korean TTS. Keep them on the card, not in the spoken line.
+    out = re.sub(
+        r"(?<![A-Za-z0-9])(?=[A-Za-z0-9]*\d)(?=[A-Za-z0-9]*[A-Za-z])[A-Za-z0-9]{3,}(?![A-Za-z0-9])",
+        " ",
+        out,
+    )
+    out = re.sub(r"\s+", " ", out).strip()
+    out = re.sub(r"\s+([,.])", r"\1", out)
+    # Closing search line keeps 을/를 after a rewritten ending.
+    m = re.search(r"^(브릭 점 케이알에서 )(.+?)(을|를)( 검색해 보세요\.)$", out)
+    if m:
+        phrase = m.group(2).strip()
+        out = f"{m.group(1)}{phrase}{_object_particle(phrase)}{m.group(4)}"
+    return out
+
+
+def prepare_vo_line(text: str, name_ko: str = "") -> str:
+    """Final VO string for TTS: bag 빽 + price 때/까 locks + model reading."""
+    named = tts_product_name_pronunciation(sanitize_slide_text(text or ""), name_ko)
+    out = tts_price_pronunciation(tts_bag_pronunciation(named))
+    # Locked phrasing.
+    out = out.replace("반응이 큽니다", "반응이 좋습니다")
+    out = re.sub(r"수납이\s*실사용에\s*맞(합니다|해요|습니다)", "실제사용에 아주 적합합니다", out)
+    out = re.sub(r"실사용에\s*맞(합니다|해요)", "실제사용에 아주 적합합니다", out)
     # Never ship “붙는/붙습니다” lifestyle filler — use 어울립니다.
     if re.search(r"붙는|붙음|붙습니다", out):
         raise RuntimeError(f"VO bans 붙는/붙음 (use 어울립니다): {out!r}")
     # Ban repeated “손이 자주/자꾸 가는” filler (손목·손잡이·손안은 허용).
     if re.search(r"손이\s*(자주|자꾸)\s*가|자꾸\s*손이\s*가|손이\s*가는|손이\s*닿는|손이\s*감(?!각)", out):
         raise RuntimeError(f"VO bans 손이 자주/가는 filler: {out!r}")
+    if "반응이 큽니다" in out:
+        raise RuntimeError(f"VO bans 반응이 큽니다 (use 반응이 좋습니다): {out!r}")
+    if re.search(r"맞합니다", out):
+        raise RuntimeError(f"VO bans 맞합니다 (use 적합합니다 / 잘 맞아요): {out!r}")
     return out
 
 
@@ -1381,6 +1818,10 @@ PDP_FACT_NOISE = (
     "선물 박스",
     "고층 건물",  # bad EN→KO (high-rise → building)
     "모델 키",
+    "모델 신장",
+    "모델은 사이즈",
+    "사이즈 6을 착용",
+    "사이즈를 착용",
     "UK 사이즈",
     "피트",
     "인치이며",
@@ -1389,6 +1830,21 @@ PDP_FACT_NOISE = (
     "개별 제품마다",
     "측정값",
     "가축화",
+    "고품질 소재를 사용한",  # Flannels generic filler
+    "제품 컷",
+    "추가 제품",
+    "메인 샷",
+    "액세스",
+    "프로파일",
+    "거싯",
+    "풀온",
+    "하드웨어 없이",
+    "영감을 받아",
+    "영감을 받은",
+    "스타일링 옵션",
+    "패션 스타일링",
+    "최적의 따뜻함",
+    "미묘한 브랜딩",
 )
 
 PDP_FACT_BOOST = (
@@ -1533,6 +1989,15 @@ def fact_to_vo_card(fact: str, gender_key: str) -> tuple[str, str, str] | None:
         )
 
     title = fact if len(fact) <= 18 else fact[:17].rstrip() + "…"
+    sub = ""
+    if len(fact) > 18:
+        rest = fact[17:].lstrip(" …·,/")
+        if len(rest) >= 4:
+            sub = rest if len(rest) <= 22 else rest[:21].rstrip() + "…"
+    # Full polite sentence already — never glue 「이라」 (Flannels EN→KO blurbs).
+    if re.search(r"(습니다|합니다|됩니다|이에요|예요|어요|아요|니다)\.?$", fact):
+        return (fact.rstrip("."), title, sub)
+
     if "상어" in fact and "밑창" in fact:
         return (f"{fact}이라, 접지감과 인상이 분명{end_bun}.", title, "접지감이 분명한")
     if "밑창" in fact:
@@ -1567,7 +2032,7 @@ def fact_to_vo_card(fact: str, gender_key: str) -> tuple[str, str, str] | None:
     if any(k in fact for k in ("하드웨어", "버클", "지퍼", "스냅")):
         return (f"{fact}이라, 마감 디테일이 분명{end_bun}.", title, "마감 디테일")
     if any(k in fact for k in ("포켓", "주머니", "수납")):
-        return (f"{fact}이라, 수납이 실사용에 맞{end_bun}.", title, "실사용 수납")
+        return (f"{fact}이라, 실제사용에 아주 적합{end_bun}.", title, "실제사용에 적합한")
     if any(k in fact for k in ("어깨끈", "스트랩", "손잡이", "핸들")):
         return (f"{fact}이라, 활용도가 높{end_nop}.", title, "활용도가 높은")
     if any(k in fact for k in ("민소매", "긴소매", "반소매", "후드", "카라", "칼라")):
@@ -1575,12 +2040,6 @@ def fact_to_vo_card(fact: str, gender_key: str) -> tuple[str, str, str] | None:
     if any(k in fact for k in ("브리프", "케이스", "토트", "메신저")):
         return (f"{fact}이라, 형태감이 분명{end_bun}.", title, "형태감이 분명한")
     # On-screen: feature only — never “상세에서 고른 포인트” filler.
-    # Subtitle repeats a short clip of the fact when title is truncated; else omit.
-    sub = ""
-    if len(fact) > 18:
-        rest = fact[17:].lstrip(" …·,/")
-        if len(rest) >= 4:
-            sub = rest if len(rest) <= 22 else rest[:21].rstrip() + "…"
     if fact.endswith(("다", "요", "음", "함", "임")):
         if fact.endswith(("습니다", "이에요", "예요", "어요", "니다")):
             return (fact, title, sub)
@@ -1673,6 +2132,9 @@ def build_pdp_beats(
     return beats
 
 
+FX_DISCOUNT_OPENER = "영국 파운드 환율이 낮아짐에 따라 추가 할인이 적용되었습니다."
+
+
 def build_vo_and_hooks(
     *,
     code: str,
@@ -1722,6 +2184,10 @@ def build_vo_and_hooks(
         feat_key = "bv_tote"
     elif code == "cw" and any(k in sku_early for k in ("트웰브", "Twelve", "twelve", "C12")):
         feat_key = "cw_twelve"
+    elif code == "cw" and "C60" in sku_early:
+        feat_key = "cw_c60"
+    elif code == "cw" and any(k in sku_early for k in ("C65", "듄", "Dune", "dune")):
+        feat_key = "cw_c65"
     elif code == "om" and any(
         k in sku_early for k in ("씨마스터", "Seamaster", "seamaster", "플래닛", "Planet Ocean", "planet ocean")
     ) and not any(k in sku_early for k in ("스피드마스터", "Speedmaster", "speedmaster")):
@@ -1743,11 +2209,11 @@ def build_vo_and_hooks(
     scripts: dict[str, dict[str, list[str]]] = {
         "ys": {
             "male": [
-                "데일리 백으로 쓰기 좋은 생로랑, 지금 반응이 큽니다.",
+                "데일리 백으로 쓰기 좋은 생로랑, 지금 반응이 좋습니다.",
                 f"그중에서도 {search_name}, 실루엣이 깔끔해서 코디가 쉽습니다.",
                 price_line,
                 "과하지 않은 로고감이라, 출근이랑 주말 룩에 둘 다 잘 어울립니다.",
-                "관부가세 포함으로 안내하니, 최종가만 보면 됩니다.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
                 cta,
             ],
             "female": [
@@ -1892,7 +2358,7 @@ def build_vo_and_hooks(
                 f"몽클레르 {search_name}, 길이감이 애매하지 않아서 실착 밸런스가 좋습니다.",
                 price_line,
                 "시티 룩에도, 주말 아웃도어에도 같이 쓰기 좋은 밸런스입니다.",
-                "실제 영국 판매 구성 기준으로 재고를 맞춰 둡니다.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
                 cta,
             ],
             "female": [
@@ -1901,7 +2367,25 @@ def build_vo_and_hooks(
                 price_line,
                 # Lifestyle only — FEATURE_BEAT covers hood/face; avoid repeating that beat.
                 "소매·밑단 마감이 탄탄해서, 한겨울 바람에도 덜 맵니다.",
-                "관세·항공 포함이라 최종가 계산이 단순합니다.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
+                cta,
+            ],
+        },
+        "mc_bag": {
+            "male": [
+                "몽클레르 가방은 로고만 보고 고르기보다, 수납·실루엣을 먼저 보시면 좋습니다.",
+                f"몽클레르 {search_name}, 매일 메기 좋은 백팩입니다.",
+                price_line,
+                "시티 룩에도, 주말 이동에도 같이 쓰기 좋은 밸런스입니다.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
+                cta,
+            ],
+            "female": [
+                "몽클레르 백팩, 데일리로 메도 과하지 않은 실루엣이 포인트예요.",
+                f"오늘은 {search_name}, 수납이 정리돼서 메기 편해요.",
+                price_line,
+                "출근이랑 주말 이동에 둘 다 쓰기 좋아서 활용도가 높아요.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
                 cta,
             ],
         },
@@ -2072,6 +2556,24 @@ def build_vo_and_hooks(
                 cta,
             ],
         },
+        "fl": {
+            "male": [
+                f"영국 현지 명품몰에서 고른 {brand_ko}, 지금 반응이 좋습니다.",
+                f"그중에서도 {search_name}, 실루엣이 깔끔해서 코디가 쉽습니다.",
+                price_line,
+                "평소 룩에도 바로 넣기 좋아서, 활용도가 높습니다.",
+                "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다.",
+                cta,
+            ],
+            "female": [
+                f"영국 현지에서 만나는 {brand_ko}, 지금 많이 보세요.",
+                f"오늘은 {search_name}를 골랐어요.",
+                price_line,
+                "코디에 넣어도 부담이 적어서, 데일리로 쓰기 좋아요.",
+                "영국 현지 가격 기준으로 맞춰 드리니 비교하기 편합니다.",
+                cta,
+            ],
+        },
     }
 
     # hooks[0]=card1 line2, hooks[1..2]=lifestyle card, hooks[3..4]=feature card
@@ -2085,13 +2587,17 @@ def build_vo_and_hooks(
         "al_bottoms": ("매일 입기 좋은 하의", "과하지 않은 실루엣", "상의만 바꿔도 정리됨"),
         "al_dress": ("한 장으로 정리되는 드레스", "분명한 실루엣", "신발만 바꿔도 분위기 전환"),
         "mc": ("겨울 패딩의 기준이 되는 한 벌", "시티에도 아웃도어에도", "길이감이 애매하지 않음"),
+        "mc_bag": ("데일리로 메기 좋은 백팩", "수납이 정리되는", "시티·이동 둘 다"),
         "gg": ("필드와 일상의 중간 지점", "방풍 골프 베스트", "레이어드가 깔끔한 이유"),
         "gg_mid": ("필드와 일상의 중간 지점", "보온 미드레이어", "레이어드가 깔끔한 이유"),
-        "cw": ("영국 매뉴팩처 입문으로 좋은", "시랜더 라인", "데일리로 차기 좋은 기계식"),
+        "cw": ("영국 매뉴팩처 입문으로 좋은", "크리스토퍼 워드", "데일리로 차기 좋은 기계식"),
         "cw_twelve": ("영국 매뉴팩처 입문으로 좋은", "트웰브 라인", "데일리로 차기 좋은 기계식"),
         "cw_c60": ("영국 매뉴팩처 다이버로 좋은", "C60 다이버", "데일리로 차기 좋은 기계식"),
+        "cw_c65": ("영국 매뉴팩처 필드 워치로 좋은", "C65 듄", "데일리로 차기 좋은 기계식"),
         "td": ("툴워치 입문의 정석", "블랙 베이 컴팩트", "첫 오토매틱으로도 충분"),
+        "td_1926": ("드레스 워치로 고르기 좋은", "1926 클래식", "정장·데일리 둘 다"),
         "th": ("스포츠 워치의 대표 라인", "평소 룩에도 잘 어울림", "과하지 않은 스포츠 워치"),
+        "th_f1": ("모터스포츠 시계의 대표", "포뮬러 1", "데일리로 차기 좋은 쿼츠"),
         "iw": ("파일럿 워치만의 결", "TOP GUN 무드", "소장 수요가 꾸준한 이유"),
         "iw_ingenieur": ("인제니어만의 결", "스틸 툴워치 무드", "소장 수요가 꾸준한 이유"),
         "iw_portofino": ("포르토피노의 단정한 결", "드레스 워치 무드", "소장 수요가 꾸준한 이유"),
@@ -2102,6 +2608,7 @@ def build_vo_and_hooks(
         "ms": ("덴마크 가죽의 깊이 있는 결", "과하지 않은 로고", "정장·캐주얼 둘 다 잘 받음"),
         "pp": ("하이엔드 시계의 기준점", "디테일의 완성", "소장용으로 고르는 시계"),
         "rx": ("아이콘 워치의 대표 무드", "모델이 곧 분위기", "꾸준히 찾는 수요"),
+        "fl": ("영국 현지 명품몰 픽", "과하지 않은 실루엣", "평소 룩에 바로 넣는"),
     }
 
     script_key = code
@@ -2109,9 +2616,16 @@ def build_vo_and_hooks(
         script_key = "al_shoes"
     elif code == "al" and kind == "가방":
         script_key = "al_bags"
+    elif code == "mc" and kind == "가방":
+        script_key = "mc_bag"
     sku_for_key = _sku_text(
         search_name=search_name, name_ko=name_ko, product_id=product_id, product=product
     )
+    if code == "mc" and any(
+        k in sku_for_key.lower()
+        for k in ("백팩", "backpack", "토트", "tote", "크로스", "crossbody", "가방", "bag")
+    ):
+        script_key = "mc_bag"
     if code == "al" and _is_al_bottoms(sku_for_key):
         script_key = "al_bottoms"
     elif code == "al" and _is_al_dress(sku_for_key):
@@ -2128,6 +2642,12 @@ def build_vo_and_hooks(
         script_key = "cw_twelve"
     elif code == "cw" and "C60" in sku_for_key:
         script_key = "cw_c60"
+    elif code == "cw" and any(k in sku_for_key for k in ("C65", "듄", "Dune", "dune")):
+        script_key = "cw_c65"
+    if code == "td" and "1926" in sku_for_key:
+        script_key = "td_1926"
+    if code == "th" and any(k in sku_for_key for k in ("포뮬러", "Formula", "formula")):
+        script_key = "th_f1"
     if code == "om" and any(
         k in sku_for_key for k in ("씨마스터", "Seamaster", "seamaster", "플래닛", "Planet Ocean", "planet ocean")
     ) and not any(k in sku_for_key for k in ("스피드마스터", "Speedmaster", "speedmaster")):
@@ -2171,26 +2691,96 @@ def build_vo_and_hooks(
             cta,
         ]
     if code == "cw" and "C60" in search_name:
+        bronze = any(k in sku_for_key for k in ("브론즈", "Bronze", "bronze"))
+        gmt = "GMT" in sku_for_key or "gmt" in sku_for_key.lower()
         if gender_key == "female":
             lines = [
-                "브론즈 다이버 찾는다면, 크리스토퍼 워드 C60 쪽이 잘 맞아요.",
+                "브론즈 다이버 찾는다면, 크리스토퍼 워드 C60 쪽이 잘 맞아요."
+                if bronze
+                else "다이버 스펙을 데일리로 가져오고 싶을 때, C60이 잘 맞아요.",
                 f"오늘은 {search_name}를 골랐습니다.",
                 price_line,
-                # Lifestyle only — do not repeat FEATURE_BEAT case/sleeve wording.
-                "브론즈 톤이 캐주얼 룩에도 잘 어울려서 데일리로 차기 좋아요.",
+                "브론즈 톤이 캐주얼 룩에도 잘 어울려서 데일리로 차기 좋아요."
+                if bronze
+                else "스틸 케이스라 평소 룩에도 부담 없이 차기 좋아요.",
+                "관세 포함으로 계산해 드리니 비교가 간단해요.",
+                cta,
+            ]
+        else:
+            case_line = (
+                "브론즈 무드가 분명합니다."
+                if bronze
+                else ("스틸 GMT 구성입니다." if gmt else "스틸 다이버 구성입니다.")
+            )
+            life_line = (
+                "브론즈 케이스가 빛에 따라 톤이 바뀌어서, 차는 맛이 분명합니다."
+                if bronze
+                else "스틸 케이스라 데일리로 차도 부담이 적습니다."
+            )
+            lines = [
+                "프로 다이버 스펙을 데일리로 가져오고 싶을 때 C60이 자주 거론됩니다.",
+                f"크리스토퍼 워드 {search_name}, {case_line}",
+                price_line,
+                life_line,
+                "영국 공식가 대비 브릭 안내가를 같이 보시면 됩니다.",
+                cta,
+            ]
+    if code == "cw" and any(k in sku_for_key for k in ("C65", "듄", "Dune", "dune")):
+        bronze = any(k in sku_for_key for k in ("브론즈", "Bronze", "bronze"))
+        if gender_key == "female":
+            lines = [
+                "필드 워치 무드를 찾는다면, 크리스토퍼 워드 C65 듄이 잘 맞아요.",
+                f"오늘은 {search_name}를 골랐습니다.",
+                price_line,
+                "브론즈 톤이 캐주얼 룩에도 잘 어울려서 데일리로 차기 좋아요."
+                if bronze
+                else "샌디 다이얼이라 평소 룩에도 부담 없이 차기 좋아요.",
                 "관세 포함으로 계산해 드리니 비교가 간단해요.",
                 cta,
             ]
         else:
             lines = [
-                "프로 다이버 스펙을 데일리로 가져오고 싶을 때 C60이 자주 거론됩니다.",
-                f"크리스토퍼 워드 {search_name}, 브론즈 무드가 분명합니다.",
+                "미드레인지에서 필드 워치 감성 찾는다면 C65 듄이 자주 거론됩니다.",
+                f"크리스토퍼 워드 {search_name}, {'브론즈 무드가 분명합니다.' if bronze else '샌디 다이얼이 포인트입니다.'}",
                 price_line,
-                # Lifestyle only — FEATURE_BEAT already covers dial readability.
-                "브론즈 케이스가 빛에 따라 톤이 바뀌어서, 차는 맛이 분명합니다.",
+                "브론즈 케이스가 빛에 따라 톤이 바뀌어서, 차는 맛이 분명합니다."
+                if bronze
+                else "스틸 케이스라 데일리로 차도 부담이 적습니다.",
                 "영국 공식가 대비 브릭 안내가를 같이 보시면 됩니다.",
                 cta,
             ]
+    if code == "td" and "1926" in sku_for_key:
+        lines = [
+            "드레스 워치로 튜더를 볼 때 1926이 먼저 나옵니다.",
+            f"{search_name}, 얇은 케이스의 클래식 오토매틱입니다.",
+            price_line,
+            "정장에도 데일리에도 무난해서, 첫 튜더로 고르는 분이 많습니다.",
+            "영국 현지 시세 기준으로 안내합니다.",
+            cta,
+        ] if gender_key == "male" else [
+            "큰 다이버 대신 단정한 튜더를 찾는다면 1926이 잘 맞아요.",
+            f"오늘은 {search_name}를 골랐어요.",
+            price_line,
+            "얇은 케이스라 셔츠 위에 차도 거슬림이 적어요.",
+            "배송·관세 포함 가격으로 보여 드립니다.",
+            cta,
+        ]
+    if code == "th" and any(k in sku_for_key for k in ("포뮬러", "Formula", "formula")):
+        lines = [
+            "모터스포츠 시계 하면 태그호이어 포뮬러 1이 먼저 나옵니다.",
+            f"{search_name}, 날짜 창이 있는 스틸 쿼츠입니다.",
+            price_line,
+            "스포츠 워치인데도 과하지 않아서, 평소 룩에도 잘 어울립니다.",
+            "영국 판매가 기준으로 브릭 가격을 맞춰 둡니다.",
+            cta,
+        ] if gender_key == "male" else [
+            "모터스포츠 무드의 태그호이어를 찾는다면 포뮬러 1이 잘 맞아요.",
+            f"오늘은 {search_name}를 골랐어요.",
+            price_line,
+            "스틸 쿼츠라 데일리로 차도 부담이 적어요.",
+            "관부가세 포함이라 최종가만 확인하시면 됩니다.",
+            cta,
+        ]
     if code == "gg" and "Dean" in search_name:
         lines = [
             "라운드 전후 체온 관리, 미드레이어에서 갈립니다.",
@@ -2505,6 +3095,17 @@ def build_vo_and_hooks(
         raise RuntimeError(
             f"duplicate feature/lifestyle VO for {code}: {lines[3]!r} / {lines[4]!r}"
         )
+    # Intro (1) often echoes the same PDP fact as feature (3) for Moncler jackets.
+    if len(lines) >= 4 and vo_near_dup(lines[1], lines[3], ignore_phrases=ignore_phrases):
+        lines = list(lines)
+        lines[3] = (
+            f"{brand_ko} 디테일이 살아 있어서, 가까이에서 보면 완성도가 다릅니다."
+            if brand_ko
+            else "디테일이 살아 있어서, 가까이에서 보면 완성도가 다릅니다."
+        )
+    if len(lines) >= 5 and vo_near_dup(lines[1], lines[4], ignore_phrases=ignore_phrases):
+        lines = list(lines)
+        lines[4] = lifestyle_vo
     assert_no_near_dup_vo(lines, label=code, ignore_phrases=ignore_phrases)
     assert_vo_matches_kind(
         kind,
@@ -2545,6 +3146,20 @@ def build_vo_and_hooks(
         raise RuntimeError(
             f"Monaco/VO mismatch for {code}:{search_name}: copy still says 아쿠아레이서"
         )
+    if any(k in sku_blob for k in ("포뮬러", "Formula", "formula")) and "아쿠아레이서" in joined_copy:
+        raise RuntimeError(
+            f"Formula 1/VO mismatch for {code}:{search_name}: copy still says 아쿠아레이서"
+        )
+    if "1926" in sku_blob and "블랙 베이" in joined_copy:
+        raise RuntimeError(
+            f"1926/VO mismatch for {code}:{search_name}: copy still says 블랙 베이"
+        )
+    if "C60" in sku_blob and not any(
+        k in sku_blob for k in ("브론즈", "Bronze", "bronze")
+    ) and "브론즈" in joined_copy:
+        raise RuntimeError(
+            f"C60/VO mismatch for {code}:{search_name}: copy still says 브론즈"
+        )
     if any(k in product_id.lower() for k in ("darryl", "daniel", "dean", "mid-layer", "midlayer")) and "베스트" in joined_copy:
         raise RuntimeError(
             f"mid-layer/VO mismatch for {code}:{search_name}: copy still says 베스트"
@@ -2576,12 +3191,28 @@ def build_vo_and_hooks(
                     f"TAG Heuer card bans tool-watch filler: {chunk!r}"
                 )
 
+    # Locked customs VO — never ship alternate “최종가만/포함 가격” variants.
+    customs_locked = "관부가세가 모두 포함되어있어서 최종가격만 확인해주시면 됩니다."
+    lines = [
+        customs_locked
+        if re.search(r"관부가세|관세", x or "")
+        and re.search(r"포함|최종가|최종 가격|최종가격|계산|안내가|비교", x or "")
+        else x
+        for x in lines
+    ]
+
     # Shorts + Instagram both close with Naver Pay, then platform CTA.
     if lines and lines[-1] == cta:
         body = [x for x in lines[:-1] if x != NAVER_PAY_VO]
         lines = body + [NAVER_PAY_VO, cta]
     elif NAVER_PAY_VO not in lines:
         lines = list(lines) + [NAVER_PAY_VO, cta]
+
+    # Standing opener on every Briq Shorts/IG VO (ongoing instruction): FX discount
+    # notice goes first, before the product beats.
+    fx_opener = FX_DISCOUNT_OPENER
+    if lines and fx_opener not in (lines[0] or ""):
+        lines = [f"{fx_opener} {lines[0]}"] + list(lines[1:])
 
     return lines, (base[0], base[1], base[2], feature_title, feature_sub)
 
@@ -2789,7 +3420,7 @@ async def build_one(topic: dict) -> Path:
             search_raw,
             # VO may already be 빽-locked while search/on-screen still uses 백.
             tts_bag_pronunciation(search_raw),
-            prepare_vo_line(search_raw) if search_raw else "",
+            prepare_vo_line(search_raw, str(topic.get("nameKo") or "")) if search_raw else "",
             str(topic.get("brandKo") or ""),
             str(topic.get("brandEn") or ""),
             str(topic.get("nameKo") or ""),
@@ -3048,12 +3679,19 @@ async def main() -> None:
             if t.get("id"):
                 exclude.add(t["id"])
 
-    force_ids: dict[str, str] = {}
+    force_ids: dict[str, str | list[str]] = {}
     if args.force_ids_json:
         raw = json.loads(Path(args.force_ids_json).expanduser().read_text())
-        # accept either {code: id} or {code: {id: ...}}
+        # accept {code: id}, {code: {id: ...}}, or {code: [id, id, ...]} for repeats
         for k, v in raw.items():
-            force_ids[k] = v["id"] if isinstance(v, dict) else str(v)
+            if isinstance(v, list):
+                force_ids[k] = [
+                    (x["id"] if isinstance(x, dict) else str(x)) for x in v if x
+                ]
+            elif isinstance(v, dict):
+                force_ids[k] = str(v["id"])
+            else:
+                force_ids[k] = str(v)
 
     if args.brands.strip():
         order = [c.strip() for c in args.brands.split(",") if c.strip()]
