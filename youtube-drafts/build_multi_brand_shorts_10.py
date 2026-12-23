@@ -1216,13 +1216,8 @@ def pick_topics(
             if len(shots) < min_shots:
                 continue
             price = int(p.get("price") or 0)
-            # Flannels clearance SKUs often land under ₩200k after deep UK markdowns.
-            # Blog/Bicester (bo) has no minimum price.
-            if code != "bo":
-                min_price = 150000 if code == "fl" else 200000
-                if price < min_price:
-                    continue
-            elif price <= 0:
+            # No brand minimum price. A missing or zero price is still skipped.
+            if price <= 0:
                 continue
             # Shorts/IG: no ₩5M+ hero SKUs (force-ids also cannot override).
             if price >= 5_000_000:
