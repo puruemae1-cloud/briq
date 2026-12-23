@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T08:40:17Z",
+  "generatedAt": "2026-12-23T06:41:10Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-ugg-13969031269",
-        "bo-ugg-13969031268",
-        "bo-ugg-13969031267",
-        "bo-ugg-13969031266"
+        "bo-tods-13971101263",
+        "bo-tods-13971101262",
+        "bo-gucci-13971101261",
+        "bo-burberry-13971101260"
       ],
       "brands": [
-        "어그",
-        "어그",
-        "어그",
-        "어그"
+        "토즈",
+        "토즈",
+        "gucci",
+        "burberry"
       ]
     },
     "watches": {
@@ -32,16 +32,16 @@
     },
     "bags": {
       "productIds": [
-        "mb-mini-iris",
-        "mb-crochet-crossbody-bag",
-        "mb-xl-delilah",
-        "mb-woven-tote"
+        "ba-boulevard-gingham-sling-bag-lba0565bk31",
+        "ba-daleson-messenger-crossbody-bag-uba0788bk11",
+        "ba-dalseson-holdall-uba0787bk11",
+        "ba-monaco-baffle-quilted-crossbody-bag-lba0570bk11"
       ],
       "brands": [
-        "mulberry",
-        "mulberry",
-        "mulberry",
-        "mulberry"
+        "barbour-international",
+        "barbour-international",
+        "barbour-international",
+        "barbour-international"
       ]
     },
     "shoes": {
@@ -60,16 +60,16 @@
     },
     "accessories": {
       "productIds": [
-        "vw-3g01003p-c006f-flag",
-        "vw-1f020001-w012o-giant-mac-andy-blue",
-        "vw-3101000h-c006d-sex",
-        "vw-8102002b-j009m-black"
+        "mb-zipped-trinket-pouch",
+        "mb-zipped-flat-pouch",
+        "mb-zipped-credit-card-slip",
+        "mb-xs-leather-dog-collar"
       ],
       "brands": [
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood"
+        "mulberry",
+        "mulberry",
+        "mulberry",
+        "mulberry"
       ]
     },
     "sports": {
@@ -92,6 +92,15 @@
       "shoes",
       "shoes"
     ],
+    "barbour-international": [
+      "bags",
+      "bags",
+      "bags",
+      "bags"
+    ],
+    "burberry": [
+      "luxury"
+    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -104,25 +113,20 @@
       "sports",
       "sports"
     ],
+    "gucci": [
+      "luxury"
+    ],
     "mulberry": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
-    ],
-    "paul-smith": [
-      "shoes",
-      "shoes"
-    ],
-    "vivienne-westwood": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
     ],
-    "어그": [
-      "luxury",
-      "luxury",
+    "paul-smith": [
+      "shoes",
+      "shoes"
+    ],
+    "토즈": [
       "luxury",
       "luxury"
     ]
