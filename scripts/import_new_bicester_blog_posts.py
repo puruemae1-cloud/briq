@@ -78,6 +78,7 @@ BRANDS = [
     ("발망", "balmain"),
     ("코스", "cos"),
     ("아디다스", "adidas"),
+    ("아미", "ami"),
     ("몽클레어", "moncler"),
     ("모니카 비나더", "monica-vinader"),
     ("모니카비나더", "monica-vinader"),
