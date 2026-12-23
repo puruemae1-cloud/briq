@@ -72,6 +72,8 @@ WHITE = (255, 255, 255)
 
 # VO + slide pacing. 1.2 keeps reels tight without rushing past product beats.
 PREVIEW_SPEED = 1.20
+# First beat cycles gallery photos instead of holding one still for the whole opener.
+OPENING_PHOTO_SEC = 0.80
 VOICES = {
     "male": ("ko-KR-InJoonNeural", "-5%", "-2Hz"),
     "female": ("ko-KR-SunHiNeural", "-4%", "-1Hz"),
@@ -1176,6 +1178,9 @@ def pick_topics(
     platform = "instagram" if platform == "instagram" else "shorts"
     seen_name_keys: set[str] = set()
     for i, code in enumerate(order, 1):
+        # Galvin Green stays off Instagram.
+        if platform == "instagram" and code == "gg":
+            continue
         pdp, brand_ko, brand_en, kind = BRAND_META[code]
         prods = load_products(code)
         local = set()
@@ -2127,7 +2132,42 @@ def build_pdp_beats(
     return beats
 
 
+# Same claim as the standing opener: the pound rate fell, so an extra discount applies.
+# Wording rotates per product id. Do not add a stronger rate or discount claim.
 FX_DISCOUNT_OPENER = "영국 파운드 환율이 낮아짐에 따라 추가 할인이 적용되었습니다."
+FX_DISCOUNT_OPENERS = (
+    FX_DISCOUNT_OPENER,
+    "영국 파운드 환율이 내려가, 추가 할인이 들어갔습니다.",
+    "파운드 환율이 낮아진 만큼, 추가 할인을 적용했습니다.",
+    "영국 환율이 유리해져 추가 할인이 적용된 상태입니다.",
+    "파운드 환율이 내려가면서 추가 할인이 반영되었습니다.",
+    "영국 파운드 환율이 낮아, 추가 할인이 적용되어 있습니다.",
+    "환율이 낮아진 영국 파운드 기준으로, 추가 할인이 들어가 있습니다.",
+    "파운드 환율이 낮아진 상태라, 추가 할인이 적용되었습니다.",
+)
+BRIQ_PICK_LINES = (
+    "브릭에서 고른 한 점",
+    "브릭이 고른 이번 한 점",
+    "이번에 브릭에서 고른 제품",
+    "브릭에서 집어 온 한 점",
+    "브릭이 이번에 고른 상품",
+    "브릭에서 눈여겨본 한 점",
+    "브릭이 소개하는 한 점",
+    "브릭 셀렉션의 한 점",
+)
+
+
+def _stable_choice(product_id: str, options: tuple[str, ...], salt: str) -> str:
+    digest = hashlib.md5(f"{salt}:{product_id or ''}".encode("utf-8")).hexdigest()
+    return options[int(digest, 16) % len(options)]
+
+
+def fx_discount_opener(product_id: str) -> str:
+    return _stable_choice(product_id, FX_DISCOUNT_OPENERS, "fx-opener")
+
+
+def briq_pick_line(product_id: str) -> str:
+    return _stable_choice(product_id, BRIQ_PICK_LINES, "briq-pick")
 
 
 def build_vo_and_hooks(
@@ -3062,6 +3102,9 @@ def build_vo_and_hooks(
                     lines = list(lines)
                     lines[3] = life_vo
 
+    # Intro card subtitle: rotate the Briq-pick line per product. Do not leave one fixed sentence.
+    base = (briq_pick_line(product_id), base[1], base[2])
+
     # If the script already used the feature line as lifestyle, swap it before insert
     # so FEATURE_BEAT does not play twice back-to-back.
     lifestyle_vo = (
@@ -3203,10 +3246,10 @@ def build_vo_and_hooks(
     elif NAVER_PAY_VO not in lines:
         lines = list(lines) + [NAVER_PAY_VO, cta]
 
-    # Standing opener on every Briq Shorts/IG VO (ongoing instruction): FX discount
-    # notice goes first, before the product beats.
-    fx_opener = FX_DISCOUNT_OPENER
-    if lines and fx_opener not in (lines[0] or ""):
+    # Standing opener on every Briq Shorts/IG VO: FX discount notice goes first.
+    # Meaning stays the same; wording rotates per product id.
+    fx_opener = fx_discount_opener(product_id)
+    if lines and not any(opener in (lines[0] or "") for opener in FX_DISCOUNT_OPENERS):
         lines = [f"{fx_opener} {lines[0]}"] + list(lines[1:])
 
     return lines, (base[0], base[1], base[2], feature_title, feature_sub)
@@ -3368,6 +3411,51 @@ def render_frames(topic: dict, out_dir: Path) -> list[Path]:
         im.save(path, quality=92)
         frames.append(path)
     return frames
+
+
+def render_opening_photo_cuts(topic: dict, out_dir: Path, first_frame: Path) -> list[Path]:
+    """Intro card over quick gallery cuts. Later beats keep one photo each."""
+    base_shots = folder_images(topic["pdp"], topic["folder"], filter_landscape=True)
+    if len(base_shots) < 2:
+        return [first_frame]
+    card = topic["cards"][0]
+    line1 = card[0] if len(card) > 0 else None
+    line2 = card[1] if len(card) > 1 else None
+    W, H = 1080, 1920
+    filler_sub = {"상세에서 고른 포인트", "상세 포인트", "상세에서 고른"}
+    draw_sub = bool(line2) and str(line2).strip() not in filler_sub
+    paths: list[Path] = []
+    for i, photo in enumerate(base_shots, 1):
+        im = fit_cover(Image.open(photo), W, H).convert("RGBA")
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        shade(d, (0, int(H * 0.32), W, H), 8, 250)
+        text_out(
+            d,
+            (W / 2, H * (0.52 if not draw_sub else 0.48)),
+            line1,
+            font(60, bold=True),
+            WHITE,
+            5,
+        )
+        if draw_sub:
+            text_out(d, (W / 2, H * 0.62), line2, font(44, bold=True), CREAM, 4)
+        im = Image.alpha_composite(im, ov).convert("RGB")
+        path = out_dir / f"open-{i:02d}.jpg"
+        im.save(path, quality=92)
+        paths.append(path)
+    return paths or [first_frame]
+
+
+def opening_cut_durations(total: float, n: int) -> list[float]:
+    """Split the first VO beat into short photo cuts that still add up to total."""
+    if n <= 1 or total <= OPENING_PHOTO_SEC * 1.4:
+        return [total]
+    count = max(2, int(round(total / OPENING_PHOTO_SEC)))
+    slice_dur = total / count
+    durs = [slice_dur] * count
+    durs[-1] = total - slice_dur * (count - 1)
+    return durs
 
 
 async def synth(text: str, voice: str, rate: str, pitch: str, mp3: Path) -> None:
@@ -3545,7 +3633,14 @@ async def build_one(topic: dict) -> Path:
 
     vlist = voice_dir / "video_concat.txt"
     vlines = []
-    for img, (wav, d, pad) in zip(frames, wavs):
+    first_total = wavs[0][1] + wavs[0][2]
+    opening_frames = render_opening_photo_cuts(topic, frames_dir, frames[0])
+    opening_durs = opening_cut_durations(first_total, len(opening_frames))
+    for i, cut in enumerate(opening_durs):
+        img = opening_frames[i % len(opening_frames)]
+        vlines.append(f"file '{_ffconcat_path(img)}'")
+        vlines.append(f"duration {cut:.3f}")
+    for img, (wav, d, pad) in zip(frames[1:], wavs[1:]):
         vlines.append(f"file '{_ffconcat_path(img)}'")
         vlines.append(f"duration {d+pad:.3f}")
     vlines.append(f"file '{_ffconcat_path(frames[-1])}'")
