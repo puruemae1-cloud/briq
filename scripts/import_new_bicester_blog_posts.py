@@ -85,6 +85,9 @@ BRANDS = [
     ("드래곤디퓨전", "dragon-diffusion"),
     ("드래곤 디퓨전", "dragon-diffusion"),
     ("애니빙", "anine-bing"),
+    ("위켄드 막스마라", "weekend-max-mara"),
+    ("위켄드막스마라", "weekend-max-mara"),
+    ("피시스", "pieces"),
     ("몽클레어", "moncler"),
     ("모니카 비나더", "monica-vinader"),
     ("모니카비나더", "monica-vinader"),
@@ -179,6 +182,9 @@ def clean_title(title: str) -> str:
 
 
 def brand_of(name: str) -> tuple[str, str]:
+    # Titles such as "바버 여성 인터내셔널 …" are Barbour International, not Barbour.
+    if name.startswith("바버") and "인터내셔널" in name:
+        return "바버 인터내셔널", "barbour-international"
     for label, slug in BRANDS:
         if name.startswith(label):
             canon = label.replace(" ", "")
@@ -202,6 +208,8 @@ def brand_of(name: str) -> tuple[str, str]:
                 canon = "스톤아일랜드"
             elif label.startswith("바버 인터내셔널"):
                 canon = "바버 인터내셔널"
+            elif label.startswith("위켄드"):
+                canon = "위켄드 막스마라"
             return canon, slug
     first = name.split()[0] if name.split() else "브릭"
     slug = re.sub(r"[^a-z0-9]+", "-", first.lower()).strip("-") or "blog"

@@ -17,6 +17,131 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-pieces-13973134799",
+    featuredAt: "2026-12-23T23:10:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lauren-by-ralph-lauren-13973134800",
+    featuredAt: "2026-12-23T23:10:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973134801",
+    featuredAt: "2026-12-23T23:10:57Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973134802",
+    featuredAt: "2026-12-23T23:10:56Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13973134823",
+    featuredAt: "2026-12-23T23:10:55Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134783",
+    featuredAt: "2026-12-23T23:10:54Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134784",
+    featuredAt: "2026-12-23T23:10:53Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134785",
+    featuredAt: "2026-12-23T23:10:52Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134786",
+    featuredAt: "2026-12-23T23:10:51Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134787",
+    featuredAt: "2026-12-23T23:10:50Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134788",
+    featuredAt: "2026-12-23T23:10:49Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134789",
+    featuredAt: "2026-12-23T23:10:48Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134790",
+    featuredAt: "2026-12-23T23:10:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134791",
+    featuredAt: "2026-12-23T23:10:46Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973134792",
+    featuredAt: "2026-12-23T23:10:45Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134793",
+    featuredAt: "2026-12-23T23:10:44Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134794",
+    featuredAt: "2026-12-23T23:10:43Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13973134795",
+    featuredAt: "2026-12-23T23:10:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-anine-bing-13973134796",
+    featuredAt: "2026-12-23T23:10:41Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13973134797",
+    featuredAt: "2026-12-23T23:10:40Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-anine-bing-13973134798",
+    featuredAt: "2026-12-23T23:10:39Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973144829",
+    featuredAt: "2026-12-23T23:10:38Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973144830",
+    featuredAt: "2026-12-23T23:10:37Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973147312",
+    featuredAt: "2026-12-23T23:10:36Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973149364",
+    featuredAt: "2026-12-23T23:10:35Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-tommy-hilfiger-13973025066",
     featuredAt: "2026-12-23T21:25:23Z",
     note: "Bicester blog product",
