@@ -88,7 +88,7 @@ export function ProductReviews({ productId }: { productId: string }) {
             {review.photos.length ? (
               <div className="product-reviews__photos">
                 {review.photos.map((src) => (
-                  <img key={src} src={src} alt="" loading="lazy" />
+                  <img key={src} src={src} alt="구매평 사진" loading="lazy" />
                 ))}
               </div>
             ) : null}
