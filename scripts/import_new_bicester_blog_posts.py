@@ -62,6 +62,7 @@ BRANDS = [
     ("록시땅", "loccitane"),
     ("롱샴", "longchamp"),
     ("버버리", "burberry"),
+    ("구찌", "gucci"),
     ("라코스테", "lacoste"),
     ("바버 인터내셔널", "barbour-international"),
     ("바버", "barbour"),

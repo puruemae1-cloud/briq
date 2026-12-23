@@ -17,6 +17,41 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-burberry-13971101256",
+    featuredAt: "2026-12-23T01:37:48Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13971101257",
+    featuredAt: "2026-12-23T01:37:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13971101259",
+    featuredAt: "2026-12-23T01:37:46Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13971101260",
+    featuredAt: "2026-12-23T01:37:45Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-gucci-13971101261",
+    featuredAt: "2026-12-23T01:37:44Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13971101262",
+    featuredAt: "2026-12-23T01:37:43Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13971101263",
+    featuredAt: "2026-12-23T01:37:42Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-barbour-13971032253",
     featuredAt: "2026-12-23T00:16:58Z",
     note: "Bicester blog product",
