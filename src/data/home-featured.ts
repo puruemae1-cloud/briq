@@ -17,6 +17,66 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-barbour-13971032253",
+    featuredAt: "2026-12-23T00:16:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13971032254",
+    featuredAt: "2026-12-23T00:16:57Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13971032255",
+    featuredAt: "2026-12-23T00:16:56Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13971032256",
+    featuredAt: "2026-12-23T00:16:55Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-prada-13971032257",
+    featuredAt: "2026-12-23T00:16:54Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032258",
+    featuredAt: "2026-12-23T00:16:53Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032259",
+    featuredAt: "2026-12-23T00:16:52Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032260",
+    featuredAt: "2026-12-23T00:16:51Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032261",
+    featuredAt: "2026-12-23T00:16:50Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032262",
+    featuredAt: "2026-12-23T00:16:49Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13971032263",
+    featuredAt: "2026-12-23T00:16:48Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swatch-13971032264",
+    featuredAt: "2026-12-23T00:16:47Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-swatch-13970910166",
     featuredAt: "2026-12-22T22:26:03Z",
     note: "Bicester blog product",
