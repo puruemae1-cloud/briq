@@ -2,10 +2,12 @@
 
 The post displays ``?type=w773``. The bare file URL is often a 75px
 placeholder, and saving that, or recompressing the display JPEG, makes the
-Briq detail photo softer than the blog.
+Briq detail photo softer than the blog. A few posts also show a non-Naver
+file (for example barbour.com); keep that displayed URL as-is.
 """
 from __future__ import annotations
 
+import re
 from io import BytesIO
 from pathlib import Path
 
@@ -15,7 +17,34 @@ from PIL import Image
 MIN_SIDE = 280
 
 
+def displayed_photo_url(part: str) -> str | None:
+    """URL the post displays for one se-image component."""
+    lazy = re.search(r'data-lazy-src="(https://[^"]+)"', part)
+    if lazy:
+        url = lazy.group(1)
+    else:
+        match = re.search(
+            r'(?:data-src|src)="(https://[^"]+)"',
+            part,
+        )
+        if not match:
+            match = re.search(
+                r'https://(?:post|blog)files\.pstatic\.net/[^"\\?\s]+',
+                part,
+            )
+            if not match:
+                return None
+            url = match.group(0) + "?type=w773"
+        else:
+            url = match.group(1)
+    if "pstatic.net" in url and ("w80_blur" in url or "?type=" not in url):
+        url = url.split("?")[0] + "?type=w773"
+    return url
+
+
 def candidate_urls(url: str) -> list[str]:
+    if "pstatic.net" not in url:
+        return [url]
     bare = url.split("?")[0]
     ordered = [url]
     display = bare + "?type=w773"

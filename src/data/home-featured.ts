@@ -17,6 +17,126 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-tommy-hilfiger-13973025066",
+    featuredAt: "2026-12-23T21:25:23Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025067",
+    featuredAt: "2026-12-23T21:25:22Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025069",
+    featuredAt: "2026-12-23T21:25:21Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025070",
+    featuredAt: "2026-12-23T21:25:20Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-all-saints-13973025071",
+    featuredAt: "2026-12-23T21:25:19Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973025072",
+    featuredAt: "2026-12-23T21:25:18Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-primark-13973025073",
+    featuredAt: "2026-12-23T21:25:17Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-primark-13973025074",
+    featuredAt: "2026-12-23T21:25:16Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-dragon-diffusion-13973025075",
+    featuredAt: "2026-12-23T21:25:15Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-dragon-diffusion-13973025076",
+    featuredAt: "2026-12-23T21:25:14Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-dragon-diffusion-13973025077",
+    featuredAt: "2026-12-23T21:25:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-dragon-diffusion-13973025078",
+    featuredAt: "2026-12-23T21:25:12Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973025079",
+    featuredAt: "2026-12-23T21:25:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025080",
+    featuredAt: "2026-12-23T21:25:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025081",
+    featuredAt: "2026-12-23T21:25:09Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025082",
+    featuredAt: "2026-12-23T21:25:08Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973025083",
+    featuredAt: "2026-12-23T21:25:07Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13973025084",
+    featuredAt: "2026-12-23T21:25:06Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-anine-bing-13973025085",
+    featuredAt: "2026-12-23T21:25:05Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025086",
+    featuredAt: "2026-12-23T21:25:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-vivienne-westwood-13973025112",
+    featuredAt: "2026-12-23T21:25:03Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973025113",
+    featuredAt: "2026-12-23T21:25:02Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13973025114",
+    featuredAt: "2026-12-23T21:25:01Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13973025115",
+    featuredAt: "2026-12-23T21:25:00Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "hb-50577239",
     featuredAt: "2026-12-23T19:41:32Z",
     note: "Hugo Boss UK sale winter men",

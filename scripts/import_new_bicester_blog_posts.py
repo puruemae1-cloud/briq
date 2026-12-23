@@ -25,7 +25,7 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from blog_photo_bytes import download_blog_photo, save_blog_photo
+from blog_photo_bytes import displayed_photo_url, download_blog_photo, save_blog_photo
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -79,6 +79,12 @@ BRANDS = [
     ("코스", "cos"),
     ("아디다스", "adidas"),
     ("아미", "ami"),
+    ("타미힐피거", "tommy-hilfiger"),
+    ("타미 힐피거", "tommy-hilfiger"),
+    ("프라이마크", "primark"),
+    ("드래곤디퓨전", "dragon-diffusion"),
+    ("드래곤 디퓨전", "dragon-diffusion"),
+    ("애니빙", "anine-bing"),
     ("몽클레어", "moncler"),
     ("모니카 비나더", "monica-vinader"),
     ("모니카비나더", "monica-vinader"),
@@ -151,22 +157,9 @@ def image_urls(raw: str) -> list[str]:
         kind = part.split('"', 1)[0]
         if "se-image" not in kind:
             continue
-        lazy = re.search(
-            r'data-lazy-src="(https://(?:post|blog)files\.pstatic\.net/[^"]+)"',
-            part,
-        )
-        if lazy:
-            url = lazy.group(1)
-        else:
-            match = re.search(
-                r'https://(?:post|blog)files\.pstatic\.net/[^"\\?\s]+',
-                part,
-            )
-            if not match:
-                continue
-            url = match.group(0) + "?type=w773"
-        if "w80_blur" in url:
-            url = url.split("?")[0] + "?type=w773"
+        url = displayed_photo_url(part)
+        if not url:
+            continue
         if url not in urls:
             urls.append(url)
     return urls
