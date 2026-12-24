@@ -17,6 +17,116 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-gucci-13974962675",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13974962676",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13974962677",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13974962678",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13974962679",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13974962680",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962681",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962682",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hunter-13974962683",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962685",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962686",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962687",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962688",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13974962689",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13974962690",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-lauren-by-ralph-lauren-13974962692",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13974962693",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13974962694",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-international-13974962695",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13974962697",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13974962711",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-cp-company-13974962712",
+    featuredAt: "2026-12-24T19:36:42Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "of-5235951938",
     featuredAt: "2026-12-24T17:27:29Z",
     note: "Office UK sale boots",
