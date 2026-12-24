@@ -614,6 +614,8 @@ def main() -> int:
         "ba-pdp",
         # Official Hugo Boss UK packshots — keep source bytes
         "hb-pdp",
+        # Prepared Fortnum & Mason JPEGs — keep source bytes
+        "fm-pdp",
     }
     product_dirs = [n for n, _ in src_roots if n not in skip_greymat]
     if not args.skip_whiten and product_dirs:

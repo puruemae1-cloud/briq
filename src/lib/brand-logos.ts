@@ -39,6 +39,7 @@ const FAMILY_DISPLAY: Record<string, string> = {
   bicester: "영국 비스터빌리지아울렛",
   flannels: "FLANNELS",
   "hugo-boss": "HUGO BOSS",
+  "fortnum-mason": "Fortnum & Mason",
   hermes: "Hermès",
 };
 

@@ -288,6 +288,12 @@ _WHITELIST_TOKENS = (
     "Absolu",
     "Good Morning Midnight",
     "T-bar",
+    "Fortnum & Mason",
+    "Fortnum's",
+    "Fortnum",
+    "NON3",
+    "GOTS",
+    "GRS",
 )
 
 CATALOG_PATHS: dict[str, list[Path]] = {
@@ -321,6 +327,7 @@ CATALOG_PATHS: dict[str, list[Path]] = {
     "fl": [ROOT / "src/data/fl/fl-catalog.json"],
     "ba": [ROOT / "src/data/ba/ba-catalog.json"],
     "hb": [ROOT / "src/data/hb/hb-catalog.json"],
+    "fm": [ROOT / "src/data/fm/fm-catalog.json"],
 }
 
 

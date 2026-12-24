@@ -1815,7 +1815,8 @@ export type SubcategoryId =
   | "ba-gifts-slippers"
   | "ba-gifts-footwear"
   | "bi-gifts-him"
-  | "bi-gifts-her";
+  | "bi-gifts-her"
+  | "fortnum-mason";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -6008,6 +6009,7 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "fl-men": ["fl-men"],
   "hugo-boss": ["hb-men"],
   "hb-men": ["hb-men"],
+  "fortnum-mason": ["fortnum-mason"],
   moncler: [
     "mc-men",
     "mc-men-outerwear",
@@ -12231,6 +12233,11 @@ export const navCategories: NavCategory[] = [
             ],
           },
         ],
+      },
+      {
+        id: "fortnum-mason",
+        labelKo: "포트넘 앤 메이슨",
+        href: "/shop?category=accessories&sub=fortnum-mason",
       },
       {
         id: "london-undercover",
