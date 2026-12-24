@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T06:41:10Z",
+  "generatedAt": "2026-12-24T06:47:09Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-tods-13971101263",
-        "bo-tods-13971101262",
-        "bo-gucci-13971101261",
-        "bo-burberry-13971101260"
+        "bo-barbour-13973235531",
+        "bo-barbour-international-13973235530",
+        "bo-burberry-13973235529",
+        "bo-barbour-international-13973235528"
       ],
       "brands": [
-        "토즈",
-        "토즈",
-        "gucci",
-        "burberry"
+        "바버",
+        "바버-인터내셔널",
+        "burberry",
+        "바버-인터내셔널"
       ]
     },
     "watches": {
@@ -32,44 +32,44 @@
     },
     "bags": {
       "productIds": [
-        "ba-boulevard-gingham-sling-bag-lba0565bk31",
-        "ba-daleson-messenger-crossbody-bag-uba0788bk11",
-        "ba-dalseson-holdall-uba0787bk11",
-        "ba-monaco-baffle-quilted-crossbody-bag-lba0570bk11"
-      ],
-      "brands": [
-        "barbour-international",
-        "barbour-international",
-        "barbour-international",
-        "barbour-international"
-      ]
-    },
-    "shoes": {
-      "productIds": [
-        "ps-brown-leather-rook-boots",
-        "ps-brown-suede-atlanta-trainers",
-        "al-w149ff-5",
-        "al-w116fc-4068"
-      ],
-      "brands": [
-        "paul-smith",
-        "paul-smith",
-        "all-saints",
-        "all-saints"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "mb-zipped-trinket-pouch",
-        "mb-zipped-flat-pouch",
-        "mb-zipped-credit-card-slip",
-        "mb-xs-leather-dog-collar"
+        "mb-xl-delilah",
+        "mb-woven-tote",
+        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
+        "mb-tree-tote-raffia"
       ],
       "brands": [
         "mulberry",
         "mulberry",
         "mulberry",
         "mulberry"
+      ]
+    },
+    "shoes": {
+      "productIds": [
+        "ps-black-albany-trainers-black",
+        "ps-black-brundle-shoes",
+        "ps-black-destry-trainers",
+        "ps-black-russo-loafers"
+      ],
+      "brands": [
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "fm-5233704",
+        "fm-5251289",
+        "fm-5197303",
+        "fm-8027045"
+      ],
+      "brands": [
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨"
       ]
     },
     "sports": {
@@ -88,16 +88,6 @@
     }
   },
   "brands": {
-    "all-saints": [
-      "shoes",
-      "shoes"
-    ],
-    "barbour-international": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
-    ],
     "burberry": [
       "luxury"
     ],
@@ -113,22 +103,30 @@
       "sports",
       "sports"
     ],
-    "gucci": [
+    "mulberry": [
+      "bags",
+      "bags",
+      "bags",
+      "bags"
+    ],
+    "paul-smith": [
+      "shoes",
+      "shoes",
+      "shoes",
+      "shoes"
+    ],
+    "바버": [
       "luxury"
     ],
-    "mulberry": [
+    "바버-인터내셔널": [
+      "luxury",
+      "luxury"
+    ],
+    "포트넘-앤-메이슨": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
-    ],
-    "paul-smith": [
-      "shoes",
-      "shoes"
-    ],
-    "토즈": [
-      "luxury",
-      "luxury"
     ]
   },
   "overlaps": {},
