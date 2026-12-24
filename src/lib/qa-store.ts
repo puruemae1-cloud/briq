@@ -2,7 +2,7 @@
 
 import { create } from "zustand";
 import { ADMIN_PASSWORD, hashPassword } from "@/lib/auth-store";
-import { qaViewerHeaders } from "@/lib/qa-viewer-client";
+import { qaViewerHeaders, rememberQaViewer } from "@/lib/qa-viewer-client";
 
 export type QaVisibility = "public" | "private";
 
@@ -95,8 +95,17 @@ export async function refreshQa(
     : qaViewerHeaders(opts?.email);
   const res = await fetch(`/api/qa${query}`, { cache: "no-store", headers });
   if (!res.ok) return;
-  const data = (await res.json()) as { ok?: boolean; items?: QaItem[] };
+  const data = (await res.json()) as {
+    ok?: boolean;
+    items?: QaItem[];
+    viewerTokens?: Record<string, string>;
+  };
   if (!data.ok || !Array.isArray(data.items)) return;
+  if (data.viewerTokens) {
+    for (const [id, token] of Object.entries(data.viewerTokens)) {
+      rememberQaViewer(id, token);
+    }
+  }
   if (productId) {
     const rest = useQaStore
       .getState()

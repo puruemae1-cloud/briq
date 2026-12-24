@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { mailDocument, sendMail } from "@/lib/email";
 import { mailCustomerReply } from "@/lib/qa-reply-mail";
-import { addQa, answerQa, listQa } from "@/lib/qa-inbox";
+import { addQa, answerQa, listQa, saveQaItem } from "@/lib/qa-inbox";
 import { maskInquiryEmail } from "@/lib/qa-privacy";
 import { isStaffRequest } from "@/lib/qa-staff";
 import type { QaItem, QaVisibility } from "@/lib/qa-store";
@@ -187,16 +187,20 @@ export async function PATCH(req: Request) {
     );
   }
 
-  const updated = await answerQa(id, answer, answeredBy);
-  if (!updated) {
+  const answered = await answerQa(id, answer, answeredBy);
+  if (!answered) {
     return NextResponse.json(
       { ok: false, message: "문의를 찾을 수 없습니다." },
       { status: 404 },
     );
   }
+  const viewerToken = newViewerToken();
+  const updated =
+    (await saveQaItem({ ...answered, viewerTokenHash: hashViewerToken(viewerToken) })) ||
+    answered;
   let customerMail: { ok: boolean; message?: string } = { ok: false, message: "고객 이메일이 없습니다." };
   if (updated.authorEmail && updated.answer) {
-    const mailed = await mailCustomerReply(updated, updated.answer);
+    const mailed = await mailCustomerReply(updated, updated.answer, viewerToken);
     customerMail = mailed.ok ? { ok: true } : { ok: false, message: mailed.message };
   }
   const items = (await listQa()).flatMap((row) => {

@@ -12,6 +12,7 @@ import {
   savedQaEmail,
 } from "@/lib/qa-viewer-client";
 
+
 export function ProductQA({
   productId,
   productName,
@@ -43,6 +44,10 @@ export function ProductQA({
     ensureAdminSeeded();
     let cancel = false;
     const email = user && !isAdmin ? user.email : savedQaEmail();
+    if (email) rememberQaEmail(email);
+    const view = new URLSearchParams(window.location.search).get("qaView") || "";
+    const cut = view.indexOf(".");
+    if (cut > 0) rememberQaViewer(view.slice(0, cut), view.slice(cut + 1));
     void refreshQa(productId, { staff: isAdmin, email }).finally(() => {
       if (!cancel) setSynced(true);
     });
