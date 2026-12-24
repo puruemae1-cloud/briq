@@ -172,6 +172,15 @@ function mentions(hay: string, needle: string): boolean {
   return compact(hay).includes(compact(needle));
 }
 
+/** Brand already sits in the title even when a gender word splits it. */
+function brandInName(nameKo: string, brand: string): boolean {
+  if (mentions(nameKo, brand)) return true;
+  const tokens = brand.split(/\s+/).filter(Boolean);
+  if (tokens.length < 2) return false;
+  const hay = compact(nameKo);
+  return tokens.every((token) => hay.includes(compact(token)));
+}
+
 function chars(value: string): number {
   return [...value].length;
 }
@@ -258,7 +267,7 @@ export function productSearchSnippet(product: Product) {
   const face = productShoppingFace(product);
   const nameKo = (product.nameKo || product.name || "").trim();
   const searchName =
-    face.brand && face.brand !== "Briq" && !mentions(nameKo, face.brand)
+    face.brand && face.brand !== "Briq" && !brandInName(nameKo, face.brand)
       ? `${face.brand} ${nameKo}`.trim()
       : nameKo;
   const price = productDisplayPrice(product);
