@@ -2,6 +2,7 @@
 
 import { create } from "zustand";
 import { ADMIN_PASSWORD, hashPassword } from "@/lib/auth-store";
+import { qaViewerHeaders } from "@/lib/qa-viewer-client";
 
 export type QaVisibility = "public" | "private";
 
@@ -18,6 +19,8 @@ export type QaItem = {
   answer?: string;
   answeredAt?: string;
   answeredBy?: string;
+  /** Server-only. Never send this to the browser. */
+  viewerTokenHash?: string;
 };
 
 type QaState = {
@@ -84,10 +87,12 @@ export function qaStaffHeaders(): HeadersInit {
 
 export async function refreshQa(
   productId?: string,
-  opts?: { staff?: boolean },
+  opts?: { staff?: boolean; email?: string },
 ) {
   const query = productId ? `?productId=${encodeURIComponent(productId)}` : "";
-  const headers: HeadersInit = opts?.staff ? qaStaffHeaders() : {};
+  const headers: HeadersInit = opts?.staff
+    ? qaStaffHeaders()
+    : qaViewerHeaders(opts?.email);
   const res = await fetch(`/api/qa${query}`, { cache: "no-store", headers });
   if (!res.ok) return;
   const data = (await res.json()) as { ok?: boolean; items?: QaItem[] };

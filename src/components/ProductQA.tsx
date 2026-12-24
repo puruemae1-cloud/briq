@@ -6,6 +6,11 @@ import { MessageCircleQuestion } from "lucide-react";
 import { isAdminUser, useAuthStore } from "@/lib/auth-store";
 import { maskInquiryEmail } from "@/lib/qa-privacy";
 import { qaStaffHeaders, refreshQa, useQaStore, type QaItem } from "@/lib/qa-store";
+import {
+  rememberQaEmail,
+  rememberQaViewer,
+  savedQaEmail,
+} from "@/lib/qa-viewer-client";
 
 export function ProductQA({
   productId,
@@ -32,17 +37,19 @@ export function ProductQA({
   const [synced, setSynced] = useState(false);
   const [drafts, setDrafts] = useState<Record<string, string>>({});
   const [replyingId, setReplyingId] = useState<string | null>(null);
+  const [lookupEmail, setLookupEmail] = useState("");
 
   useEffect(() => {
     ensureAdminSeeded();
     let cancel = false;
-    void refreshQa(productId, { staff: isAdmin }).finally(() => {
+    const email = user && !isAdmin ? user.email : savedQaEmail();
+    void refreshQa(productId, { staff: isAdmin, email }).finally(() => {
       if (!cancel) setSynced(true);
     });
     return () => {
       cancel = true;
     };
-  }, [ensureAdminSeeded, productId, isAdmin]);
+  }, [ensureAdminSeeded, productId, isAdmin, user]);
 
   useEffect(() => {
     if (user && !isAdmin) {
@@ -88,19 +95,28 @@ export function ProductQA({
           visibility: secret ? "private" : "public",
         }),
       });
-      const data = (await res.json()) as { ok?: boolean; message?: string };
+      const data = (await res.json()) as {
+        ok?: boolean;
+        message?: string;
+        viewerToken?: string;
+        item?: QaItem | null;
+      };
       if (!res.ok || !data.ok) {
         setError(data.message || "문의를 등록하지 못했습니다.");
         return;
       }
+      if (data.item?.id && data.viewerToken) {
+        rememberQaViewer(data.item.id, data.viewerToken);
+      }
+      if (authorEmail) rememberQaEmail(authorEmail);
       setQuestion("");
       setSecret(false);
       setEmail("");
-      await refreshQa(productId, { staff: isAdmin });
+      await refreshQa(productId, { staff: isAdmin, email: authorEmail || savedQaEmail() });
       const mailed = authorEmail ? " 답글이 등록되면 입력하신 이메일로 보내 드립니다." : "";
       setNotice(
         secret
-          ? `비밀 문의로 등록되었습니다. 다른 고객에게는 보이지 않고 Briq만 확인합니다.${mailed}`
+          ? `비밀 문의로 등록되었습니다. 다른 고객에게는 보이지 않고, 문의하신 고객님만 이 페이지에서 답글을 확인할 수 있습니다.${mailed}`
           : `질문이 등록되었습니다. 이 페이지를 보는 누구나 확인할 수 있습니다.${mailed}`,
       );
     } catch {
@@ -184,7 +200,7 @@ export function ProductQA({
               checked={secret}
               onChange={(e) => setSecret(e.target.checked)}
             />
-            <span>비밀 문의로 남기기. 다른 고객에게는 보이지 않습니다.</span>
+            <span>비밀 문의로 남기기. 다른 고객에게는 보이지 않고, 작성하신 고객님만 답글을 볼 수 있습니다.</span>
           </label>
 
           <p className="engage-form__note">
@@ -216,12 +232,44 @@ export function ProductQA({
 
           {secret ? (
             <p className="engage-form__hint">
-              비밀 문의는 상품 페이지에 공개되지 않습니다. Briq만 확인합니다.
+              비밀 문의는 다른 고객에게 보이지 않습니다. 문의하신 고객님은 이 페이지에서 답글을 확인할 수 있습니다.
             </p>
           ) : null}
 
           <button type="submit" className="btn btn-solid" disabled={busy}>
             {busy ? "등록 중…" : "문의 남기기"}
+          </button>
+        </form>
+      ) : null}
+
+      {!isAdmin ? (
+        <form
+          className="engage-form"
+          onSubmit={(e) => {
+            e.preventDefault();
+            const next = lookupEmail.trim().toLowerCase();
+            if (!next || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(next)) {
+              setError("문의 때 남긴 이메일을 입력해 주세요.");
+              return;
+            }
+            setError(null);
+            rememberQaEmail(next);
+            void refreshQa(productId, { email: next });
+          }}
+        >
+          <label className="engage-field">
+            <span>내 비밀 문의 답글 확인</span>
+            <input
+              type="email"
+              value={lookupEmail}
+              onChange={(e) => setLookupEmail(e.target.value)}
+              placeholder="문의 때 남긴 이메일"
+              autoComplete="email"
+              inputMode="email"
+            />
+          </label>
+          <button type="submit" className="btn btn-outline">
+            내 답글 보기
           </button>
         </form>
       ) : null}
@@ -248,7 +296,7 @@ export function ProductQA({
                 <time dateTime={item.createdAt}>
                   {formatDate(item.createdAt)}
                 </time>
-                {isAdmin && item.visibility === "private" ? (
+                {item.visibility === "private" ? (
                   <span className="engage-pill">비밀</span>
                 ) : null}
               </div>
