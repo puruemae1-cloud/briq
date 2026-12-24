@@ -123,6 +123,17 @@ export async function addQa(item: QaItem): Promise<QaItem[]> {
   return next;
 }
 
+export async function saveQaItem(updated: QaItem): Promise<QaItem | null> {
+  const current = await listQa();
+  const idx = current.findIndex((item) => item.id === updated.id);
+  if (idx < 0) return null;
+  const next = [...current];
+  next[idx] = updated;
+  g.__briqQaInbox = next;
+  await writeDurable(next);
+  return updated;
+}
+
 export async function answerQa(
   id: string,
   answer: string,
