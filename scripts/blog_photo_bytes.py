@@ -81,14 +81,26 @@ def download_blog_photo(url: str) -> bytes:
     raise RuntimeError(last)
 
 
+def blog_photo_suffix(data: bytes) -> str:
+    """File suffix for the bytes the blog actually displays."""
+    image = Image.open(BytesIO(data))
+    image.load()
+    if image.format == "PNG":
+        return ".png"
+    return ".jpg"
+
+
 def save_blog_photo(data: bytes, dest: Path) -> None:
-    """Keep a blog JPEG byte-for-byte. Other formats become a high-quality JPEG."""
+    """Keep a blog JPEG or PNG byte-for-byte. Other formats become a high-quality JPEG."""
     dest.parent.mkdir(parents=True, exist_ok=True)
     image = Image.open(BytesIO(data))
     image.load()
     if max(image.size) < MIN_SIDE:
         raise RuntimeError("tiny")
     if image.format == "JPEG" and image.mode in ("RGB", "L"):
+        dest.write_bytes(data)
+        return
+    if image.format == "PNG":
         dest.write_bytes(data)
         return
     image.convert("RGB").save(dest, format="JPEG", quality=95, optimize=True)

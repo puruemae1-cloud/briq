@@ -25,7 +25,12 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from blog_photo_bytes import displayed_photo_url, download_blog_photo, save_blog_photo
+from blog_photo_bytes import (
+    blog_photo_suffix,
+    displayed_photo_url,
+    download_blog_photo,
+    save_blog_photo,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -61,6 +66,7 @@ BRANDS = [
     ("스와치", "swatch"),
     ("록시땅", "loccitane"),
     ("롱샴", "longchamp"),
+    ("멀버리", "mulberry"),
     ("버버리", "burberry"),
     ("구찌", "gucci"),
     ("라코스테", "lacoste"),
@@ -439,7 +445,8 @@ def colors_of(lines: list[str], title: str) -> list[str]:
             if not rest and index + 1 < len(lines):
                 rest = lines[index + 1].strip()
             if rest and not rest.startswith("사이즈"):
-                for part in re.split(r"[,，/]| 및 ", rest):
+                # Slash is part of one colourway name (피그/뮤티드), not two options.
+                for part in re.split(r"[,，]| 및 ", rest):
                     name = re.sub(r"\s*\(.*?\)\s*", "", part).strip()
                     if name and name not in colors and len(name) <= 24:
                         colors.append(name)
@@ -738,9 +745,10 @@ def main() -> None:
         folder = PUBLIC / product_id
         paths = []
         for index, url in enumerate(row["photoUrls"], 1):
-            dest = folder / f"{index}.jpg"
-            save_blog_photo(download_blog_photo(url), dest)
-            paths.append(f"/products/bo-pdp/{product_id}/{index}.jpg")
+            data = download_blog_photo(url)
+            dest = folder / f"{index}{blog_photo_suffix(data)}"
+            save_blog_photo(data, dest)
+            paths.append(f"/products/bo-pdp/{product_id}/{dest.name}")
         thumb_paths = []
         for rel in paths:
             src = folder / Path(rel).name
