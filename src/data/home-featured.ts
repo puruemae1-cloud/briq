@@ -17,6 +17,61 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-longchamp-13975051089",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-stone-island-13975051090",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13975051091",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swatch-13975051092",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swatch-13975051093",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swatch-13975051094",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13975051095",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13975051096",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13975051097",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13975051098",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13975051099",
+    featuredAt: "2026-12-24T21:08:47Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-gucci-13974962675",
     featuredAt: "2026-12-24T19:36:42Z",
     note: "Bicester blog product",

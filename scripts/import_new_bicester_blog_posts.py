@@ -287,7 +287,10 @@ def split_sizes(blob: str) -> list[str]:
     blob = blob.strip().strip(",")
     if not blob:
         return []
-    if "," in blob or "，" in blob:
+    # "케이스 지름 25mm, 두께 7mm" is one watch size, not two options.
+    if ("," in blob or "，" in blob) and not re.search(
+        r"케이스|두께|가로|세로|지름", blob
+    ):
         parts = re.split(r"[,，]", blob)
     else:
         parts = [blob]
@@ -363,6 +366,8 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
                 if sizes:
                     mode = False
                 continue
+            if re.match(r"^(등\s*기장|총장|기장|가슴|어깨|소매)\s*[:：]", line):
+                continue
             got = split_sizes(line)
             if got:
                 sizes.extend(item for item in got if item not in sizes)
@@ -402,7 +407,13 @@ def color_size_pairs(lines: list[str]) -> list[tuple[str, str]]:
     mode = False
     for line in lines:
         compact = re.sub(r"\s+", "", line)
-        if "사이즈" in compact and any(word in compact for word in ("색상", "칼라", "컬러")):
+        # A description can mention both 컬러 and 사이즈. Only a short heading
+        # starts colour/size pairs.
+        if (
+            len(compact) <= 16
+            and "사이즈" in compact
+            and any(word in compact for word in ("색상", "칼라", "컬러"))
+        ):
             mode = True
             continue
         if not mode:
