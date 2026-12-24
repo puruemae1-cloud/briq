@@ -44,7 +44,8 @@ export type BrandCatalogKey =
   | "bm"
   | "ba"
   | "hb"
-  | "fm";
+  | "fm"
+  | "of";
 
 const ALL_KEYS: BrandCatalogKey[] = [
   "cw",
@@ -79,6 +80,7 @@ const ALL_KEYS: BrandCatalogKey[] = [
   "ba",
   "hb",
   "fm",
+  "of",
 ];
 
 type Loader = () => Product[];
@@ -123,6 +125,7 @@ const SHOES_BRAND_KEYS: BrandCatalogKey[] = [
   "di",
   "mc",
   "fl",
+  "of",
 ];
 
 /** Wrap a loader so its output carries the extra site discount (cached once per key). */
@@ -271,6 +274,9 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
   fm: () => {
     return readCatalogJson("fm/fm-catalog.json");
   },
+  of: () => {
+    return readCatalogJson("of/of-catalog.json");
+  },
 };
 
 export function loadBrandCatalog(key: BrandCatalogKey): Product[] {
@@ -384,6 +390,9 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   },
   mc: () =>
     readCatalogJson("mc/mc-catalog.json").filter((p) => p.category === "shoes"),
+  of: () => {
+    return readCatalogJson("of/of-catalog.json");
+  },
 };
 
 export function loadBrandShoesCatalog(key: BrandCatalogKey): Product[] {
@@ -490,6 +499,7 @@ export function brandCatalogKeyFromNavId(
   if (x === "patek-philippe" || x.startsWith("pp-") || x.includes("patek")) return "pp";
   if (x === "hugo-boss" || x.startsWith("hb-") || x.includes("hugo-boss")) return "hb";
   if (x === "fortnum-mason" || x.startsWith("fm-") || x.includes("fortnum")) return "fm";
+  if (x === "office" || x === "office-shoes" || x.startsWith("office-") || x.startsWith("of-")) return "of";
   return null;
 }
 
@@ -537,6 +547,7 @@ export function brandCatalogKeyFromProductId(
   if (x.startsWith("pp-")) return "pp";
   if (x.startsWith("hb-")) return "hb";
   if (x.startsWith("fm-")) return "fm";
+  if (x.startsWith("of-")) return "of";
   return null;
 }
 

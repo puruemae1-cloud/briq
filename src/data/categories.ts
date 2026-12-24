@@ -1816,7 +1816,10 @@ export type SubcategoryId =
   | "ba-gifts-footwear"
   | "bi-gifts-him"
   | "bi-gifts-her"
-  | "fortnum-mason";
+  | "fortnum-mason"
+  | "office-shoes"
+  | "of-women"
+  | "of-men";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -6010,6 +6013,9 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "hugo-boss": ["hb-men"],
   "hb-men": ["hb-men"],
   "fortnum-mason": ["fortnum-mason"],
+  "office-shoes": ["of-women", "of-men"],
+  "of-women": ["of-women"],
+  "of-men": ["of-men"],
   moncler: [
     "mc-men",
     "mc-men-outerwear",
@@ -8943,6 +8949,23 @@ export const navCategories: NavCategory[] = [
     labelKo: "슈즈",
     href: "/shop?category=shoes",
     children: [
+      {
+        id: "office-shoes",
+        labelKo: "오피스",
+        href: "/shop?category=shoes&sub=office-shoes",
+        children: [
+          {
+            id: "of-women",
+            labelKo: "여성용",
+            href: "/shop?category=shoes&sub=of-women",
+          },
+          {
+            id: "of-men",
+            labelKo: "남성용",
+            href: "/shop?category=shoes&sub=of-men",
+          },
+        ],
+      },
       {
         id: "barbour-shoes",
         labelKo: "바버",

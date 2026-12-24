@@ -22,6 +22,7 @@ const FAMILY_RANK: Record<string, number> = {
   flannels: 10,
   "hugo-boss": 280,
   "fortnum-mason": 280,
+  office: 280,
   /** Watches: Christopher Ward before Chanel. */
   "christopher-ward": 50,
   /** Watches: DMR houses between CW and NORQAIN. */
@@ -178,6 +179,9 @@ function brandFamily(id: string): string | null {
   }
   if (x === "fortnum-mason" || x.startsWith("fortnum-mason") || x.startsWith("fm-")) {
     return "fortnum-mason";
+  }
+  if (x === "office" || x === "office-shoes" || x.startsWith("office-") || x.startsWith("of-")) {
+    return "office";
   }
   return null;
 }
