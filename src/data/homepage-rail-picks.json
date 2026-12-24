@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T12:11:45Z",
+  "generatedAt": "2026-12-24T06:47:09Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "ps-signature-stripe-argyle-knit-sweater",
-        "ps-a-suit-to-travel-in-navy-wool-waistcoat-blue",
-        "ps-a-suit-to-travel-in-men-s-navy-drawstring-waist-wool-trousers",
-        "ps-a-suit-to-travel-in-women-s-slim-fit-navy-wool-trousers"
+        "bo-barbour-13973235531",
+        "bo-barbour-international-13973235530",
+        "bo-burberry-13973235529",
+        "bo-barbour-international-13973235528"
       ],
       "brands": [
-        "paul-smith",
-        "paul-smith",
-        "paul-smith",
-        "paul-smith"
+        "바버",
+        "바버-인터내셔널",
+        "burberry",
+        "바버-인터내셔널"
       ]
     },
     "watches": {
@@ -46,30 +46,30 @@
     },
     "shoes": {
       "productIds": [
-        "bv-a009yhv5u221003",
-        "bv-a007byv6vc09063",
-        "bv-a009ygv7bb12782",
-        "bv-a007byv6vc09263"
+        "ps-black-albany-trainers-black",
+        "ps-black-brundle-shoes",
+        "ps-black-destry-trainers",
+        "ps-black-russo-loafers"
       ],
       "brands": [
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타",
-        "보테가-베네타"
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith"
       ]
     },
     "accessories": {
       "productIds": [
-        "ce-4s342cplb-38no",
-        "ce-4s342cplb-19sp",
-        "ce-4s342cplb-01av",
-        "ce-4s342cplb-19tr"
+        "fm-5233704",
+        "fm-5251289",
+        "fm-5197303",
+        "fm-8027045"
       ],
       "brands": [
-        "celine",
-        "celine",
-        "celine",
-        "celine"
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨",
+        "포트넘-앤-메이슨"
       ]
     },
     "sports": {
@@ -88,11 +88,8 @@
     }
   },
   "brands": {
-    "celine": [
-      "accessories",
-      "accessories",
-      "accessories",
-      "accessories"
+    "burberry": [
+      "luxury"
     ],
     "christopher-ward": [
       "watches",
@@ -113,16 +110,23 @@
       "bags"
     ],
     "paul-smith": [
-      "luxury",
-      "luxury",
-      "luxury",
-      "luxury"
-    ],
-    "보테가-베네타": [
       "shoes",
       "shoes",
       "shoes",
       "shoes"
+    ],
+    "바버": [
+      "luxury"
+    ],
+    "바버-인터내셔널": [
+      "luxury",
+      "luxury"
+    ],
+    "포트넘-앤-메이슨": [
+      "accessories",
+      "accessories",
+      "accessories",
+      "accessories"
     ]
   },
   "overlaps": {},

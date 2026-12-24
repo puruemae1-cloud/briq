@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:22:23.858425+00:00",
+  "scrapedAt": "2026-12-18T18:01:45.868024+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/men/ready-to-wear/?nav=E001-VIEW-ALL",
   "family": "ce-men-rtw",
@@ -266,7 +266,7 @@
         "https://image.celine.com/asset/9dada18a-feae-410b-bd7f-6557e77512d8/RC0C60T01-06LO_3_SUM26_M_V1.jpg?V2",
         "https://image.celine.com/asset/033d746f-8368-4cf9-a64f-a91a2f893141/RC0C60T01-06LO_4_SUM26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -275,7 +275,7 @@
         "jed shirt IN COTTON POPLIN"
       ],
       "categoryLabel": "SHIRTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "36",
@@ -295,7 +295,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -469,11 +469,11 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -3253,7 +3253,7 @@
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -7102,7 +7102,7 @@
         "https://image.celine.com/asset/f2a027f2-0aaf-4965-811a-b26ae6613891/RX0LE1242-38AW_5_SUM26_M_V1.jpg?V2",
         "https://image.celine.com/asset/061fdfb2-b2f7-4db7-9a31-0138eccb1551/RX0LE1242-38AW_6_SUM26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -7111,7 +7111,7 @@
         "long sleeved t-shirt IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -7536,7 +7536,7 @@
         "https://image.celine.com/asset/f80b73b0-a7cb-4f17-8e33-c41f9306a45f/RX0HX1242-GFP9_3_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/8777e6ca-36a2-4d31-a56e-54452c1c734f/RX0HX1242-GFP9_4_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -7545,7 +7545,7 @@
         "LONG-SLEEVED T-SHIRT IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -7715,7 +7715,7 @@
         },
         {
           "size": "XXL",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -8438,7 +8438,7 @@
         },
         {
           "size": "XL",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XXL",
@@ -9452,7 +9452,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -10317,7 +10317,7 @@
         "https://image.celine.com/asset/0afa212a-1eb5-4b77-9c31-32fdd138ae0a/RX0HW1243-GDJ2_3_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/6121d4ab-35fb-4626-bd2d-c7dd6f8c0af4/RX0HW1243-GDJ2_4_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -10326,7 +10326,7 @@
         "loose T-SHIRT IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -11949,7 +11949,7 @@
         },
         {
           "size": "XXL",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -12093,7 +12093,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -13850,7 +13850,7 @@
         "https://image.celine.com/asset/c414294a-9ded-4d63-bdf6-d6c943138029/RX0HW1243-GHC1_3_SPR26_M_V1.jpg?V2",
         "https://image.celine.com/asset/6c6d12d5-f3c6-4c05-a05d-7add542de2b0/RX0HW1243-GHC1_4_SPR26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "MEN",
@@ -13859,7 +13859,7 @@
         "loose T-SHIRT IN cotton jersey"
       ],
       "categoryLabel": "T-SHIRTS AND TOPS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "XS",
@@ -17977,7 +17977,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -18390,7 +18390,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -18696,7 +18696,7 @@
       "sizeStock": [
         {
           "size": "XS",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "S",
@@ -19443,7 +19443,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "XL",
@@ -20681,7 +20681,7 @@
         },
         {
           "size": "46",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "48",
@@ -21322,7 +21322,7 @@
         },
         {
           "size": "48",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "50",

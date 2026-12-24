@@ -1589,6 +1589,8 @@ export type SubcategoryId =
   | "flannels"
   | "fl-women"
   | "fl-men"
+  | "hugo-boss"
+  | "hb-men"
   | "mc-men"
   | "mc-men-outerwear"
   | "mc-outer-short-down"
@@ -1654,7 +1656,167 @@ export type SubcategoryId =
   | "mc-w-acc-sunglasses"
   | "mc-w-acc-perfume"
   | "mc-w-acc-helmets"
-  | "mc-w-acc-bags";
+  | "mc-w-acc-bags"
+  | "barbour"
+  | "ba-men"
+  | "ba-women"
+  | "barbour-international"
+  | "bi-men"
+  | "bi-women"
+  | "bi-collections"
+  | "ba-kids"
+  | "barbour-bags"
+  | "barbour-shoes"
+  | "ba-shoes-men"
+  | "ba-shoes-women"
+  | "barbour-accessories"
+  | "ba-acc-men"
+  | "ba-acc-women"
+  | "ba-dogs"
+  | "ba-gifts"
+  | "ba-acc-umbrellas"
+  | "ba-acc-wax-care"
+  | "ba-acc-pin-badges"
+  | "ba-men-new"
+  | "ba-men-tartan"
+  | "ba-men-rainwear"
+  | "ba-men-cosy"
+  | "ba-men-jackets"
+  | "ba-men-clothing"
+  | "ba-men-collaborations"
+  | "ba-men-collections"
+  | "ba-men-waxed"
+  | "ba-men-quilted"
+  | "ba-men-puffer"
+  | "ba-men-rain-jackets"
+  | "ba-men-casual-jackets"
+  | "ba-men-gilets"
+  | "ba-men-wool-jackets"
+  | "ba-men-fleeces"
+  | "ba-men-tshirts"
+  | "ba-men-shirts"
+  | "ba-men-polos"
+  | "ba-men-overshirts"
+  | "ba-men-knitwear"
+  | "ba-men-quarter-zip"
+  | "ba-men-hoodies"
+  | "ba-men-trousers"
+  | "ba-men-tailoring"
+  | "ba-men-heritage-plus"
+  | "ba-men-heritage-re"
+  | "ba-men-modern-heritage"
+  | "ba-men-essentials"
+  | "ba-men-shirt-dept"
+  | "ba-women-new"
+  | "ba-women-tartan"
+  | "ba-women-rainwear"
+  | "ba-women-cosy"
+  | "ba-women-jackets"
+  | "ba-women-clothing"
+  | "ba-women-collaborations"
+  | "ba-women-farm-rio"
+  | "ba-women-collections"
+  | "ba-women-waxed"
+  | "ba-women-quilted"
+  | "ba-women-puffer"
+  | "ba-women-trench"
+  | "ba-women-rain-jackets"
+  | "ba-women-gilets"
+  | "ba-women-casual-jackets"
+  | "ba-women-wool-jackets"
+  | "ba-women-fleeces"
+  | "ba-women-knitwear"
+  | "ba-women-cardigans"
+  | "ba-women-shirts"
+  | "ba-women-skirts"
+  | "ba-women-dresses"
+  | "ba-women-hoodies"
+  | "ba-women-tshirts"
+  | "ba-women-coords"
+  | "ba-women-trousers"
+  | "ba-women-blazers"
+  | "ba-women-the-edit"
+  | "ba-women-reengineered"
+  | "ba-women-modern-heritage"
+  | "ba-women-timeless"
+  | "bi-men-new"
+  | "bi-men-jackets"
+  | "bi-men-clothing"
+  | "bi-men-polos"
+  | "bi-men-tshirts"
+  | "bi-men-shirts"
+  | "bi-men-overshirts"
+  | "bi-men-knitwear"
+  | "bi-men-hoodies"
+  | "bi-men-trousers"
+  | "bi-women-new"
+  | "bi-women-jackets"
+  | "bi-women-gilets"
+  | "bi-women-clothing"
+  | "bi-women-tops"
+  | "bi-women-knitwear"
+  | "bi-women-hoodies"
+  | "bi-women-dresses"
+  | "bi-women-trousers"
+  | "bi-black-yellow"
+  | "bi-steve-mcqueen"
+  | "bi-womens-moto"
+  | "bi-international-collection"
+  | "ba-bags-men"
+  | "ba-bags-women"
+  | "bi-bags-men"
+  | "bi-bags-women"
+  | "ba-shoes-men-shoes"
+  | "ba-shoes-men-boots"
+  | "ba-shoes-men-wellingtons"
+  | "ba-shoes-men-slippers"
+  | "ba-shoes-women-shoes"
+  | "ba-shoes-women-boots"
+  | "ba-shoes-women-wellingtons"
+  | "ba-shoes-women-slippers"
+  | "ba-acc-men-bags"
+  | "ba-acc-men-hats"
+  | "ba-acc-men-caps"
+  | "ba-acc-men-wallets"
+  | "ba-acc-men-belts"
+  | "ba-acc-men-scarves"
+  | "ba-acc-men-socks"
+  | "ba-acc-men-hoods"
+  | "ba-acc-men-fragrance"
+  | "ba-acc-men-gifts"
+  | "ba-acc-women-bags"
+  | "ba-acc-women-hats"
+  | "ba-acc-women-scarves"
+  | "ba-acc-women-socks"
+  | "ba-acc-women-sunglasses"
+  | "ba-acc-women-hoods"
+  | "ba-acc-women-fragrance"
+  | "ba-acc-women-gifts"
+  | "ba-dogs-coats"
+  | "ba-dogs-beds"
+  | "ba-dogs-collars"
+  | "ba-dogs-leads"
+  | "ba-dogs-toys"
+  | "ba-dogs-accessories"
+  | "ba-gifts-stocking"
+  | "ba-gifts-tartan"
+  | "ba-gifts-luxury"
+  | "ba-gifts-top"
+  | "ba-gifts-knits"
+  | "ba-gifts-her"
+  | "ba-gifts-him"
+  | "ba-gifts-dogs"
+  | "ba-gifts-kids"
+  | "ba-gifts-sets"
+  | "ba-gifts-bags"
+  | "ba-gifts-knitwear"
+  | "ba-gifts-hats"
+  | "ba-gifts-scarves"
+  | "ba-gifts-slippers"
+  | "ba-gifts-footwear"
+  | "bi-gifts-him"
+  | "bi-gifts-her"
+  | "fortnum-mason";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -3660,8 +3822,85 @@ export type NavCategory = {
   children?: NavChild[];
 };
 
+
+/** Barbour UK official-site category leaves. */
+export const BA_MEN_LEAF_IDS: SubcategoryId[] = ["ba-men-new", "ba-men-tartan", "ba-men-rainwear", "ba-men-cosy", "ba-men-jackets", "ba-men-clothing", "ba-men-collaborations", "ba-men-collections", "ba-men-waxed", "ba-men-quilted", "ba-men-puffer", "ba-men-rain-jackets", "ba-men-casual-jackets", "ba-men-gilets", "ba-men-wool-jackets", "ba-men-fleeces", "ba-men-tshirts", "ba-men-shirts", "ba-men-polos", "ba-men-overshirts", "ba-men-knitwear", "ba-men-quarter-zip", "ba-men-hoodies", "ba-men-trousers", "ba-men-tailoring", "ba-men-heritage-plus", "ba-men-heritage-re", "ba-men-modern-heritage", "ba-men-essentials", "ba-men-shirt-dept"];
+export const BA_WOMEN_LEAF_IDS: SubcategoryId[] = ["ba-women-new", "ba-women-tartan", "ba-women-rainwear", "ba-women-cosy", "ba-women-jackets", "ba-women-clothing", "ba-women-collaborations", "ba-women-farm-rio", "ba-women-collections", "ba-women-waxed", "ba-women-quilted", "ba-women-puffer", "ba-women-trench", "ba-women-rain-jackets", "ba-women-gilets", "ba-women-casual-jackets", "ba-women-wool-jackets", "ba-women-fleeces", "ba-women-knitwear", "ba-women-cardigans", "ba-women-shirts", "ba-women-skirts", "ba-women-dresses", "ba-women-hoodies", "ba-women-tshirts", "ba-women-coords", "ba-women-trousers", "ba-women-blazers", "ba-women-the-edit", "ba-women-reengineered", "ba-women-modern-heritage", "ba-women-timeless"];
+export const BI_MEN_LEAF_IDS: SubcategoryId[] = ["bi-men-new", "bi-men-jackets", "bi-men-clothing", "bi-men-polos", "bi-men-tshirts", "bi-men-shirts", "bi-men-overshirts", "bi-men-knitwear", "bi-men-hoodies", "bi-men-trousers"];
+export const BI_WOMEN_LEAF_IDS: SubcategoryId[] = ["bi-women-new", "bi-women-jackets", "bi-women-gilets", "bi-women-clothing", "bi-women-tops", "bi-women-knitwear", "bi-women-hoodies", "bi-women-dresses", "bi-women-trousers"];
+export const BI_COLLECTION_IDS: SubcategoryId[] = ["bi-black-yellow", "bi-steve-mcqueen", "bi-womens-moto", "bi-international-collection"];
+export const BA_BAG_LEAF_IDS: SubcategoryId[] = ["ba-bags-men", "ba-bags-women", "bi-bags-men", "bi-bags-women"];
+export const BA_MEN_SHOE_IDS: SubcategoryId[] = ["ba-shoes-men-shoes", "ba-shoes-men-boots", "ba-shoes-men-wellingtons", "ba-shoes-men-slippers"];
+export const BA_WOMEN_SHOE_IDS: SubcategoryId[] = ["ba-shoes-women-shoes", "ba-shoes-women-boots", "ba-shoes-women-wellingtons", "ba-shoes-women-slippers"];
+export const BA_MEN_ACC_IDS: SubcategoryId[] = ["ba-acc-men-bags", "ba-acc-men-hats", "ba-acc-men-caps", "ba-acc-men-wallets", "ba-acc-men-belts", "ba-acc-men-scarves", "ba-acc-men-socks", "ba-acc-men-hoods", "ba-acc-men-fragrance", "ba-acc-men-gifts"];
+export const BA_WOMEN_ACC_IDS: SubcategoryId[] = ["ba-acc-women-bags", "ba-acc-women-hats", "ba-acc-women-scarves", "ba-acc-women-socks", "ba-acc-women-sunglasses", "ba-acc-women-hoods", "ba-acc-women-fragrance", "ba-acc-women-gifts"];
+export const BA_DOG_IDS: SubcategoryId[] = ["ba-dogs-coats", "ba-dogs-beds", "ba-dogs-collars", "ba-dogs-leads", "ba-dogs-toys", "ba-dogs-accessories"];
+export const BA_GIFT_IDS: SubcategoryId[] = ["ba-gifts-stocking", "ba-gifts-tartan", "ba-gifts-luxury", "ba-gifts-top", "ba-gifts-knits", "ba-gifts-her", "ba-gifts-him", "ba-gifts-dogs", "ba-gifts-kids", "ba-gifts-sets", "ba-gifts-bags", "ba-gifts-knitwear", "ba-gifts-hats", "ba-gifts-scarves", "ba-gifts-slippers", "ba-gifts-footwear", "bi-gifts-him", "bi-gifts-her"];
+
 /** Expands group subcategory ids (e.g. brand hubs → leaf collection ids). */
 export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> = {
+
+  barbour: [
+    "ba-men",
+    "ba-women",
+    "barbour-international",
+    "bi-men",
+    "bi-women",
+    "bi-collections",
+    "ba-kids",
+    ...BA_MEN_LEAF_IDS,
+    ...BA_WOMEN_LEAF_IDS,
+    ...BI_MEN_LEAF_IDS,
+    ...BI_WOMEN_LEAF_IDS,
+    ...BI_COLLECTION_IDS,
+  ],
+  "ba-men": ["ba-men", ...BA_MEN_LEAF_IDS],
+  "ba-men-jackets": ["ba-men-jackets", "ba-men-waxed", "ba-men-quilted", "ba-men-puffer", "ba-men-rain-jackets", "ba-men-casual-jackets", "ba-men-gilets", "ba-men-wool-jackets", "ba-men-fleeces"],
+  "ba-men-clothing": ["ba-men-clothing", "ba-men-tshirts", "ba-men-shirts", "ba-men-polos", "ba-men-overshirts", "ba-men-knitwear", "ba-men-quarter-zip", "ba-men-hoodies", "ba-men-trousers", "ba-men-tailoring"],
+  "ba-men-collections": ["ba-men-collections", "ba-men-heritage-plus", "ba-men-heritage-re", "ba-men-modern-heritage", "ba-men-essentials", "ba-men-shirt-dept"],
+  "ba-women": ["ba-women", ...BA_WOMEN_LEAF_IDS],
+  "ba-women-jackets": ["ba-women-jackets", "ba-women-waxed", "ba-women-quilted", "ba-women-puffer", "ba-women-trench", "ba-women-rain-jackets", "ba-women-gilets", "ba-women-casual-jackets", "ba-women-wool-jackets", "ba-women-fleeces"],
+  "ba-women-clothing": ["ba-women-clothing", "ba-women-knitwear", "ba-women-cardigans", "ba-women-shirts", "ba-women-skirts", "ba-women-dresses", "ba-women-hoodies", "ba-women-tshirts", "ba-women-coords", "ba-women-trousers", "ba-women-blazers"],
+  "ba-women-collections": ["ba-women-collections", "ba-women-the-edit", "ba-women-reengineered", "ba-women-modern-heritage", "ba-women-timeless"],
+  "ba-women-collaborations": ["ba-women-collaborations", "ba-women-farm-rio"],
+  "barbour-international": [
+    "barbour-international",
+    "bi-men",
+    "bi-women",
+    "bi-collections",
+    ...BI_MEN_LEAF_IDS,
+    ...BI_WOMEN_LEAF_IDS,
+    ...BI_COLLECTION_IDS,
+  ],
+  "bi-men": ["bi-men", ...BI_MEN_LEAF_IDS],
+  "bi-men-clothing": ["bi-men-clothing", "bi-men-polos", "bi-men-tshirts", "bi-men-shirts", "bi-men-overshirts", "bi-men-knitwear", "bi-men-hoodies", "bi-men-trousers"],
+  "bi-women": ["bi-women", ...BI_WOMEN_LEAF_IDS],
+  "bi-women-jackets": ["bi-women-jackets", "bi-women-gilets"],
+  "bi-women-clothing": ["bi-women-clothing", "bi-women-tops", "bi-women-knitwear", "bi-women-hoodies", "bi-women-dresses", "bi-women-trousers"],
+  "bi-collections": ["bi-collections", ...BI_COLLECTION_IDS],
+  "barbour-bags": ["barbour-bags", ...BA_BAG_LEAF_IDS],
+  "barbour-shoes": ["barbour-shoes", "ba-shoes-men", "ba-shoes-women", ...BA_MEN_SHOE_IDS, ...BA_WOMEN_SHOE_IDS],
+  "ba-shoes-men": ["ba-shoes-men", ...BA_MEN_SHOE_IDS],
+  "ba-shoes-women": ["ba-shoes-women", ...BA_WOMEN_SHOE_IDS],
+  "barbour-accessories": [
+    "barbour-accessories",
+    "ba-acc-men",
+    "ba-acc-women",
+    "ba-dogs",
+    "ba-gifts",
+    "ba-kids",
+    "ba-acc-umbrellas",
+    "ba-acc-wax-care",
+    "ba-acc-pin-badges",
+    ...BA_MEN_ACC_IDS,
+    ...BA_WOMEN_ACC_IDS,
+    ...BA_DOG_IDS,
+    ...BA_GIFT_IDS,
+  ],
+  "ba-acc-men": ["ba-acc-men", ...BA_MEN_ACC_IDS],
+  "ba-acc-women": ["ba-acc-women", ...BA_WOMEN_ACC_IDS],
+  "ba-dogs": ["ba-dogs", ...BA_DOG_IDS],
+  "ba-gifts": ["ba-gifts", ...BA_GIFT_IDS],
 
   "paul-smith": ["ps-men", "ps-women", ...PS_MEN_CLOTHING_IDS, ...PS_WOMEN_CLOTHING_IDS],
   "ps-men": [...PS_MEN_CLOTHING_IDS],
@@ -5768,6 +6007,9 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "pp-other": ["pp-other"],
   "fl-women": ["fl-women"],
   "fl-men": ["fl-men"],
+  "hugo-boss": ["hb-men"],
+  "hb-men": ["hb-men"],
+  "fortnum-mason": ["fortnum-mason"],
   moncler: [
     "mc-men",
     "mc-men-outerwear",
@@ -6207,6 +6449,282 @@ export const navCategories: NavCategory[] = [
             id: "fl-men",
             labelKo: "남성용",
             href: "/shop?category=luxury&sub=fl-men",
+          },
+        ],
+      },
+      {
+        id: "hugo-boss",
+        labelKo: "휴고 보스",
+        href: "/shop?category=luxury&sub=hugo-boss",
+        children: [
+          {
+            id: "hb-men",
+            labelKo: "남성용",
+            href: "/shop?category=luxury&sub=hb-men",
+          },
+        ],
+      },
+      {
+        id: "barbour",
+        labelKo: "바버",
+        href: "/shop?category=luxury&sub=barbour",
+        children: [
+          {
+            id: "ba-men",
+            labelKo: "남성",
+            href: "/shop?category=luxury&sub=ba-men",
+            navLeaf: true,
+            children: [
+            {
+              id: "ba-men-new",
+              labelKo: "신상품",
+              href: "/shop?category=luxury&sub=ba-men-new",
+            },
+            {
+              id: "ba-men-tartan",
+              labelKo: "타탄",
+              href: "/shop?category=luxury&sub=ba-men-tartan",
+            },
+            {
+              id: "ba-men-rainwear",
+              labelKo: "레인웨어",
+              href: "/shop?category=luxury&sub=ba-men-rainwear",
+            },
+            {
+              id: "ba-men-cosy",
+              labelKo: "코지 에디트",
+              href: "/shop?category=luxury&sub=ba-men-cosy",
+            },
+            {
+              id: "ba-men-jackets",
+              labelKo: "재킷",
+              href: "/shop?category=luxury&sub=ba-men-jackets",
+              navLeaf: true,
+              children: [
+              { id: "ba-men-waxed", labelKo: "왁스 재킷", href: "/shop?category=luxury&sub=ba-men-waxed" },
+              { id: "ba-men-quilted", labelKo: "퀼팅 재킷", href: "/shop?category=luxury&sub=ba-men-quilted" },
+              { id: "ba-men-puffer", labelKo: "푸퍼 재킷", href: "/shop?category=luxury&sub=ba-men-puffer" },
+              { id: "ba-men-rain-jackets", labelKo: "레인 재킷", href: "/shop?category=luxury&sub=ba-men-rain-jackets" },
+              { id: "ba-men-casual-jackets", labelKo: "캐주얼 재킷", href: "/shop?category=luxury&sub=ba-men-casual-jackets" },
+              { id: "ba-men-gilets", labelKo: "질레 & 라이너", href: "/shop?category=luxury&sub=ba-men-gilets" },
+              { id: "ba-men-wool-jackets", labelKo: "울 재킷", href: "/shop?category=luxury&sub=ba-men-wool-jackets" },
+              { id: "ba-men-fleeces", labelKo: "플리스", href: "/shop?category=luxury&sub=ba-men-fleeces" },
+              ],
+            },
+            {
+              id: "ba-men-clothing",
+              labelKo: "의류",
+              href: "/shop?category=luxury&sub=ba-men-clothing",
+              navLeaf: true,
+              children: [
+              { id: "ba-men-tshirts", labelKo: "티셔츠", href: "/shop?category=luxury&sub=ba-men-tshirts" },
+              { id: "ba-men-shirts", labelKo: "셔츠", href: "/shop?category=luxury&sub=ba-men-shirts" },
+              { id: "ba-men-polos", labelKo: "폴로 셔츠", href: "/shop?category=luxury&sub=ba-men-polos" },
+              { id: "ba-men-overshirts", labelKo: "오버셔츠", href: "/shop?category=luxury&sub=ba-men-overshirts" },
+              { id: "ba-men-knitwear", labelKo: "니트웨어", href: "/shop?category=luxury&sub=ba-men-knitwear" },
+              { id: "ba-men-quarter-zip", labelKo: "쿼터 집 점퍼", href: "/shop?category=luxury&sub=ba-men-quarter-zip" },
+              { id: "ba-men-hoodies", labelKo: "후디 & 스웨트셔츠", href: "/shop?category=luxury&sub=ba-men-hoodies" },
+              { id: "ba-men-trousers", labelKo: "트라우저", href: "/shop?category=luxury&sub=ba-men-trousers" },
+              { id: "ba-men-tailoring", labelKo: "테일러링", href: "/shop?category=luxury&sub=ba-men-tailoring" },
+              ],
+            },
+            {
+              id: "ba-men-collaborations",
+              labelKo: "컬래버레이션",
+              href: "/shop?category=luxury&sub=ba-men-collaborations",
+            },
+            {
+              id: "ba-men-collections",
+              labelKo: "컬렉션",
+              href: "/shop?category=luxury&sub=ba-men-collections",
+              navLeaf: true,
+              children: [
+              { id: "ba-men-heritage-plus", labelKo: "Heritage+", href: "/shop?category=luxury&sub=ba-men-heritage-plus" },
+              { id: "ba-men-heritage-re", labelKo: "Heritage Re-Engineered", href: "/shop?category=luxury&sub=ba-men-heritage-re" },
+              { id: "ba-men-modern-heritage", labelKo: "Modern Heritage", href: "/shop?category=luxury&sub=ba-men-modern-heritage" },
+              { id: "ba-men-essentials", labelKo: "Essentials", href: "/shop?category=luxury&sub=ba-men-essentials" },
+              { id: "ba-men-shirt-dept", labelKo: "Shirt Department", href: "/shop?category=luxury&sub=ba-men-shirt-dept" },
+              ],
+            },
+            ],
+          },
+          {
+            id: "ba-women",
+            labelKo: "여성",
+            href: "/shop?category=luxury&sub=ba-women",
+            navLeaf: true,
+            children: [
+            {
+              id: "ba-women-new",
+              labelKo: "신상품",
+              href: "/shop?category=luxury&sub=ba-women-new",
+            },
+            {
+              id: "ba-women-tartan",
+              labelKo: "타탄",
+              href: "/shop?category=luxury&sub=ba-women-tartan",
+            },
+            {
+              id: "ba-women-rainwear",
+              labelKo: "레인웨어",
+              href: "/shop?category=luxury&sub=ba-women-rainwear",
+            },
+            {
+              id: "ba-women-cosy",
+              labelKo: "코지 에디트",
+              href: "/shop?category=luxury&sub=ba-women-cosy",
+            },
+            {
+              id: "ba-women-jackets",
+              labelKo: "재킷",
+              href: "/shop?category=luxury&sub=ba-women-jackets",
+              navLeaf: true,
+              children: [
+              { id: "ba-women-waxed", labelKo: "왁스 재킷", href: "/shop?category=luxury&sub=ba-women-waxed" },
+              { id: "ba-women-quilted", labelKo: "퀼팅 재킷", href: "/shop?category=luxury&sub=ba-women-quilted" },
+              { id: "ba-women-puffer", labelKo: "푸퍼 재킷", href: "/shop?category=luxury&sub=ba-women-puffer" },
+              { id: "ba-women-trench", labelKo: "트렌치 코트", href: "/shop?category=luxury&sub=ba-women-trench" },
+              { id: "ba-women-rain-jackets", labelKo: "레인 재킷", href: "/shop?category=luxury&sub=ba-women-rain-jackets" },
+              { id: "ba-women-gilets", labelKo: "질레 & 라이너", href: "/shop?category=luxury&sub=ba-women-gilets" },
+              { id: "ba-women-casual-jackets", labelKo: "캐주얼 재킷", href: "/shop?category=luxury&sub=ba-women-casual-jackets" },
+              { id: "ba-women-wool-jackets", labelKo: "울 재킷", href: "/shop?category=luxury&sub=ba-women-wool-jackets" },
+              { id: "ba-women-fleeces", labelKo: "플리스", href: "/shop?category=luxury&sub=ba-women-fleeces" },
+              ],
+            },
+            {
+              id: "ba-women-clothing",
+              labelKo: "의류",
+              href: "/shop?category=luxury&sub=ba-women-clothing",
+              navLeaf: true,
+              children: [
+              { id: "ba-women-knitwear", labelKo: "니트웨어", href: "/shop?category=luxury&sub=ba-women-knitwear" },
+              { id: "ba-women-cardigans", labelKo: "가디건", href: "/shop?category=luxury&sub=ba-women-cardigans" },
+              { id: "ba-women-shirts", labelKo: "셔츠 & 블라우스", href: "/shop?category=luxury&sub=ba-women-shirts" },
+              { id: "ba-women-skirts", labelKo: "스커트", href: "/shop?category=luxury&sub=ba-women-skirts" },
+              { id: "ba-women-dresses", labelKo: "드레스", href: "/shop?category=luxury&sub=ba-women-dresses" },
+              { id: "ba-women-hoodies", labelKo: "후디 & 스웨트셔츠", href: "/shop?category=luxury&sub=ba-women-hoodies" },
+              { id: "ba-women-tshirts", labelKo: "티셔츠", href: "/shop?category=luxury&sub=ba-women-tshirts" },
+              { id: "ba-women-coords", labelKo: "코디네이츠", href: "/shop?category=luxury&sub=ba-women-coords" },
+              { id: "ba-women-trousers", labelKo: "트라우저", href: "/shop?category=luxury&sub=ba-women-trousers" },
+              { id: "ba-women-blazers", labelKo: "블레이저", href: "/shop?category=luxury&sub=ba-women-blazers" },
+              ],
+            },
+            {
+              id: "ba-women-collaborations",
+              labelKo: "컬래버레이션",
+              href: "/shop?category=luxury&sub=ba-women-collaborations",
+              navLeaf: true,
+              children: [
+              { id: "ba-women-farm-rio", labelKo: "바버 FARM Rio", href: "/shop?category=luxury&sub=ba-women-farm-rio" },
+              ],
+            },
+            {
+              id: "ba-women-collections",
+              labelKo: "컬렉션",
+              href: "/shop?category=luxury&sub=ba-women-collections",
+              navLeaf: true,
+              children: [
+              { id: "ba-women-the-edit", labelKo: "The Edit", href: "/shop?category=luxury&sub=ba-women-the-edit" },
+              { id: "ba-women-reengineered", labelKo: "Re-Engineered", href: "/shop?category=luxury&sub=ba-women-reengineered" },
+              { id: "ba-women-modern-heritage", labelKo: "Modern Heritage", href: "/shop?category=luxury&sub=ba-women-modern-heritage" },
+              { id: "ba-women-timeless", labelKo: "Timeless Classics", href: "/shop?category=luxury&sub=ba-women-timeless" },
+              ],
+            },
+            ],
+          },
+          {
+            id: "barbour-international",
+            labelKo: "바버 인터내셔널",
+            href: "/shop?category=luxury&sub=barbour-international",
+            navLeaf: true,
+            children: [
+              {
+                id: "bi-men",
+                labelKo: "남성",
+                href: "/shop?category=luxury&sub=bi-men",
+                navLeaf: true,
+                children: [
+                  {
+                    id: "bi-men-new",
+                    labelKo: "신상품",
+                    href: "/shop?category=luxury&sub=bi-men-new",
+                  },
+                  {
+                    id: "bi-men-jackets",
+                    labelKo: "재킷",
+                    href: "/shop?category=luxury&sub=bi-men-jackets",
+                  },
+                  {
+                    id: "bi-men-clothing",
+                    labelKo: "의류",
+                    href: "/shop?category=luxury&sub=bi-men-clothing",
+                    navLeaf: true,
+                    children: [
+                    { id: "bi-men-polos", labelKo: "폴로 셔츠", href: "/shop?category=luxury&sub=bi-men-polos" },
+                    { id: "bi-men-tshirts", labelKo: "티셔츠", href: "/shop?category=luxury&sub=bi-men-tshirts" },
+                    { id: "bi-men-shirts", labelKo: "셔츠", href: "/shop?category=luxury&sub=bi-men-shirts" },
+                    { id: "bi-men-overshirts", labelKo: "오버셔츠", href: "/shop?category=luxury&sub=bi-men-overshirts" },
+                    { id: "bi-men-knitwear", labelKo: "니트웨어", href: "/shop?category=luxury&sub=bi-men-knitwear" },
+                    { id: "bi-men-hoodies", labelKo: "후디 & 스웨트셔츠", href: "/shop?category=luxury&sub=bi-men-hoodies" },
+                    { id: "bi-men-trousers", labelKo: "트라우저", href: "/shop?category=luxury&sub=bi-men-trousers" },
+                    ],
+                  },
+                ],
+              },
+              {
+                id: "bi-women",
+                labelKo: "여성",
+                href: "/shop?category=luxury&sub=bi-women",
+                navLeaf: true,
+                children: [
+                  {
+                    id: "bi-women-new",
+                    labelKo: "신상품",
+                    href: "/shop?category=luxury&sub=bi-women-new",
+                  },
+                  {
+                    id: "bi-women-jackets",
+                    labelKo: "재킷",
+                    href: "/shop?category=luxury&sub=bi-women-jackets",
+                    navLeaf: true,
+                    children: [
+                    { id: "bi-women-gilets", labelKo: "질레", href: "/shop?category=luxury&sub=bi-women-gilets" },
+                    ],
+                  },
+                  {
+                    id: "bi-women-clothing",
+                    labelKo: "의류",
+                    href: "/shop?category=luxury&sub=bi-women-clothing",
+                    navLeaf: true,
+                    children: [
+                    { id: "bi-women-tops", labelKo: "탑", href: "/shop?category=luxury&sub=bi-women-tops" },
+                    { id: "bi-women-knitwear", labelKo: "니트웨어", href: "/shop?category=luxury&sub=bi-women-knitwear" },
+                    { id: "bi-women-hoodies", labelKo: "후디 & 스웨트셔츠", href: "/shop?category=luxury&sub=bi-women-hoodies" },
+                    { id: "bi-women-dresses", labelKo: "드레스 & 스커트", href: "/shop?category=luxury&sub=bi-women-dresses" },
+                    { id: "bi-women-trousers", labelKo: "트라우저", href: "/shop?category=luxury&sub=bi-women-trousers" },
+                    ],
+                  },
+                ],
+              },
+            {
+              id: "bi-collections",
+              labelKo: "컬렉션",
+              href: "/shop?category=luxury&sub=bi-collections",
+              navLeaf: true,
+              children: [
+              { id: "bi-black-yellow", labelKo: "Black & Yellow", href: "/shop?category=luxury&sub=bi-black-yellow" },
+              { id: "bi-steve-mcqueen", labelKo: "Steve McQueen", href: "/shop?category=luxury&sub=bi-steve-mcqueen" },
+              { id: "bi-womens-moto", labelKo: "Women's Moto", href: "/shop?category=luxury&sub=bi-womens-moto" },
+              { id: "bi-international-collection", labelKo: "International Collection", href: "/shop?category=luxury&sub=bi-international-collection" },
+              ],
+            },
+            ],
+          },
+          {
+            id: "ba-kids",
+            labelKo: "키즈",
+            href: "/shop?category=luxury&sub=ba-kids",
+            navLeaf: true,
           },
         ],
       },
@@ -7588,6 +8106,33 @@ export const navCategories: NavCategory[] = [
     href: "/shop?category=bags",
     children: [
       {
+        id: "barbour-bags",
+        labelKo: "바버",
+        href: "/shop?category=bags&sub=barbour-bags",
+        children: [
+            {
+              id: "ba-bags-men",
+              labelKo: "남성 가방 & 러기지",
+              href: "/shop?category=bags&sub=ba-bags-men",
+            },
+            {
+              id: "ba-bags-women",
+              labelKo: "여성 가방 & 퍼스",
+              href: "/shop?category=bags&sub=ba-bags-women",
+            },
+            {
+              id: "bi-bags-men",
+              labelKo: "인터내셔널 남성",
+              href: "/shop?category=bags&sub=bi-bags-men",
+            },
+            {
+              id: "bi-bags-women",
+              labelKo: "인터내셔널 여성",
+              href: "/shop?category=bags&sub=bi-bags-women",
+            },
+        ],
+      },
+      {
         id: "arcteryx-bags",
         labelKo: "아크테릭스",
         href: "/shop?category=bags&sub=arcteryx-bags",
@@ -8399,6 +8944,37 @@ export const navCategories: NavCategory[] = [
     href: "/shop?category=shoes",
     children: [
       {
+        id: "barbour-shoes",
+        labelKo: "바버",
+        href: "/shop?category=shoes&sub=barbour-shoes",
+        children: [
+            {
+              id: "ba-shoes-men",
+              labelKo: "남성",
+              href: "/shop?category=shoes&sub=ba-shoes-men",
+              navLeaf: true,
+              children: [
+              { id: "ba-shoes-men-shoes", labelKo: "슈즈", href: "/shop?category=shoes&sub=ba-shoes-men-shoes" },
+              { id: "ba-shoes-men-boots", labelKo: "부츠", href: "/shop?category=shoes&sub=ba-shoes-men-boots" },
+              { id: "ba-shoes-men-wellingtons", labelKo: "웰링턴", href: "/shop?category=shoes&sub=ba-shoes-men-wellingtons" },
+              { id: "ba-shoes-men-slippers", labelKo: "슬리퍼", href: "/shop?category=shoes&sub=ba-shoes-men-slippers" },
+              ],
+            },
+            {
+              id: "ba-shoes-women",
+              labelKo: "여성",
+              href: "/shop?category=shoes&sub=ba-shoes-women",
+              navLeaf: true,
+              children: [
+              { id: "ba-shoes-women-shoes", labelKo: "슈즈", href: "/shop?category=shoes&sub=ba-shoes-women-shoes" },
+              { id: "ba-shoes-women-boots", labelKo: "부츠", href: "/shop?category=shoes&sub=ba-shoes-women-boots" },
+              { id: "ba-shoes-women-wellingtons", labelKo: "웰링턴", href: "/shop?category=shoes&sub=ba-shoes-women-wellingtons" },
+              { id: "ba-shoes-women-slippers", labelKo: "슬리퍼", href: "/shop?category=shoes&sub=ba-shoes-women-slippers" },
+              ],
+            },
+        ],
+      },
+      {
         id: "moncler-shoes",
         labelKo: "몽클레어",
         href: "/shop?category=shoes&sub=moncler-shoes",
@@ -9153,6 +9729,107 @@ export const navCategories: NavCategory[] = [
     labelKo: "악세서리",
     href: "/shop?category=accessories",
     children: [
+      {
+        id: "barbour-accessories",
+        labelKo: "바버",
+        href: "/shop?category=accessories&sub=barbour-accessories",
+        children: [
+            {
+              id: "ba-acc-men",
+              labelKo: "남성",
+              href: "/shop?category=accessories&sub=ba-acc-men",
+              navLeaf: true,
+              children: [
+              { id: "ba-acc-men-bags", labelKo: "가방 & 러기지", href: "/shop?category=accessories&sub=ba-acc-men-bags" },
+              { id: "ba-acc-men-hats", labelKo: "모자", href: "/shop?category=accessories&sub=ba-acc-men-hats" },
+              { id: "ba-acc-men-caps", labelKo: "캡", href: "/shop?category=accessories&sub=ba-acc-men-caps" },
+              { id: "ba-acc-men-wallets", labelKo: "지갑 & 카드홀더", href: "/shop?category=accessories&sub=ba-acc-men-wallets" },
+              { id: "ba-acc-men-belts", labelKo: "벨트", href: "/shop?category=accessories&sub=ba-acc-men-belts" },
+              { id: "ba-acc-men-scarves", labelKo: "스카프 & 장갑", href: "/shop?category=accessories&sub=ba-acc-men-scarves" },
+              { id: "ba-acc-men-socks", labelKo: "양말", href: "/shop?category=accessories&sub=ba-acc-men-socks" },
+              { id: "ba-acc-men-hoods", labelKo: "후드", href: "/shop?category=accessories&sub=ba-acc-men-hoods" },
+              { id: "ba-acc-men-fragrance", labelKo: "프래그런스", href: "/shop?category=accessories&sub=ba-acc-men-fragrance" },
+              { id: "ba-acc-men-gifts", labelKo: "기프트 세트", href: "/shop?category=accessories&sub=ba-acc-men-gifts" },
+              ],
+            },
+            {
+              id: "ba-acc-women",
+              labelKo: "여성",
+              href: "/shop?category=accessories&sub=ba-acc-women",
+              navLeaf: true,
+              children: [
+              { id: "ba-acc-women-bags", labelKo: "가방 & 퍼스", href: "/shop?category=accessories&sub=ba-acc-women-bags" },
+              { id: "ba-acc-women-hats", labelKo: "모자 & 장갑", href: "/shop?category=accessories&sub=ba-acc-women-hats" },
+              { id: "ba-acc-women-scarves", labelKo: "스카프 & 랩", href: "/shop?category=accessories&sub=ba-acc-women-scarves" },
+              { id: "ba-acc-women-socks", labelKo: "양말", href: "/shop?category=accessories&sub=ba-acc-women-socks" },
+              { id: "ba-acc-women-sunglasses", labelKo: "선글라스", href: "/shop?category=accessories&sub=ba-acc-women-sunglasses" },
+              { id: "ba-acc-women-hoods", labelKo: "후드", href: "/shop?category=accessories&sub=ba-acc-women-hoods" },
+              { id: "ba-acc-women-fragrance", labelKo: "프래그런스", href: "/shop?category=accessories&sub=ba-acc-women-fragrance" },
+              { id: "ba-acc-women-gifts", labelKo: "기프트 세트", href: "/shop?category=accessories&sub=ba-acc-women-gifts" },
+              ],
+            },
+            {
+              id: "ba-kids",
+              labelKo: "키즈",
+              href: "/shop?category=accessories&sub=ba-kids",
+            },
+            {
+              id: "ba-acc-umbrellas",
+              labelKo: "우산",
+              href: "/shop?category=accessories&sub=ba-acc-umbrellas",
+            },
+            {
+              id: "ba-acc-wax-care",
+              labelKo: "왁스 케어",
+              href: "/shop?category=accessories&sub=ba-acc-wax-care",
+            },
+            {
+              id: "ba-acc-pin-badges",
+              labelKo: "핀 배지",
+              href: "/shop?category=accessories&sub=ba-acc-pin-badges",
+            },
+            {
+              id: "ba-dogs",
+              labelKo: "반려견",
+              href: "/shop?category=accessories&sub=ba-dogs",
+              navLeaf: true,
+              children: [
+              { id: "ba-dogs-coats", labelKo: "코트", href: "/shop?category=accessories&sub=ba-dogs-coats" },
+              { id: "ba-dogs-beds", labelKo: "베드 & 블랭킷", href: "/shop?category=accessories&sub=ba-dogs-beds" },
+              { id: "ba-dogs-collars", labelKo: "칼라 & 하네스", href: "/shop?category=accessories&sub=ba-dogs-collars" },
+              { id: "ba-dogs-leads", labelKo: "리드", href: "/shop?category=accessories&sub=ba-dogs-leads" },
+              { id: "ba-dogs-toys", labelKo: "토이", href: "/shop?category=accessories&sub=ba-dogs-toys" },
+              { id: "ba-dogs-accessories", labelKo: "액세서리", href: "/shop?category=accessories&sub=ba-dogs-accessories" },
+              ],
+            },
+            {
+              id: "ba-gifts",
+              labelKo: "기프팅",
+              href: "/shop?category=accessories&sub=ba-gifts",
+              navLeaf: true,
+              children: [
+              { id: "ba-gifts-stocking", labelKo: "스타킹 필러", href: "/shop?category=accessories&sub=ba-gifts-stocking" },
+              { id: "ba-gifts-tartan", labelKo: "타탄 기프팅", href: "/shop?category=accessories&sub=ba-gifts-tartan" },
+              { id: "ba-gifts-luxury", labelKo: "럭셔리 기프트", href: "/shop?category=accessories&sub=ba-gifts-luxury" },
+              { id: "ba-gifts-top", labelKo: "추천 기프트", href: "/shop?category=accessories&sub=ba-gifts-top" },
+              { id: "ba-gifts-knits", labelKo: "페스티브 니트", href: "/shop?category=accessories&sub=ba-gifts-knits" },
+              { id: "ba-gifts-her", labelKo: "여성을 위한 선물", href: "/shop?category=accessories&sub=ba-gifts-her" },
+              { id: "ba-gifts-him", labelKo: "남성을 위한 선물", href: "/shop?category=accessories&sub=ba-gifts-him" },
+              { id: "ba-gifts-dogs", labelKo: "반려견 선물", href: "/shop?category=accessories&sub=ba-gifts-dogs" },
+              { id: "ba-gifts-kids", labelKo: "키즈 선물", href: "/shop?category=accessories&sub=ba-gifts-kids" },
+              { id: "ba-gifts-sets", labelKo: "기프트 세트", href: "/shop?category=accessories&sub=ba-gifts-sets" },
+              { id: "ba-gifts-bags", labelKo: "가방", href: "/shop?category=accessories&sub=ba-gifts-bags" },
+              { id: "ba-gifts-knitwear", labelKo: "니트웨어", href: "/shop?category=accessories&sub=ba-gifts-knitwear" },
+              { id: "ba-gifts-hats", labelKo: "모자 & 장갑", href: "/shop?category=accessories&sub=ba-gifts-hats" },
+              { id: "ba-gifts-scarves", labelKo: "스카프", href: "/shop?category=accessories&sub=ba-gifts-scarves" },
+              { id: "ba-gifts-slippers", labelKo: "슬리퍼", href: "/shop?category=accessories&sub=ba-gifts-slippers" },
+              { id: "ba-gifts-footwear", labelKo: "풋웨어", href: "/shop?category=accessories&sub=ba-gifts-footwear" },
+              { id: "bi-gifts-him", labelKo: "인터내셔널 남성 선물", href: "/shop?category=accessories&sub=bi-gifts-him" },
+              { id: "bi-gifts-her", labelKo: "인터내셔널 여성 선물", href: "/shop?category=accessories&sub=bi-gifts-her" },
+              ],
+            },
+        ],
+      },
       {
         id: "moncler-accessories",
         labelKo: "몽클레어",
@@ -11556,6 +12233,11 @@ export const navCategories: NavCategory[] = [
             ],
           },
         ],
+      },
+      {
+        id: "fortnum-mason",
+        labelKo: "포트넘 앤 메이슨",
+        href: "/shop?category=accessories&sub=fortnum-mason",
       },
       {
         id: "london-undercover",

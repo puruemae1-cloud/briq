@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:34:46.436442+00:00",
+  "scrapedAt": "2026-12-18T18:14:16.422674+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/shoes/?nav=A002-VIEW-ALL",
   "family": "ce-women-shoes",
@@ -676,7 +676,7 @@
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
@@ -684,7 +684,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40,5",
@@ -979,7 +979,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -1266,7 +1266,7 @@
       "sizeStock": [
         {
           "size": "35",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "35,5",
@@ -1282,7 +1282,7 @@
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -1290,7 +1290,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -1581,7 +1581,7 @@
         },
         {
           "size": "35",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "35,5",
@@ -1593,7 +1593,7 @@
         },
         {
           "size": "36,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "37",
@@ -1633,7 +1633,7 @@
         },
         {
           "size": "41,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -1924,11 +1924,11 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -1948,7 +1948,7 @@
         },
         {
           "size": "41",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41,5",
@@ -2857,7 +2857,7 @@
         },
         {
           "size": "35",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "35,5",
@@ -2909,7 +2909,7 @@
         },
         {
           "size": "41,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "42",
@@ -5062,7 +5062,7 @@
         },
         {
           "size": "38,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -5353,11 +5353,11 @@
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -5963,7 +5963,7 @@
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
@@ -6868,7 +6868,7 @@
         },
         {
           "size": "35,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "36",
@@ -7234,7 +7234,7 @@
         },
         {
           "size": "41",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41,5",
@@ -7844,7 +7844,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -8778,7 +8778,7 @@
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -20641,7 +20641,7 @@
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
@@ -22827,7 +22827,7 @@
         },
         {
           "size": "40,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -22835,7 +22835,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -23390,7 +23390,7 @@
         "https://image.celine.com/asset/b2e72788-f0d4-4250-abfb-47bc1b1e585c/369545268C-03AA_3_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/4800100b-4874-4261-8eef-e3579ac1863d/369545268C-03AA_4_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -23399,7 +23399,7 @@
         "STAGE FITTED BOOT IN LAMBSKIN"
       ],
       "categoryLabel": "BOOTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "34",
@@ -23423,7 +23423,7 @@
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -23435,7 +23435,7 @@
         },
         {
           "size": "38,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -23751,7 +23751,7 @@
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -23767,11 +23767,11 @@
         },
         {
           "size": "39,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40,5",
@@ -24344,31 +24344,31 @@
         },
         {
           "size": "36,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "37",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -24388,7 +24388,7 @@
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -24637,7 +24637,7 @@
       "sizeStock": [
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37",
@@ -25855,11 +25855,11 @@
         },
         {
           "size": "38,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39,5",
@@ -26434,7 +26434,7 @@
         "https://image.celine.com/asset/8002f31c-3b4f-4e7a-83c2-13e9e5234b12/366315267C-02BH_3_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/1f6de995-b6de-4705-a210-12151028bc7e/366315267C-02BH_4_SUM26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -26443,7 +26443,7 @@
         "CITY BALLERINA IN GLOSSY CALFSKIN"
       ],
       "categoryLabel": "FLATS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "34",
@@ -26471,7 +26471,7 @@
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -26479,15 +26479,15 @@
         },
         {
           "size": "38,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -26499,7 +26499,7 @@
         },
         {
           "size": "41",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
@@ -29097,7 +29097,7 @@
         },
         {
           "size": "36,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37",
@@ -31967,7 +31967,7 @@
         },
         {
           "size": "40,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -32256,7 +32256,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -32501,7 +32501,7 @@
       "sizeStock": [
         {
           "size": "35",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "35,5",
@@ -34008,7 +34008,7 @@
         },
         {
           "size": "38,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
@@ -34020,7 +34020,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -34622,7 +34622,7 @@
         },
         {
           "size": "39,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -34902,7 +34902,7 @@
         },
         {
           "size": "37,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "38",
@@ -35220,7 +35220,7 @@
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39,5",
@@ -35228,7 +35228,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40,5",
@@ -35240,7 +35240,7 @@
         },
         {
           "size": "42",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -35522,7 +35522,7 @@
         },
         {
           "size": "38,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -35542,7 +35542,7 @@
         },
         {
           "size": "41",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "42",
@@ -36144,7 +36144,7 @@
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39,5",
@@ -36724,7 +36724,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37",
@@ -36732,7 +36732,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -37010,7 +37010,7 @@
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -38667,7 +38667,7 @@
         },
         {
           "size": "38",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
@@ -40744,7 +40744,7 @@
         },
         {
           "size": "36,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "37",
@@ -42227,7 +42227,7 @@
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39,5",
@@ -42499,7 +42499,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36,5",
@@ -42507,7 +42507,7 @@
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -42523,7 +42523,7 @@
         },
         {
           "size": "39",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39,5",
@@ -43649,7 +43649,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -44189,7 +44189,7 @@
         },
         {
           "size": "40",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "41",
@@ -45005,10 +45005,10 @@
         "https://image.celine.com/asset/1b45d8b3-ddb3-41fc-af04-c7bd90b1a499/367285266C-38NO_3_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/6592d2eb-5567-43dd-9ac8-2e955d46514d/367285266C-38NO_4_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "35",
@@ -45032,7 +45032,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -48651,7 +48651,7 @@
         },
         {
           "size": "37,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38",
@@ -48659,7 +48659,7 @@
         },
         {
           "size": "38,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -49579,7 +49579,7 @@
         },
         {
           "size": "36",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36,5",
@@ -49587,7 +49587,7 @@
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -49595,11 +49595,11 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "39",
@@ -49611,7 +49611,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40,5",
@@ -50494,7 +50494,7 @@
         },
         {
           "size": "42",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -50798,7 +50798,7 @@
         },
         {
           "size": "40,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -53595,7 +53595,7 @@
         },
         {
           "size": "40",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "41",
@@ -55325,7 +55325,7 @@
         },
         {
           "size": "36,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37",
@@ -55655,7 +55655,7 @@
         },
         {
           "size": "39,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -58011,7 +58011,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -58019,7 +58019,7 @@
         },
         {
           "size": "39",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39,5",
@@ -58922,11 +58922,11 @@
         },
         {
           "size": "36,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -58934,7 +58934,7 @@
         },
         {
           "size": "38",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "38,5",
@@ -59211,10 +59211,10 @@
         "https://image.celine.com/asset/bd93be23-5913-4466-bfc7-d0b2118e97d3/356834582C-38NO_3_FW24_P1_W.jpg?V2",
         "https://image.celine.com/asset/475b69ce-e4a5-4e8d-9f38-53d10bb69790/356834582C-38NO_4_FW24_P1_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "34",

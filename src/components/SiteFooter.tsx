@@ -55,7 +55,7 @@ export function SiteFooter() {
             </span>
           </p>
           <p>
-            <span>상호명: (주)리치몬드인터내셔널</span>
+            <span>상호명: (주)리치몬드인터내셔널 (브릭)</span>
             <span className="site-footer__biz-sep" aria-hidden>
               |
             </span>

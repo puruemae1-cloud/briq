@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T19:58:54.237487+00:00",
+  "scrapedAt": "2026-12-18T17:00:36.564202+00:00",
   "hub": "https://www.chanel.com/gb/fragrance/",
   "note": "Chanel GB fragrance hub — Women + Men + Les Exclusifs + Les Eaux under Accessories→샤넬→향수.",
   "leaves": [
@@ -14,7 +14,14 @@
     "ch-fragrance": 334
   },
   "skipped": [],
-  "failed": [],
+  "failed": [
+    {
+      "sku": "116437",
+      "url": "https://www.chanel.com/gb/fragrance/p/116437/coco-mademoiselle-eau-de-parfum-refillable-purse-spray/",
+      "status": 0,
+      "reason": "akamai"
+    }
+  ],
   "products": [
     {
       "id": "100670",

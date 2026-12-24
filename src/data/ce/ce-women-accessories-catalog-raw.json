@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:36:05.945433+00:00",
+  "scrapedAt": "2026-12-18T18:16:55.408841+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/accessories/?nav=A007-VIEW-ALL",
   "family": "ce-women-accessories",
@@ -900,7 +900,7 @@
         "https://image.celine.com/asset/920ebfeb-a18d-4add-9dd9-eb022e9e12bd/B10A73APD-28YR-B10A96ATZ-36SI_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/83db6053-2d5a-435b-8176-cb812e284754/B10A73APD-28YR-B10A96ATZ-36SI_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -909,7 +909,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B10A73APD.28YR.B10A96ATZ.35OR",
@@ -965,7 +965,7 @@
         "https://image.celine.com/asset/afd2892b-dc97-4f18-9243-79a9d30d989a/B10A73APD-28YR-B10A96ATZ-35OR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/f83dbd0b-2686-4ef1-a7f6-0362fa45ac74/B10A73APD-28YR-B10A96ATZ-35OR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -974,7 +974,7 @@
         "CELINE DISC BUCKLE 18MM IN METAL & Reversible Strap 18MM IN TAURILLON"
       ],
       "categoryLabel": "LA BOUCLE CELINE",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B10HY3A01.19RW",
@@ -2820,11 +2820,11 @@
         },
         {
           "size": "70",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
@@ -3111,7 +3111,7 @@
         },
         {
           "size": "70",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "75",
@@ -3673,7 +3673,7 @@
         "https://image.celine.com/asset/7806abfb-4efa-4d34-a4ff-8510f816e446/45BAE3A01-38NO_2_FW23_W.jpg?V2",
         "https://image.celine.com/asset/f7d43b9c-4402-46b3-bae1-328a1aac596a/45BAE3A01-38NO_3_FW23_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3682,7 +3682,7 @@
         "WESTERN BELT 18 IN Taurillon Leather"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "65",
@@ -3967,7 +3967,7 @@
         "https://image.celine.com/asset/220120c2-5844-4493-98dd-61faebcd1eed/45BAG3A01-38SI_2_FW23_W.jpg?V2",
         "https://image.celine.com/asset/c0526cf5-c5ff-4554-8810-a41baf070cc4/45BAG3A01-38SI_3_FW23_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3976,7 +3976,7 @@
         "WESTERN BELT 25 IN Taurillon Leather"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "65",
@@ -4125,7 +4125,7 @@
         "https://image.celine.com/asset/d0a32651-4be7-4de0-8851-29135a1f3ebf/45BAG3A01-38NO_2_FW23_W.jpg?V2",
         "https://image.celine.com/asset/0cd44de2-cdfb-404d-8d2b-f4fad875d2b6/45BAG3A01-38NO_3_FW23_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4134,7 +4134,7 @@
         "WESTERN BELT 25 IN Taurillon Leather"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "65",
@@ -4302,7 +4302,7 @@
         },
         {
           "size": "70",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "75",
@@ -4314,7 +4314,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
@@ -4322,7 +4322,7 @@
         },
         {
           "size": "95",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "100",
@@ -4612,7 +4612,7 @@
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -5014,7 +5014,7 @@
         "https://image.celine.com/asset/d1f09860-265e-4f1b-8bd4-34a3e90f2265/45AK92ACO-04LU_2_FW23_W.jpg?V2",
         "https://image.celine.com/asset/b1253c78-e41d-4b63-8d9b-36734bdf397f/45AK92ACO-04LU_3_FW23_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -5023,7 +5023,7 @@
         "Triomphe Belt 25 IN Triomphe Canvas"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "65",
@@ -5180,7 +5180,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "70",
@@ -5188,11 +5188,11 @@
         },
         {
           "size": "75",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "80",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "85",
@@ -5208,7 +5208,7 @@
         },
         {
           "size": "100",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -5477,7 +5477,7 @@
         "https://image.celine.com/asset/ddf1c9c8-ca12-43c8-b064-b14104126c8c/45AX62AH4-04LU_2_FW23_W.jpg?V2",
         "https://image.celine.com/asset/21f900bd-71e6-4438-bfc5-e6c6951934bb/45AX62AH4-04LU_3_FW23_W.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -5486,7 +5486,7 @@
         "Triomphe Belt 18 IN TRIOMPHE CANVAS"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "65",
@@ -5932,7 +5932,7 @@
         "https://image.celine.com/asset/e80900c4-7180-4bdc-8445-ab47396adb1b/B10A73APD-28YR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/dbb409da-6757-4383-bc16-cb3b5dc4940e/B10A73APD-28YR_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -5941,7 +5941,7 @@
         "Reversible Strap 18 IN TAURILLON"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "70",
@@ -5949,7 +5949,7 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
@@ -6082,7 +6082,7 @@
         "https://image.celine.com/asset/7bf83055-1435-4a2c-a978-f0c17e53bf5c/B10A73APD-GHI4_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/22956a3c-6e25-4a40-b65e-c4d1183c35f7/B10A73APD-GHI4_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -6091,11 +6091,11 @@
         "Reversible Strap 18 IN TAURILLON"
       ],
       "categoryLabel": "BELTS",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "70",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "75",
@@ -6397,7 +6397,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "70",
@@ -6585,7 +6585,7 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
@@ -6640,13 +6640,15 @@
         }
       ],
       "sizes": [
+        "65",
         "70",
         "75",
         "80",
         "85",
         "90",
         "95",
-        "100"
+        "100",
+        "105"
       ],
       "sizeGuideUrl": "/on/demandware.store/Sites-CELINE_GB-Site/en_GB/Product-SizeGuide?sizeGrid=X04&sgContent=cel-sizeguide-belts-triomphe-reversible&sgImage=",
       "sizeGuide": {
@@ -6728,6 +6730,10 @@
       "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
+          "size": "65",
+          "inStock": false
+        },
+        {
           "size": "70",
           "inStock": true
         },
@@ -6741,11 +6747,11 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -6753,6 +6759,10 @@
         },
         {
           "size": "100",
+          "inStock": false
+        },
+        {
+          "size": "105",
           "inStock": false
         }
       ]
@@ -7342,7 +7352,7 @@
         },
         {
           "size": "75",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "80",
@@ -7350,15 +7360,15 @@
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "100",
@@ -7567,13 +7577,15 @@
         }
       ],
       "sizes": [
+        "65",
         "70",
         "75",
         "80",
         "85",
         "90",
         "95",
-        "100"
+        "100",
+        "105"
       ],
       "sizeGuideUrl": "/on/demandware.store/Sites-CELINE_GB-Site/en_GB/Product-SizeGuide?sizeGrid=X04&sgContent=&sgImage=",
       "sizeGuide": {
@@ -7657,6 +7669,10 @@
       "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
+          "size": "65",
+          "inStock": false
+        },
+        {
           "size": "70",
           "inStock": true
         },
@@ -7666,7 +7682,7 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -7683,6 +7699,10 @@
         {
           "size": "100",
           "inStock": true
+        },
+        {
+          "size": "105",
+          "inStock": false
         }
       ]
     },
@@ -9788,7 +9808,7 @@
         "https://image.celine.com/asset/937f9795-2282-4c1b-b5e7-21084cd5372c/2AW902Q53-GGO3_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/1a5953ec-469c-4a11-bef0-1942aef16440/2AW902Q53-GGO3_4_SPRING-26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -9797,11 +9817,11 @@
         "RANSOM FOULARD 90"
       ],
       "categoryLabel": "SILK SCARVES",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -9988,7 +10008,7 @@
         "https://image.celine.com/asset/4c87ba8d-06e4-4dcf-b708-d1dc8cb34d91/2AW902Q32-GOP6_3_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/35f09b4e-6e4c-43b2-b04c-ae0f74311017/2AW902Q32-GOP6_4_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -9997,11 +10017,11 @@
         "PATCHED C CALÈCHE FOULARD 90"
       ],
       "categoryLabel": "SILK SCARVES",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -10905,7 +10925,7 @@
         },
         {
           "size": "7",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "7,5",
@@ -11837,10 +11857,10 @@
         "https://image.celine.com/asset/023b3fe7-213a-4296-bd16-141c11da13c3/AA0GR3A55-19BR_2_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/22aa16e5-d0a3-49ae-9395-949303417e61/AA0GR3A55-19BR_3_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "6,5",
@@ -11848,7 +11868,7 @@
         },
         {
           "size": "7",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "7,5",
@@ -13315,11 +13335,11 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -13385,15 +13405,15 @@
       "sizeStock": [
         {
           "size": "S",
-          "inStock": true
-        },
-        {
-          "size": "M",
           "inStock": false
         },
         {
-          "size": "L",
+          "size": "M",
           "inStock": true
+        },
+        {
+          "size": "L",
+          "inStock": false
         }
       ]
     },
@@ -13524,10 +13544,10 @@
         "https://image.celine.com/asset/7b5e07a4-9253-4467-aa38-c06bc701a7d7/2AUT6234X-09RE_4_SS24_P2_W.jpg?V2",
         "https://image.celine.com/asset/ea56e896-0f65-4bd1-b92c-bac9aa3cd64f/2AUT6234X-09RE_5_SS24_P2_W.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "S",
@@ -13535,7 +13555,7 @@
         },
         {
           "size": "M",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "L",
@@ -13721,7 +13741,7 @@
         },
         {
           "size": "L",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -14435,14 +14455,14 @@
         "https://image.celine.com/asset/db9ce65b-c728-4880-99cf-a035fd6f0719/2AA32384D-38NO_2_FALL22.jpg?V2",
         "https://image.celine.com/asset/a5a0c980-29eb-4f50-ad0a-4d169be8d8b4/2AA32384D-38NO_3_FALL22.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos",
+      "availabilityConfidence": "sfcc",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": false
+          "inStock": true
         }
       ]
     },
@@ -17149,6 +17169,857 @@
       "breadcrumb": [],
       "categoryLabel": "",
       "availabilityConfidence": "sfcc"
+    },
+    {
+      "id": "45BNN3A01.28DG",
+      "sku": "45BNN3A01.28DG",
+      "title": "PREVIOUS IMAGES NEXT IMAGES VIVIENNE BELT 25 ; RICE",
+      "gbpPrice": 440.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/vivienne-belt-25-in-taurillon-leather-45BNN3A01.28DG.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Taurillon\nCalfskin Lining\nMiddle-Waist\nGOLD FINISHING\nWIDTH : 1 IN (2.5 CM)\nROUNDED BUCKLE\nTRIOMPHE METAL RING AROUND THE FIRST LOOP",
+          "html": "Taurillon<br>Calfskin Lining<br>Middle-Waist<br>GOLD FINISHING<br>WIDTH : 1 IN (2.5 CM)<br>ROUNDED BUCKLE<br>TRIOMPHE METAL RING AROUND THE FIRST LOOP"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:- AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.- AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.- BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.- STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:- AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.- AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.- BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.- STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Taurillon Leather\nBelts",
+          "html": "Taurillon Leather<br>Belts"
+        }
+      ],
+      "sizes": [
+        "65",
+        "70",
+        "75",
+        "80",
+        "85",
+        "90",
+        "95",
+        "100"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/45bnn3a01-28dg/1.jpg",
+        "/products/ce-pdp/45bnn3a01-28dg/2.jpg",
+        "/products/ce-pdp/45bnn3a01-28dg/3.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/76878551-965e-443f-a3ff-389036719d65/45BNN3A01-28DG_1_WIN25_W_V1.tif?V2",
+        "https://image.celine.com/asset/e34ef313-fbe7-4b58-93d5-05b5f2c1cb6b/45BNN3A01-28DG_2_WIN25_W_V1.tif?V2",
+        "https://image.celine.com/asset/3b528498-90cd-4a3d-868e-ee5a96148ace/45BNN3A01-28DG_3_WIN25_W_V1.tif?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "65",
+          "inStock": false
+        },
+        {
+          "size": "70",
+          "inStock": true
+        },
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": true
+        },
+        {
+          "size": "85",
+          "inStock": true
+        },
+        {
+          "size": "90",
+          "inStock": true
+        },
+        {
+          "size": "95",
+          "inStock": false
+        },
+        {
+          "size": "100",
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "B10H13A01.38NO",
+      "sku": "B10H13A01.38NO",
+      "title": "PREVIOUS IMAGES NEXT IMAGES VIVIENNE BELT 18 ; BLACK",
+      "gbpPrice": 400.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/vivienne-belt-18-in-taurillon-leather-B10H13A01.38NO.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Taurillon\nCalfskin Lining\nMiddle-Waist\nGOLD FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nROUNDED BUCKLE\nTRIOMPHE METAL RING AROUND THE FIRST LOOP",
+          "html": "Taurillon<br>Calfskin Lining<br>Middle-Waist<br>GOLD FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>ROUNDED BUCKLE<br>TRIOMPHE METAL RING AROUND THE FIRST LOOP"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Taurillon Leather\nBelts",
+          "html": "Taurillon Leather<br>Belts"
+        }
+      ],
+      "sizes": [
+        "70",
+        "75",
+        "80",
+        "85",
+        "90"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10h13a01-38no/1.jpg",
+        "/products/ce-pdp/b10h13a01-38no/2.jpg",
+        "/products/ce-pdp/b10h13a01-38no/3.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/de2beccf-b98d-4c8f-af4a-ab9605126300/B10H13A01-38NO_1_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/a71ef4c6-bd5c-4fa2-836f-a100d020f808/B10H13A01-38NO_2_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/a81b4236-1605-45b6-a52f-54a5e9bee49a/B10H13A01-38NO_3_SP27_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "70",
+          "inStock": false
+        },
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": true
+        },
+        {
+          "size": "85",
+          "inStock": true
+        },
+        {
+          "size": "90",
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "B10H13A78.04LU",
+      "sku": "B10H13A78.04LU",
+      "title": "PREVIOUS IMAGES NEXT IMAGES VIVIENNE BELT 18 ; TAN",
+      "gbpPrice": 400.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/vivienne-belt-18-in-natural-calfskin-B10H13A78.04LU.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Calfskin\nCalfskin Lining\nMiddle-Waist\nGOLD FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nROUNDED BUCKLE\nTRIOMPHE METAL RING AROUND THE FIRST LOOP",
+          "html": "Calfskin<br>Calfskin Lining<br>Middle-Waist<br>GOLD FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>ROUNDED BUCKLE<br>TRIOMPHE METAL RING AROUND THE FIRST LOOP"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Natural Calfskin\nBelts",
+          "html": "Natural Calfskin<br>Belts"
+        }
+      ],
+      "sizes": [
+        "70",
+        "75",
+        "80",
+        "85",
+        "90"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10h13a78-04lu/1.jpg",
+        "/products/ce-pdp/b10h13a78-04lu/2.jpg",
+        "/products/ce-pdp/b10h13a78-04lu/3.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/96f66e6e-d6fc-4f4e-85da-f424c037fa52/B10H13A78-04LU_1_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/92d46b7b-f140-4c82-a992-f84b630102a0/B10H13A78-04LU_2_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/023545d1-2197-43be-bfe0-d35333731bff/B10H13A78-04LU_3_SP27_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "70",
+          "inStock": true
+        },
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": true
+        },
+        {
+          "size": "85",
+          "inStock": true
+        },
+        {
+          "size": "90",
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "B10H13A01.GPM4",
+      "sku": "B10H13A01.GPM4",
+      "title": "PREVIOUS IMAGES NEXT IMAGES VIVIENNE BELT 18 ; BLACK",
+      "gbpPrice": 400.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/vivienne-belt-18-in-taurillon-leather-B10H13A01.GPM4.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Taurillon\nCalfskin Lining\nMiddle-Waist\nGOLD FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nROUNDED BUCKLE\nTRIOMPHE METAL RING AROUND THE FIRST LOOP",
+          "html": "Taurillon<br>Calfskin Lining<br>Middle-Waist<br>GOLD FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>ROUNDED BUCKLE<br>TRIOMPHE METAL RING AROUND THE FIRST LOOP"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Taurillon Leather\nBelts",
+          "html": "Taurillon Leather<br>Belts"
+        }
+      ],
+      "sizes": [
+        "70",
+        "75",
+        "80",
+        "85",
+        "90"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10h13a01-gpm4/1.jpg",
+        "/products/ce-pdp/b10h13a01-gpm4/2.jpg",
+        "/products/ce-pdp/b10h13a01-gpm4/3.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/022e543f-a0df-449e-8301-8b907f045ead/B10H13A01-GPM4_1_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/e827355f-2fa1-439e-a93a-d18d612d435a/B10H13A01-GPM4_2_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/35eb98e8-9c2b-410b-b06a-4c166b9c3998/B10H13A01-GPM4_3_SP27_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "70",
+          "inStock": false
+        },
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": true
+        },
+        {
+          "size": "85",
+          "inStock": true
+        },
+        {
+          "size": "90",
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "B10A73APC.38TA.B10SY6ATZ.GKY5",
+      "sku": "B10A73APC.38TA.B10SY6ATZ.GKY5",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize LITTLE MAISON CELINE BUCKLE & Reversible Strap 18",
+      "gbpPrice": 655.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/little-maison-celine-buckle-and-reversible-strap-18-B10A73APC.38TA.B10SY6ATZ.GKY5.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON AND CALFSKIN\nMiddle-Waist\nWIDTH : 0.7 IN (1.8 CM)\nReversible Strap\n2 leather loops\nMETAL\nOLD SILVER FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nLittle Maison CELINE buckle\nRemovable Little Maison Celine buckle\nHeight : 2.6 IN (6.5 cm)\nLenght : 2 IN (5 cm)",
+          "html": "TAURILLON AND CALFSKIN<br>Middle-Waist<br>WIDTH : 0.7 IN (1.8 CM)<br>Reversible Strap<br>2 leather loops<br>METAL<br>OLD SILVER FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>Little Maison CELINE buckle<br>Removable Little Maison Celine buckle<br>Height : 2.6 IN (6.5 cm)<br>Lenght : 2 IN (5 cm)"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/1.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/2.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/3.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/4.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/5.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/6.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/7.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10sy6atz-gky5/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/082d32e6-5efb-476c-846d-676597e77a42/B10A73APC-38TA-B10SY6ATZ-GKY5_1_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/de5403c9-ae71-4ed7-bc7d-1c43bb9b6ba6/B10A73APC-38TA_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/e12d6238-afaf-44af-9434-745154ca24fc/B10SY6ATZ-GKY5_1_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/5ebd6d84-53f8-4779-b442-fa32d631ca6d/B10A73APC-38TA_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/c13b54e6-64ec-4ab5-88ca-713488ad00e9/B10A73APC-38TA-B10SY6ATZ-GKY5_2_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/1d3df446-f560-4426-b8bb-a8089515af73/B10A73APC-38TA_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/9cd0b7e3-2de9-400f-858c-3e6387307a8a/B10A73APC-38TA-B10SY6ATZ-GKY5_3_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/0bfa4208-1352-4bd0-8641-3b45ff992168/B10A73APC-38TA_4_FALL26_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
+    },
+    {
+      "id": "B10A73APD.04NR.B10SY6ATZ.GKY6",
+      "sku": "B10A73APD.04NR.B10SY6ATZ.GKY6",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize LITTLE MAISON CELINE BUCKLE & Reversible Strap 18",
+      "gbpPrice": 655.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/little-maison-celine-buckle-and-reversible-strap-18-B10A73APD.04NR.B10SY6ATZ.GKY6.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON\nMiddle-Waist\nWIDTH : 0.7 IN (1.8 CM)\nReversible Strap\n2 leather loops\nMETAL\nOLD GOLD FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nLittle Maison CELINE buckle\nRemovable Little Maison Celine buckle\nHeight : 2.6 IN (6.5 cm)\nLenght : 2 IN (5 cm)",
+          "html": "TAURILLON<br>Middle-Waist<br>WIDTH : 0.7 IN (1.8 CM)<br>Reversible Strap<br>2 leather loops<br>METAL<br>OLD GOLD FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>Little Maison CELINE buckle<br>Removable Little Maison Celine buckle<br>Height : 2.6 IN (6.5 cm)<br>Lenght : 2 IN (5 cm)"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/1.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/2.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/3.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/4.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/5.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/6.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/7.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10sy6atz-gky6/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/418bc9d7-4da8-47f9-8ec9-e99f1c86d261/B10SY6ATZ-GKY6_1_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/7f812c88-2c52-49c8-8d46-7ba47795cccc/B10A73APD-04NR_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/d255d1b4-e72f-4bd6-86b0-facf226ab8cf/B10A73APD-04NR-B10SY6ATZ-GKY6_1_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/876049d6-10f4-4d67-abc8-3b1ef2b798e4/B10A73APD-04NR-B10SY6ATZ-GKY6_2_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/ae0b75b4-2210-4dd9-af44-ebf2f5599159/B10A73APD-04NR_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/151a6925-9cf3-48b5-846b-9bef39d0cf5b/B10A73APD-04NR-B10SY6ATZ-GKY6_3_SPRING-2027_W_V1.jpg?V2",
+        "https://image.celine.com/asset/64ab6526-995f-4d9d-b983-01ec071865fd/B10A73APD-04NR_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/1128955a-daa2-4bdd-8d1d-6588c0528d23/B10A73APD-04NR-B10SY6ATZ-GKY6_4_SPRING-2027_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
+    },
+    {
+      "id": "B10HM3A01.GRM0",
+      "sku": "B10HM3A01.GRM0",
+      "title": "PREVIOUS IMAGES NEXT IMAGES MINI MAISON CELINE BELT ; BLACK",
+      "gbpPrice": 485.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/mini-maison-celine-belt--in-taurillon-leather-B10HM3A01.GRM0.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Taurillon\nCalfskin Lining\nMiddle-Waist\nOLD GOLD FINISHING\nWIDTH : 0.5 IN (1.3 CM)\nMini Maison CELINE buckle\nHeight : 1.8 IN (4.5 cm)\nLength : 1.4 IN (3.5 cm)",
+          "html": "Taurillon<br>Calfskin Lining<br>Middle-Waist<br>OLD GOLD FINISHING<br>WIDTH : 0.5 IN (1.3 CM)<br>Mini Maison CELINE buckle<br>Height : 1.8 IN (4.5 cm)<br>Length : 1.4 IN (3.5 cm)"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Taurillon Leather\nBelts",
+          "html": "Taurillon Leather<br>Belts"
+        }
+      ],
+      "sizes": [
+        "65",
+        "70",
+        "75",
+        "80",
+        "85",
+        "90",
+        "95"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10hm3a01-grm0/1.jpg",
+        "/products/ce-pdp/b10hm3a01-grm0/2.jpg",
+        "/products/ce-pdp/b10hm3a01-grm0/3.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/734ea0d2-0aab-47b7-86c5-f420a6b45fdc/B10HM3A01-GRM0_1_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/002468be-3b95-4810-a045-30fc7183133d/B10HM3A01-GRM0_2_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/e562639e-2bbf-4787-a460-78256e895d91/B10HM3A01-GRM0_3_SP27_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "65",
+          "inStock": false
+        },
+        {
+          "size": "70",
+          "inStock": true
+        },
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": false
+        },
+        {
+          "size": "85",
+          "inStock": false
+        },
+        {
+          "size": "90",
+          "inStock": false
+        },
+        {
+          "size": "95",
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "id": "B10U93A01.GKI2",
+      "sku": "B10U93A01.GKI2",
+      "title": "PREVIOUS IMAGES NEXT IMAGES ID BELT 13 ; ULTRA RED / BLACK",
+      "gbpPrice": 650.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/belts/id-belt-13-in-taurillon-leather-B10U93A01.GKI2.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "Taurillon\nCalfskin Lining\nMiddle-Waist\nGOLD FINISHING\nWIDTH : 0.5 IN (1.3 CM)\nID BUCKLE\nCELINE TRIOMPHE PARIS STAMP",
+          "html": "Taurillon<br>Calfskin Lining<br>Middle-Waist<br>GOLD FINISHING<br>WIDTH : 0.5 IN (1.3 CM)<br>ID BUCKLE<br>CELINE TRIOMPHE PARIS STAMP"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        },
+        {
+          "label": "Size and fit",
+          "body": "Taurillon Leather\nBelts",
+          "html": "Taurillon Leather<br>Belts"
+        }
+      ],
+      "sizes": [
+        "75",
+        "80",
+        "85"
+      ],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10u93a01-gki2/1.jpg",
+        "/products/ce-pdp/b10u93a01-gki2/2.jpg",
+        "/products/ce-pdp/b10u93a01-gki2/3.jpg",
+        "/products/ce-pdp/b10u93a01-gki2/4.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/58648223-6f68-4797-bbb6-4403d228207f/B10U93A01-GKI2_1_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/85a0b834-a505-462e-b5c1-a7aa3df3dfcc/B10U93A01-GKI2_2_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/f0b0d5ec-a1a4-4abb-8174-406593bbd449/B10U93A01-GKI2_3_SP27_W_V1.jpg?V2",
+        "https://image.celine.com/asset/5ca8ed7e-eb8f-405d-91fa-058b9163d8cd/B10U93A01-GKI2_4_SP27_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": "",
+      "sizeStock": [
+        {
+          "size": "75",
+          "inStock": true
+        },
+        {
+          "size": "80",
+          "inStock": true
+        },
+        {
+          "size": "85",
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "id": "B10A73APC.38TA.B10A86ATZ.35OR",
+      "sku": "B10A73APC.38TA.B10A86ATZ.35OR",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize TRIOMPHE BUCKLE & Reversible Strap 18",
+      "gbpPrice": 500.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/triomphe-buckle-and-reversible-strap-18-B10A73APC.38TA.B10A86ATZ.35OR.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON AND CALFSKIN\nMiddle-Waist\nWIDTH : 0.7 IN (1.8 CM)\nReversible Strap\n2 leather loops\nMETAL\nGOLD FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nTriomphe Buckle\nRemovable Triomphe Buckle",
+          "html": "TAURILLON AND CALFSKIN<br>Middle-Waist<br>WIDTH : 0.7 IN (1.8 CM)<br>Reversible Strap<br>2 leather loops<br>METAL<br>GOLD FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>Triomphe Buckle<br>Removable Triomphe Buckle"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/1.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/2.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/3.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/4.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/5.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/6.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/7.jpg",
+        "/products/ce-pdp/b10a73apc-38ta-b10a86atz-35or/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/17c86c69-b8dd-4a78-b969-c37dc2d56558/B10A73APC-38TA-B10A86ATZ-35OR_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/d08881d6-1809-4c95-afd4-aa3eb4865529/B10A86ATZ-35OR_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/de5403c9-ae71-4ed7-bc7d-1c43bb9b6ba6/B10A73APC-38TA_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/5ebd6d84-53f8-4779-b442-fa32d631ca6d/B10A73APC-38TA_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/c4221033-ed3e-4146-8f83-6d20a3af6474/B10A86ATZ-35OR_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/1d3df446-f560-4426-b8bb-a8089515af73/B10A73APC-38TA_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/665dae93-e348-4bfd-8268-fcbd857b7c11/B10A73APC-38TA-B10A86ATZ-35OR_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/0bfa4208-1352-4bd0-8641-3b45ff992168/B10A73APC-38TA_4_FALL26_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
+    },
+    {
+      "id": "B10A73APD.04NR.B10A86ATZ.36SI",
+      "sku": "B10A73APD.04NR.B10A86ATZ.36SI",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize TRIOMPHE BUCKLE & Reversible Strap 18",
+      "gbpPrice": 500.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/triomphe-buckle-and-reversible-strap-18-B10A73APD.04NR.B10A86ATZ.36SI.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON\nMiddle-Waist\nWIDTH : 0.7 IN (1.8 CM)\nReversible Strap\n2 leather loops\nMETAL\nSILVER FINISHING\nWIDTH : 0.7 IN (1.8 CM)\nTriomphe Buckle\nRemovable Triomphe Buckle",
+          "html": "TAURILLON<br>Middle-Waist<br>WIDTH : 0.7 IN (1.8 CM)<br>Reversible Strap<br>2 leather loops<br>METAL<br>SILVER FINISHING<br>WIDTH : 0.7 IN (1.8 CM)<br>Triomphe Buckle<br>Removable Triomphe Buckle"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/1.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/2.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/3.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/4.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/5.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/6.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/7.jpg",
+        "/products/ce-pdp/b10a73apd-04nr-b10a86atz-36si/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/7f812c88-2c52-49c8-8d46-7ba47795cccc/B10A73APD-04NR_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/e0e0526f-9bd7-4c2c-973b-30c31d0ebe04/B10A73APD-04NR-B10A86ATZ-36SI_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/ff7c92c2-f04a-47e3-8888-f00ea7ef2b1b/B10A86ATZ-36SI_1_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/79ab43e9-6ffb-4345-9b42-155ca6e2391e/B10A73APD-04NR-B10A86ATZ-36SI_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/ae0b75b4-2210-4dd9-af44-ebf2f5599159/B10A73APD-04NR_2_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/64ab6526-995f-4d9d-b983-01ec071865fd/B10A73APD-04NR_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/78cf6e52-903c-49c4-af21-4d43f71d236e/B10A73APD-04NR-B10A86ATZ-36SI_3_FALL26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/70b130aa-a40b-4550-84a3-5f496ae89f22/B10A73APD-04NR-B10A86ATZ-36SI_4_FALL26_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
+    },
+    {
+      "id": "45BLZ3APC.38TA.45BND6ATZ.35OR",
+      "sku": "45BLZ3APC.38TA.45BND6ATZ.35OR",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize Triomphe Buckle & Reversible Strap 25",
+      "gbpPrice": 550.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/triomphe-buckle-and-reversible-strap-25-45BLZ3APC.38TA.45BND6ATZ.35OR.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON AND CALFSKIN\nMiddle-Waist\nWIDTH : 1 IN (2.5 CM)\nReversible Srap\n2 leather loops\nMETAL\nGOLD FINISHING\nWIDTH : 1 IN (2.5 CM)\nTriomphe Buckle\nRemovable Triomphe Buckle",
+          "html": "TAURILLON AND CALFSKIN<br>Middle-Waist<br>WIDTH : 1 IN (2.5 CM)<br>Reversible Srap<br>2 leather loops<br>METAL<br>GOLD FINISHING<br>WIDTH : 1 IN (2.5 CM)<br>Triomphe Buckle<br>Removable Triomphe Buckle"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/1.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/2.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/3.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/4.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/5.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/6.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/7.jpg",
+        "/products/ce-pdp/45blz3apc-38ta-45bnd6atz-35or/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/06772774-627b-4ab2-b3ae-e90e600294ca/45BLZ3APC-38TA_1_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/42de13b1-4f43-442d-aba1-10360e5ff4cb/45BLZ3APC-38TA-45BND6ATZ-35OR_1_FALL25_W.tif?V2",
+        "https://image.celine.com/asset/d9e07ec1-f72c-42d9-9d60-9f5e73a9f0b8/45BND6ATZ-35OR_1_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/f1c5819a-c358-4ea9-a4ed-0c872f4ddf44/45BLZ3APC-38TA_2_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/22448bc7-5b4c-4dd4-9880-db9966935309/45BLZ3APC-38TA_3_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/2c867839-e6dd-485c-a219-87c5620dd7fb/45BLZ3APC-38TA-45BND6ATZ-35OR_4_FALL25_W.tif?V2",
+        "https://image.celine.com/asset/392d9de9-2e74-4475-a159-1d18699b8fa1/45BLZ3APC-38TA_4_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/ae55f2e6-686d-4e97-a7dc-1b399ccc7a4b/45BLZ3APC-38TA-45BND6ATZ-35OR_5_FALL25_W.tif?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
+    },
+    {
+      "id": "45BLZ3APD.GHB1.45BND6ATZ.36SI",
+      "sku": "45BLZ3APD.GHB1.45BND6ATZ.36SI",
+      "title": "PREVIOUS IMAGES NEXT IMAGES Customize Triomphe Buckle & Reversible Strap 25",
+      "gbpPrice": 550.0,
+      "url": "https://www.celine.com/en-gb/women/accessories/la-boucle-celine/triomphe-buckle-and-reversible-strap-25-45BLZ3APD.GHB1.45BND6ATZ.36SI.html",
+      "leafId": "ce-women-acc-all",
+      "leafLabel": "View All",
+      "leafLabelKo": "전체",
+      "collections": [
+        "celine-accessories",
+        "ce-women-accessories",
+        "ce-women-acc-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "DETAILS",
+          "body": "TAURILLON\nMiddle-Waist\nWIDTH : 1 IN (2.5 CM)\nReversible Srap\n2 leather loops\nMETAL\nSILVER FINISHING\nWIDTH : 1 IN (2.5 CM)\nTriomphe Buckle\nRemovable Triomphe Buckle",
+          "html": "TAURILLON<br>Middle-Waist<br>WIDTH : 1 IN (2.5 CM)<br>Reversible Srap<br>2 leather loops<br>METAL<br>SILVER FINISHING<br>WIDTH : 1 IN (2.5 CM)<br>Triomphe Buckle<br>Removable Triomphe Buckle"
+        },
+        {
+          "label": "CARE AND MAINTENANCE",
+          "body": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.\nTO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:\nAVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.\nAVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.\nBE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.\nSTORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG.",
+          "html": "YOUR CELINE BELT WAS CRAFTED USING THE MOST LUXURIOUS SKINS. THESE LEATHERS ARE UNIQUE; ANY INCIDENTAL TONAL VARIATIONS, MARKS OR VEINS ARE NATURAL FEATURES AND SHOULD NOT BE CONSIDERED IMPERFECTIONS.<br>TO MAKE SURE YOUR BELT AGES BEAUTIFULLY, WE RECOMMEND THAT YOU:<br>AVOID CONTACT WITH WATER, OIL, PERFUME AND COSMETIC PRODUCTS. IF YOUR BELT DOES COME INTO CONTACT WITH WATER, IT SHOULD BE DABBED GENTLY WITH A SOFT, LIGHT-COLOURED ABSORBENT CLOTH.<br>AVOID OVEREXPOSURE TO HEAT AND INTENSE LIGHT.<br>BE CAREFUL NOT TO RUB YOUR BELT AGAINST COARSE OR ABRASIVE SURFACES. LIGHT SCRATCHES CAN BE DIMINISHED IF GENTLY MASSAGED WITH A SOFT, DRY CLOTH.<br>STORE IT IN ITS PROTECTIVE FELT BAG. DO NOT STORE AT A HIGH TEMPERATURE, HUMIDITY LEVEL OR IN AN UNVENTILATED AREA. NEVER STORE IT IN A PLASTIC BAG."
+        }
+      ],
+      "sizes": [],
+      "sizeGuideUrl": "",
+      "sizeGuide": {},
+      "images": [
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/1.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/2.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/3.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/4.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/5.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/6.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/7.jpg",
+        "/products/ce-pdp/45blz3apd-ghb1-45bnd6atz-36si/8.jpg"
+      ],
+      "remoteImages": [
+        "https://image.celine.com/asset/043f011a-c7ba-42a1-89eb-237602075f2e/45BLZ3APD-GHB1_1_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/8cc72d87-7766-4ea6-93ba-2563e7f2f3e9/45BLZ3APD-GHB1-45BND6ATZ-36SI_1_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/a7c6733c-ffd3-468b-9b9a-20397d62979b/45BND6ATZ-36SI_1_FALL25_W.jpg?V2",
+        "https://image.celine.com/asset/1c6ad832-37f7-4c0d-8889-7e809e27dbb1/45BLZ3APD-GHB1_2_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/d2e6861b-88a5-42a3-bb8d-01efb78a5e34/45BLZ3APD-GHB1-45BND6ATZ-36SI_2_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/295befca-9240-4d55-8366-01a4132f2577/45BLZ3APD-GHB1_3_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/9faec3a4-5ae8-4bd6-899a-dc96406698f9/45BLZ3APD-GHB1-45BND6ATZ-36SI_3_SPR26_W_V1.jpg?V2",
+        "https://image.celine.com/asset/a485cdc2-9b97-442d-9cc6-5bc9527963d2/45BLZ3APD-GHB1_4_SPR26_W_V1.jpg?V2"
+      ],
+      "availability": true,
+      "availabilityConfidence": "sfcc",
+      "scrapeBlocked": true,
+      "breadcrumb": [],
+      "categoryLabel": ""
     }
   ]
 }

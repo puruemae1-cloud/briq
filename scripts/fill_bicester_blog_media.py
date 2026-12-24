@@ -16,7 +16,8 @@ Size chips are sellable options only. A note under the size line (배송, 착용
 충전재, 사이즈 확인 안내) stays in the description and is not an option.
 
 Card thumbnails are always 1600×2000 (4:5), the catalog frame. Gallery and
-detail-body photos keep their original crop.
+detail-body photos keep the blog file: same pixels, no second JPEG compress.
+The product page must not stretch those photos past their own width.
 
   python3 scripts/fill_bicester_blog_media.py
   python3 scripts/fill_bicester_blog_media.py --sink-only
@@ -29,11 +30,17 @@ import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from io import BytesIO
 from pathlib import Path
 
 from curl_cffi import requests
 from PIL import Image
+
+from blog_photo_bytes import (
+    blog_photo_suffix,
+    displayed_photo_url,
+    download_blog_photo,
+    save_blog_photo,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -56,7 +63,7 @@ def lines_of(raw: str) -> list[str]:
 
 
 def image_urls(raw: str) -> list[str]:
-    """Every content photo, including fileSize 0 official-site stills."""
+    """Every content photo, using the URL the blog itself displays."""
     body = raw[raw.find("se-main-container") :] if "se-main-container" in raw else raw
     parts = re.split(r'<div class="se-component ', body)
     urls: list[str] = []
@@ -64,10 +71,9 @@ def image_urls(raw: str) -> list[str]:
         kind = part.split('"', 1)[0]
         if "se-image" not in kind:
             continue
-        match = re.search(r'https://(?:post|blog)files\.pstatic\.net/[^"\\?]+', part)
-        if not match:
+        url = displayed_photo_url(part)
+        if not url:
             continue
-        url = match.group(0)
         if url not in urls:
             urls.append(url)
     return urls
@@ -103,29 +109,16 @@ def story(lines: list[str], duty_excluded: bool) -> tuple[str, list[str]]:
     return "\n".join([*paras, duty]), feats
 
 
-def save_jpg(url: str, dest: Path) -> tuple[bool, str]:
-    big = url.split("?")[0] + "?type=w2000"
-    last = "download failed"
-    for attempt in range(2):
-        try:
-            response = requests.get(
-                big,
-                impersonate="chrome",
-                timeout=50,
-                headers={"Referer": "https://blog.naver.com/"},
-            )
-            response.raise_for_status()
-            image = Image.open(BytesIO(response.content)).convert("RGB")
-            if max(image.size) < 280:
-                return False, "tiny"
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            image.save(dest, format="JPEG", quality=82, optimize=True, progressive=True)
-            return True, "ok"
-        except Exception as exc:
-            last = f"{exc.__class__.__name__}"
-            if attempt == 0:
-                continue
-    return False, last
+def save_jpg(url: str, dest: Path) -> tuple[Path, bool, str]:
+    """Keep the blog display file. Do not shrink it or recompress a JPEG or PNG."""
+    try:
+        data = download_blog_photo(url)
+        dest = dest.with_suffix(blog_photo_suffix(data))
+        save_blog_photo(data, dest)
+    except Exception as exc:
+        why = str(exc) if str(exc) == "tiny" else exc.__class__.__name__
+        return dest, False, why
+    return dest, True, "ok"
 
 
 def log_no(product: dict) -> str | None:
@@ -135,8 +128,9 @@ def log_no(product: dict) -> str | None:
 
 def main() -> None:
     catalog = json.loads(CAT.read_text())
-    jobs: list[tuple[str, Path]] = []
+    jobs: list[tuple[str, Path, str]] = []
     plan: dict[str, list[str]] = {}
+    pending_urls: dict[str, list[str]] = {}
     for product in catalog:
         number = log_no(product)
         if not number:
@@ -152,54 +146,55 @@ def main() -> None:
             print("skip no images", product["id"])
             continue
         folder = PUBLIC / product["id"]
-        paths = []
+        pending_urls[product["id"]] = urls
         for index, url in enumerate(urls, 1):
             dest = folder / f"{index}.jpg"
-            rel = f"/products/bo-pdp/{product['id']}/{index}.jpg"
-            paths.append(rel)
-            jobs.append((url, dest))
+            jobs.append((url, dest, product["id"]))
         lines = lines_of(raw)
         duty_excluded = "미포함" in (product.get("descriptionKo") or "") or "미포함" in "\n".join(lines)
         description, feats = story(lines, duty_excluded)
-        plan[product["id"]] = paths
-        product["images"] = paths
-        product["image"] = paths[0]
-        product["hoverImage"] = paths[1] if len(paths) > 1 else paths[0]
         if description:
             product["descriptionKo"] = description
         if feats:
             product["featuresKo"] = feats
-        full = paths
-        for variant in product.get("variants") or []:
-            variant["images"] = full
-            if variant.get("image") not in full:
-                variant["image"] = full[0]
-            hover = variant.get("hoverImage")
-            variant["hoverImage"] = hover if hover in full else (full[1] if len(full) > 1 else full[0])
 
-    print("downloads", len(jobs), "products", len(plan), flush=True)
+    print("downloads", len(jobs), "products", len(pending_urls), flush=True)
     failed = 0
     tiny = 0
+    saved_names: dict[str, dict[int, str]] = {}
 
-    def run(job: tuple[str, Path]) -> tuple[Path, bool, str]:
-        url, dest = job
-        ok, why = save_jpg(url, dest)
-        return dest, ok, why
+    def run(job: tuple[str, Path, str]) -> tuple[str, int, Path, bool, str]:
+        url, dest = job[0], job[1]
+        index = int(dest.stem)
+        dest, ok, why = save_jpg(url, dest)
+        return job[2], index, dest, ok, why
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = [pool.submit(run, job) for job in jobs]
         done = 0
         for future in as_completed(futures):
-            dest, ok, why = future.result()
+            pid, index, dest, ok, why = future.result()
             done += 1
-            if not ok:
-                if why == "tiny":
-                    tiny += 1
-                else:
-                    failed += 1
-                    print("FAIL", dest.name, dest.parent.name, why, flush=True)
+            if ok:
+                saved_names.setdefault(pid, {})[index] = dest.name
+            elif why == "tiny":
+                tiny += 1
+            else:
+                failed += 1
+                print("FAIL", dest.name, dest.parent.name, why, flush=True)
             if done % 40 == 0:
                 print(f"  {done}/{len(jobs)}", flush=True)
+
+    for pid, urls in pending_urls.items():
+        names = saved_names.get(pid) or {}
+        paths = []
+        for index in range(1, len(urls) + 1):
+            name = names.get(index)
+            if not name:
+                continue
+            paths.append(f"/products/bo-pdp/{pid}/{name}")
+        if paths:
+            plan[pid] = paths
 
     # Drop catalog entries whose file did not land, and remove leftover numbers.
     for product in catalog:
@@ -224,9 +219,11 @@ def main() -> None:
                 variant["image"] = kept[0]
             if variant.get("hoverImage") not in kept:
                 variant["hoverImage"] = kept[1] if len(kept) > 1 else kept[0]
-        for extra in folder.glob("*.jpg"):
+        for extra in list(folder.glob("*.jpg")) + list(folder.glob("*.png")):
             number = extra.stem
             if number.isdigit() and int(number) > len(kept):
+                extra.unlink()
+            elif number.isdigit() and extra.name not in {Path(rel).name for rel in kept}:
                 extra.unlink()
 
     sunk = sink_size_charts(catalog)
@@ -395,12 +392,16 @@ def is_size_chart_text(text: str) -> bool:
 
 def size_chart_files() -> set[Path]:
     script = ROOT / "scripts/ocr_gallery.swift"
-    proc = subprocess.run(
-        ["swift", str(script), str(PUBLIC)],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
+    try:
+        proc = subprocess.run(
+            ["swift", str(script), str(PUBLIC)],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+    except FileNotFoundError:
+        print("ocr skipped: swift not installed", flush=True)
+        return set()
     found: set[Path] = set()
     for line in proc.stdout.splitlines():
         path, _, text = line.partition("\t")

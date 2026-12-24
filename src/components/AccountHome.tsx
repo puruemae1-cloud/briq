@@ -27,8 +27,8 @@ export function AccountHome() {
   const admin = isAdminUser(user);
 
   useEffect(() => {
-    void refreshQa(undefined, { staff: admin });
-  }, [admin]);
+    void refreshQa(undefined, { staff: admin, email: user?.email });
+  }, [admin, user?.email]);
 
   if (!user) {
     return (

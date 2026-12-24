@@ -1,27 +1,39 @@
 import { NextResponse } from "next/server";
 import { mailDocument, sendMail } from "@/lib/email";
 import { mailCustomerReply } from "@/lib/qa-reply-mail";
-import { addQa, answerQa, listQa } from "@/lib/qa-inbox";
+import { addQa, answerQa, listQa, saveQaItem } from "@/lib/qa-inbox";
 import { maskInquiryEmail, redactPrivateQaForPublic } from "@/lib/qa-privacy";
 import { isStaffRequest } from "@/lib/qa-staff";
 import type { QaItem, QaVisibility } from "@/lib/qa-store";
+import {
+  hashViewerToken,
+  isQaAuthor,
+  newViewerToken,
+  readViewerEmail,
+  readViewerTokens,
+} from "@/lib/qa-viewer";
 import { getSiteUrl } from "@/lib/site";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
 
-function viewItem(item: QaItem, staff: boolean): QaItem {
+function viewItem(
+  item: QaItem,
+  staff: boolean,
+  author = false,
+): QaItem {
   const visibility: QaVisibility = item.visibility === "private" ? "private" : "public";
-  if (visibility === "private" && !staff) {
+  if (visibility === "private" && !staff && !author) {
     return redactPrivateQaForPublic({ ...item, visibility });
   }
+  const showContact = staff || author;
   return {
     id: item.id,
     productId: item.productId,
     productName: item.productName,
     authorName: item.authorName,
     authorEmail: item.authorEmail
-      ? staff
+      ? showContact
         ? item.authorEmail
         : maskInquiryEmail(item.authorEmail)
       : undefined,
@@ -33,6 +45,15 @@ function viewItem(item: QaItem, staff: boolean): QaItem {
     answeredAt: item.answeredAt,
     answeredBy: item.answeredBy,
   };
+}
+
+async function visibleItems(req: Request, staff: boolean): Promise<QaItem[]> {
+  const email = staff ? undefined : readViewerEmail(req);
+  const tokens = staff ? new Map<string, string>() : readViewerTokens(req);
+  return (await listQa()).map((item) => {
+    const author = !staff && isQaAuthor(item, email, tokens);
+    return viewItem(item, staff, author);
+  });
 }
 
 function cleanEmail(value: unknown): string | undefined | null {
@@ -47,7 +68,7 @@ function cleanEmail(value: unknown): string | undefined | null {
 export async function GET(req: Request) {
   const staff = isStaffRequest(req);
   const productId = new URL(req.url).searchParams.get("productId")?.trim();
-  const items = (await listQa()).map((item) => viewItem(item, staff));
+  const items = await visibleItems(req, staff);
   const filtered = productId
     ? items.filter((item) => item.productId === productId)
     : items;
@@ -95,6 +116,7 @@ export async function POST(req: Request) {
     );
   }
 
+  const viewerToken = newViewerToken();
   const item: QaItem = {
     id: `qa-${Date.now()}`,
     productId,
@@ -104,6 +126,7 @@ export async function POST(req: Request) {
     question,
     visibility,
     createdAt: new Date().toISOString(),
+    viewerTokenHash: hashViewerToken(viewerToken),
   };
   await addQa(item);
 
@@ -124,11 +147,12 @@ export async function POST(req: Request) {
   });
 
   const staff = isStaffRequest(req);
-  const items = (await listQa()).map((row) => viewItem(row, staff));
+  const items = await visibleItems(req, staff);
   return NextResponse.json({
     ok: true,
-    item: viewItem(item, staff),
+    item: viewItem(item, staff, true),
     items,
+    viewerToken,
     mailed: mail.ok,
   });
 }
@@ -164,16 +188,20 @@ export async function PATCH(req: Request) {
     );
   }
 
-  const updated = await answerQa(id, answer, answeredBy);
-  if (!updated) {
+  const answered = await answerQa(id, answer, answeredBy);
+  if (!answered) {
     return NextResponse.json(
       { ok: false, message: "문의를 찾을 수 없습니다." },
       { status: 404 },
     );
   }
+  const viewerToken = newViewerToken();
+  const updated =
+    (await saveQaItem({ ...answered, viewerTokenHash: hashViewerToken(viewerToken) })) ||
+    answered;
   let customerMail: { ok: boolean; message?: string } = { ok: false, message: "고객 이메일이 없습니다." };
   if (updated.authorEmail && updated.answer) {
-    const mailed = await mailCustomerReply(updated, updated.answer);
+    const mailed = await mailCustomerReply(updated, updated.answer, viewerToken);
     customerMail = mailed.ok ? { ok: true } : { ok: false, message: mailed.message };
   }
   const items = (await listQa()).map((row) => viewItem(row, true));

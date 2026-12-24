@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:33:26.518180+00:00",
+  "scrapedAt": "2026-12-18T18:12:55.575485+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/handbags/?nav=A003-VIEW-ALL",
   "family": "ce-women-bags",
@@ -319,7 +319,7 @@
         "https://image.celine.com/asset/57ef6267-534f-4119-924b-774de355920b/L102S3J15-38NO_4_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/5ead74de-6093-4697-9d2a-330e5bcfff47/L102S3J15-38NO_5_WI26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -328,7 +328,7 @@
         "Soft Triomphe Bucket IN SHINY LAMBSKIN"
       ],
       "categoryLabel": "SOFT TRIOMPHE",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "L102S3J15.28PO",
@@ -1773,7 +1773,7 @@
         "https://image.celine.com/asset/b7eda203-b398-4941-8c94-75b4811268c9/L10BF5C12-GMU2_5_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/890f1067-064e-4216-a056-538fa2188804/L10BF5C12-GMU2_8_WI26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -1782,7 +1782,7 @@
         "SMALL FLAIR IN XL GRAINED CALFSKIN"
       ],
       "categoryLabel": "Flair",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "L10BF5E40.04FL",
@@ -4310,7 +4310,7 @@
         "https://image.celine.com/asset/2a20730e-d0fa-4395-8878-22821c167db1/L102H3J23-14ML_4_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/55b8dece-2ee6-4196-a17d-13a3c7bf16f1/L102H3J23-14ML_5_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4319,7 +4319,7 @@
         "DROP BUCKET IN SMOOTH CALFSKIN"
       ],
       "categoryLabel": "DROP",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L102H3S92.04LU",
@@ -5198,7 +5198,7 @@
         "https://image.celine.com/asset/799013b5-9103-4e74-9973-fe65763cf234/118115388-28PO_5_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/66ff9978-dc25-4c2e-b713-18e6a5179505/118115388-28PO_6_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -5207,7 +5207,7 @@
         "TEEN NINO BAG IN SMOOTH SATINATED CALFSKIN WITH ENAMEL CLOSURE"
       ],
       "categoryLabel": "NINO",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "118112GNQ.38NO",
@@ -7877,7 +7877,7 @@
         "https://image.celine.com/asset/51a17b31-510c-4250-a55c-0e2860cde0ca/10E382GX3-GGH8_4_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/787ccbdc-115f-4a22-8b6c-78da1649b640/10E382GX3-GGH8_5_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -7886,7 +7886,7 @@
         "Clutch on Chain IN Triomphe Canvas"
       ],
       "categoryLabel": "MINI BAGS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L102G3339.00WC",
@@ -12876,10 +12876,10 @@
         "https://image.celine.com/asset/bd6390b7-352b-496a-8282-8c06a8197d07/L104J3G40-04LU_4_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/a107f43c-cc84-4923-afc7-a393f4af7a0f/L104J3G40-04LU_5_SUM26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "L104J3G40.38NO",
@@ -13404,10 +13404,10 @@
         "https://image.celine.com/asset/a3709a3d-2be4-4e77-89c9-ca41e567792d/123852T84-04LU_4_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/29c1197f-cfc7-4f33-bc26-49fed74a66aa/123852T84-04LU_5_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "114493DGQ.38NO",
@@ -14078,10 +14078,10 @@
         "https://image.celine.com/asset/f45cb01d-1290-48a2-befd-46c67b662433/120693FX9-01CR_5_WIN25_W_V1.tif?V2",
         "https://image.celine.com/asset/2df4296d-fb4e-4016-bf74-0024f04ebfd6/120693FX9-01CR_6_WIN25_W_V1.tif?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "187363EQJ.38NN",

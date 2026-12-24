@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:37:36.701610+00:00",
+  "scrapedAt": "2026-12-18T18:18:26.961533+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/jewellery/?nav=A005-VIEW-ALL",
   "family": "ce-women-jewellery",
@@ -2535,7 +2535,7 @@
         },
         {
           "size": "C3",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -4426,7 +4426,7 @@
         "https://image.celine.com/asset/4c844d31-808b-4f10-8d12-6d784b7dc25e/B101Y6BRA-35OR_4_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/146c1fc4-664a-48ca-8043-d270f3efb47e/B101Y6BRA-35OR_5_SPR26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4435,7 +4435,7 @@
         "CHARMS NECKLACE IN BRASS WITH GOLD FINISH"
       ],
       "categoryLabel": "CHARMS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B101Y6BRA.36SI",
@@ -6111,7 +6111,7 @@
         },
         {
           "size": "54",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "58",
@@ -6501,7 +6501,7 @@
       "sizeStock": [
         {
           "size": "50",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "52",
@@ -6711,7 +6711,7 @@
         },
         {
           "size": "54",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "58",
@@ -6861,7 +6861,7 @@
         },
         {
           "size": "54",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "58",
@@ -9989,10 +9989,10 @@
         "https://image.celine.com/asset/b706ecab-9cd5-436b-a358-c88d31f1c109/46W136VEL-35OR_2_WIN20.jpg?V2",
         "https://image.celine.com/asset/71a76114-5686-4b1a-a520-d44f6a1f9c06/46W136VEL-35OR_9_WIN20_882175.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "461GD6GWD.37WW",
@@ -10697,10 +10697,10 @@
         "https://image.celine.com/asset/d6ceef4c-0cc9-49a5-8a13-f313b2b0153f/46Z586GLY-37AU_2_SPR23.jpg?V2",
         "https://image.celine.com/asset/b1412e58-9db1-43ff-ac4d-0d2c85c07382/46Z586GLY-37AU_3_SPR23.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "46X726GLY.37AU",

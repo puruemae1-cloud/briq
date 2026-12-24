@@ -10,7 +10,8 @@ import { seoTitle } from "@/lib/site";
 /**
  * Naver snippets were leading with "FLANNELS (영국현지명품몰)", so the designer
  * and the price fell off the mobile title. Clicks stayed near 0.4% while
- * impressions climbed. Titles now lead with the price and the designer.
+ * impressions climbed. Titles lead with the product name. The price stays
+ * in the description, not in front of the name.
  */
 
 const MALL_BRAND = /flannels/i;
@@ -27,7 +28,7 @@ const FL_DESIGNER_KO: Record<string, string> = {
   "adidas-originals": "아디다스",
   "palm-angels": "팜엔젤스",
   barbour: "바버",
-  "barbour-international": "바버",
+  "barbour-international": "바버 인터내셔널",
   "fear-of-god-essentials": "피어오브갓",
   "polo-ralph-lauren": "폴로랄프로렌",
   "lauren-by-ralph-lauren": "로렌랄프로렌",
@@ -62,6 +63,14 @@ const FL_DESIGNER_KO: Record<string, string> = {
   "pretty-lavish": "프리티래비시",
   "nobodys-child": "노바디스차일드",
   on: "온러닝",
+  "max-mara": "막스마라",
+  "weekend-max-mara": "위크엔드 막스마라",
+  parajumpers: "파라점퍼스",
+  "moose-knuckles": "무스너클스",
+  kangol: "캉골",
+  "the-north-face": "노스페이스",
+  wrstbhvr: "WRSTBHVR",
+  barena: "바레나",
 };
 
 /** Catalogue brand string → Korean, when the stored brand is still English. */
@@ -245,27 +254,6 @@ export function productShoppingFace(
   };
 }
 
-function shortLabel(face: ShoppingFace, nameKo: string): string {
-  const model = nameKo.trim() || face.name;
-  const noisy = /여성용|남성용|품번/.test(model);
-  if (!noisy && chars(model) <= 24) {
-    if (
-      face.brand &&
-      face.brand !== "Briq" &&
-      !mentions(model, face.brand) &&
-      chars(face.brand) + 1 + chars(model) <= 26
-    ) {
-      return `${face.brand} ${model}`;
-    }
-    return model;
-  }
-  if (face.brand && face.brand !== "Briq" && face.garment) {
-    return `${face.brand} ${face.garment}`;
-  }
-  if (face.brand && face.brand !== "Briq") return face.brand;
-  return [...model].slice(0, 18).join("");
-}
-
 export function productSearchSnippet(product: Product) {
   const face = productShoppingFace(product);
   const nameKo = (product.nameKo || product.name || "").trim();
@@ -278,8 +266,9 @@ export function productSearchSnippet(product: Product) {
   const salePct = productSalePercent(product);
   const discount = salePct != null && salePct >= 15 ? salePct : null;
   const priceLabel = price > 0 ? formatKrw(price) : "";
-  const label = shortLabel(face, nameKo);
-  let left = [priceLabel, label].filter(Boolean).join(" ");
+  // Tab and search titles lead with the product name. Price stays in the
+  // description and on the page, not in front of the name.
+  let left = searchName;
   if (discount) {
     const withSale = `${left} ${discount}%할인`;
     if (chars(withSale) <= 42) left = withSale;

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T21:39:41.814515+00:00",
+  "scrapedAt": "2026-12-18T18:20:33.335494+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/small-leather-goods/?nav=A004-VIEW-ALL",
   "family": "ce-women-slg",
@@ -1277,7 +1277,7 @@
         "https://image.celine.com/asset/52a1728d-b6fd-43d7-a8c3-1ab7d4e9b341/10D783DPV-33VI_4_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/ab0fcda4-c660-4abf-bb25-c2ba936d264c/10D783DPV-33VI_5_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -1286,7 +1286,7 @@
         "Small Flap Wallet TRIOMPHE IN Shiny calfskin"
       ],
       "categoryLabel": "WALLETS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "10D782CQH.04LU",
@@ -2629,7 +2629,7 @@
         "https://image.celine.com/asset/8b5fca0a-b384-47da-949f-72ec5cd51c63/10P073DPV-GMU1_3_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/5653c7fe-cf89-4f8d-b9b8-17140a8d51d4/10P073DPV-GMU1_4_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -2638,7 +2638,7 @@
         "LONG CARD HOLDER WITH FLAP TRIOMPHE IN Shiny calfskin"
       ],
       "categoryLabel": "CARD HOLDERS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "10L833DPV.GMU1",
@@ -3119,7 +3119,7 @@
         "https://image.celine.com/asset/8c921b30-cfe3-4ceb-8ad5-b527656bc619/10N843GHH-38NO_4_SUM25_W.tif?V2",
         "https://image.celine.com/asset/a8e24d7c-5784-4e8b-ab1d-b049f1561fb6/10N843GHH-38NO_5_SUM25_W.tif?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3128,7 +3128,7 @@
         "ACCORDEON CARD HOLDER NINO IN SUPPLE GRAINED CALFSKIN"
       ],
       "categoryLabel": "CARD HOLDERS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L10083FVO.38NO",
@@ -4949,7 +4949,7 @@
         "https://image.celine.com/asset/88eebfb6-3ef6-448e-937b-4c7845772f57/L10A32GW3-38NO_4_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/b9adbf65-0611-449e-aa2d-7ffbd4f84719/L10A32GW3-38NO_5_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4958,7 +4958,7 @@
         "COIN PURSE IN Triomphe Canvas"
       ],
       "categoryLabel": "COIN HOLDERS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "10P625Q18.33VI",
@@ -6175,10 +6175,10 @@
         "/products/ce-pdp/10e382gx3-ggh8/5.jpg"
       ],
       "remoteImages": [],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "10E382CBX.04LU",

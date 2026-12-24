@@ -1,0 +1,15 @@
+---
+description: Blog products on Briq keep the blog photo bytes, and titles lead with the product name
+alwaysApply: true
+---
+
+# Blog products on Briq
+
+When a europenewlove blog product is added or updated on Briq:
+
+- Detail and gallery photos are the file the blog displays (`data-lazy-src`, usually `?type=w773`). Keep a JPEG byte-for-byte. Do not recompress it, and do not save the bare file URL — that URL is often a 75px placeholder.
+- Card thumbnails stay the 1600×2000 `thumb-*.jpg` files.
+- The product page uses `product-page--blog` and must not stretch those photos past their own pixel width.
+- The browser title starts with the product name, then ` | Briq`. The price stays in the description and on the page.
+- Rebuild photos with `python3 scripts/fill_bicester_blog_media.py` or `python3 scripts/refresh_bicester_blog_photos.py`, then `python3 scripts/verify_bicester_blog_photos.py`. Publish with `python3 scripts/push-product-images-tag.py --dirs bo-pdp` and update `src/data/product-images-manifest.json`.
+- If the blog photo count and the catalog gallery count differ, fix the catalog before publishing. Do not leave an old numbered photo on the page.

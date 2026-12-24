@@ -2,11 +2,17 @@ import { mailDocument, sendMail, SUPPORT_INBOX, type MailResult } from "@/lib/em
 import type { QaItem } from "@/lib/qa-store";
 import { getSiteUrl } from "@/lib/site";
 
-export async function mailCustomerReply(item: QaItem, answer: string): Promise<MailResult> {
+export async function mailCustomerReply(
+  item: QaItem,
+  answer: string,
+  viewerToken?: string,
+): Promise<MailResult> {
   if (!item.authorEmail) {
     return { ok: false, mode: "log", message: "고객 이메일이 없습니다." };
   }
-  const productUrl = `${getSiteUrl()}/product/${encodeURIComponent(item.productId)}`;
+  const productUrl = viewerToken
+    ? `${getSiteUrl()}/product/${encodeURIComponent(item.productId)}?qaView=${encodeURIComponent(`${item.id}.${viewerToken}`)}`
+    : `${getSiteUrl()}/product/${encodeURIComponent(item.productId)}`;
   const greeting =
     "고객님 안녕하세요. Briq 고객센터입니다. 남겨주신 문의에 대한 답글 드립니다.";
   const closing = "briq 고객센터 드림";

@@ -41,7 +41,10 @@ export type BrandCatalogKey =
   | "iw"
   | "rx"
   | "pp"
-  | "bm";
+  | "bm"
+  | "ba"
+  | "hb"
+  | "fm";
 
 const ALL_KEYS: BrandCatalogKey[] = [
   "cw",
@@ -73,6 +76,9 @@ const ALL_KEYS: BrandCatalogKey[] = [
   "rx",
   "pp",
   "bm",
+  "ba",
+  "hb",
+  "fm",
 ];
 
 type Loader = () => Product[];
@@ -98,6 +104,7 @@ const BAGS_BRAND_KEYS: BrandCatalogKey[] = [
   "di",
   "mb",
   "ms",
+  "ba",
 ];
 
 /** Brands with a shoes-only JSON slice (shoes PLPs must not parse full catalogues). */
@@ -255,9 +262,21 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     const mod = require("./bm/bm-products") as typeof import("./bm/bm-products");
     return dropMissingImages(mod.bmProducts);
   },
+  ba: () => {
+    return readCatalogJson("ba/ba-catalog.json");
+  },
+  hb: () => {
+    return readCatalogJson("hb/hb-catalog.json");
+  },
+  fm: () => {
+    return readCatalogJson("fm/fm-catalog.json");
+  },
 };
 
 export function loadBrandCatalog(key: BrandCatalogKey): Product[] {
+  // Barbour UK prices are already the customer price:
+  // round_1000(GBP × 1800 × 1.05 + 20,000). Do not apply the extra 5%.
+  if (key === "ba") return cached(cache, key, LOADERS[key]);
   return cached(cache, key, discounted(LOADERS[key]));
 }
 
@@ -299,11 +318,18 @@ const BAGS_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   ms: () => {
     return readCatalogJson("ms/ms-catalog.json");
   },
+  ba: () => {
+    return readCatalogJson("ba/ba-catalog.json").filter(
+      (product) => product.category === "bags",
+    );
+  },
 };
 
 export function loadBrandBagsCatalog(key: BrandCatalogKey): Product[] {
   const loader = BAGS_LOADERS[key];
   if (!loader) return [];
+  // Barbour prices already include the customer formula. Do not apply the extra 5%.
+  if (key === "ba") return cached(bagsCache, key, loader);
   return cached(bagsCache, key, discounted(loader));
 }
 
@@ -449,8 +475,21 @@ export function brandCatalogKeyFromNavId(
   if (x === "tudor" || x.startsWith("td-") || x.includes("tudor")) return "td";
   if (x === "iwc" || x.startsWith("iw-") || x.includes("iwc")) return "iw";
   if (x === "bremont" || x.startsWith("bm-") || x.includes("bremont")) return "bm";
+  if (
+    x === "barbour" ||
+    x === "barbour-international" ||
+    x === "barbour-bags" ||
+    x === "barbour-shoes" ||
+    x === "barbour-accessories" ||
+    x.startsWith("ba-") ||
+    x.startsWith("bi-")
+  ) {
+    return "ba";
+  }
   if (x === "rolex" || x.startsWith("rx-") || x.includes("rolex")) return "rx";
   if (x === "patek-philippe" || x.startsWith("pp-") || x.includes("patek")) return "pp";
+  if (x === "hugo-boss" || x.startsWith("hb-") || x.includes("hugo-boss")) return "hb";
+  if (x === "fortnum-mason" || x.startsWith("fm-") || x.includes("fortnum")) return "fm";
   return null;
 }
 
@@ -493,8 +532,11 @@ export function brandCatalogKeyFromProductId(
   if (x.startsWith("td-")) return "td";
   if (x.startsWith("iw-")) return "iw";
   if (x.startsWith("bm-")) return "bm";
+  if (x.startsWith("ba-")) return "ba";
   if (x.startsWith("rx-")) return "rx";
   if (x.startsWith("pp-")) return "pp";
+  if (x.startsWith("hb-")) return "hb";
+  if (x.startsWith("fm-")) return "fm";
   return null;
 }
 

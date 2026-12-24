@@ -41,7 +41,10 @@ function slimVariantsForCard(
   const byColour = new Map<string, ProductVariant>();
   for (const v of variants) {
     const key = v.colorKey?.trim() || v.id;
-    if (!byColour.has(key)) byColour.set(key, v);
+    const prev = byColour.get(key);
+    // Cards keep one row per colour. Prefer an in-stock size so a sold-out
+    // first size does not mark the whole colourway sold out.
+    if (!prev || (!prev.inStock && v.inStock)) byColour.set(key, v);
   }
 
   let picked = [...byColour.values()];

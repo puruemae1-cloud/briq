@@ -63,6 +63,8 @@ export type ProductVariant = {
   psCollections?: SubcategoryId[];
   /** Belstaff PLP memberships. */
   bsCollections?: SubcategoryId[];
+  /** Barbour UK PLP memberships. */
+  baCollections?: SubcategoryId[];
   /** Moncler PLP memberships. */
   mcCollections?: SubcategoryId[];
   /** Gucci PLP memberships. */
@@ -141,6 +143,8 @@ export type Product = {
   psCollections?: SubcategoryId[];
   /** Belstaff PLP memberships. */
   bsCollections?: SubcategoryId[];
+  /** Barbour UK PLP memberships. */
+  baCollections?: SubcategoryId[];
   /** Moncler PLP memberships. */
   mcCollections?: SubcategoryId[];
   /** Gucci PLP memberships. */
