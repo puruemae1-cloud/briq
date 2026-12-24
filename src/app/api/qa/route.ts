@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { mailDocument, sendMail } from "@/lib/email";
 import { mailCustomerReply } from "@/lib/qa-reply-mail";
 import { addQa, answerQa, listQa, saveQaItem } from "@/lib/qa-inbox";
-import { maskInquiryEmail } from "@/lib/qa-privacy";
+import { maskInquiryEmail, redactPrivateQaForPublic } from "@/lib/qa-privacy";
 import { isStaffRequest } from "@/lib/qa-staff";
 import type { QaItem, QaVisibility } from "@/lib/qa-store";
 import {
@@ -21,9 +21,11 @@ function viewItem(
   item: QaItem,
   staff: boolean,
   author = false,
-): QaItem | null {
+): QaItem {
   const visibility: QaVisibility = item.visibility === "private" ? "private" : "public";
-  if (visibility === "private" && !staff && !author) return null;
+  if (visibility === "private" && !staff && !author) {
+    return redactPrivateQaForPublic({ ...item, visibility });
+  }
   const showContact = staff || author;
   return {
     id: item.id,
@@ -48,10 +50,9 @@ function viewItem(
 async function visibleItems(req: Request, staff: boolean): Promise<QaItem[]> {
   const email = staff ? undefined : readViewerEmail(req);
   const tokens = staff ? new Map<string, string>() : readViewerTokens(req);
-  return (await listQa()).flatMap((item) => {
+  return (await listQa()).map((item) => {
     const author = !staff && isQaAuthor(item, email, tokens);
-    const view = viewItem(item, staff, author);
-    return view ? [view] : [];
+    return viewItem(item, staff, author);
   });
 }
 
@@ -203,9 +204,6 @@ export async function PATCH(req: Request) {
     const mailed = await mailCustomerReply(updated, updated.answer, viewerToken);
     customerMail = mailed.ok ? { ok: true } : { ok: false, message: mailed.message };
   }
-  const items = (await listQa()).flatMap((row) => {
-    const view = viewItem(row, true);
-    return view ? [view] : [];
-  });
+  const items = (await listQa()).map((row) => viewItem(row, true));
   return NextResponse.json({ ok: true, item: viewItem(updated, true), items, customerMail });
 }
