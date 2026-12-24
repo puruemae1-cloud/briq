@@ -17,6 +17,11 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-cp-company-13974259739",
+    featuredAt: "2026-12-24T11:38:25Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-barbour-13974220786",
     featuredAt: "2026-12-24T11:12:07Z",
     note: "Bicester blog product",
