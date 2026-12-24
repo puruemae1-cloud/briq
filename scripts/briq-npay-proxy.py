@@ -23,6 +23,8 @@ KST = timezone(timedelta(hours=9))
 COUNTED = {"PAYED", "DELIVERING", "DELIVERED", "PURCHASE_DECIDED", "EXCHANGED"}
 CACHE_SEC = 8 * 60
 HOST = os.environ.get("NPAY_API_HOST", "https://sandbox-api.pay.naver.com/npay/partner").rstrip("/")
+# Sandbox orders are inspection tests, not shopper purchases.
+PUBLIC_COUNTS = "sandbox-api.pay.naver.com" not in HOST
 SCAN_FROM = os.environ.get("NPAY_SCAN_FROM", "2024-01-01T00:00:00.000+09:00")
 LISTEN = os.environ.get("NPAY_PROXY_LISTEN", "127.0.0.1")
 PORT = int(os.environ.get("NPAY_PROXY_PORT", "8787"))
@@ -360,8 +362,8 @@ class Handler(BaseHTTPRequestHandler):
                 200,
                 {
                     "ready": _ready,
-                    "buyerCount": len(buyers),
-                    "reviews": unique_reviews[:20],
+                    "buyerCount": len(buyers) if PUBLIC_COUNTS else 0,
+                    "reviews": unique_reviews[:20] if PUBLIC_COUNTS else [],
                 },
             )
 
