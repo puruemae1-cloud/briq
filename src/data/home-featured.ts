@@ -17,6 +17,76 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "fm-5124273",
+    featuredAt: "2026-12-24T07:47:49Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-2159405",
+    featuredAt: "2026-12-24T07:47:48Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5202398",
+    featuredAt: "2026-12-24T07:47:47Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5124335",
+    featuredAt: "2026-12-24T07:47:46Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5210439",
+    featuredAt: "2026-12-24T07:47:45Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5052784",
+    featuredAt: "2026-12-24T07:47:44Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5216977",
+    featuredAt: "2026-12-24T07:47:43Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-2200462",
+    featuredAt: "2026-12-24T07:47:42Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-2210865",
+    featuredAt: "2026-12-24T07:47:41Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5130338",
+    featuredAt: "2026-12-24T07:47:40Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-2181062",
+    featuredAt: "2026-12-24T07:47:39Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5264101",
+    featuredAt: "2026-12-24T07:47:38Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5227766",
+    featuredAt: "2026-12-24T07:47:37Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
+    id: "fm-5203169",
+    featuredAt: "2026-12-24T07:47:36Z",
+    note: "Fortnum & Mason seasonal",
+  },
+  {
     id: "fm-5233704",
     featuredAt: "2026-12-24T01:36:08Z",
     note: "Fortnum & Mason seasonal",
