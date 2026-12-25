@@ -17,6 +17,96 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-barbour-13976984025",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13976984024",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13976984023",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13976984022",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13976984021",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13976984020",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984019",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984018",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984017",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984016",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984015",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984014",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984013",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984012",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984011",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984010",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984009",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-ganni-13976984008",
+    featuredAt: "2026-12-25T22:00:13Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "vw-sale-1101032z-w01jm-burgundy-stripe",
     featuredAt: "2026-12-25T21:25:49Z",
     note: "Vivienne Westwood UK sale",
