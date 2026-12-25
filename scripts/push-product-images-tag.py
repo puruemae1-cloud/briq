@@ -166,6 +166,7 @@ def sync_brand(
                 ".jpeg",
                 ".png",
                 ".webp",
+                ".avif",
             }:
                 # Flat listing thumbs (e.g. public/products/cw/*.jpg)
                 shutil.copy2(child, target)
@@ -333,7 +334,7 @@ def push_only_ids_fast_import(
             for f in sorted(sku_dir.rglob("*")):
                 if not f.is_file():
                     continue
-                if f.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".mp4", ".webm"}:
+                if f.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".avif", ".mp4", ".webm"}:
                     continue
                 rel = f"public/products/{name}/{sku}/{f.relative_to(sku_dir).as_posix()}"
                 files.append((rel, f))

@@ -82,7 +82,7 @@ def main() -> int:
             print(f"skip missing {root}", flush=True)
             continue
         for p in root.rglob("*"):
-            if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}:
+            if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".avif"}:
                 rel = str(p.relative_to(ROOT)).replace("\\", "/")
                 paths.append(rel)
 

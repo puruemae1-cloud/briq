@@ -84,7 +84,7 @@ def _load_ts_paths(path: Path) -> list[dict]:
     found = []
     for raw in PATH_RE.findall(text):
         p = raw.rstrip(".,;")
-        if p.endswith((".jpg", ".jpeg", ".png", ".webp")):
+        if p.endswith((".jpg", ".jpeg", ".png", ".webp", ".avif")):
             found.append(p)
     uniq: list[str] = []
     seen: set[str] = set()
