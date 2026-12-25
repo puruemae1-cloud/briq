@@ -54,12 +54,12 @@ export type SubcategoryId =
   | "iw-other"
   | "bremont"
   | "bm-supermarine"
-  | "bm-pilot"
-  | "bm-field"
-  | "bm-space"
-  | "bm-limited"
+  | "bm-altitude"
+  | "bm-terra-nova"
+  | "bm-supernova"
+  | "bm-hmaf"
   | "bm-ladies"
-  | "bm-other"
+  | "bm-limited"
   | "rolex"
   | "rx-datejust"
   | "rx-daytona"
@@ -5937,21 +5937,21 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "iw-aquatimer": ["iw-aquatimer"],
   "iw-other": ["iw-other"],
   bremont: [
+    "bm-altitude",
     "bm-supermarine",
-    "bm-pilot",
-    "bm-field",
-    "bm-space",
-    "bm-limited",
+    "bm-terra-nova",
+    "bm-supernova",
+    "bm-hmaf",
     "bm-ladies",
-    "bm-other",
+    "bm-limited",
   ],
+  "bm-altitude": ["bm-altitude"],
   "bm-supermarine": ["bm-supermarine"],
-  "bm-pilot": ["bm-pilot"],
-  "bm-field": ["bm-field"],
-  "bm-space": ["bm-space"],
-  "bm-limited": ["bm-limited"],
+  "bm-terra-nova": ["bm-terra-nova"],
+  "bm-supernova": ["bm-supernova"],
+  "bm-hmaf": ["bm-hmaf"],
   "bm-ladies": ["bm-ladies"],
-  "bm-other": ["bm-other"],
+  "bm-limited": ["bm-limited"],
   rolex: [
     "rx-datejust",
     "rx-daytona",
@@ -7959,13 +7959,13 @@ export const navCategories: NavCategory[] = [
         labelKo: "Bremont",
         href: "/shop?category=watches&sub=bremont",
         children: [
-          { id: "bm-supermarine", labelKo: "슈퍼마린", href: "/shop?category=watches&sub=bm-supermarine" },
-          { id: "bm-pilot", labelKo: "파일럿", href: "/shop?category=watches&sub=bm-pilot" },
-          { id: "bm-field", labelKo: "필드", href: "/shop?category=watches&sub=bm-field" },
-          { id: "bm-space", labelKo: "스페이스", href: "/shop?category=watches&sub=bm-space" },
-          { id: "bm-limited", labelKo: "리미티드 에디션", href: "/shop?category=watches&sub=bm-limited" },
-          { id: "bm-ladies", labelKo: "레이디스", href: "/shop?category=watches&sub=bm-ladies" },
-          { id: "bm-other", labelKo: "기타", href: "/shop?category=watches&sub=bm-other" },
+          { id: "bm-altitude", labelKo: "Altitude", href: "/shop?category=watches&sub=bm-altitude" },
+          { id: "bm-supermarine", labelKo: "Supermarine", href: "/shop?category=watches&sub=bm-supermarine" },
+          { id: "bm-terra-nova", labelKo: "Terra Nova", href: "/shop?category=watches&sub=bm-terra-nova" },
+          { id: "bm-supernova", labelKo: "Supernova", href: "/shop?category=watches&sub=bm-supernova" },
+          { id: "bm-hmaf", labelKo: "Armed Forces", href: "/shop?category=watches&sub=bm-hmaf" },
+          { id: "bm-ladies", labelKo: "Ladies", href: "/shop?category=watches&sub=bm-ladies" },
+          { id: "bm-limited", labelKo: "Limited Editions", href: "/shop?category=watches&sub=bm-limited" },
         ],
       },
       {

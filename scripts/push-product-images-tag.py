@@ -333,7 +333,7 @@ def push_only_ids_fast_import(
             for f in sorted(sku_dir.rglob("*")):
                 if not f.is_file():
                     continue
-                if f.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
+                if f.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".mp4", ".webm"}:
                     continue
                 rel = f"public/products/{name}/{sku}/{f.relative_to(sku_dir).as_posix()}"
                 files.append((rel, f))

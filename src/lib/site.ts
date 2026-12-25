@@ -306,7 +306,7 @@ const SEO_BRANDS_BY_SLUG: Record<string, SeoBrand> = {
     shopHref: "/shop?category=watches&sub=bremont",
     keywords: ["브레몽", "Bremont", "슈퍼마린", "브레몽 시계"],
     blurb:
-      "영국 헨리온템스에서 핸드빌드되는 브레몽 슈퍼마린·파일럿 시계를 Briq에서 만나보세요.",
+      "영국 헨리온템스에서 핸드빌드되는 브레몽 Altitude·Supermarine·Terra Nova·Supernova 시계를 Briq에서 만나보세요.",
   },
   norqain: {
     slug: "norqain",

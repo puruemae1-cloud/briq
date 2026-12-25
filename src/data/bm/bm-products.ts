@@ -1,4 +1,5 @@
 import type { Product } from "@/data/product-types";
-import { bmCatalogProducts } from "@/data/bm/bm-catalog";
+import { readCatalogJson } from "@/data/catalog-json";
 
-export const bmProducts: Product[] = bmCatalogProducts;
+/** Bremont watches — JSON catalogue, loaded from catalog-dist at runtime. */
+export const bmProducts: Product[] = readCatalogJson("bm/bm-catalog.json");

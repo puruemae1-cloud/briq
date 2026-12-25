@@ -49,6 +49,7 @@ BRAND_CATALOGS: dict[str, list[Path]] = {
     "axg": [ROOT / "src/data/ax/ax-gear-catalog.json"],
     "gg": [ROOT / "src/data/gg/gg-catalog.ts"],
     "cw": [ROOT / "src/data/cw/cw-catalog.ts"],
+    "bm": [ROOT / "src/data/bm/bm-catalog.json"],
     "lu": [
         ROOT / "src/data/lu/lu-catalog.ts",
         ROOT / "src/data/lu/lu-lifestyle-catalog.ts",

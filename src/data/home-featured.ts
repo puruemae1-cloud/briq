@@ -17,6 +17,581 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bm-sm40-gmt-ss-blbk-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-dlc-felix-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-40-5mm-jumping-hour-burgundy-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-sior-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-hmaf-supermarine-40mm-date-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-frosted-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-perpetual-calendar-gmt-monopusher-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-41mm-chronograph-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn38-jh-dlc-cc-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-41mm-chronograph-hawking-edition-bracelet-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-wh-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-blue-dial-blue-barrel-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-chronograph-pulsograph-valjoux-23",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkbk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-burgundy-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-tor-bkti-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-jh-fs-blav-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-hmaf-altitude-39mm-date-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-42-5mm-hrr-chronograph-bracelet-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-bl-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-perpetual-calendar-gmt-monopusher-rubber-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-bkcer-wh-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-gmt-ss-blbk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-hmaf-terra-nova-40-5mm-date-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-41mm-chronograph-rubber-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-hmaf-terra-nova-40-5mm-date-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supermarine-43mm-steel-turquoise-caribbean-exclusive",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-41mm-chronograph-hawking-edition-rubber-strap-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-dlc-felix-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-39mm-blue-dial-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-39mm-blue-dial-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn38-jh-dlc-cc-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-42mm-chronograph-blue-dial-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-per-ti-blskl-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-42mm-chronograph-gmt-blue-dial-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-42mm-chronograph-gmt-blue-dial-nato-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-blue-dial-blue-barrel-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-blue-dial-blue-barrel-nato-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn38-jh-ss-cc-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn38-jh-ss-cc-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-bkcer-wh-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-wh-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-wh-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkor-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-40-5mm-jumping-hour-1776-leather-strap-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkor-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-sior-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkor-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supermarine-43mm-full-ceramic-deep-blue-nato-strap-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-sior-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkbk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-bkbk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-bk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt39-dt-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt39-dt-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-siti-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-siti-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-mt-ti-siti-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-si-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-si-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supermarine-43mm-full-ceramic-deep-blue-rubber-strap-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-chr-g-ss-si-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt39-dt-ss-si-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt39-dt-ss-si-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-alt42-per-ti-bl-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-jh-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-jh-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-bk-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-ss-bk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-bz-gn-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-bz-gn-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-bz-gn-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-bz-gn-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-bz-gn-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-bz-gn-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-bkcer-bk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm43-dt-bkcer-bk-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-gmt-ss-gnbk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-gmt-ss-gnbk-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-dt-bi-br-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-dt-bi-br-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-gn-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-ss-bk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn42-chr-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-gn-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-gn-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-bk-n-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-dt-ss-bk-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-dt-ss-bk-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-dt-ss-bk-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-gn-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-gn-r-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-gn-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-bl-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-sm40-nd-ss-bl-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-time-zones-air-force-blue-dial-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-time-zones-air-force-blue-dial-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-altitude-mb-meteor-time-zones-air-force-blue-dial-nato-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-42-5mm-hrr-chronograph-leather-strap-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-40-5mm-jumping-hour-1776-bracelet-watch",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-burgundy-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-40-5mm-jumping-hour-burgundy-bracelet",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-terra-nova-35mm-jumping-hour-frosted-pink-leather-strap",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-hmaf-commemorative-watch-box-set",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-supernova-41mm-tourbillon",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-br-b",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
+    id: "bm-tn40-dt-ss-br-l-s",
+    featuredAt: "2026-12-25T18:55:16Z",
+    note: "Bremont catalog update",
+  },
+  {
     id: "bo-hugo-boss-13976472941",
     featuredAt: "2026-12-25T14:23:58Z",
     note: "Bicester blog product",

@@ -261,9 +261,7 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     return readCatalogJson("pp/pp-catalog.json");
   },
   bm: () => {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const mod = require("./bm/bm-products") as typeof import("./bm/bm-products");
-    return dropMissingImages(mod.bmProducts);
+    return readCatalogJson("bm/bm-catalog.json");
   },
   ba: () => {
     return readCatalogJson("ba/ba-catalog.json");
