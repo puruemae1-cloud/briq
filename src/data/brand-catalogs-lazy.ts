@@ -208,7 +208,10 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     return readCatalogJson("ce/ce-catalog.json");
   },
   vw: () => {
-    return readCatalogJson("vw/vw-catalog.json");
+    return [
+      ...readCatalogJson("vw/vw-catalog.json"),
+      ...readCatalogJson("vw/vw-sale-catalog.json"),
+    ];
   },
   al: () => {
     return readCatalogJson("al/al-catalog.json");
@@ -308,7 +311,12 @@ const BAGS_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
     return readCatalogJson("ce/ce-bags-catalog.json");
   },
   vw: () => {
-    return readCatalogJson("vw/vw-bags-catalog.json");
+    return [
+      ...readCatalogJson("vw/vw-bags-catalog.json"),
+      ...readCatalogJson("vw/vw-sale-catalog.json").filter(
+        (product) => product.category === "bags",
+      ),
+    ];
   },
   pr: () => {
     return readCatalogJson("pr/pr-bags-catalog.json");
@@ -378,7 +386,12 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
     return readCatalogJson("ce/ce-shoes-catalog.json");
   },
   vw: () => {
-    return readCatalogJson("vw/vw-shoes-catalog.json");
+    return [
+      ...readCatalogJson("vw/vw-shoes-catalog.json"),
+      ...readCatalogJson("vw/vw-sale-catalog.json").filter(
+        (product) => product.category === "shoes",
+      ),
+    ];
   },
   pr: () => {
     return readCatalogJson("pr/pr-shoes-catalog.json");

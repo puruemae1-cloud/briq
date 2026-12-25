@@ -39,7 +39,10 @@ BRAND_CATALOGS: dict[str, list[Path]] = {
     "al": [ROOT / "src/data/al/al-catalog.json"],
     "bv": [ROOT / "src/data/bv/bv-catalog.json"],
     "ys": [ROOT / "src/data/ys/ys-catalog.json"],
-    "vw": [ROOT / "src/data/vw/vw-catalog.json"],
+    "vw": [
+        ROOT / "src/data/vw/vw-catalog.json",
+        ROOT / "src/data/vw/vw-sale-catalog.json",
+    ],
     "ce": [ROOT / "src/data/ce/ce-catalog.json"],
     "di": [ROOT / "src/data/di/di-catalog.json"],
     "mb": [ROOT / "src/data/mb/mb-catalog.json"],

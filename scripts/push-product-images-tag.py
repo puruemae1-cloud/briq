@@ -618,6 +618,8 @@ def main() -> int:
         "fm-pdp",
         # Official Office UK packshots — keep source bytes
         "of-pdp",
+        # Official Vivienne Westwood UK sale packshots — keep source bytes
+        "vws-pdp",
     }
     product_dirs = [n for n, _ in src_roots if n not in skip_greymat]
     if not args.skip_whiten and product_dirs:
