@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T06:47:09Z",
+  "generatedAt": "2026-12-25T06:46:20Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-barbour-13973235531",
-        "bo-barbour-international-13973235530",
-        "bo-burberry-13973235529",
-        "bo-barbour-international-13973235528"
+        "bo-barbour-13975235475",
+        "bo-barbour-13975235474",
+        "bo-prada-13975235473",
+        "bo-barbour-13975235472"
       ],
       "brands": [
         "바버",
-        "바버-인터내셔널",
-        "burberry",
-        "바버-인터내셔널"
+        "바버",
+        "prada",
+        "바버"
       ]
     },
     "watches": {
@@ -46,24 +46,24 @@
     },
     "shoes": {
       "productIds": [
-        "ps-black-albany-trainers-black",
-        "ps-black-brundle-shoes",
-        "ps-black-destry-trainers",
-        "ps-black-russo-loafers"
+        "of-5235951938",
+        "of-5235946304",
+        "of-5655753154",
+        "of-5656152721"
       ],
       "brands": [
-        "paul-smith",
-        "paul-smith",
-        "paul-smith",
-        "paul-smith"
+        "팀버랜드",
+        "팀버랜드",
+        "닥터마틴",
+        "닥터마틴"
       ]
     },
     "accessories": {
       "productIds": [
-        "fm-5233704",
-        "fm-5251289",
-        "fm-5197303",
-        "fm-8027045"
+        "fm-5124273",
+        "fm-2159405",
+        "fm-5202398",
+        "fm-5124335"
       ],
       "brands": [
         "포트넘-앤-메이슨",
@@ -88,9 +88,6 @@
     }
   },
   "brands": {
-    "burberry": [
-      "luxury"
-    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -109,18 +106,21 @@
       "bags",
       "bags"
     ],
-    "paul-smith": [
-      "shoes",
-      "shoes",
+    "prada": [
+      "luxury"
+    ],
+    "닥터마틴": [
       "shoes",
       "shoes"
     ],
     "바버": [
-      "luxury"
-    ],
-    "바버-인터내셔널": [
+      "luxury",
       "luxury",
       "luxury"
+    ],
+    "팀버랜드": [
+      "shoes",
+      "shoes"
     ],
     "포트넘-앤-메이슨": [
       "accessories",
