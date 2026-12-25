@@ -17,6 +17,56 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-hugo-boss-13976437983",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13976432494",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hugo-boss-13976432495",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-prada-13976432496",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-prada-13976432497",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-prada-13976432498",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-longchamp-13976432499",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-barbour-13976432500",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-prada-13976432501",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13976432502",
+    featuredAt: "2026-12-25T14:04:11Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-barbour-13975235471",
     featuredAt: "2026-12-25T01:07:03Z",
     note: "Bicester blog product",
