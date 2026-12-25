@@ -1,0 +1,13 @@
+---
+description: Keep lazy product photos from being marked failed before they load
+globs: src/components/ProductImage.tsx,src/components/ProductCardMedia.tsx,src/components/ProductStorySections.tsx,src/lib/cdn-load-timeout.ts
+alwaysApply: false
+---
+
+# Lazy product photos
+
+CDN stall timers on `ProductImage` and `ProductCardMedia` must start only after the photo is supposed to load: `loading="eager"`, the slide is current, or the image has entered the viewport.
+
+Do not start a mount-time timeout on `loading="lazy"` images. Below-the-fold PDP story stills stay unloaded until scroll. A 4.5s timer then flips CDN and unmounts the real `<img>`, so the shopper only sees the Briq placeholder.
+
+Use `useCdnTimeoutArmed` from `src/lib/cdn-load-timeout.ts`. Story `<video>` `src` and `poster` must go through `mediaUrl()`.

@@ -1,5 +1,6 @@
 import { ProductImage } from "@/components/ProductImage";
 import type {  ProductStorySection  } from "@/data/product-types";
+import { mediaUrl } from "@/lib/product-image";
 
 function isVimeoEmbed(url: string) {
   return /(?:player\.)?vimeo\.com/i.test(url);
@@ -70,8 +71,8 @@ export function ProductStorySections({
                 >
                   {isDirectVideo(section.videoUrl) ? (
                     <video
-                      src={section.videoUrl}
-                      poster={section.image || undefined}
+                      src={mediaUrl(section.videoUrl)}
+                      poster={section.image ? mediaUrl(section.image) : undefined}
                       title={section.titleKo}
                       controls={Boolean(section.videoAudio)}
                       autoPlay={!section.videoAudio}

@@ -3,6 +3,7 @@
 import {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type KeyboardEvent,
@@ -12,6 +13,10 @@ import {
 } from "react";
 import type { Product } from "@/data/product-types";
 import { CARD_GALLERY_LIMIT } from "@/lib/product-card-dto";
+import {
+  CDN_LOAD_TIMEOUT_MS,
+  useCdnTimeoutArmed,
+} from "@/lib/cdn-load-timeout";
 import { mediaUrl, mediaUrlFallback, resolveCardGallery } from "@/lib/product-image";
 
 type ProductCardMediaProps = {
@@ -34,17 +39,28 @@ function CardSlide({
   eager: boolean;
 }) {
   const resolved = mediaUrl(src);
+  const imgRef = useRef<HTMLImageElement | null>(null);
+  const [imgEl, setImgEl] = useState<HTMLImageElement | null>(null);
   const [shown, setShown] = useState(resolved);
   const [status, setStatus] = useState<"loading" | "ready" | "failed">(
     "loading",
+  );
+  const loadingMode = eager || current ? "eager" : "lazy";
+  const timeoutArmed = useCdnTimeoutArmed(
+    loadingMode,
+    imgEl,
+    `${loadingMode}:${shown}`,
   );
   useEffect(() => {
     setShown(resolved);
     setStatus("loading");
   }, [resolved]);
+  useLayoutEffect(() => {
+    setImgEl(imgRef.current);
+  }, [status, shown, loadingMode]);
 
   useEffect(() => {
-    if (status !== "loading" || !shown) return;
+    if (!timeoutArmed || status !== "loading" || !shown) return;
     const t = window.setTimeout(() => {
       const altUrl = mediaUrlFallback(resolved);
       if (altUrl && altUrl !== shown) {
@@ -53,11 +69,12 @@ function CardSlide({
         return;
       }
       setStatus("failed");
-    }, 4500);
+    }, CDN_LOAD_TIMEOUT_MS);
     return () => window.clearTimeout(t);
-  }, [status, shown, resolved]);
+  }, [timeoutArmed, status, shown, resolved]);
 
   const markReady = (el: HTMLImageElement | null) => {
+    imgRef.current = el;
     if (!el) return;
     if (el.complete && el.naturalWidth > 0) {
       setStatus("ready");
@@ -100,7 +117,7 @@ function CardSlide({
           aria-hidden={!current}
           /* Current / near-viewport slides must not use lazy — iOS Safari often
              skips decoding opacity:0 lazy imgs until a tap (PDP navigation). */
-          loading={eager || current ? "eager" : "lazy"}
+          loading={loadingMode}
           fetchPriority={current ? "high" : "auto"}
           decoding="async"
           referrerPolicy="no-referrer"

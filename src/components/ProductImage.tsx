@@ -1,7 +1,11 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { imageAlt } from "@/lib/image-alt";
+import {
+  CDN_LOAD_TIMEOUT_MS,
+  useCdnTimeoutArmed,
+} from "@/lib/cdn-load-timeout";
 import {
   mediaUrl,
   mediaUrlFallback,
@@ -14,9 +18,6 @@ const toneClass: Record<ProductImageTone, string> = {
   cart: "product-frame product-frame--cart",
   swatch: "product-frame product-frame--swatch",
 };
-
-/** If jsDelivr stalls (common with some KR networks / blockers), flip CDN. */
-const CDN_LOAD_TIMEOUT_MS = 4500;
 
 type ProductImageProps = {
   src: string;
@@ -44,17 +45,23 @@ function CdnImg({
   loading: "lazy" | "eager";
   ariaHidden?: boolean;
 }) {
+  const imgRef = useRef<HTMLImageElement | null>(null);
+  const [imgEl, setImgEl] = useState<HTMLImageElement | null>(null);
   const [src, setSrc] = useState(resolved);
   const [status, setStatus] = useState<"loading" | "ready" | "failed">(
     "loading",
   );
+  const timeoutArmed = useCdnTimeoutArmed(loading, imgEl, `${loading}:${src}`);
   useEffect(() => {
     setSrc(resolved);
     setStatus("loading");
   }, [resolved]);
+  useLayoutEffect(() => {
+    setImgEl(imgRef.current);
+  }, [status, src, loading]);
 
   useEffect(() => {
-    if (status !== "loading" || !src) return;
+    if (!timeoutArmed || status !== "loading" || !src) return;
     const t = window.setTimeout(() => {
       const altUrl = mediaUrlFallback(resolved);
       if (altUrl && altUrl !== src) {
@@ -66,11 +73,12 @@ function CdnImg({
       setStatus("failed");
     }, CDN_LOAD_TIMEOUT_MS);
     return () => window.clearTimeout(t);
-  }, [status, src, resolved]);
+  }, [timeoutArmed, status, src, resolved]);
 
   if (!resolved) return null;
 
   const markReady = (el: HTMLImageElement | null) => {
+    imgRef.current = el;
     // Cached images often skip onLoad after hydration — check complete.
     if (!el) return;
     if (el.complete && el.naturalWidth > 0) {
