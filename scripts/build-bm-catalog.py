@@ -106,10 +106,14 @@ def polish_ko(text: str) -> str:
         ("헨리 온 템스", "헨리온템스"),
         ("헨리-온-템스", "헨리온템스"),
         ("브레몽트", "브레몽"),
+        ("브레몬트", "브레몽"),
+        ("(watch head only)", "(시계 본체만)"),
     ]
     out = text
     for a, b in repl:
         out = out.replace(a, b)
+    out = re.sub(r"(\d+(?:\.\d+)?)\s*metres\b", r"\1미터", out, flags=re.I)
+    out = re.sub(r"(\d+(?:\.\d+)?)\s*feet\b", r"\1피트", out, flags=re.I)
     return out.strip()
 
 
