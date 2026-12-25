@@ -110,8 +110,8 @@ def main() -> None:
         saved = dest.read_bytes()
         blog_image = Image.open(BytesIO(blog))
         saved_image = Image.open(BytesIO(saved))
-        if blog_image.format in {"JPEG", "PNG"} and (
-            blog_image.format == "PNG" or blog_image.mode in ("RGB", "L")
+        if blog_image.format in {"JPEG", "PNG", "WEBP", "AVIF"} and (
+            blog_image.format != "JPEG" or blog_image.mode in ("RGB", "L")
         ):
             if saved != blog:
                 return f"BYTES {pid} {dest.name} saved={len(saved)} blog={len(blog)}"

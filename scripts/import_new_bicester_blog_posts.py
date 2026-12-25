@@ -339,13 +339,14 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
             mode = False
             continue
         if (
-            compact in {"사이즈", "사이즈:", "사이즈：", "구매가능사이즈", "국내배송사이즈"}
+            compact in {"사이즈", "사이즈:", "사이즈：", "구매가능사이즈", "국내배송사이즈", "허리사이즈", "허리사이즈:", "허리사이즈："}
             or line.startswith("사이즈")
+            or line.startswith("허리사이즈")
             or line.startswith("구매가능사이즈")
             or line.startswith("국내배송사이즈")
         ):
             mode = True
-            rest = re.sub(r"^(?:구매가능|국내배송)?사이즈\s*[:：]?\s*", "", line).strip()
+            rest = re.sub(r"^(?:구매가능|국내배송|허리)?사이즈\s*[:：]?\s*", "", line).strip()
             if rest:
                 sizes.extend(split_sizes(rest))
             continue
@@ -473,7 +474,12 @@ def story(lines: list[str], excluded: bool) -> tuple[str, list[str]]:
     for line in lines:
         if line.startswith(("✔", "✔️", "✓")):
             feat = re.sub(r"^[✔✔️✓]\s*", "", line).strip()
-            if feat and feat not in feats and not split_sizes(feat):
+            if (
+                feat
+                and feat not in feats
+                and not split_sizes(feat)
+                and not any(word in feat for word in ("관부가세", "배송비", "추가비용", "모든비용"))
+            ):
                 feats.append(feat)
             continue
         if line.startswith("http") or "스마트스토어" in line or "스마트 스토어" in line:
@@ -485,12 +491,20 @@ def story(lines: list[str], excluded: bool) -> tuple[str, list[str]]:
             continue
         if "관부가세" in line or "배송비" in line or "추가비용" in line or "모든비용" in line:
             continue
-        if line.startswith(("사이즈", "색상", "소재", "상품코드")):
+        if line.startswith(("사이즈", "허리사이즈", "색상", "소재", "상품코드")):
             cleaned = line.rstrip("✨").strip()
             if cleaned not in paras:
                 paras.append(cleaned)
             continue
-        if split_sizes(line) and len(line) < 28:
+        if paras and (
+            paras[-1].startswith(("사이즈", "허리사이즈", "색상"))
+            or paras[-1].endswith(",")
+        ):
+            cleaned = line.rstrip("✨").strip()
+            if cleaned and cleaned not in paras:
+                paras.append(cleaned)
+            continue
+        if split_sizes(line) and len(line) < 28 and not re.fullmatch(r"[\d,\s]+", line):
             continue
         cleaned = line.rstrip("✨").strip()
         if len(cleaned) < 2 or cleaned in paras or cleaned in {"✔", "✔️", "✓"}:

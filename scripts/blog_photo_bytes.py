@@ -87,6 +87,10 @@ def blog_photo_suffix(data: bytes) -> str:
     image.load()
     if image.format == "PNG":
         return ".png"
+    if image.format == "WEBP":
+        return ".webp"
+    if image.format == "AVIF":
+        return ".avif"
     return ".jpg"
 
 
@@ -101,6 +105,9 @@ def save_blog_photo(data: bytes, dest: Path) -> None:
         dest.write_bytes(data)
         return
     if image.format == "PNG":
+        dest.write_bytes(data)
+        return
+    if image.format in {"WEBP", "AVIF"}:
         dest.write_bytes(data)
         return
     image.convert("RGB").save(dest, format="JPEG", quality=95, optimize=True)
