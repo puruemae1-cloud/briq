@@ -105,6 +105,8 @@ BRANDS = [
     ("이자벨 마랑", "isabel-marant"),
     ("클락스", "clarks"),
     ("디젤", "diesel"),
+    ("아쿠아 디 파르마", "acqua-di-parma"),
+    ("아쿠아디파르마", "acqua-di-parma"),
 ]
 
 SIZE_TOKEN = re.compile(
@@ -217,6 +219,8 @@ def brand_of(name: str) -> tuple[str, str]:
                 canon = "바버 인터내셔널"
             elif label.startswith("위켄드"):
                 canon = "위켄드 막스마라"
+            elif label.startswith("아쿠아"):
+                canon = "아쿠아 디 파르마"
             return canon, slug
     first = name.split()[0] if name.split() else "브릭"
     slug = re.sub(r"[^a-z0-9]+", "-", first.lower()).strip("-") or "blog"
@@ -224,7 +228,7 @@ def brand_of(name: str) -> tuple[str, str]:
 
 
 def gender_of(name: str) -> str:
-    if "남녀공용" in name or "키즈" in name:
+    if "남녀공용" in name or "키즈" in name or "걸즈" in name:
         return "bicester-unisex"
     if "여성" in name:
         return "bicester-women"
@@ -319,11 +323,13 @@ def split_sizes(blob: str) -> list[str]:
             )
         ):
             continue
+        if any(word in item for word in ("입으실", "충분히", "분들")):
+            continue
         if (
             SIZE_TOKEN.search(item)
             or "cm" in item.lower()
-            or "사이즈" in item
             or re.search(r"국내\s*\d+", item)
+            or re.search(r"\d+\s*ml", item, re.I)
         ):
             if item not in out:
                 out.append(item)
@@ -339,14 +345,31 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
             mode = False
             continue
         if (
-            compact in {"사이즈", "사이즈:", "사이즈：", "구매가능사이즈", "국내배송사이즈", "허리사이즈", "허리사이즈:", "허리사이즈："}
+            compact in {
+                "사이즈",
+                "사이즈:",
+                "사이즈：",
+                "구매가능사이즈",
+                "국내배송사이즈",
+                "허리사이즈",
+                "허리사이즈:",
+                "허리사이즈：",
+                "용량",
+                "용량:",
+                "용량：",
+            }
             or line.startswith("사이즈")
             or line.startswith("허리사이즈")
             or line.startswith("구매가능사이즈")
             or line.startswith("국내배송사이즈")
+            or line.startswith("용량")
         ):
             mode = True
-            rest = re.sub(r"^(?:구매가능|국내배송|허리)?사이즈\s*[:：]?\s*", "", line).strip()
+            rest = re.sub(
+                r"^(?:구매가능|국내배송|허리)?(?:사이즈|용량)\s*[:：]?\s*",
+                "",
+                line,
+            ).strip()
             if rest:
                 sizes.extend(split_sizes(rest))
             continue
@@ -363,6 +386,7 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
                 or line.startswith("소재")
                 or line.startswith("상품코드")
                 or line.startswith("추천사이즈")
+                or line.startswith("구성")
             ):
                 if sizes:
                     mode = False
@@ -374,6 +398,8 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
                 sizes.extend(item for item in got if item not in sizes)
                 continue
             if sizes and not re.fullmatch(r"[✔✔️✓\s]*", line):
+                mode = False
+            if any(word in line for word in ("입으실", "충분히", "분들")):
                 mode = False
         else:
             # Shoe posts often list sizes with no 사이즈 heading.
@@ -393,7 +419,7 @@ def sizes_of(lines: list[str], title: str) -> list[str]:
     if not sizes and re.search(r"원사이즈|ONE\s*SIZE|프리사이즈", text, re.I):
         sizes = ["ONE SIZE"]
     if not sizes and re.search(
-        r"백|가방|지갑|벨트|머플러|목도리|비니|장갑|키링|시계|팔찌|브레이슬릿|귀걸이|향수|숄더|토트|크로스|파우치|백팩|클러치|후드",
+        r"백|가방|지갑|벨트|머플러|목도리|비니|장갑|키링|시계|팔찌|브레이슬릿|귀걸이|향수|코롱|퍼퓸|뚜왈렛|기프트|숄더|토트|크로스|파우치|백팩|클러치|후드",
         title,
     ):
         sizes = ["ONE SIZE"]
@@ -477,7 +503,6 @@ def story(lines: list[str], excluded: bool) -> tuple[str, list[str]]:
             if (
                 feat
                 and feat not in feats
-                and not split_sizes(feat)
                 and not any(word in feat for word in ("관부가세", "배송비", "추가비용", "모든비용"))
             ):
                 feats.append(feat)
@@ -491,14 +516,15 @@ def story(lines: list[str], excluded: bool) -> tuple[str, list[str]]:
             continue
         if "관부가세" in line or "배송비" in line or "추가비용" in line or "모든비용" in line:
             continue
-        if line.startswith(("사이즈", "허리사이즈", "색상", "소재", "상품코드")):
+        if line.startswith(("사이즈", "허리사이즈", "용량", "색상", "소재", "상품코드", "구성")):
             cleaned = line.rstrip("✨").strip()
             if cleaned not in paras:
                 paras.append(cleaned)
             continue
         if paras and (
-            paras[-1].startswith(("사이즈", "허리사이즈", "색상"))
+            paras[-1].startswith(("사이즈", "허리사이즈", "용량", "색상", "구성"))
             or paras[-1].endswith(",")
+            or re.search(r"\d+\s*ml", paras[-1], re.I)
         ):
             cleaned = line.rstrip("✨").strip()
             if cleaned and cleaned not in paras:
@@ -674,9 +700,9 @@ def main() -> None:
         colors = colors_of(lines, title)
         report_sizes = parse_report_list(target.get("sizes") or [])
         report_colors = parse_report_list(target.get("colors") or [])
-        if report_sizes and (not sizes or sizes == ["ONE SIZE"]):
+        if report_sizes:
             sizes = report_sizes
-        if report_colors and (not colors or colors == ["기본"]):
+        if report_colors:
             colors = report_colors
         if pairs:
             colors = []

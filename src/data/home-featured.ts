@@ -17,6 +17,91 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-polo-ralph-lauren-13978566203",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13978566204",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566205",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566206",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566207",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566208",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566209",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566210",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566211",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566212",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566213",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566214",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-acqua-di-parma-13978566215",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13978566216",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13978566217",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-kenzo-13978566218",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13978600491",
+    featuredAt: "2026-12-26T22:07:58Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-kenzo-13977892550",
     featuredAt: "2026-12-26T11:12:47Z",
     note: "Bicester blog product",
