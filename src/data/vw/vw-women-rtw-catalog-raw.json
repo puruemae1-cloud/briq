@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T19:03:30.744920+00:00",
+  "scrapedAt": "2026-12-26T13:56:28.519436+00:00",
   "brand": "Vivienne Westwood",
   "hub": "https://www.viviennewestwood.com/en-gb/women/clothing/",
   "family": "vw-women-rtw",
@@ -36705,6 +36705,574 @@
         "Clothing",
         "Corsets",
         "Mona Corset"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "1K01002A-W01IQ--BLACK",
+      "sku": "1K01002A-W01IQ--BLACK",
+      "title": "Dovetail Skirt",
+      "gbpPrice": 940.0,
+      "url": "https://www.viviennewestwood.com/en-us/women/clothing/skirts/dovetail-skirt--black/1K01002A-W01IQ--BLACK.html",
+      "leafId": "vw-women-skirts",
+      "leafLabel": "Skirts",
+      "leafLabelKo": "스커트",
+      "collections": [
+        "vivienne-westwood",
+        "vw-women",
+        "vw-women-rtw",
+        "vw-women-rtw-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Our Dovetail skirt is presented in a soft wool blend and features a high-waisted silhouette, secured with a side button and zip fastening. Drawing on the house’s signature tailoring codes, the longline design falls to an asymmetrical hem, accentuated by a sculptural wrap detail across the front that creates a subtle thigh-slit effect. Features an asymmetric silhouetteSide button and zip fasteningHigh-rise waistbandDelicate wrap detail Tonal stitchingModel is 5'9/177cm and is wearing a size 40Made in Italy Code: 1K01002A-W01IQ--BLACK",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Our Dovetail skirt is presented in a soft wool blend and features a high-waisted silhouette, secured with a side button and zip fastening. Drawing on the house’s signature tailoring codes, the longline design falls to an asymmetrical hem, accentuated by a sculptural wrap detail across the front that creates a subtle thigh-slit effect.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features an asymmetric silhouette</li><li>Side button and zip fastening</li><li>High-rise waistband</li><li>Delicate wrap detail </li><li>Tonal stitching</li><li>Model is 5'9/177cm and is wearing a size 40</li><li>Made in Italy</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">1K01002A-W01IQ--BLACK</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "60% Viscose40% Wool",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>60% Viscose</li><li>40% Wool</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Please wash each garment separately – and do not use bleach.Avoid over-exposure to direct sunlight or heat.Avoid tumble drying – and follow the temperature instructions strictly.Please follow the ironing technique, as written on the label. Iron the garments inside out, or with a cloth.Please protect metal accessories when washing by hand or by dry-cleaning.If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Please wash each garment separately – and do not use bleach.</li><li>Avoid over-exposure to direct sunlight or heat.</li><li>Avoid tumble drying – and follow the temperature instructions strictly.</li><li>Please follow the ironing technique, as written on the label. Iron the garments inside out, or with a cloth.</li><li>Please protect metal accessories when washing by hand or by dry-cleaning.</li><li>If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "sizeStock": {
+        "36": false,
+        "38": true,
+        "40": true,
+        "42": true,
+        "44": true,
+        "46": true,
+        "48": false
+      },
+      "sizeGuideUrl": "/en-us/size-charts-assets/size-chart-womens-skirts.html",
+      "sizeChart": {
+        "id": "size-chart-womens-skirts",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "XXS",
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "rows": [
+          [
+            "UK",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "US",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          [
+            "FR",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48",
+            "50"
+          ],
+          [
+            "IT / EU",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48"
+          ],
+          [
+            "AU",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "SKIRTS",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48"
+          ],
+          [
+            "허리 (cm)",
+            "59",
+            "63",
+            "67",
+            "71",
+            "75",
+            "79",
+            "87"
+          ],
+          [
+            "힙 (cm)",
+            "85.5",
+            "89.5",
+            "93.5",
+            "97.5",
+            "101,5",
+            "105.5",
+            "109.5"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/size-chart-womens-skirts.html"
+      },
+      "images": [
+        "/products/vw-pdp/1k01002a-w01iq-black/1.jpg",
+        "/products/vw-pdp/1k01002a-w01iq-black/2.jpg",
+        "/products/vw-pdp/1k01002a-w01iq-black/3.jpg",
+        "/products/vw-pdp/1k01002a-w01iq-black/4.jpg",
+        "/products/vw-pdp/1k01002a-w01iq-black/5.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw315ba32c/images/1K01002A-W01IQ-_BLACK_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw55280715/images/1K01002A-W01IQ-_BLACK_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw23581d9b/images/1K01002A-W01IQ-_BLACK_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw8cc0677a/images/1K01002A-W01IQ-_BLACK_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwd842f020/images/1K01002A-W01IQ-_BLACK_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Women",
+        "Clothing",
+        "Skirts",
+        "Dovetail Skirt"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "3G010075-J00BL--GREY",
+      "sku": "3G010075-J00BL--GREY",
+      "title": "Rewild Square T-shirt",
+      "gbpPrice": 300.0,
+      "url": "https://www.viviennewestwood.com/en-us/women/clothing/sweatshirts-and-t-shirts/rewild-square-t-shirt-grey/3G010075-J00BL--GREY.html",
+      "leafId": "vw-women-sweats",
+      "leafLabel": "Sweatshirts & T-shirts",
+      "leafLabelKo": "스웻/티셔츠",
+      "collections": [
+        "vivienne-westwood",
+        "vw-women",
+        "vw-women-rtw",
+        "vw-women-rtw-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Our Rewild Square t-shirt revisits an archival silhouette of the house, defined by a relaxed, boxy shape with a wide neckline and softly extended shoulders. The front is adorned with a collage of archival house motifs and handwritten slogans in contrasting typography, reflecting Vivienne’s enduring commitment to humanity, the planet and environmental activism. Features a square silhouetteRelaxed fitWide boat necklineShort sleevesExposed shoulder seamsCollage of archival motifs and slogansContrasting typographyStraight hem Code: 3G010075-J00BL--GREY",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Our Rewild Square t-shirt revisits an archival silhouette of the house, defined by a relaxed, boxy shape with a wide neckline and softly extended shoulders. The front is adorned with a collage of archival house motifs and handwritten slogans in contrasting typography, reflecting Vivienne’s enduring commitment to humanity, the planet and environmental activism.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features a square silhouette</li><li>Relaxed fit</li><li>Wide boat neckline</li><li>Short sleeves</li><li>Exposed shoulder seams</li><li>Collage of archival motifs and slogans</li><li>Contrasting typography</li><li>Straight hem</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">3G010075-J00BL--GREY</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "100% Cotton",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>100% Cotton</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Please wash the garment separately – and do not use bleach. Avoid over-exposure to direct sunlight or heat. Avoid tumble drying – and follow the temperature instructions strictly.Please follow the ironing technique, as written on the label. Iron the garments inside out, or with a cloth.Please protect metal accessories when washing by hand or by dry-cleaning.If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Please wash the garment separately – and do not use bleach. </li><li>Avoid over-exposure to direct sunlight or heat. </li><li>Avoid tumble drying – and follow the temperature instructions strictly.</li><li>Please follow the ironing technique, as written on the label. </li><li>Iron the garments inside out, or with a cloth.</li><li>Please protect metal accessories when washing by hand or by dry-cleaning.</li><li>If professional dry cleaning is permitted, please proceed with a trusted dry cleaner. </li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "sizeStock": {
+        "XXS": false,
+        "XS": true,
+        "S": true,
+        "M": true,
+        "L": true,
+        "XL": true,
+        "XXL": true
+      },
+      "sizeGuideUrl": "/en-us/size-charts-assets/size-chart-womens-sweatshirts-tshirts.html",
+      "sizeChart": {
+        "id": "size-chart-womens-sweatshirts-tshirts",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "XXS",
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "rows": [
+          [
+            "UK",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "US",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          [
+            "FR",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48",
+            "50"
+          ],
+          [
+            "IT / EU",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48"
+          ],
+          [
+            "AU",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "가슴 (cm)",
+            "82CM / 32.28IN",
+            "86CM / 33.85IN",
+            "90CM / 34IN",
+            "94CM / 37IN",
+            "98CM / 38IN",
+            "102CM / 40.1IN",
+            "106CM / 41.7IN"
+          ],
+          [
+            "밑단 (cm)",
+            "78CM / 30.70IN",
+            "82CM / 32.28IN",
+            "86CM / 33.85IN",
+            "90CM / 35.43IN",
+            "94CM / 37IN",
+            "98CM / 38.58IN",
+            "102CM / 40.15IN"
+          ],
+          [
+            "어깨 (cm)",
+            "78.5CM / 30.90IN",
+            "80CM / 31.49IN",
+            "81.5CM / 32.08IN",
+            "83CM / 32.67IN",
+            "84.5CM / 33.36IN",
+            "86CM / 33.85IN",
+            "87.5CM / 34.44IN"
+          ],
+          [
+            "가슴 (cm)",
+            "86CM / 33.85IN",
+            "90CM / 35.43IN",
+            "94CM / 37IN",
+            "98CM / 38IN",
+            "102CM / 40.1IN",
+            "106CM / 41.7IN",
+            "110CM / 43.30IN"
+          ],
+          [
+            "밑단 (cm)",
+            "85CM / 33.46IN",
+            "89CM / 35.03IN",
+            "93CM / 36.61IN",
+            "97CM / 38.18IN",
+            "101CM / 39.76IN",
+            "105CM / 41.33IN",
+            "109CM / 42.91IN"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/size-chart-womens-sweatshirts-tshirts.html"
+      },
+      "images": [
+        "/products/vw-pdp/3g010075-j00bl-grey/1.jpg",
+        "/products/vw-pdp/3g010075-j00bl-grey/2.jpg",
+        "/products/vw-pdp/3g010075-j00bl-grey/3.jpg",
+        "/products/vw-pdp/3g010075-j00bl-grey/4.jpg",
+        "/products/vw-pdp/3g010075-j00bl-grey/5.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw71739077/images/3G010075-J00BL-_GREY_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwf23b71f3/images/3G010075-J00BL-_GREY_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwdd3beed0/images/3G010075-J00BL-_GREY_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwc5f2213b/images/3G010075-J00BL-_GREY_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw26842fce/images/3G010075-J00BL-_GREY_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Women",
+        "Clothing",
+        "Sweatshirts and T-Shirts",
+        "Rewild Square T-shirt"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "3I01001D-J00AS--BLACK",
+      "sku": "3I01001D-J00AS--BLACK",
+      "title": "Graffiti Orb Raglan Sweatshirt",
+      "gbpPrice": 445.0,
+      "url": "https://www.viviennewestwood.com/en-us/women/clothing/sweatshirts-and-t-shirts/graffiti-orb-raglan-sweatshirt-black/3I01001D-J00AS--BLACK.html",
+      "leafId": "vw-women-sweats",
+      "leafLabel": "Sweatshirts & T-shirts",
+      "leafLabelKo": "스웻/티셔츠",
+      "collections": [
+        "vivienne-westwood",
+        "vw-women",
+        "vw-women-rtw",
+        "vw-women-rtw-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Our Graffiti Orb Raglan sweatshirt is presented in soft cotton, featuring a relaxed silhouette with raglan sleeves and fitted ribbed trims at the neckline, cuffs and hem. An oversized graphic of the archival ‘Graffiti Orb’ motif sweeps across the front, recalling Vivienne’s signature DIY punk aesthetic. Features a relaxed silhouetteRaglan sleevesFitted ribbed trimsGraffiti Orb motif Long sleeves Tonal stitching Code: 3I01001D-J00AS--BLACK",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Our Graffiti Orb Raglan sweatshirt is presented in soft cotton, featuring a relaxed silhouette with raglan sleeves and fitted ribbed trims at the neckline, cuffs and hem. An oversized graphic of the archival ‘Graffiti Orb’ motif sweeps across the front, recalling Vivienne’s signature DIY punk aesthetic.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features a relaxed silhouette</li><li>Raglan sleeves</li><li>Fitted ribbed trims</li><li>Graffiti Orb motif </li><li>Long sleeves </li><li>Tonal stitching</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">3I01001D-J00AS--BLACK</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "100% Cotton",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>100% Cotton</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Please wash the garment separately – and do not use bleach.Avoid over-exposure to direct sunlight or heat.Avoid tumble drying – and follow the temperature instructions strictly.Please follow the ironing technique, as written on the label.Iron the garments inside out, or with a cloth.Please protect metal accessories when washing by hand or by dry-cleaning.If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Please wash the garment separately – and do not use bleach.</li><li>Avoid over-exposure to direct sunlight or heat.</li><li>Avoid tumble drying – and follow the temperature instructions strictly.</li><li>Please follow the ironing technique, as written on the label.</li><li>Iron the garments inside out, or with a cloth.</li><li>Please protect metal accessories when washing by hand or by dry-cleaning.</li><li>If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "sizeStock": {
+        "XXS": false,
+        "XS": true,
+        "S": true,
+        "M": true,
+        "L": true,
+        "XL": true,
+        "XXL": true
+      },
+      "sizeGuideUrl": "/en-us/size-charts-assets/size-chart-womens-sweatshirts-tshirts.html",
+      "sizeChart": {
+        "id": "size-chart-womens-sweatshirts-tshirts",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "XXS",
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "rows": [
+          [
+            "UK",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "US",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          [
+            "FR",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48",
+            "50"
+          ],
+          [
+            "IT / EU",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46",
+            "48"
+          ],
+          [
+            "AU",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "가슴 (cm)",
+            "82CM / 32.28IN",
+            "86CM / 33.85IN",
+            "90CM / 34IN",
+            "94CM / 37IN",
+            "98CM / 38IN",
+            "102CM / 40.1IN",
+            "106CM / 41.7IN"
+          ],
+          [
+            "밑단 (cm)",
+            "78CM / 30.70IN",
+            "82CM / 32.28IN",
+            "86CM / 33.85IN",
+            "90CM / 35.43IN",
+            "94CM / 37IN",
+            "98CM / 38.58IN",
+            "102CM / 40.15IN"
+          ],
+          [
+            "어깨 (cm)",
+            "78.5CM / 30.90IN",
+            "80CM / 31.49IN",
+            "81.5CM / 32.08IN",
+            "83CM / 32.67IN",
+            "84.5CM / 33.36IN",
+            "86CM / 33.85IN",
+            "87.5CM / 34.44IN"
+          ],
+          [
+            "가슴 (cm)",
+            "86CM / 33.85IN",
+            "90CM / 35.43IN",
+            "94CM / 37IN",
+            "98CM / 38IN",
+            "102CM / 40.1IN",
+            "106CM / 41.7IN",
+            "110CM / 43.30IN"
+          ],
+          [
+            "밑단 (cm)",
+            "85CM / 33.46IN",
+            "89CM / 35.03IN",
+            "93CM / 36.61IN",
+            "97CM / 38.18IN",
+            "101CM / 39.76IN",
+            "105CM / 41.33IN",
+            "109CM / 42.91IN"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/size-chart-womens-sweatshirts-tshirts.html"
+      },
+      "images": [
+        "/products/vw-pdp/3i01001d-j00as-black/1.jpg",
+        "/products/vw-pdp/3i01001d-j00as-black/2.jpg",
+        "/products/vw-pdp/3i01001d-j00as-black/3.jpg",
+        "/products/vw-pdp/3i01001d-j00as-black/4.jpg",
+        "/products/vw-pdp/3i01001d-j00as-black/5.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw4a785eb1/images/3I01001D-J00AS-_BLACK_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw14673ed3/images/3I01001D-J00AS-_BLACK_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwb1a56a31/images/3I01001D-J00AS-_BLACK_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw1f8be2d8/images/3I01001D-J00AS-_BLACK_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwfdce4db7/images/3I01001D-J00AS-_BLACK_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Women",
+        "Clothing",
+        "Sweatshirts and T-Shirts",
+        "Graffiti Orb Raglan Sweatshirt"
       ],
       "categoryLabel": ""
     }

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T19:26:44.088594+00:00",
+  "scrapedAt": "2026-12-26T14:01:57.910164+00:00",
   "brand": "Vivienne Westwood",
   "hub": "https://www.viviennewestwood.com/en-gb/men/clothing/",
   "family": "vw-men-rtw",
@@ -25005,6 +25005,178 @@
         "Clothing",
         "Coats and Jackets",
         "Rollneck Buttoned Bomber"
+      ],
+      "categoryLabel": ""
+    },
+    {
+      "id": "2I01000Y-J00AS--NAVY",
+      "sku": "2I01000Y-J00AS--NAVY",
+      "title": "Batwing Hoodie",
+      "gbpPrice": 505.0,
+      "url": "https://www.viviennewestwood.com/en-us/men/clothing/knitwear-and-sweatshirts/batwing-hoodie-navy/2I01000Y-J00AS--NAVY.html",
+      "leafId": "vw-men-knitwear",
+      "leafLabel": "Knitwear",
+      "leafLabelKo": "니트웨어",
+      "collections": [
+        "vivienne-westwood",
+        "vw-men",
+        "vw-men-rtw",
+        "vw-men-rtw-all"
+      ],
+      "color": {
+        "label": ""
+      },
+      "details": [
+        {
+          "label": "Description",
+          "body": "Our Batwing hoodie is defined by a relaxed silhouette, featuring exaggerated batwing sleeves and a concealed placket fastening at the neckline. Finished with the ‘Graffiti Orb’ embroidery at the chest, the design reflects Vivienne’s signature DIY punk aesthetic, complemented by an adjustable drawstring hood and ribbed trims. Features a batwing sleeve constructionRelaxed silhouetteAdjustable drawstring hoodMetal-tipped drawcordsConcealed placket fasteningPress-stud closure at the neckline'Graffiti Orb' embroidery at the chestRibbed cuffs and hemDropped shoulder seamsModel is 6’0/183cm and is wearing a size M Code: 2I01000Y-J00AS--NAVY",
+          "html": "\n                <div class=\"b-product_accordion-content_inner\" data-ref=\"accordionItemPanelInner\" data-tau=\"product_accordion_content\">\n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_short_description\">\n                            <p>Our Batwing hoodie is defined by a relaxed silhouette, featuring exaggerated batwing sleeves and a concealed placket fastening at the neckline. Finished with the ‘Graffiti Orb’ embroidery at the chest, the design reflects Vivienne’s signature DIY punk aesthetic, complemented by an adjustable drawstring hood and ribbed trims.</p>\n                        </div>\n                    \n                    \n                        <div class=\"b-pdp_user_content\" data-tau=\"product_long_description\">\n                            <ul><li>Features a batwing sleeve construction</li><li>Relaxed silhouette</li><li>Adjustable drawstring hood</li><li>Metal-tipped drawcords</li><li>Concealed placket fastening</li><li>Press-stud closure at the neckline</li><li>'Graffiti Orb' embroidery at the chest</li><li>Ribbed cuffs and hem</li><li>Dropped shoulder seams</li><li>Model is 6’0/183cm and is wearing a size M</li></ul>\n                        </div>\n                    \n                    <p class=\"b-product_details-skn\">\n                        Code:\n                        <span data-tau=\"product_details_id\">2I01000Y-J00AS--NAVY</span>\n                    </p>\n                    \n                </div>\n            "
+        },
+        {
+          "label": "Composition",
+          "body": "100% Cotton",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>100% Cotton</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        },
+        {
+          "label": "Care Instructions",
+          "body": "Please wash the garment separately – and do not use bleach.Avoid over-exposure to direct sunlight or heat.Avoid tumble drying – and follow the temperature instructions strictly.Please follow the ironing technique, as written on the label. Iron the garments inside out, or with a cloth.Please protect metal accessories when washing by hand or by dry-cleaning.If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.",
+          "html": "\n                    <div class=\"b-product_accordion-content_inner\" data-tau=\"product_accordion_content\" data-ref=\"accordionItemPanelInner\">\n                        \n                            <div class=\"b-pdp_user_content\">\n                                <ul><li>Please wash the garment separately – and do not use bleach.</li><li>Avoid over-exposure to direct sunlight or heat.</li><li>Avoid tumble drying – and follow the temperature instructions strictly.</li><li>Please follow the ironing technique, as written on the label. Iron the garments inside out, or with a cloth.</li><li>Please protect metal accessories when washing by hand or by dry-cleaning.</li><li>If professional dry cleaning is permitted, please proceed with a trusted dry cleaner.</li></ul>\n                            </div>\n                        \n                    </div>\n                "
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "sizeStock": {
+        "XS": true,
+        "S": true,
+        "M": true,
+        "L": true,
+        "XL": true,
+        "XXL": false
+      },
+      "sizeGuideUrl": "/en-us/size-charts-assets/size-guide-mens-sweatshirts.html",
+      "sizeChart": {
+        "id": "size-guide-mens-sweatshirts",
+        "titleKo": "비비안 웨스트우드 남성 사이즈 가이드",
+        "noteKo": "비비안 웨스트우드 공식 사이즈 가이드 기준입니다.",
+        "headers": [
+          "구분",
+          "XXS",
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL",
+          "3XL"
+        ],
+        "rows": [
+          [
+            "UK",
+            "32",
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46"
+          ],
+          [
+            "US",
+            "32",
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46"
+          ],
+          [
+            "IT / EU",
+            "42",
+            "44",
+            "46",
+            "48",
+            "50",
+            "52",
+            "54",
+            "56"
+          ],
+          [
+            "AU",
+            "32",
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46"
+          ],
+          [
+            "SWEATSHIRTS",
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL",
+            "3XL"
+          ],
+          [
+            "가슴 (cm)",
+            "108",
+            "112",
+            "116",
+            "120",
+            "124",
+            "128",
+            "132",
+            "136"
+          ],
+          [
+            "밑단 (cm)",
+            "88",
+            "92",
+            "96",
+            "100",
+            "104",
+            "108",
+            "112",
+            "116"
+          ]
+        ],
+        "sourceUrl": "https://www.viviennewestwood.com/en-us/size-charts-assets/size-guide-mens-sweatshirts.html"
+      },
+      "images": [
+        "/products/vw-pdp/2i01000y-j00as-navy/1.jpg",
+        "/products/vw-pdp/2i01000y-j00as-navy/2.jpg",
+        "/products/vw-pdp/2i01000y-j00as-navy/3.jpg",
+        "/products/vw-pdp/2i01000y-j00as-navy/4.jpg",
+        "/products/vw-pdp/2i01000y-j00as-navy/5.jpg"
+      ],
+      "remoteImages": [
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwfee9145c/images/2I01000Y-J00AS-_NAVY_001_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw449f3875/images/2I01000Y-J00AS-_NAVY_002_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw56dc1b9d/images/2I01000Y-J00AS-_NAVY_003_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwa3abf50f/images/2I01000Y-J00AS-_NAVY_004_large.jpg?sw=1200&sh=1600&sm=fit&q=85",
+        "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dw88308bc4/images/2I01000Y-J00AS-_NAVY_005_large.jpg?sw=1200&sh=1600&sm=fit&q=85"
+      ],
+      "availability": true,
+      "breadcrumb": [
+        "Home",
+        "Men",
+        "Clothing",
+        "Knitwear and Sweatshirts",
+        "Batwing Hoodie"
       ],
       "categoryLabel": ""
     }
