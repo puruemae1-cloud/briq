@@ -2,7 +2,7 @@
   "family": "al-women-accessories",
   "category": "accessories",
   "hub": "women-acc",
-  "scrapedAt": "2026-12-18T20:07:51.180830+00:00",
+  "scrapedAt": "2026-12-26T14:50:52.061228+00:00",
   "leaves": [
     "al-women-acc-all",
     "al-women-sunglasses",
@@ -11,7 +11,7 @@
     "al-women-hats",
     "al-women-jewellery"
   ],
-  "officialUnion": 238,
+  "officialUnion": 219,
   "products": [
     {
       "id": "W449XF-6414",
@@ -823,71 +823,6 @@
       ]
     },
     {
-      "id": "W558XE-10719",
-      "sku": "W558XE-10719",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-jewellery"
-      ],
-      "leafId": "al-women-jewellery",
-      "cgid": "21848",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W558XE-10719",
-      "name": "Siloh Leather Double-Wrap Bracelet",
-      "brand": "AllSaints",
-      "link": "/womenswear/siloh-leather-double-wrap-bracelet/5063975068876.html",
-      "gbpPrice": 39.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Width: 1cm",
-        "Length: 38.5cm"
-      ],
-      "longDescription": [
-        "100% cow leather",
-        "Wipe clean only"
-      ],
-      "description": "Double-wrap bracelet made from leather with a subtle cracked finish. Debossed logo. Buckle fastening.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Dark Cherry Red",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-10719.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975068876",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 39.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w558xe-10719/1.jpg",
-        "/products/al-pdp/w558xe-10719/2.jpg",
-        "/products/al-pdp/w558xe-10719/3.jpg",
-        "/products/al-pdp/w558xe-10719/4.jpg",
-        "/products/al-pdp/w558xe-10719/5.jpg"
-      ]
-    },
-    {
       "id": "W457XF-6414",
       "sku": "W457XF-6414",
       "collections": [
@@ -1072,69 +1007,6 @@
         "/products/al-pdp/w455xf-6414/3.jpg",
         "/products/al-pdp/w455xf-6414/4.jpg",
         "/products/al-pdp/w455xf-6414/5.jpg"
-      ]
-    },
-    {
-      "id": "W558XE-5",
-      "sku": "W558XE-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-jewellery"
-      ],
-      "leafId": "al-women-jewellery",
-      "cgid": "21848",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W558XE-5",
-      "name": "Siloh Leather Double-Wrap Bracelet",
-      "brand": "AllSaints",
-      "link": "/womenswear/siloh-leather-double-wrap-bracelet/5063975068340.html",
-      "gbpPrice": 39.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Width: 1cm",
-        "Length: 38.5cm"
-      ],
-      "longDescription": [
-        "100% cow leather",
-        "Wipe clean only"
-      ],
-      "description": "Double-wrap bracelet made from leather with a subtle cracked finish. Debossed logo. Buckle fastening.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W558XE-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975068340",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 39.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w558xe-5/1.jpg",
-        "/products/al-pdp/w558xe-5/2.jpg",
-        "/products/al-pdp/w558xe-5/3.jpg",
-        "/products/al-pdp/w558xe-5/4.jpg"
       ]
     },
     {
@@ -3399,231 +3271,6 @@
         "/products/al-pdp/w556xe-5/2.jpg",
         "/products/al-pdp/w556xe-5/3.jpg",
         "/products/al-pdp/w556xe-5/4.jpg"
-      ]
-    },
-    {
-      "id": "W557XE-5",
-      "sku": "W557XE-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-belts"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W557XE-5",
-      "name": "Avery Leather Jeans Belt",
-      "brand": "AllSaints",
-      "link": "/womenswear/avery-leather-jeans-belt/W557XE-5.html",
-      "gbpPrice": 75.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Single prong buckle",
-        "Width: 3cm",
-        "Measurements (from buckle base to middle hole): XS: 71cm / 28”, S: 78cm / 31”, M: 86cm / 34”, L: 93cm / 37”"
-      ],
-      "longDescription": [
-        "100% cow leather",
-        "Wipe clean only"
-      ],
-      "description": "A classic everyday staple defined by a traditional aesthetic. Crafted from premium durable cow leather, the Avery belt features a distinct silver-tone buckle and matching hardware tip.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W557XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W557XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W557XE-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W557XE-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320985827",
-          "value": "XS",
-          "displayValue": "XS",
-          "inStock": true,
-          "gbpPrice": 75.0,
-          "listGbpPrice": null
-        },
-        {
-          "id": "5063320985834",
-          "value": "S",
-          "displayValue": "S",
-          "inStock": true,
-          "gbpPrice": 75.0,
-          "listGbpPrice": null
-        },
-        {
-          "id": "5063320985841",
-          "value": "M",
-          "displayValue": "M",
-          "inStock": true,
-          "gbpPrice": 75.0,
-          "listGbpPrice": null
-        },
-        {
-          "id": "5063320985858",
-          "value": "L",
-          "displayValue": "L",
-          "inStock": true,
-          "gbpPrice": 75.0,
-          "listGbpPrice": null
-        },
-        {
-          "id": "5063320985865",
-          "value": "XL",
-          "displayValue": "XL",
-          "inStock": false,
-          "gbpPrice": 75.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w557xe-5/1.jpg",
-        "/products/al-pdp/w557xe-5/2.jpg",
-        "/products/al-pdp/w557xe-5/3.jpg",
-        "/products/al-pdp/w557xe-5/4.jpg"
-      ]
-    },
-    {
-      "id": "W257XF-5",
-      "sku": "W257XF-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W257XF-5",
-      "name": "Siloh Leather Magazine Tote Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/siloh-leather-magazine-tote-bag/5063320997608.html",
-      "gbpPrice": 199.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Embossed logo",
-        "Depth: 14cm",
-        "Width: 43cm",
-        "Height: 41cm"
-      ],
-      "longDescription": [
-        "Shell: 100% cow leather",
-        "Lining: 100% recycled cotton",
-        "Wipe clean only"
-      ],
-      "description": "Leather tote bag with slim adjustable straps and a soft shoulder guard. Internal slip pocket and lining.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W257XF-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320997608",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 199.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w257xf-5/1.jpg",
-        "/products/al-pdp/w257xf-5/2.jpg",
-        "/products/al-pdp/w257xf-5/3.jpg",
-        "/products/al-pdp/w257xf-5/4.jpg",
-        "/products/al-pdp/w257xf-5/5.jpg",
-        "/products/al-pdp/w257xf-5/6.jpg"
-      ]
-    },
-    {
-      "id": "W108XF-10299",
-      "sku": "W108XF-10299",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W108XF-10299",
-      "name": "Margo Double-Layered Wool-Blend Gloves",
-      "brand": "AllSaints",
-      "link": "/womenswear/margo-double-layered-wool-blend-gloves/5063975013609.html",
-      "gbpPrice": 49.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Width: 8cm",
-        "Length: 32cm"
-      ],
-      "longDescription": [
-        "35% wool (sheep) 35% recycled polyester, 30% polyamide",
-        "Dry clean only"
-      ],
-      "description": "Double-layered gloves knitted from a wool-blend. Ribbed finish and branded label.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Bottle Brown",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W108XF-10299.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W108XF-10299.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W108XF-10299.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975013609",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 49.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w108xf-10299/1.jpg",
-        "/products/al-pdp/w108xf-10299/2.jpg",
-        "/products/al-pdp/w108xf-10299/3.jpg"
       ]
     },
     {
@@ -5901,75 +5548,6 @@
       ]
     },
     {
-      "id": "W293XF-5",
-      "sku": "W293XF-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W293XF-5",
-      "name": "Lutece Leather Duffle Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/lutece-leather-duffle-bag/5063320997585.html",
-      "gbpPrice": 299.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Zip fastening",
-        "Depth: 25cm",
-        "Width: 58cm",
-        "Height: 25cm"
-      ],
-      "longDescription": [
-        "Shell: 100% cow leather",
-        "Lining: 100% recycled cotton",
-        "Wipe clean only"
-      ],
-      "description": "Duffle bag made from lightweight leather. Adjustable shoulder strap, zipped front pocket and subtle debossed logo.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W293XF-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320997585",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 299.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w293xf-5/1.jpg",
-        "/products/al-pdp/w293xf-5/2.jpg",
-        "/products/al-pdp/w293xf-5/3.jpg",
-        "/products/al-pdp/w293xf-5/4.jpg",
-        "/products/al-pdp/w293xf-5/5.jpg",
-        "/products/al-pdp/w293xf-5/6.jpg"
-      ]
-    },
-    {
       "id": "W276XF-5",
       "sku": "W276XF-5",
       "collections": [
@@ -6787,132 +6365,6 @@
         "/products/al-pdp/w289xf-4902/4.jpg",
         "/products/al-pdp/w289xf-4902/5.jpg",
         "/products/al-pdp/w289xf-4902/6.jpg"
-      ]
-    },
-    {
-      "id": "W323XF-60",
-      "sku": "W323XF-60",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-scarves"
-      ],
-      "leafId": "al-women-scarves",
-      "cgid": "21838",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W323XF-60",
-      "name": "Avalon Printed Square Silk Scarf",
-      "brand": "AllSaints",
-      "link": "/womenswear/avalon-printed-square-silk-scarf/5063975060689.html",
-      "gbpPrice": 79.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Length: 86.4cm",
-        "Width: 86.4cm"
-      ],
-      "longDescription": [
-        "100% silk",
-        "Dry clean only"
-      ],
-      "description": "Square scarf made from lightweight silk in a paisley print.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Chalk",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-60.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-60.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-60.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-60.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975060689",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 79.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w323xf-60/1.jpg",
-        "/products/al-pdp/w323xf-60/2.jpg",
-        "/products/al-pdp/w323xf-60/3.jpg",
-        "/products/al-pdp/w323xf-60/4.jpg"
-      ]
-    },
-    {
-      "id": "W323XF-5",
-      "sku": "W323XF-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-scarves"
-      ],
-      "leafId": "al-women-scarves",
-      "cgid": "21838",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W323XF-5",
-      "name": "Avalon Printed Square Silk Scarf",
-      "brand": "AllSaints",
-      "link": "/womenswear/avalon-printed-square-silk-scarf/5063975060696.html",
-      "gbpPrice": 79.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Length: 86.4cm",
-        "Width: 86.4cm"
-      ],
-      "longDescription": [
-        "100% silk",
-        "Dry clean only"
-      ],
-      "description": "Square scarf made from lightweight silk in a paisley print.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W323XF-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975060696",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 79.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w323xf-5/1.jpg",
-        "/products/al-pdp/w323xf-5/2.jpg",
-        "/products/al-pdp/w323xf-5/3.jpg",
-        "/products/al-pdp/w323xf-5/4.jpg"
       ]
     },
     {
@@ -7829,72 +7281,6 @@
         "/products/al-pdp/w710xd-5875/6.jpg",
         "/products/al-pdp/w710xd-5875/7.jpg",
         "/products/al-pdp/w710xd-5875/8.jpg"
-      ]
-    },
-    {
-      "id": "W475XE-399",
-      "sku": "W475XE-399",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W475XE-399",
-      "name": "Rosalie Leather Pouch",
-      "brand": "AllSaints",
-      "link": "/womenswear/rosalie-leather-pouch/5063320954960.html",
-      "gbpPrice": 99.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Make up bag",
-        "Lined",
-        "Depth: 7cm, Width: 24cm, Height: 10cm"
-      ],
-      "longDescription": [
-        "Shell: 100% cow leather",
-        "Lining: 100% recycled cotton",
-        "Wipe clean only"
-      ],
-      "description": "Crafted from our premium soft cow leather, the Rosalie pouch is shaped to a curved silhouette and accented by a silver-tone zipper.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black/silver",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W475XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W475XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W475XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W475XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W475XE-399.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320954960",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 99.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w475xe-399/1.jpg",
-        "/products/al-pdp/w475xe-399/2.jpg",
-        "/products/al-pdp/w475xe-399/3.jpg",
-        "/products/al-pdp/w475xe-399/4.jpg",
-        "/products/al-pdp/w475xe-399/5.jpg"
       ]
     },
     {
@@ -10385,136 +9771,6 @@
       ]
     },
     {
-      "id": "W273XF-4103",
-      "sku": "W273XF-4103",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W273XF-4103",
-      "name": "Joan Medium Leather Satchel",
-      "brand": "AllSaints",
-      "link": "/womenswear/joan-medium-leather-satchel/5063975069583.html",
-      "gbpPrice": 329.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Magnetic closure",
-        "Depth: 11cm",
-        "Width: 37cm",
-        "Height: 23cm",
-        "Max handle drop: 44cm, min handle drop: 19cm"
-      ],
-      "longDescription": [
-        "Body: 100% cow leather",
-        "Trim: 100% sheep leather",
-        "Wipe clean only"
-      ],
-      "description": "Relaxed satchel made from grained leather with a grab handle, adjustable shoulder strap and logo-stamped back slip pocket. Sam Browne studs at the front and side tabs.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Burgundy Red",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W273XF-4103.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975069583",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 329.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w273xf-4103/1.jpg",
-        "/products/al-pdp/w273xf-4103/2.jpg",
-        "/products/al-pdp/w273xf-4103/3.jpg",
-        "/products/al-pdp/w273xf-4103/4.jpg",
-        "/products/al-pdp/w273xf-4103/5.jpg",
-        "/products/al-pdp/w273xf-4103/6.jpg"
-      ]
-    },
-    {
-      "id": "W473XF-1321",
-      "sku": "W473XF-1321",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-jewellery"
-      ],
-      "leafId": "al-women-jewellery",
-      "cgid": "21848",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W473XF-1321",
-      "name": "Noir Tassel Necklace",
-      "brand": "AllSaints",
-      "link": "/womenswear/noir-tassel-necklace/5063975064533.html",
-      "gbpPrice": 89.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Length: 203.2cm",
-        "Width: 2mm"
-      ],
-      "longDescription": [
-        "Main: 60% brass, 36% glass, 3% stainless steel, 1% CZ stone"
-      ],
-      "description": "Open-ended necklace with chain tassels and beaded details.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Hematite Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W473XF-1321.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W473XF-1321.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W473XF-1321.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975064533",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 89.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w473xf-1321/1.jpg",
-        "/products/al-pdp/w473xf-1321/2.jpg",
-        "/products/al-pdp/w473xf-1321/3.jpg"
-      ]
-    },
-    {
       "id": "W035XF-386",
       "sku": "W035XF-386",
       "collections": [
@@ -10794,66 +10050,6 @@
         "/products/al-pdp/w002ad-5/3.jpg",
         "/products/al-pdp/w002ad-5/4.jpg",
         "/products/al-pdp/w002ad-5/5.jpg"
-      ]
-    },
-    {
-      "id": "W476XF-1321",
-      "sku": "W476XF-1321",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all",
-        "al-women-jewellery"
-      ],
-      "leafId": "al-women-jewellery",
-      "cgid": "21848",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W476XF-1321",
-      "name": "Noir Chain Earrings",
-      "brand": "AllSaints",
-      "link": "/womenswear/noir-chain-earrings/5063975064595.html",
-      "gbpPrice": 59.0,
-      "listGbpPrice": null,
-      "inStock": true,
-      "shortDescription": [
-        "Length: 15cm",
-        "Weight: 15g"
-      ],
-      "longDescription": [
-        "Main: 95% brass, 4% stainless steel, 1% CZ stone"
-      ],
-      "description": "Draped chain earrings with a French hook.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Hematite Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W476XF-1321.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W476XF-1321.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W476XF-1321.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975064595",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 59.0,
-          "listGbpPrice": null
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w476xf-1321/1.jpg",
-        "/products/al-pdp/w476xf-1321/2.jpg",
-        "/products/al-pdp/w476xf-1321/3.jpg"
       ]
     },
     {
@@ -13561,81 +12757,6 @@
       ]
     },
     {
-      "id": "W130XE-399",
-      "sku": "W130XE-399",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W130XE-399",
-      "name": "Jean Rey Leather Tote Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/jean-rey-leather-tote-bag/5063320982468.html",
-      "gbpPrice": 157.6,
-      "listGbpPrice": 329.0,
-      "inStock": true,
-      "shortDescription": [
-        "Zip closure",
-        "Embossed logo",
-        "Antique brass hardware",
-        "Zip pulls",
-        "Depth: 22cm",
-        "Height: 31cm"
-      ],
-      "longDescription": [
-        "Shell: 100% buffalo leather",
-        "Trim 1: 100% lamb leather",
-        "Trim 2: 100% cow leather",
-        "Lining: 100% organic cotton",
-        "Wipe clean only"
-      ],
-      "description": "Leather tote bag.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Black/silver",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%207%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W130XE-399.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320982468",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 157.6,
-          "listGbpPrice": 329.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w130xe-399/1.jpg",
-        "/products/al-pdp/w130xe-399/2.jpg",
-        "/products/al-pdp/w130xe-399/3.jpg",
-        "/products/al-pdp/w130xe-399/4.jpg",
-        "/products/al-pdp/w130xe-399/5.jpg",
-        "/products/al-pdp/w130xe-399/6.jpg",
-        "/products/al-pdp/w130xe-399/7.jpg"
-      ]
-    },
-    {
       "id": "W404XF-4072",
       "sku": "W404XF-4072",
       "collections": [
@@ -13844,218 +12965,6 @@
       ]
     },
     {
-      "id": "W256XF-10719",
-      "sku": "W256XF-10719",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W256XF-10719",
-      "name": "Siloh Oversized Leather Tote Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/siloh-oversized-leather-tote-bag/5063320997516.html",
-      "gbpPrice": 150.4,
-      "listGbpPrice": 269.0,
-      "inStock": true,
-      "shortDescription": [
-        "Depth: 28cm",
-        "Width: 61cm",
-        "Height: 42cm",
-        "Max handle drop: 46cm, Min handle drop: 23cm"
-      ],
-      "longDescription": [
-        "Shell: 100% cow leather",
-        "Lining: 100% recycled cotton",
-        "Wipe clean only"
-      ],
-      "description": "Oversized leather tote bag with adjustable straps, shoulder pad and cotton lining.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Dark Cherry Red",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W256XF-10719.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320997516",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 150.4,
-          "listGbpPrice": 269.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w256xf-10719/1.jpg",
-        "/products/al-pdp/w256xf-10719/2.jpg",
-        "/products/al-pdp/w256xf-10719/3.jpg",
-        "/products/al-pdp/w256xf-10719/4.jpg",
-        "/products/al-pdp/w256xf-10719/5.jpg",
-        "/products/al-pdp/w256xf-10719/6.jpg"
-      ]
-    },
-    {
-      "id": "W408XF-4072",
-      "sku": "W408XF-4072",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W408XF-4072",
-      "name": "Siloh Suede Magazine Tote Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/siloh-suede-magazine-tote-bag/5063975052066.html",
-      "gbpPrice": 111.2,
-      "listGbpPrice": 199.0,
-      "inStock": true,
-      "shortDescription": [
-        "Embossed logo",
-        "Depth: 14cm",
-        "Width: 43cm",
-        "Height: 41cm",
-        "Max handle drop: 40cm, min handle drop: 24cm"
-      ],
-      "longDescription": [
-        "Body: 100% cow suede",
-        "Trim 1: 100% sheep leather",
-        "Trim 2: 100% cow leather",
-        "Wipe clean only"
-      ],
-      "description": "Suede tote with leather adjustable straps and an internal slip pocket.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Dark Khaki Green",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W408XF-4072.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975052066",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 111.2,
-          "listGbpPrice": 199.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w408xf-4072/1.jpg",
-        "/products/al-pdp/w408xf-4072/2.jpg",
-        "/products/al-pdp/w408xf-4072/3.jpg",
-        "/products/al-pdp/w408xf-4072/4.jpg",
-        "/products/al-pdp/w408xf-4072/5.jpg",
-        "/products/al-pdp/w408xf-4072/6.jpg"
-      ]
-    },
-    {
-      "id": "W162XF-4103",
-      "sku": "W162XF-4103",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W162XF-4103",
-      "name": "Effie Large Leather Shoulder Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/effie-large-leather-shoulder-bag/5063320899834.html",
-      "gbpPrice": 128.0,
-      "listGbpPrice": 229.0,
-      "inStock": true,
-      "shortDescription": [
-        "Embossed branding"
-      ],
-      "longDescription": [
-        "Shell: 100% lamb leather",
-        "Trim: 100% cow leather",
-        "Lining: 100% organic cotton",
-        "Professional leather clean only"
-      ],
-      "description": "Large bag with knot detail.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Burgundy Red",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%207%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%208%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%209%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W162XF-4103.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320899834",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 128.0,
-          "listGbpPrice": 229.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w162xf-4103/1.jpg",
-        "/products/al-pdp/w162xf-4103/2.jpg",
-        "/products/al-pdp/w162xf-4103/3.jpg",
-        "/products/al-pdp/w162xf-4103/4.jpg",
-        "/products/al-pdp/w162xf-4103/5.jpg",
-        "/products/al-pdp/w162xf-4103/6.jpg",
-        "/products/al-pdp/w162xf-4103/7.jpg",
-        "/products/al-pdp/w162xf-4103/8.jpg"
-      ]
-    },
-    {
       "id": "W256XA-9283",
       "sku": "W256XA-9283",
       "collections": [
@@ -14116,72 +13025,6 @@
         "/products/al-pdp/w256xa-9283/2.jpg",
         "/products/al-pdp/w256xa-9283/3.jpg",
         "/products/al-pdp/w256xa-9283/4.jpg"
-      ]
-    },
-    {
-      "id": "W216XF-5955",
-      "sku": "W216XF-5955",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W216XF-5955",
-      "name": "Ursa Mini Suede Crossbody Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/ursa-mini-suede-crossbody-bag/5063320901063.html",
-      "gbpPrice": 139.2,
-      "listGbpPrice": 249.0,
-      "inStock": true,
-      "shortDescription": [
-        "Pockets",
-        "Signature hardware"
-      ],
-      "longDescription": [
-        "Body: 100% cow suede",
-        "Trim 1: 100% cow leather",
-        "Trim 2: 100% sheep leather",
-        "Wipe clean only"
-      ],
-      "description": "Slouchy suede crossbody bag.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Fango Brown",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W216XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W216XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W216XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W216XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W216XF-5955.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320901063",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 139.2,
-          "listGbpPrice": 249.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w216xf-5955/1.jpg",
-        "/products/al-pdp/w216xf-5955/2.jpg",
-        "/products/al-pdp/w216xf-5955/3.jpg",
-        "/products/al-pdp/w216xf-5955/4.jpg",
-        "/products/al-pdp/w216xf-5955/5.jpg"
       ]
     },
     {
@@ -14618,68 +13461,6 @@
       ]
     },
     {
-      "id": "W271XD-3486",
-      "sku": "W271XD-3486",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W271XD-3486",
-      "name": "Indy Skinny Silk Scarf",
-      "brand": "AllSaints",
-      "link": "/womenswear/indy-skinny-silk-scarf/5063320681071.html",
-      "gbpPrice": 31.2,
-      "listGbpPrice": 59.0,
-      "inStock": true,
-      "shortDescription": [
-        "Red check print",
-        "AllSaints printed logo",
-        "Length: 117cm",
-        "Width: 6cm"
-      ],
-      "longDescription": [
-        "100% silk",
-        "Hand wash only"
-      ],
-      "description": "Indy Skinny Silk Scarf",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black/red",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W271XD-3486.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W271XD-3486.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W271XD-3486.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320681071",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 31.2,
-          "listGbpPrice": 59.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w271xd-3486/1.jpg",
-        "/products/al-pdp/w271xd-3486/2.jpg",
-        "/products/al-pdp/w271xd-3486/3.jpg"
-      ]
-    },
-    {
       "id": "W327XF-3975",
       "sku": "W327XF-3975",
       "collections": [
@@ -15057,68 +13838,6 @@
       ]
     },
     {
-      "id": "W322XF-5",
-      "sku": "W322XF-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W322XF-5",
-      "name": "Effusion Printed Skinny Silk Scarf",
-      "brand": "AllSaints",
-      "link": "/womenswear/effusion-printed-skinny-silk-scarf/5063975010066.html",
-      "gbpPrice": 27.2,
-      "listGbpPrice": 49.0,
-      "inStock": true,
-      "shortDescription": [
-        "Width: 6cm",
-        "Length: 176cm"
-      ],
-      "longDescription": [
-        "100% silk",
-        "Dry clean only"
-      ],
-      "description": "Skinny scarf made from lightweight printed silk.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W322XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W322XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W322XF-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W322XF-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063975010066",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 27.2,
-          "listGbpPrice": 49.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w322xf-5/1.jpg",
-        "/products/al-pdp/w322xf-5/2.jpg",
-        "/products/al-pdp/w322xf-5/3.jpg",
-        "/products/al-pdp/w322xf-5/4.jpg"
-      ]
-    },
-    {
       "id": "W322XF-4063",
       "sku": "W322XF-4063",
       "collections": [
@@ -15320,281 +14039,6 @@
         "/products/al-pdp/w221xf-10578/4.jpg",
         "/products/al-pdp/w221xf-10578/5.jpg",
         "/products/al-pdp/w221xf-10578/6.jpg"
-      ]
-    },
-    {
-      "id": "W258XD-60",
-      "sku": "W258XD-60",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W258XD-60",
-      "name": "Zora Paisley Square Scarf",
-      "brand": "AllSaints",
-      "link": "/womenswear/zora-paisley-square-scarf/5063320670501.html",
-      "gbpPrice": 36.8,
-      "listGbpPrice": 69.0,
-      "inStock": true,
-      "shortDescription": [
-        "Paisley print",
-        "Length: 136cm",
-        "Width: 132cm"
-      ],
-      "longDescription": [
-        "100% modal",
-        "Hand wash only"
-      ],
-      "description": "Zora Paisley Square Scarf",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Chalk",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W258XD-60.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W258XD-60.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W258XD-60.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320670501",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 36.8,
-          "listGbpPrice": 69.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w258xd-60/1.jpg",
-        "/products/al-pdp/w258xd-60/2.jpg",
-        "/products/al-pdp/w258xd-60/3.jpg"
-      ]
-    },
-    {
-      "id": "W174XF-5955",
-      "sku": "W174XF-5955",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W174XF-5955",
-      "name": "Ursa Suede Satchel Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/ursa-suede-satchel-bag/5063320900134.html",
-      "gbpPrice": 184.0,
-      "listGbpPrice": 329.0,
-      "inStock": true,
-      "shortDescription": [
-        "Suede"
-      ],
-      "longDescription": [
-        "Body: 100% cow suede",
-        "Trim 1: 100% cow leather",
-        "Trim 2: 100% sheep leather",
-        "Wipe clean only"
-      ],
-      "description": "Suede satchel bag.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Fango Brown",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W174XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W174XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W174XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W174XF-5955.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W174XF-5955.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320900134",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 184.0,
-          "listGbpPrice": 329.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w174xf-5955/1.jpg",
-        "/products/al-pdp/w174xf-5955/2.jpg",
-        "/products/al-pdp/w174xf-5955/3.jpg",
-        "/products/al-pdp/w174xf-5955/4.jpg",
-        "/products/al-pdp/w174xf-5955/5.jpg"
-      ]
-    },
-    {
-      "id": "W710XD-399",
-      "sku": "W710XD-399",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W710XD-399",
-      "name": "Rosalie Arc Leather Crossbody Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/rosalie-arc-leather-crossbody-bag/5063320949140.html",
-      "gbpPrice": 88.8,
-      "listGbpPrice": 159.0,
-      "inStock": true,
-      "shortDescription": [
-        "Zip closure for ease of fastening",
-        "Adjustable strap (min length: 29cm / max length: 57cm) which can be worn as a shoulder or crossbody",
-        "Embossed logo for that signature AllSaints edge",
-        "Measurements: Depth: 95cm, Width: 23cm, Height: 13cm"
-      ],
-      "longDescription": [
-        "Shell: 100% cow leather",
-        "Trim: 100% cow leather",
-        "Lining: 100% recycled cotton",
-        "Wipe clean only"
-      ],
-      "description": "An arc shaped crossbody bag crafted from premium cow leather featuring a spacious body and an adjustable strap.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "China",
-      "color": "Black/silver",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%207%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%208%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%209%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W710XD-399.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320949140",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": true,
-          "gbpPrice": 88.8,
-          "listGbpPrice": 159.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w710xd-399/1.jpg",
-        "/products/al-pdp/w710xd-399/2.jpg",
-        "/products/al-pdp/w710xd-399/3.jpg",
-        "/products/al-pdp/w710xd-399/4.jpg",
-        "/products/al-pdp/w710xd-399/5.jpg",
-        "/products/al-pdp/w710xd-399/6.jpg",
-        "/products/al-pdp/w710xd-399/7.jpg",
-        "/products/al-pdp/w710xd-399/8.jpg"
-      ]
-    },
-    {
-      "id": "W546XD-5",
-      "sku": "W546XD-5",
-      "collections": [
-        "all-saints-accessories",
-        "al-women-accessories",
-        "al-women-acc-all"
-      ],
-      "leafId": "al-women-acc-all",
-      "cgid": "21533",
-      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W546XD-5",
-      "name": "Luna Leather Shoulder Bag",
-      "brand": "AllSaints",
-      "link": "/womenswear/luna-leather-shoulder-bag/5063320649538.html",
-      "gbpPrice": 88.8,
-      "listGbpPrice": 159.0,
-      "inStock": false,
-      "shortDescription": [
-        "Zip closure",
-        "Embossed logo",
-        "Twisted seam construction",
-        "Measurements: Height: 19cm, Width: 32cm, Depth: 12cm"
-      ],
-      "longDescription": [
-        "Shell: 100% lamb leather",
-        "Lining: 100% organic cotton contains",
-        "Professional leather clean only"
-      ],
-      "description": "An essential shape – this is the Luna Shoulder Bag. Crafted to a slouchy silhouette, it's finished with our logo embossed.",
-      "modelCopy": "",
-      "stylistsTips": "",
-      "notesFromAtelier": "",
-      "sizeChartId": "",
-      "sizeAndFit": "",
-      "sizeGuide": null,
-      "fabricAndCare": {
-        "fabricAndCareTitle": "Fabric & care",
-        "fabricAndCareCopy": "",
-        "fabricAndCareURL": ""
-      },
-      "originCountry": "India",
-      "color": "Black",
-      "imageUrls": [
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%206%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%207%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%208%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG",
-        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%209%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W546XD-5.json?_i=AG"
-      ],
-      "sizes": [
-        {
-          "id": "5063320649538",
-          "value": "One Size",
-          "displayValue": "One Size",
-          "inStock": false,
-          "gbpPrice": 88.8,
-          "listGbpPrice": 159.0
-        }
-      ],
-      "localImages": [
-        "/products/al-pdp/w546xd-5/1.jpg",
-        "/products/al-pdp/w546xd-5/2.jpg",
-        "/products/al-pdp/w546xd-5/3.jpg",
-        "/products/al-pdp/w546xd-5/4.jpg",
-        "/products/al-pdp/w546xd-5/5.jpg",
-        "/products/al-pdp/w546xd-5/6.jpg",
-        "/products/al-pdp/w546xd-5/7.jpg",
-        "/products/al-pdp/w546xd-5/8.jpg"
       ]
     },
     {
@@ -16461,6 +14905,255 @@
         "/products/al-pdp/w205xd-5875/4.jpg",
         "/products/al-pdp/w205xd-5875/5.jpg",
         "/products/al-pdp/w205xd-5875/6.jpg"
+      ]
+    },
+    {
+      "id": "W016AF-93",
+      "sku": "W016AF-93",
+      "collections": [
+        "all-saints-accessories",
+        "al-women-accessories",
+        "al-women-acc-all"
+      ],
+      "leafId": "al-women-acc-all",
+      "cgid": "21533",
+      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W016AF-93",
+      "name": "Naked Woods Unisex Fragrance, 10ml",
+      "brand": "AllSaints",
+      "link": "/womenswear/naked-woods-unisex-fragrance%2C-10ml/5063975139873.html",
+      "gbpPrice": 15.2,
+      "listGbpPrice": 19.0,
+      "inStock": true,
+      "shortDescription": [
+        "Top notes: Bergamot, Apple Leaves, Rhubarb",
+        "Mid notes: Geranium, Orris Accord, Pink Pepper",
+        "Dry notes: Clearwood®, Amber Woods, Skin Musk",
+        "10ml"
+      ],
+      "longDescription": [
+        "Ingredients: Alcohol denat., fragrance (parfum), water (aqua/eau), butyl methoxydibenzoylmethane, tetrahydroxypropyl ethylenediamine, citric acid, beta-caryophyllene, citral, citronellol, geraniol, geranyl acetate, limonene, linalool, linalyl acetate, pinene, pogostemon cablin oil, rose ketones, tetramethyl acetyloctahydronaphthalenes, vanillin, Red 4 (CI 14700), Yellow 5 (CI 19140), Ext. Violet 2 (CI 60730), Blue 1 (CI 42090)."
+      ],
+      "description": "A raw, magnetic fragrance that undresses the ordinary. Naked Woods opens with crisp bergamot and rhubarb, unfolding into a confident blend of geranium and orris, grounded by amber woods and skin musk. Unapologetic and unforgettable—this is AllSaints’ attitude bottled.",
+      "modelCopy": "",
+      "stylistsTips": "",
+      "notesFromAtelier": "",
+      "sizeChartId": "",
+      "sizeAndFit": "",
+      "sizeGuide": null,
+      "fabricAndCare": {
+        "fabricAndCareTitle": "Fabric & care",
+        "fabricAndCareCopy": "",
+        "fabricAndCareURL": ""
+      },
+      "originCountry": "Switzerland",
+      "color": "Gunmetal",
+      "imageUrls": [
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W016AF-93.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W016AF-93.json?_i=AG"
+      ],
+      "sizes": [
+        {
+          "id": "5063975139873",
+          "value": "One Size",
+          "displayValue": "One Size",
+          "inStock": true,
+          "gbpPrice": 15.2,
+          "listGbpPrice": 19.0
+        }
+      ],
+      "localImages": [
+        "/products/al-pdp/w016af-93/1.jpg",
+        "/products/al-pdp/w016af-93/2.jpg"
+      ]
+    },
+    {
+      "id": "W124XB-11003",
+      "sku": "W124XB-11003",
+      "collections": [
+        "all-saints-accessories",
+        "al-women-accessories",
+        "al-women-acc-all",
+        "al-women-jewellery"
+      ],
+      "leafId": "al-women-jewellery",
+      "cgid": "21848",
+      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W124XB-11003",
+      "name": "Cadence Two-Tone Bracelet",
+      "brand": "AllSaints",
+      "link": "/womenswear/cadence-two-tone-bracelet/5063975139668.html",
+      "gbpPrice": 76.0,
+      "listGbpPrice": 95.0,
+      "inStock": true,
+      "shortDescription": [
+        "Length: 20.95cm",
+        "Weight: 56.59g"
+      ],
+      "longDescription": [
+        "Main: 95% brass, 4% glass, 1% CZ stone"
+      ],
+      "description": "Gunmetal and silver-tone link bracelet with pavé crystal accents and lobster clasp fastening.",
+      "modelCopy": "",
+      "stylistsTips": "",
+      "notesFromAtelier": "",
+      "sizeChartId": "",
+      "sizeAndFit": "",
+      "sizeGuide": null,
+      "fabricAndCare": {
+        "fabricAndCareTitle": "Fabric & care",
+        "fabricAndCareCopy": "",
+        "fabricAndCareURL": ""
+      },
+      "originCountry": "China",
+      "color": "Shiny Hematite Mix",
+      "imageUrls": [
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W124XB-11003.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W124XB-11003.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W124XB-11003.json?_i=AG"
+      ],
+      "sizes": [
+        {
+          "id": "5063975139668",
+          "value": "One Size",
+          "displayValue": "One Size",
+          "inStock": true,
+          "gbpPrice": 76.0,
+          "listGbpPrice": 95.0
+        }
+      ],
+      "localImages": [
+        "/products/al-pdp/w124xb-11003/1.jpg",
+        "/products/al-pdp/w124xb-11003/2.jpg",
+        "/products/al-pdp/w124xb-11003/3.jpg"
+      ]
+    },
+    {
+      "id": "W010AF-5",
+      "sku": "W010AF-5",
+      "collections": [
+        "all-saints-accessories",
+        "al-women-accessories",
+        "al-women-acc-all"
+      ],
+      "leafId": "al-women-acc-all",
+      "cgid": "21533",
+      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W010AF-5",
+      "name": "Shoreditch Leather Unisex Fragrance, 10ml",
+      "brand": "AllSaints",
+      "link": "/womenswear/shoreditch-leather-unisex-fragrance%2C-10ml/5063975139941.html",
+      "gbpPrice": 15.2,
+      "listGbpPrice": 19.0,
+      "inStock": true,
+      "shortDescription": [
+        "Top notes: Elemi, fresh rosewater and saffron",
+        "Mid notes: leather accord, sheer jasmine and sandalwood",
+        "Dry notes: Haitian vetiver, patchouli essence and warm amber",
+        "10ml"
+      ],
+      "longDescription": [
+        "Ingredients / ingrédients: alcohol denat., fragrance (parfum), water (aqua/eau), tetramethyl acetyloctahydronaphthalenes, butyl methoxydibenzoylmethane, citric acid, tris(tetramethylhydroxypiperidinol) citrate, tetrahydroxypropyl ethylenediamine, beta-caryophyllene, isoeugenol, limonene, linalool, pinene, pogostemon cablin oil, rose ketones, terpineol, red 4 (ci 14700), yellow 5 (ci 19140), ext. violet 2 (ci 60730)"
+      ],
+      "description": "Shoreditch Leather captures the spirit of the iconic AllSaints leather jacket-cool, confident, and unapologetically rebellious. Fresh elemi and saffron create a suede-like texture over a leather accord and jasmine, drying down to vetiver, patchouli essence, and warm amber. Effortless. Defiant. East London to the core.",
+      "modelCopy": "",
+      "stylistsTips": "",
+      "notesFromAtelier": "",
+      "sizeChartId": "",
+      "sizeAndFit": "",
+      "sizeGuide": null,
+      "fabricAndCare": {
+        "fabricAndCareTitle": "Fabric & care",
+        "fabricAndCareCopy": "",
+        "fabricAndCareURL": ""
+      },
+      "originCountry": "Switzerland",
+      "color": "Black",
+      "imageUrls": [
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W010AF-5.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W010AF-5.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W010AF-5.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W010AF-5.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W010AF-5.json?_i=AG"
+      ],
+      "sizes": [
+        {
+          "id": "5063975139941",
+          "value": "One Size",
+          "displayValue": "One Size",
+          "inStock": true,
+          "gbpPrice": 15.2,
+          "listGbpPrice": 19.0
+        }
+      ],
+      "localImages": [
+        "/products/al-pdp/w010af-5/1.jpg",
+        "/products/al-pdp/w010af-5/2.jpg",
+        "/products/al-pdp/w010af-5/3.jpg",
+        "/products/al-pdp/w010af-5/4.jpg",
+        "/products/al-pdp/w010af-5/5.jpg"
+      ]
+    },
+    {
+      "id": "W019AF-10226",
+      "sku": "W019AF-10226",
+      "collections": [
+        "all-saints-accessories",
+        "al-women-accessories",
+        "al-women-acc-all"
+      ],
+      "leafId": "al-women-acc-all",
+      "cgid": "21533",
+      "url": "https://www.allsaints.com/on/demandware.store/Sites-allsaints-uk-Site/en_GB/Product-Show?pid=W019AF-10226",
+      "name": "Sacred Sands Unisex Fragrance, 10ml",
+      "brand": "AllSaints",
+      "link": "/womenswear/sacred-sands-unisex-fragrance%2C-10ml/5063975139972.html",
+      "gbpPrice": 15.2,
+      "listGbpPrice": 19.0,
+      "inStock": true,
+      "shortDescription": [
+        "Top notes: Italian Bergamot, Coastal Cypress, Caviar Smell-The-Taste™",
+        "Mid notes: Iris, Solar Blooms, Balsam Peru",
+        "Dry notes: Mineral Vanilla, Patchouli, Incense Milk, Sylvamber™",
+        "10ml"
+      ],
+      "longDescription": [
+        "Ingredients: Alcohol denat., fragrance (parfum), water (aqua/eau), ethylhexyl methoxycinnamate, butyl methoxydibenzoylmethane, ethylhexyl salicylate, tris (tetramethylhydroxypiperidinol) citrate, citric acid, tetrahydroxypropyl ethylenediamine, benzyl alcohol, benzyl benzoate, benzyl cinnamate, beta-caryophyllene, citral, Citrus aurantium bergamia peel oil, Citrus aurantium peel oil, Citrus limon peel oil, geranyl acetate, hydroxycitronellal, limonene, linalool, linalyl acetate, Myroxylon pereirae oil/extract, pinene, pogostemon cablin oil, terpinolene, tetramethyl acetyloctahydronaphthalenes, vanillin, Yellow 6 (CI 15985), Yellow 5 (CI 19140), Red 4 (CI 14700), Blue 1 (CI 42090)."
+      ],
+      "description": "Amber, vanilla eau de parfum.",
+      "modelCopy": "",
+      "stylistsTips": "",
+      "notesFromAtelier": "",
+      "sizeChartId": "",
+      "sizeAndFit": "",
+      "sizeGuide": null,
+      "fabricAndCare": {
+        "fabricAndCareTitle": "Fabric & care",
+        "fabricAndCareCopy": "",
+        "fabricAndCareURL": ""
+      },
+      "originCountry": "Switzerland",
+      "color": "Bronze Gold",
+      "imageUrls": [
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%201%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W019AF-10226.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%202%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W019AF-10226.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%203%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W019AF-10226.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%204%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W019AF-10226.json?_i=AG",
+        "https://media.i.allsaints.com/image/list/fn_select:jq:first%28.%5B%5D%7Cif%20has%28%22metadata%22%29%20then%20select%28any%28.metadata%5B%5D%3B%20.external_id%20%3D%3D%20%22sfcc_pdp_gallery_position_prod%22%20and%20.value%20%3D%3D%205%29%29%20else%20empty%20end%29/f_jpg,q_auto,dpr_auto/W019AF-10226.json?_i=AG"
+      ],
+      "sizes": [
+        {
+          "id": "5063975139972",
+          "value": "One Size",
+          "displayValue": "One Size",
+          "inStock": true,
+          "gbpPrice": 15.2,
+          "listGbpPrice": 19.0
+        }
+      ],
+      "localImages": [
+        "/products/al-pdp/w019af-10226/1.jpg",
+        "/products/al-pdp/w019af-10226/2.jpg",
+        "/products/al-pdp/w019af-10226/3.jpg",
+        "/products/al-pdp/w019af-10226/4.jpg",
+        "/products/al-pdp/w019af-10226/5.jpg"
       ]
     }
   ]
