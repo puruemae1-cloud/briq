@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -28,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pr_download_image import download_image  # noqa: E402
 from pr_sizes import (  # noqa: E402
     assert_no_mixed_rtw_sizes,
+    drop_conversion_letter_sizes,
     rtw_sizes,
     sizes_from_hit,
     sizes_from_pdp_html,
@@ -456,7 +458,7 @@ def main() -> None:
     s = session()
     s.get(HUB_URL, headers=headers_html(), impersonate="chrome124", timeout=90)
 
-    if args.refresh_seed or not SEED.exists():
+    if args.refresh_seed or os.environ.get("PR_REFRESH_SEED") == "1" or not SEED.exists():
         print("=== fetching hub seed (Algolia)", flush=True)
         hits = fetch_hub_hits(s)
         seeds = [hit_to_seed(h) for h in hits if h.get("objectID")]
@@ -663,6 +665,10 @@ def main() -> None:
         "count": len(merged),
         "products": merged,
     }
+    for product in merged:
+        sizes = product.get("sizes") or []
+        if sizes and isinstance(sizes[0], dict):
+            product["sizes"] = drop_conversion_letter_sizes(sizes)
     assert_no_mixed_rtw_sizes(merged, context="women's RTW scrape")
     OUT_RAW.write_text(json.dumps(payload, ensure_ascii=False, indent=2))
     PDP_CACHE.write_text(json.dumps(cache, ensure_ascii=False))

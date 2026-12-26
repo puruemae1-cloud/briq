@@ -119,7 +119,21 @@ def _in_stock_from_hit(hit: dict) -> set[str]:
     }
 
 
+def drop_conversion_letter_sizes(rows: list[dict]) -> list[dict]:
+    """Keep purchasable numeric sizes when conversion-chart letters were merged in."""
+    labels = size_labels(rows)
+    if not has_mixed_rtw_sizes(labels):
+        return rows
+    kept: list[dict] = []
+    for row in rows:
+        label = str(row.get("size") or row.get("label") or "").strip()
+        if label and not is_letter_size(label):
+            kept.append(row)
+    return kept
+
+
 def _guard_size_rows(rows: list[dict], *, context: str) -> list[dict]:
+    rows = drop_conversion_letter_sizes(rows)
     labels = size_labels(rows)
     if has_mixed_rtw_sizes(labels):
         raise MixedRtwSizesError(

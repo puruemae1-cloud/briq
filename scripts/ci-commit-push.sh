@@ -59,15 +59,15 @@ pull_rebase() {
   fi
 }
 
-for attempt in 1 2 3 4 5; do
-  pull_rebase || { sleep $((attempt * 15)); continue; }
+for attempt in 1 2 3 4 5 6 7 8 9 10 11 12; do
+  pull_rebase || { sleep $((attempt * 10)); continue; }
   if git push origin HEAD:main; then
     echo "Pushed catalogue changes to main."
     exit 0
   fi
   echo "Push attempt ${attempt} failed — rebasing and retrying…" >&2
-  sleep $((attempt * 15))
+  sleep $((attempt * 10))
 done
 
-echo "Push failed after 5 attempts." >&2
+echo "Push failed after 12 attempts." >&2
 exit 1

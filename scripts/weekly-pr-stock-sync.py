@@ -20,6 +20,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = ROOT / "src/data/pr/pr-catalog.json"
 
+STAGED_SCRIPTS = {
+    "scrape-pr-womens-rtw.py": 5,
+    "scrape-pr-mens-rtw.py": 5,
+    "scrape-pr-womens-shoes.py": 2,
+    "scrape-pr-mens-shoes.py": 2,
+    "scrape-pr-womens-slg.py": 2,
+    "scrape-pr-mens-slg.py": 2,
+}
+
 SCRIPTS = (
     "scrape-pr-handbags.py",
     "scrape-pr-mens-handbags.py",
@@ -42,12 +51,16 @@ SCRIPTS = (
 
 
 def run(script: str, env: dict[str, str]) -> None:
-    print(f"→ {script}", flush=True)
-    subprocess.check_call(
-        [sys.executable, "-u", str(ROOT / "scripts" / script)],
-        cwd=str(ROOT),
-        env=env,
-    )
+    stages = STAGED_SCRIPTS.get(script)
+    stage_list = range(1, stages + 1) if stages else [None]
+    for stage in stage_list:
+        cmd = [sys.executable, "-u", str(ROOT / "scripts" / script)]
+        if stage is not None:
+            cmd.extend(["--stage", str(stage), "--stages", str(stages)])
+            print(f"→ {script} stage {stage}/{stages}", flush=True)
+        else:
+            print(f"→ {script}", flush=True)
+        subprocess.check_call(cmd, cwd=str(ROOT), env=env)
 
 
 def stock_map(path: Path) -> dict[str, bool]:
@@ -95,6 +108,7 @@ def main() -> None:
     env["PR_REFRESH_STOCK"] = "1"
     env["PR_SKIP_NO_PRICE_UPDATE"] = "1"
     env["PR_STOCK_ONLY_FALLBACK"] = "1"
+    env["PR_REFRESH_SEED"] = "1"
     print(
         "PR_REFRESH_STOCK=1 PR_SKIP_NO_PRICE_UPDATE=1 "
         "(re-fetch PLP availability; skip no-price updates)",

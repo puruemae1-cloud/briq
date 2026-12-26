@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -500,7 +501,7 @@ def main() -> None:
     s = session()
     s.get(HUB_URL, headers=headers_html(), impersonate="chrome124", timeout=90)
 
-    if args.refresh_seed or not SEED.exists():
+    if args.refresh_seed or os.environ.get("PR_REFRESH_SEED") == "1" or not SEED.exists():
         print("=== fetching hub seed (Algolia)", flush=True)
         hits = fetch_hub_hits(s)
         seeds = [hit_to_seed(h) for h in hits if h.get("objectID")]

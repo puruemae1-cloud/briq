@@ -59,8 +59,13 @@ def fetch_shopify(session: cffi_requests.Session, source: str) -> dict:
     url = shopify_js_url(source)
     if not url:
         raise RuntimeError("no shopify url")
-    r = session.get(url, timeout=30)
-    if r.status_code == 404:
+    r = None
+    for attempt in range(5):
+        r = session.get(url, timeout=30)
+        if r.status_code != 429:
+            break
+        time.sleep(1.5 * (attempt + 1))
+    if r is None or r.status_code == 404:
         raise RuntimeError("http 404")
     if r.status_code != 200:
         raise RuntimeError(f"http {r.status_code}")
@@ -106,6 +111,30 @@ def moncler_urls(session: cffi_requests.Session) -> dict[str, str]:
     return found
 
 
+def moncler_codes(product: dict) -> list[str]:
+    codes: list[str] = []
+    src = product.get("sourceUrl") or ""
+    if "q=" in src:
+        codes.append(src.split("q=", 1)[1].split("&", 1)[0].upper())
+    for variant in product.get("variants") or []:
+        sku = str(variant.get("sku") or "").upper().rstrip("-")
+        stem = re.sub(r"UNI$", "", sku).rstrip("-")
+        if stem:
+            codes.append(stem)
+    code = str(product.get("productCode") or "").upper()
+    if code:
+        codes.append(code)
+        if not code.endswith("999"):
+            codes.append(code + "999")
+    seen: set[str] = set()
+    out: list[str] = []
+    for code in codes:
+        if code and code not in seen:
+            seen.add(code)
+            out.append(code)
+    return out
+
+
 def moncler_url_for(product: dict, urls: dict[str, str]) -> str | None:
     src = product.get("sourceUrl") or ""
     query = ""
@@ -127,7 +156,29 @@ def moncler_url_for(product: dict, urls: dict[str, str]) -> str | None:
         for key, url in urls.items():
             if key.startswith(code):
                 return url
+    # Season prefixes change. A unique name slug is safer than selling the row out.
+    slug = moncler_name_slug(product)
+    hits = [url for url in urls.values() if slug and slug in url.lower()]
+    colour = ""
+    variants = product.get("variants") or []
+    if variants:
+        colour = str(variants[0].get("colorKey") or "").strip().lower().replace(" ", "-")
+    if colour:
+        coloured = [url for url in hits if colour in url.lower()]
+        if len(coloured) == 1:
+            return coloured[0]
+    if len(hits) == 1:
+        return hits[0]
+    # Last try: Moncler redirects a still-live old code to the current PDP.
+    for code in moncler_codes(product):
+        return f"https://www.moncler.com/en-gb/product/{code}.html"
     return None
+
+
+def moncler_name_slug(product: dict) -> str:
+    pid = str(product.get("id") or "")
+    body = pid[3:] if pid.startswith("mc-") else pid
+    return re.sub(r"-[0-9a-z]{4,}$", "", body)
 
 
 def parse_schema_offer(html: str) -> tuple[float | None, bool | None]:
@@ -143,12 +194,34 @@ def parse_schema_offer(html: str) -> tuple[float | None, bool | None]:
     return gbp, stock
 
 
+def fetch_moncler(session: cffi_requests.Session, product: dict, url: str) -> dict:
+    r = session.get(url, timeout=35, headers={"Accept-Language": "en-GB,en;q=0.9"})
+    if r.status_code == 404:
+        raise RuntimeError("http 404")
+    if r.status_code != 200:
+        raise RuntimeError(f"http {r.status_code}")
+    final = r.url or url
+    slug = moncler_name_slug(product)
+    if not urlparse(final).path.lower().endswith(".html"):
+        raise RuntimeError("moncler unresolved")
+    if slug and slug not in final.lower():
+        # Old codes can redirect, but only onto this product's PDP.
+        raise RuntimeError("moncler unresolved")
+    return fetch_html_offer(session, final)
+
+
 def fetch_html_offer(session: cffi_requests.Session, url: str) -> dict:
     r = session.get(url, timeout=35, headers={"Accept-Language": "en-GB,en;q=0.9"})
     if r.status_code == 404:
         raise RuntimeError("http 404")
+    if r.status_code == 403 or "g-recaptcha" in r.text:
+        raise RuntimeError("http 403")
     if r.status_code != 200 or len(r.text) < 2000:
         raise RuntimeError(f"http {r.status_code}")
+    final = r.url or url
+    if "moncler.com" in final and not urlparse(final).path.lower().endswith(".html"):
+        # Homepage or category redirect is not proof the product is gone.
+        raise RuntimeError("moncler unresolved")
     gbp, stock = parse_schema_offer(r.text)
     variants = []
     # Hugo Boss / Office expose one schema offer per size when the markup includes sku.
@@ -427,6 +500,26 @@ def write_nq(products: list[dict], original: str) -> None:
     NQ_TS.write_text(text)
 
 
+def fetch_live(brand: str, session: cffi_requests.Session, product: dict, mc_urls: dict[str, str]) -> dict:
+    if brand in SHOPIFY:
+        return fetch_shopify(session, product.get("sourceUrl") or "")
+    if brand == "ba":
+        return fetch_barbour(session, product)
+    if brand == "fm":
+        return fetch_fortnum(session, product)
+    if brand == "mc":
+        url = moncler_url_for(product, mc_urls)
+        if not url:
+            raise RuntimeError("moncler unresolved")
+        return fetch_moncler(session, product, url)
+    if brand == "lv":
+        return fetch_lv(product)
+    url = product.get("sourceUrl") or ""
+    if not url:
+        raise RuntimeError("no-url")
+    return fetch_html_offer(session, url)
+
+
 def sync_brand(brand: str, *, limit: int, dry: bool) -> int:
     if brand == "nq":
         original = NQ_TS.read_text()
@@ -438,29 +531,24 @@ def sync_brand(brand: str, *, limit: int, dry: bool) -> int:
         original = ""
     targets = products[:limit] if limit else products
     session = session_for(brand)
+    if brand == "of":
+        probe = session.get("https://www.office.co.uk/", timeout=30)
+        if probe.status_code == 403 or "g-recaptcha" in probe.text:
+            print("of skipped: Office is showing a captcha wall; catalogue left unchanged", flush=True)
+            return 0
     mc_urls = moncler_urls(session) if brand == "mc" else {}
-    ok = fail = 0
+    ok = fail = gone = 0
     changed = 0
     for i, product in enumerate(targets, start=1):
         try:
-            if brand in SHOPIFY:
-                live = fetch_shopify(session, product.get("sourceUrl") or "")
-            elif brand == "ba":
-                live = fetch_barbour(session, product)
-            elif brand == "fm":
-                live = fetch_fortnum(session, product)
-            elif brand == "mc":
-                url = moncler_url_for(product, mc_urls)
-                if not url:
-                    raise RuntimeError("no moncler url")
-                live = fetch_html_offer(session, url)
-            elif brand == "lv":
-                live = fetch_lv(product)
-            else:
-                url = product.get("sourceUrl") or ""
-                if not url:
-                    raise RuntimeError("no-url")
-                live = fetch_html_offer(session, url)
+            try:
+                live = fetch_live(brand, session, product, mc_urls)
+            except Exception as first:
+                msg = f"{type(first).__name__}: {first}"
+                if not any(token in msg for token in ("Timeout", "timed out", "Connection reset", "http 429", "http 503")):
+                    raise
+                time.sleep(2)
+                live = fetch_live(brand, session, product, mc_urls)
             stats = apply_live(product, live)
             ok += 1
             if any(stats.values()):
@@ -471,16 +559,19 @@ def sync_brand(brand: str, *, limit: int, dry: bool) -> int:
                     flush=True,
                 )
         except Exception as exc:
-            fail += 1
             msg = f"{type(exc).__name__}: {exc}"
             print(f"FAIL {product.get('id')}: {msg}", flush=True)
             if "404" in msg:
+                # Delisted pages are a stock result, not an unresolved fetch failure.
                 mark_oos(product)
+                gone += 1
                 changed += 1
+            else:
+                fail += 1
         if i % 25 == 0 or i == len(targets):
-            print(f"{brand} … {i}/{len(targets)} ok={ok} fail={fail}", flush=True)
-        time.sleep(0.05)
-    print(f"{brand} done ok={ok} fail={fail} changed={changed}", flush=True)
+            print(f"{brand} … {i}/{len(targets)} ok={ok} fail={fail} gone={gone}", flush=True)
+        time.sleep(0.2 if brand in SHOPIFY else 0.05)
+    print(f"{brand} done ok={ok} fail={fail} gone={gone} changed={changed}", flush=True)
     if dry:
         return 0 if fail < max(3, len(targets) * 0.25) else 2
     if brand == "nq":
