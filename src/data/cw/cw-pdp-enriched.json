@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T14:25:02Z",
+  "scrapedAt": "2026-12-26T14:21:37Z",
   "products": {
     "C12-36AHC1-T00R0-B0R": {
       "sku": "C12-36AHC1-T00R0-B0R",
@@ -129,7 +129,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00R0-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Cherry%20Pop&pid=C12-36AHC1-T00R0-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -146,8 +146,8 @@
       "size": null,
       "colour": "Berry Burst",
       "strap": null,
-      "gbpPrice": 2350.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1645.0,
+      "gbpListPrice": 2350.0,
       "price": 3940000,
       "compareAtPrice": null,
       "shortDescriptionEn": "Take a trip back to the sweet summers of youth with the new Twelve (Ti) Pic’n’Mix. Six candy-coloured remixes of the Twelve (Ti), each with a crunchy, sugar-crystal dial that mimics the sherbet fountains and kola cubes of old. Powered by a COSC-certified automatic movement. Crafted in Grade 2 titanium that’s super-light and ultra strong. And with a 36mm, 12-sided case finished three ways. But with only 50 of each colour available, you’ll need to (sugar) rush to get yours.",
@@ -267,7 +267,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00P1-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Berry%20Burst&pid=C12-36AHC1-T00P1-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -284,8 +284,8 @@
       "size": null,
       "colour": "Apple Sour",
       "strap": null,
-      "gbpPrice": 2350.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1645.0,
+      "gbpListPrice": 2350.0,
       "price": 3940000,
       "compareAtPrice": null,
       "shortDescriptionEn": "Take a trip back to the sweet summers of youth with the new Twelve (Ti) Pic’n’Mix. Six candy-coloured remixes of the Twelve (Ti), each with a crunchy, sugar-crystal dial that mimics the sherbet fountains and kola cubes of old. Powered by a COSC-certified automatic movement. Crafted in Grade 2 titanium that’s super-light and ultra strong. And with a 36mm, 12-sided case finished three ways. But with only 50 of each colour available, you’ll need to (sugar) rush to get yours.",
@@ -405,7 +405,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00V1-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Apple%20Sour&pid=C12-36AHC1-T00V1-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -422,8 +422,8 @@
       "size": null,
       "colour": "Orange Fizz",
       "strap": null,
-      "gbpPrice": 2350.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1645.0,
+      "gbpListPrice": 2350.0,
       "price": 3940000,
       "compareAtPrice": null,
       "shortDescriptionEn": "Take a trip back to the sweet summers of youth with the new Twelve (Ti) Pic’n’Mix. Six candy-coloured remixes of the Twelve (Ti), each with a crunchy, sugar-crystal dial that mimics the sherbet fountains and kola cubes of old. Powered by a COSC-certified automatic movement. Crafted in Grade 2 titanium that’s super-light and ultra strong. And with a 36mm, 12-sided case finished three ways. But with only 50 of each colour available, you’ll need to (sugar) rush to get yours.",
@@ -543,7 +543,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00O0-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Orange%20Fizz&pid=C12-36AHC1-T00O0-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -685,11 +685,10 @@
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00B1-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Blue%20Sherbet&pid=C12-36AHC1-T00B1-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
-        "cw-clearance",
         "cw-integrated-sports",
         "cw-twelve"
       ],
-      "primaryCollection": "cw-clearance"
+      "primaryCollection": "cw-new-releases"
     },
     "C12-36AHC1-T00K0-B0R": {
       "sku": "C12-36AHC1-T00K0-B0R",
@@ -698,8 +697,8 @@
       "size": null,
       "colour": "Kola Krystals",
       "strap": null,
-      "gbpPrice": 2350.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1645.0,
+      "gbpListPrice": 2350.0,
       "price": 3940000,
       "compareAtPrice": null,
       "shortDescriptionEn": "Take a trip back to the sweet summers of youth with the new Twelve (Ti) Pic’n’Mix. Six candy-coloured remixes of the Twelve (Ti), each with a crunchy, sugar-crystal dial that mimics the sherbet fountains and kola cubes of old. Powered by a COSC-certified automatic movement. Crafted in Grade 2 titanium that’s super-light and ultra strong. And with a 36mm, 12-sided case finished three ways. But with only 50 of each colour available, you’ll need to (sugar) rush to get yours.",
@@ -819,7 +818,7 @@
       "strapVariants": [],
       "braceletResize": true,
       "braceletResizeFeeKrw": 20000,
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-%28ti%29-pic%27n%27mix/C1291.html?dwopt_C12-36AHC1-T00K0-B0R_braceletResizing=no-resize&dwvar_C1291_WDialBezelColour=Kola%20Krystals&pid=C12-36AHC1-T00K0-B0R&quantity=1",
       "collections": [
         "cw-new-releases",
@@ -14208,8 +14207,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-40ADA1-S00B1-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -14269,7 +14268,7 @@
           "size": "40mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Glacier%20Blue&dwvar_C1210_WSize=40mm&quantity=1",
       "derivedFrom": "C12-40ADA1-S00B1-B0",
       "collections": [
@@ -18702,11 +18701,10 @@
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-B0_braceletResizing=no-resize&dwvar_C6530_WStrapColourMaterialType=Bader%20Bracelet&pid=C65-38A3H3-S00K0-B0&quantity=1",
       "collections": [
         "cw-hidden-gems",
-        "cw-clearance",
         "cw-adventure-field",
         "cw-military"
       ],
-      "primaryCollection": "cw-clearance"
+      "primaryCollection": "cw-hidden-gems"
     },
     "N01-41APT0-T00B1-B0": {
       "nameEn": "C1 Bel Canto - Nearly New",
@@ -44291,8 +44289,8 @@
       "braceletResizeFeeKrw": 0,
       "sku": "C60-41A3H31S0BB0-B0",
       "strap": "Green Aquaflex Rubber",
-      "gbpPrice": 1220.0,
-      "gbpListPrice": null,
+      "gbpPrice": 976.0,
+      "gbpListPrice": 1220.0,
       "price": 1800000,
       "compareAtPrice": null,
       "images": [
@@ -44461,7 +44459,7 @@
           "size": "41mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-reef/C6044.html?dwvar_C6044_WDialBezelColour=Helio%20Blue&dwvar_C6044_WSize=41mm&quantity=1",
       "derivedFrom": "C60-41A3H31S0BB0-RV",
       "collections": [
@@ -45226,7 +45224,7 @@
           "size": "38mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-pro-300---bundle/C632.html?dwopt_C60-38ADA31S0KK1-HK_watchEngraving=no-watch-engraving&dwvar_C632_WDialBezelColour=Black&dwvar_C632_WSize=38mm&dwvar_C632_WStrapColourMaterialType=Black%20Hybrid%20Rubber&pid=C60-38ADA31S0KK1-HK&quantity=1",
       "derivedFrom": "C60-38ADA31S0KK1-RK",
       "collections": [
@@ -47217,8 +47215,8 @@
       "braceletResizeFeeKrw": 0,
       "sku": "C60-41A3H31S0WW0-B0",
       "strap": "Yellow Aquaflex Rubber",
-      "gbpPrice": 1220.0,
-      "gbpListPrice": null,
+      "gbpPrice": 976.0,
+      "gbpListPrice": 1220.0,
       "price": 1800000,
       "compareAtPrice": null,
       "images": [
@@ -47387,7 +47385,7 @@
           "size": "41mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-reef/C6044.html?dwvar_C6044_WDialBezelColour=Acro%20White&dwvar_C6044_WSize=41mm&quantity=1",
       "derivedFrom": "C60-41A3H31S0WW0-RY",
       "collections": [
@@ -49464,8 +49462,8 @@
       "braceletResizeFeeKrw": 0,
       "sku": "C60-41A3H31S0OO0-B0",
       "strap": "Yellow Aquaflex Rubber",
-      "gbpPrice": 1220.0,
-      "gbpListPrice": null,
+      "gbpPrice": 976.0,
+      "gbpListPrice": 1220.0,
       "price": 1800000,
       "compareAtPrice": null,
       "images": [
@@ -49634,7 +49632,7 @@
           "size": "41mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-reef/C6044.html?dwvar_C6044_WDialBezelColour=Tuba%20Orange&dwvar_C6044_WSize=41mm&quantity=1",
       "derivedFrom": "C60-41A3H31S0OO0-RY",
       "collections": [
@@ -50293,8 +50291,8 @@
       "braceletResizeFeeKrw": 0,
       "sku": "C60-41A3H31S0KK0-B0",
       "strap": "Yellow Aquaflex Rubber",
-      "gbpPrice": 1220.0,
-      "gbpListPrice": null,
+      "gbpPrice": 976.0,
+      "gbpListPrice": 1220.0,
       "price": 1800000,
       "compareAtPrice": null,
       "images": [
@@ -50463,7 +50461,7 @@
           "size": "41mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-reef/C6044.html?dwvar_C6044_WDialBezelColour=Galaxea%20Black&dwvar_C6044_WSize=41mm&quantity=1",
       "derivedFrom": "C60-41A3H31S0KK0-RY",
       "collections": [
@@ -65449,8 +65447,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-38ADA1-S00B0-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -65509,7 +65507,7 @@
           "size": "38mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Nordic%20Blue&dwvar_C1210_WSize=38mm&quantity=1",
       "derivedFrom": "C12-38ADA1-S00B0-B0",
       "collections": [
@@ -66207,8 +66205,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-40ADA1-S00W0-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -66268,7 +66266,7 @@
           "size": "40mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=White&dwvar_C1210_WSize=40mm&quantity=1",
       "derivedFrom": "C12-40ADA1-S00W0-B0",
       "collections": [
@@ -66396,8 +66394,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-36A3H1-S00B1-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -66434,7 +66432,7 @@
           "size": "36mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Glacier%20Blue&dwvar_C1210_WSize=36mm&quantity=1",
       "derivedFrom": "C12-36A3H1-S00B1-B0",
       "collections": [
@@ -66563,8 +66561,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-38ADA1-S00B1-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -66645,7 +66643,7 @@
           "size": "38mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Glacier%20Blue&dwvar_C1210_WSize=38mm&quantity=1",
       "derivedFrom": "C12-38ADA1-S00B1-B0",
       "collections": [
@@ -66953,8 +66951,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-40ADA1-S00B0-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -66991,7 +66989,7 @@
           "size": "40mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Nordic%20Blue&dwvar_C1210_WSize=40mm&quantity=1",
       "derivedFrom": "C12-40ADA1-S00B0-B0",
       "collections": [
@@ -67120,8 +67118,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-38ADA1-S00W0-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -67202,7 +67200,7 @@
           "size": "38mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=White&dwvar_C1210_WSize=38mm&quantity=1",
       "derivedFrom": "C12-38ADA1-S00W0-B0",
       "collections": [
@@ -67330,8 +67328,8 @@
       "braceletResizeFeeKrw": 20000,
       "sku": "C12-36A3H1-S00B0-B0",
       "strap": "Steel Bracelet",
-      "gbpPrice": 1495.0,
-      "gbpListPrice": null,
+      "gbpPrice": 1196.0,
+      "gbpListPrice": 1495.0,
       "price": 2150000,
       "compareAtPrice": null,
       "images": [
@@ -67368,7 +67366,7 @@
           "size": "36mm"
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve/C1210.html?dwvar_C1210_WDialBezelColour=Nordic%20Blue&dwvar_C1210_WSize=36mm&quantity=1",
       "derivedFrom": "C12-36A3H1-S00B0-B0",
       "collections": [
@@ -68303,10 +68301,9 @@
       "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c65-cranwell-series-2/C6531.html?dwopt_C65-38A3H3-S00K1-VC_watchEngraving=no-watch-engraving&dwvar_C6531_WStrapColourMaterialType=Camel%20Vintage%20Oak%20Leather&pid=C65-38A3H3-S00K1-VC&quantity=1",
       "collections": [
-        "cw-clearance",
         "cw-adventure-field"
       ],
-      "primaryCollection": "cw-clearance"
+      "primaryCollection": "cw-adventure-field"
     },
     "C65-38A3H4-S00B0-B0": {
       "nameEn": "C65 Dune Aeolian",
@@ -70552,10 +70549,9 @@
       "sourceUrl": "https://www.christopherward.com/c65-cranwell-series-2/C6531.html?dwopt_C65-38A3H3-S00K1-B0_braceletResizing=no-resize&dwvar_C6531_WStrapColourMaterialType=Bader%20Bracelet&pid=C65-38A3H3-S00K1-B0&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K1-VC",
       "collections": [
-        "cw-clearance",
         "cw-military"
       ],
-      "primaryCollection": "cw-clearance",
+      "primaryCollection": "cw-military",
       "seedSku": "C65-38A3H3-S00K1-B0"
     },
     "C63-42AGM4-S00K0-B0": {
@@ -81134,10 +81130,9 @@
       "sourceUrl": "https://www.christopherward.com/c60-trident-pro-300---bundle/C632.html?dwopt_C60-40ADA31S0KK1-HK_watchEngraving=no-watch-engraving&dwvar_C632_WDialBezelColour=Black&dwvar_C632_WSize=40mm&dwvar_C632_WStrapColourMaterialType=Black%20Hybrid%20Rubber&pid=C60-40ADA31S0KK1-HK&quantity=1",
       "derivedFrom": "C60-40ADA31S0KK1-RK",
       "collections": [
-        "cw-clearance",
         "cw-trident"
       ],
-      "primaryCollection": "cw-clearance",
+      "primaryCollection": "cw-trident",
       "seedSku": "C60-42ADA31S0KK1-HK"
     },
     "C63-36AGM4-S00K0-B1": {
@@ -81798,7 +81793,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-660/C1266.html?dwopt_C12-38H2H1-SK0K0-RK_watchEngraving=no-watch-engraving&dwvar_C1266_WDialBezelColour=BLK&dwvar_C1266_WStrapColourMaterialType=Black%20Rubber&pid=C12-38H2H1-SK0K0-RK&quantity=1",
       "derivedFrom": "C12-38H2H1-SK0K0-B0",
       "collections": [
@@ -82265,10 +82260,9 @@
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-VC_watchEngraving=no-watch-engraving&dwvar_C6530_WStrapColourMaterialType=Camel%20Vintage%20Oak%20Leather&pid=C65-38A3H3-S00K0-VC&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K0-B0",
       "collections": [
-        "cw-clearance",
         "cw-atelier"
       ],
-      "primaryCollection": "cw-clearance",
+      "primaryCollection": "cw-atelier",
       "seedSku": "C65-38A3H3-S00K0-VC"
     },
     "C63-36AGM4-S00V0-B0": {
@@ -86747,7 +86741,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-660/C1266.html?dwopt_C12-38H2H1-S00W0-RK_watchEngraving=no-watch-engraving&dwvar_C1266_WDialBezelColour=WHT&dwvar_C1266_WStrapColourMaterialType=Black%20Rubber&pid=C12-38H2H1-S00W0-RK&quantity=1",
       "derivedFrom": "C12-38H2H1-S00W0-B0",
       "collections": [
@@ -90262,7 +90256,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-660/C1266.html?dwopt_C12-38H2H1-S00B0-RK_watchEngraving=no-watch-engraving&dwvar_C1266_WDialBezelColour=BLU&dwvar_C1266_WStrapColourMaterialType=Black%20Rubber&pid=C12-38H2H1-S00B0-RK&quantity=1",
       "derivedFrom": "C12-38H2H1-S00B0-B0",
       "collections": [
@@ -91962,7 +91956,7 @@
           "size": null
         }
       ],
-      "inStock": true,
+      "inStock": false,
       "sourceUrl": "https://www.christopherward.com/the-twelve-660/C1266.html?dwopt_C12-38H2H1-S00V0-RK_watchEngraving=no-watch-engraving&dwvar_C1266_WDialBezelColour=GRN&dwvar_C1266_WStrapColourMaterialType=Black%20Rubber&pid=C12-38H2H1-S00V0-RK&quantity=1",
       "derivedFrom": "C12-38H2H1-S00V0-B0",
       "collections": [
@@ -97905,10 +97899,9 @@
       "sourceUrl": "https://www.christopherward.com/c65-sandhurst-series-2/C6530.html?dwopt_C65-38A3H3-S00K0-WC_watchEngraving=no-watch-engraving&dwvar_C6530_WStrapColourMaterialType=Camel%20Canvas%20Webbing&pid=C65-38A3H3-S00K0-WC&quantity=1",
       "derivedFrom": "C65-38A3H3-S00K0-B0",
       "collections": [
-        "cw-clearance",
         "cw-atelier"
       ],
-      "primaryCollection": "cw-clearance",
+      "primaryCollection": "cw-atelier",
       "seedSku": "C65-38A3H3-S00K0-WC"
     },
     "C63-39QCC3-S00K0-B1": {
@@ -100608,10 +100601,9 @@
       "inStock": false,
       "sourceUrl": "https://www.christopherward.com/c60-trident-pro-300---bundle/C632.html?dwopt_C60-42ADA31S0KW1-HK_watchEngraving=no-watch-engraving&dwvar_C632_WDialBezelColour=White%2FBlack&dwvar_C632_WSize=42mm&dwvar_C632_WStrapColourMaterialType=Black%20Hybrid%20Rubber&pid=C60-42ADA31S0KW1-HK&quantity=1",
       "collections": [
-        "cw-clearance",
         "cw-trident"
       ],
-      "primaryCollection": "cw-clearance"
+      "primaryCollection": "cw-trident"
     },
     "C65-38A3H4-S00V0-VC": {
       "nameEn": "C65 Dune Aeolian",
@@ -117881,7 +117873,7 @@
         "/products/cw-pdp/c60-38ada31s0bb1-hbo/7.jpg"
       ],
       "nameEn": "C60 Trident Pro 300",
-      "inStock": true,
+      "inStock": false,
       "gbpPrice": 1095.0,
       "collections": [
         "cw-clearance"
