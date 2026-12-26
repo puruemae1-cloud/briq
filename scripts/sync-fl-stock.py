@@ -10,8 +10,14 @@ variant payloads (`isOnStock` + `size` + `sku`), then updates:
 Also adds missing in-stock sizes (cloned from a sibling variant) so sizes
 that returned to Flannels stock become buyable on Briq again.
 
-Price comes from the PDP `data-testvalue` (pence). When GBP changes, KRW is
-scaled from the catalogue's existing GBP→KRW ratio so the brand formula stays.
+Price comes from the PDP buy-zone selling price (`data-testvalue`, pence), not
+related-product tiles or the ticket price. When GBP changes, KRW is scaled from
+the catalogue's existing GBP→KRW ratio so the brand formula stays.
+
+A 200 response is not enough: Flannels redirects delisted slugs to the brand
+page. Those, HTTP 404s, and colourways whose SKUs are no longer on the PDP are
+marked sold out. Size rows are kept only when the Flannels SKU starts with the
+product colour code, so another colourway cannot be copied onto this product.
 
   python3 scripts/sync-fl-stock.py
   python3 scripts/sync-fl-stock.py --limit 20
@@ -45,7 +51,9 @@ SIZE_PAIR_RE = re.compile(
 SIZE_LOOSE_RE = re.compile(
     r'\\"isOnStock\\":(true|false).{0,120}?\\"size\\":\\"([^\\"]+)\\".{0,60}?\\"sku\\":\\"([^\\"]+)\\"'
 )
-PRICE_RE = re.compile(r'data-testid="price"[^>]*data-testvalue="(\d+)"')
+PRICE_RE = re.compile(
+    r'buyZoneVariant"[^>]*data-testid="price"[^>]*data-testvalue="(\d+)"'
+)
 
 
 def normalize_size(label: str | None) -> str:
@@ -123,11 +131,17 @@ def parse_gbp(html: str) -> float | None:
     found = PRICE_RE.findall(html)
     if not found:
         return None
-    # data-testvalue is integer pence.
+    # First buy-zone value is the selling price; the next is usually the ticket.
     pence = int(found[0])
     if pence <= 0:
         return None
     return round(pence / 100.0, 2)
+
+
+def style_code_from_url(url: str) -> str | None:
+    path = urlparse(url).path.rstrip("/")
+    m = re.search(r"-(\d{6,})$", path)
+    return m.group(1) if m else None
 
 
 def apply_gbp(product: dict, gbp: float) -> bool:
@@ -145,7 +159,11 @@ def apply_gbp(product: dict, gbp: float) -> bool:
     return True
 
 
-def fetch_sizes(session: cffi_requests.Session, url: str) -> tuple[list[tuple[bool, str, str]], float | None]:
+def fetch_sizes(
+    session: cffi_requests.Session,
+    url: str,
+    colcode: str | None = None,
+) -> tuple[list[tuple[bool, str, str]], float | None]:
     r = session.get(
         url,
         timeout=TIMEOUT,
@@ -157,7 +175,13 @@ def fetch_sizes(session: cffi_requests.Session, url: str) -> tuple[list[tuple[bo
     )
     if r.status_code != 200:
         raise RuntimeError(f"http {r.status_code}")
+    final = r.url or url
+    style = style_code_from_url(url)
+    if style and style not in urlparse(final).path:
+        raise RuntimeError("redirected")
     t = r.text
+    if "buyZoneVariant" not in t:
+        raise RuntimeError("not a pdp")
     pairs = SIZE_PAIR_RE.findall(t)
     if not pairs:
         pairs = SIZE_LOOSE_RE.findall(t)
@@ -166,8 +190,15 @@ def fetch_sizes(session: cffi_requests.Session, url: str) -> tuple[list[tuple[bo
     for stock, size, sku in pairs:
         if sku in seen:
             continue
+        if colcode and not str(sku).startswith(colcode):
+            continue
         seen.add(sku)
         out.append((stock == "true", size, sku))
+    if colcode and not out:
+        # Style page can stay live after this colourway is removed.
+        raise RuntimeError("colourway gone")
+    if not out:
+        raise RuntimeError("no sizes")
     return out, parse_gbp(t)
 
 
@@ -320,7 +351,7 @@ def main() -> int:
     session.get("https://www.flannels.com/", timeout=TIMEOUT)
 
     by_id = {p["id"]: p for p in products}
-    ok = fail = 0
+    ok = fail = gone = 0
     totals = {
         "flipped_true": 0,
         "flipped_false": 0,
@@ -338,13 +369,17 @@ def main() -> int:
         url = pdp_url(p)
         if not url:
             return p["id"], None, "no-url"
+        colcode = colcode_from_product(p)
         last = ""
         for attempt in range(3):
             try:
-                live = fetch_sizes(session, url)
+                live = fetch_sizes(session, url, colcode)
                 return p["id"], live, "ok"
             except Exception as e:
                 last = f"{type(e).__name__}: {e}"
+                # Delistings are stable; retrying them only burns the job budget.
+                if any(token in last for token in ("http 404", "redirected", "colourway gone", "not a pdp", "no-url")):
+                    return p["id"], None, last
                 time.sleep(0.6 * (attempt + 1))
         return p["id"], None, last
 
@@ -359,12 +394,17 @@ def main() -> int:
             if isinstance(live, tuple):
                 live, gbp = live
             if live is None:
-                fail += 1
-                print(f"FAIL {pid}: {msg}", flush=True)
-                # Delisted / 404 on Flannels → sell out every size on Briq
-                if "404" in msg or msg == "no-url":
+                gone_miss = any(
+                    token in msg
+                    for token in ("http 404", "redirected", "colourway gone", "not a pdp", "no-url")
+                )
+                if gone_miss:
+                    gone += 1
                     mark_all_oos(p)
-                    print(f"OOS {pid}: marked sold out after Flannels miss", flush=True)
+                    print(f"OOS {pid}: marked sold out after Flannels miss ({msg})", flush=True)
+                else:
+                    fail += 1
+                    print(f"FAIL {pid}: {msg}", flush=True)
             else:
                 ok += 1
                 if not live:
@@ -382,21 +422,22 @@ def main() -> int:
                         flush=True,
                     )
             if done % 25 == 0 or done == len(targets):
-                print(f"… {done}/{len(targets)} ok={ok} fail={fail}", flush=True)
+                print(f"… {done}/{len(targets)} ok={ok} fail={fail} gone={gone}", flush=True)
 
     print(
-        f"done ok={ok} fail={fail} matched={totals['matched']} "
+        f"done ok={ok} fail={fail} gone={gone} matched={totals['matched']} "
         f"buyable={totals['flipped_true']} oos={totals['flipped_false']} "
         f"added={totals['added']} empty_live={totals['empty_live']}",
         flush=True,
     )
+    unresolved_limit = max(5, int(len(targets) * 0.1))
     if args.dry_run:
         print("dry-run — catalog not written", flush=True)
-        return 0 if fail == 0 else 2
+        return 0 if fail < unresolved_limit else 2
 
     CATALOG.write_text(json.dumps(products, ensure_ascii=False, indent=2) + "\n")
     print(f"wrote {CATALOG}", flush=True)
-    return 0 if fail < max(5, len(targets) * 0.1) else 2
+    return 0 if fail < unresolved_limit else 2
 
 
 if __name__ == "__main__":
