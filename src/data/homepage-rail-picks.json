@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T06:46:20Z",
+  "generatedAt": "2026-12-26T06:40:11Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-barbour-13975235475",
-        "bo-barbour-13975235474",
-        "bo-prada-13975235473",
-        "bo-barbour-13975235472"
+        "bo-barbour-13976984025",
+        "bo-barbour-13976984024",
+        "bo-burberry-13976984023",
+        "bo-burberry-13976984022"
       ],
       "brands": [
         "바버",
         "바버",
-        "prada",
-        "바버"
+        "burberry",
+        "burberry"
       ]
     },
     "watches": {
@@ -32,10 +32,10 @@
     },
     "bags": {
       "productIds": [
-        "mb-xl-delilah",
-        "mb-woven-tote",
-        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
-        "mb-tree-tote-raffia"
+        "mb-pencil-case",
+        "mb-mini-soft-bayswater",
+        "mb-mini-islington-bucket",
+        "mb-lily-chain-tote"
       ],
       "brands": [
         "mulberry",
@@ -46,16 +46,16 @@
     },
     "shoes": {
       "productIds": [
-        "of-5235951938",
-        "of-5235946304",
-        "of-5655753154",
-        "of-5656152721"
+        "vw-sale-7101007nm-l00fc-off-black",
+        "vw-sale-72030047u-l00dy-brown",
+        "vw-sale-72050015u-c0092-black-white",
+        "vw-sale-72050015u-c0093-black"
       ],
       "brands": [
-        "팀버랜드",
-        "팀버랜드",
-        "닥터마틴",
-        "닥터마틴"
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood",
+        "vivienne-westwood"
       ]
     },
     "accessories": {
@@ -88,6 +88,10 @@
     }
   },
   "brands": {
+    "burberry": [
+      "luxury",
+      "luxury"
+    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -106,21 +110,15 @@
       "bags",
       "bags"
     ],
-    "prada": [
-      "luxury"
-    ],
-    "닥터마틴": [
+    "vivienne-westwood": [
+      "shoes",
+      "shoes",
       "shoes",
       "shoes"
     ],
     "바버": [
       "luxury",
-      "luxury",
       "luxury"
-    ],
-    "팀버랜드": [
-      "shoes",
-      "shoes"
     ],
     "포트넘-앤-메이슨": [
       "accessories",
