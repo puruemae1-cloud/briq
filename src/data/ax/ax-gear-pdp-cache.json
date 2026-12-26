@@ -51,6 +51,15 @@
         "gbpListPrice": 55
       },
       {
+        "variantSku": "X000010185010",
+        "color": "24K Black",
+        "size": "SM",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 55,
+        "gbpListPrice": 55
+      },
+      {
         "variantSku": "X000010185016",
         "color": "Sea Salt / Bracken",
         "size": "SM",
@@ -81,15 +90,6 @@
         "variantSku": "X000010185017",
         "color": "Sea Salt / Bracken",
         "size": "LXL",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 55,
-        "gbpListPrice": 55
-      },
-      {
-        "variantSku": "X000010185010",
-        "color": "24K Black",
-        "size": "SM",
         "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 55,
@@ -177,8 +177,8 @@
         "variantSku": "X000010184006",
         "color": "Lt Renegade / Renegade",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -775,8 +775,8 @@
         "variantSku": "X000010468008",
         "color": "White",
         "size": "XL",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 23,
         "gbpListPrice": 23
       },
@@ -811,8 +811,8 @@
         "variantSku": "X000010468007",
         "color": "White",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 23,
         "gbpListPrice": 23
       },
@@ -829,7 +829,7 @@
         "variantSku": "X000010468005",
         "color": "White",
         "size": "S",
-        "stockStatus": "LowStock",
+        "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 23,
         "gbpListPrice": 23
@@ -958,8 +958,8 @@
         "variantSku": "X000006756038",
         "color": "Blurple / Kasumi",
         "size": "NA",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -967,8 +967,8 @@
         "variantSku": "X000006756043",
         "color": "Sea Salt / Kasumi",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -1003,8 +1003,8 @@
         "variantSku": "X000006756029",
         "color": "24K Black",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -1412,7 +1412,7 @@
         "variantSku": "X000010465005",
         "color": "White",
         "size": "S",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 20,
         "gbpListPrice": 20
@@ -2367,8 +2367,8 @@
         "variantSku": "X000010464009",
         "color": "White",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2376,8 +2376,8 @@
         "variantSku": "X000010464004",
         "color": "Black",
         "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2412,8 +2412,8 @@
         "variantSku": "X000010464001",
         "color": "Black",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2421,8 +2421,8 @@
         "variantSku": "X000010464013",
         "color": "Kasumi",
         "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2430,8 +2430,8 @@
         "variantSku": "X000010464003",
         "color": "Black",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2439,8 +2439,8 @@
         "variantSku": "X000010464014",
         "color": "Kasumi",
         "size": "M",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2475,8 +2475,8 @@
         "variantSku": "X000010464002",
         "color": "Black",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 25,
         "gbpListPrice": 25
       },
@@ -2654,8 +2654,8 @@
         "variantSku": "X000009934029",
         "color": "Dk Stratus",
         "size": "XXL",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -2735,8 +2735,8 @@
         "variantSku": "X000009934016",
         "color": "Black",
         "size": "XXS",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -2753,8 +2753,8 @@
         "variantSku": "X000009934022",
         "color": "Black",
         "size": "XXL",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -2917,8 +2917,8 @@
         "variantSku": "X000009491027",
         "color": "Mongoose / Black",
         "size": "LXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -2944,8 +2944,8 @@
         "variantSku": "X000009491004",
         "color": "Black / Arctic Silk",
         "size": "SM",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -3099,8 +3099,8 @@
         "variantSku": "X000010462005",
         "color": "White",
         "size": "S",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 22,
         "gbpListPrice": 22
       },
@@ -3108,7 +3108,7 @@
         "variantSku": "X000010462004",
         "color": "Black",
         "size": "XL",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 22,
         "gbpListPrice": 22
@@ -3218,8 +3218,8 @@
         "variantSku": "X000010461004",
         "color": "Black/Graphite",
         "size": "XL",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3227,8 +3227,8 @@
         "variantSku": "X000010461010",
         "color": "White / Black",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3263,8 +3263,8 @@
         "variantSku": "X000010461003",
         "color": "Black/Graphite",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3290,8 +3290,8 @@
         "variantSku": "X000010461002",
         "color": "Black/Graphite",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3535,7 +3535,7 @@
         "variantSku": "X000010463006",
         "color": "White/Pearl Gray",
         "size": "M",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 27,
         "gbpListPrice": 27
@@ -3607,8 +3607,8 @@
         "variantSku": "X000010463005",
         "color": "White/Pearl Gray",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3625,8 +3625,8 @@
         "variantSku": "X000010463018",
         "color": "Larch",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 27,
         "gbpListPrice": 27
       },
@@ -3725,8 +3725,8 @@
         "variantSku": "X000007284002",
         "color": "Black",
         "size": "LXL",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 40,
         "gbpListPrice": 40
       },
@@ -3734,8 +3734,8 @@
         "variantSku": "X000007284021",
         "color": "Dark Jade",
         "size": "SM",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 40,
         "gbpListPrice": 40
       },
@@ -3890,8 +3890,8 @@
         "variantSku": "X000009935022",
         "color": "Black",
         "size": "XXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -4124,8 +4124,8 @@
         "variantSku": "X000007397003",
         "color": "Black",
         "size": "LXL",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 32,
         "gbpListPrice": 32
       },
@@ -4558,8 +4558,8 @@
         "variantSku": "X000009937010",
         "color": "Blurple / Violectric",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -4882,8 +4882,8 @@
         "variantSku": "X000006583002",
         "color": "Black",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -4891,8 +4891,8 @@
         "variantSku": "X000006583005",
         "color": "Black",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -4900,8 +4900,8 @@
         "variantSku": "X000006583004",
         "color": "Black",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -5325,10 +5325,10 @@
       "Bracken",
       "Night Shade",
       "Dark Jade",
+      "24K Black",
       "Kasumi",
       "Nucleus",
-      "Renegade",
-      "24K Black"
+      "Renegade"
     ],
     "sizes": [
       "NA"
@@ -5379,6 +5379,18 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Dark-Jade-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Dark-Jade-Detail-1.jpg"
       ],
+      "24K Black": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Internal-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Detail-1.jpg"
+      ],
       "Kasumi": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Kasumi-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Kasumi-Back.jpg",
@@ -5412,18 +5424,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-Renegade-Detail-1.jpg"
-      ],
-      "24K Black": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Internal-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000008973-Mantis-2-Waist-Pack-24K-Black-Detail-1.jpg"
       ]
     },
     "variants": [
@@ -5464,6 +5464,15 @@
         "gbpListPrice": 45
       },
       {
+        "variantSku": "X000008973033",
+        "color": "24K Black",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 45,
+        "gbpListPrice": 45
+      },
+      {
         "variantSku": "X000008973044",
         "color": "Kasumi",
         "size": "NA",
@@ -5484,15 +5493,6 @@
       {
         "variantSku": "X000008973049",
         "color": "Renegade",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 45,
-        "gbpListPrice": 45
-      },
-      {
-        "variantSku": "X000008973033",
-        "color": "24K Black",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5569,10 +5569,10 @@
     "gbpListPrice": 120,
     "colours": [
       "Renegade",
-      "Black",
       "Arctic Silk",
-      "Bracken",
       "Dark Jade",
+      "Black",
+      "Bracken",
       "Kasumi / Blurple"
     ],
     "sizes": [
@@ -5591,18 +5591,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Renegade-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Renegade-Side.jpg"
       ],
-      "Black": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Side.jpg"
-      ],
       "Arctic Silk": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Arctic-Silk-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Arctic-Silk-Back.jpg",
@@ -5616,17 +5604,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Arctic-Silk-Detail-2.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Arctic-Silk-Side.jpg"
       ],
-      "Bracken": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Side.jpg"
-      ],
       "Dark Jade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Dark-Jade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Dark-Jade-Back.jpg",
@@ -5637,6 +5614,29 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Dark-Jade-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Dark-Jade-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Dark-Jade-Side.jpg"
+      ],
+      "Black": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Black-Side.jpg"
+      ],
+      "Bracken": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Bracken-Side.jpg"
       ],
       "Kasumi / Blurple": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010636-Mantis-16-Backpack-Kasumi-Blurple-Front.jpg",
@@ -5662,26 +5662,8 @@
         "gbpListPrice": 120
       },
       {
-        "variantSku": "X000010636002",
-        "color": "Black",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 120,
-        "gbpListPrice": 120
-      },
-      {
         "variantSku": "X000010636013",
         "color": "Arctic Silk",
-        "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
-        "gbpPrice": 120,
-        "gbpListPrice": 120
-      },
-      {
-        "variantSku": "X000010636014",
-        "color": "Bracken",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5691,6 +5673,24 @@
       {
         "variantSku": "X000010636015",
         "color": "Dark Jade",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 120,
+        "gbpListPrice": 120
+      },
+      {
+        "variantSku": "X000010636002",
+        "color": "Black",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 120,
+        "gbpListPrice": 120
+      },
+      {
+        "variantSku": "X000010636014",
+        "color": "Bracken",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5780,11 +5780,11 @@
     "gbpListPrice": 36,
     "colours": [
       "24K Black",
-      "Bracken",
       "Renegade / Rocket",
       "Rune / Sea Salt",
-      "Mantis",
       "Kasumi / Blurple",
+      "Bracken",
+      "Mantis",
       "Mistline"
     ],
     "sizes": [
@@ -5801,17 +5801,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-24K-Black-Back-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-24K-Black-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-24K-Black-Full-Body.jpg"
-      ],
-      "Bracken": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Detail-1.jpg"
       ],
       "Renegade / Rocket": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Renegade-Rocket-Front.jpg",
@@ -5836,18 +5825,6 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Detail-1.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Rune-Sea-Salt-Full-Body.jpg"
       ],
-      "Mantis": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Back.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Back-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Fabric-Detail.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Full-Body.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-1.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-2.jpg"
-      ],
       "Kasumi / Blurple": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Back.jpg",
@@ -5859,6 +5836,29 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Full-Body.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Kasumi-Blurple-Detail-1.jpg"
+      ],
+      "Bracken": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Bracken-Detail-1.jpg"
+      ],
+      "Mantis": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Back.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Back-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Fabric-Detail.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Full-Body.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-1.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mantis-Detail-2.jpg"
       ],
       "Mistline": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000009234-Mantis-1-Waist-Pack-Mistline-Front.jpg",
@@ -5875,15 +5875,6 @@
       {
         "variantSku": "X000009234017",
         "color": "24K Black",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 36,
-        "gbpListPrice": 36
-      },
-      {
-        "variantSku": "X000009234038",
-        "color": "Bracken",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
@@ -5909,20 +5900,29 @@
         "gbpListPrice": 36
       },
       {
-        "variantSku": "X000009234039",
-        "color": "Mantis",
-        "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
-        "gbpPrice": 36,
-        "gbpListPrice": 36
-      },
-      {
         "variantSku": "X000009234033",
         "color": "Kasumi / Blurple",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
+        "gbpPrice": 36,
+        "gbpListPrice": 36
+      },
+      {
+        "variantSku": "X000009234038",
+        "color": "Bracken",
+        "size": "NA",
+        "stockStatus": "InStock",
+        "inStock": true,
+        "gbpPrice": 36,
+        "gbpListPrice": 36
+      },
+      {
+        "variantSku": "X000009234039",
+        "color": "Mantis",
+        "size": "NA",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -6291,8 +6291,8 @@
         "variantSku": "X000010718003",
         "color": "Dark Jade",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 90,
         "gbpListPrice": 90
       },
@@ -6600,8 +6600,8 @@
         "variantSku": "X000010358011",
         "color": "Kasumi",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -6627,8 +6627,8 @@
         "variantSku": "X000010358010",
         "color": "Dark Jade",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 70,
         "gbpListPrice": 70
       },
@@ -6636,7 +6636,7 @@
         "variantSku": "X000010358006",
         "color": "Black",
         "size": "NA",
-        "stockStatus": "LowStock",
+        "stockStatus": "InStock",
         "inStock": true,
         "gbpPrice": 70,
         "gbpListPrice": 70
@@ -7345,7 +7345,7 @@
         "variantSku": "X000010705001",
         "color": "Black",
         "size": "SRT",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
@@ -7354,7 +7354,7 @@
         "variantSku": "X000010705003",
         "color": "Black",
         "size": "TALL",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
@@ -8036,8 +8036,8 @@
         "variantSku": "X000006747026",
         "color": "Blurple",
         "size": "M",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8045,8 +8045,8 @@
         "variantSku": "X000006747007",
         "color": "Black",
         "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8063,8 +8063,8 @@
         "variantSku": "X000006747008",
         "color": "Black",
         "size": "L",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8072,8 +8072,8 @@
         "variantSku": "X000006747009",
         "color": "Black",
         "size": "M",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       }
@@ -8268,8 +8268,8 @@
         "variantSku": "X000006803009",
         "color": "Black",
         "size": "L",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8304,8 +8304,8 @@
         "variantSku": "X000006803008",
         "color": "Black",
         "size": "S",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -8859,8 +8859,8 @@
         "variantSku": "X000010364001",
         "color": "24K Black",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 45,
         "gbpListPrice": 45
       },
@@ -8983,8 +8983,8 @@
         "variantSku": "X000010388014",
         "color": "Forage / Mantis",
         "size": "L",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -9010,8 +9010,8 @@
         "variantSku": "X000010388013",
         "color": "Forage / Mantis",
         "size": "M",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "InStock",
+        "inStock": true,
         "gbpPrice": 140,
         "gbpListPrice": 140
       },
@@ -9562,31 +9562,17 @@
     "gbpPrice": 55,
     "gbpListPrice": 55,
     "colours": [
-      "Mongoose / Sea Salt",
-      "Aquaculture / Black Sapphire",
       "Orca",
       "Dark Jade / Mantis",
       "24K Black",
+      "Mongoose / Sea Salt",
+      "Aquaculture / Black Sapphire",
       "Lt Renegade / Renegade"
     ],
     "sizes": [
       "NA"
     ],
     "colourImages": {
-      "Mongoose / Sea Salt": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Back-View.jpg"
-      ],
-      "Aquaculture / Black Sapphire": [
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Front.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Hover.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Front-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Side-View.jpg",
-        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Back-View.jpg"
-      ],
       "Orca": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Orca-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Orca-Front-View.jpg",
@@ -9608,6 +9594,20 @@
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-24K-Black-Side-View.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-24K-Black-Back-View.jpg"
       ],
+      "Mongoose / Sea Salt": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Mongoose-Sea-Salt-Back-View.jpg"
+      ],
+      "Aquaculture / Black Sapphire": [
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Front.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Hover.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Front-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Side-View.jpg",
+        "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Aquaculture-Black-Sapphire-Back-View.jpg"
+      ],
       "Lt Renegade / Renegade": [
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Lt-Renegade-Renegade-Front.jpg",
         "https://images.arcteryx.com/details/1350x1710/F26-X000010979-Bird-Word-Toque-Lt-Renegade-Renegade-Front-View.jpg",
@@ -9617,24 +9617,6 @@
       ]
     },
     "variants": [
-      {
-        "variantSku": "X000010979005",
-        "color": "Mongoose / Sea Salt",
-        "size": "NA",
-        "stockStatus": "LowStock",
-        "inStock": true,
-        "gbpPrice": 55,
-        "gbpListPrice": 55
-      },
-      {
-        "variantSku": "X000010979002",
-        "color": "Aquaculture / Black Sapphire",
-        "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
-        "gbpPrice": 55,
-        "gbpListPrice": 55
-      },
       {
         "variantSku": "X000010979006",
         "color": "Orca",
@@ -9663,11 +9645,29 @@
         "gbpListPrice": 55
       },
       {
-        "variantSku": "X000010979004",
-        "color": "Lt Renegade / Renegade",
+        "variantSku": "X000010979005",
+        "color": "Mongoose / Sea Salt",
+        "size": "NA",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
+        "gbpPrice": 55,
+        "gbpListPrice": 55
+      },
+      {
+        "variantSku": "X000010979002",
+        "color": "Aquaculture / Black Sapphire",
         "size": "NA",
         "stockStatus": "InStock",
         "inStock": true,
+        "gbpPrice": 55,
+        "gbpListPrice": 55
+      },
+      {
+        "variantSku": "X000010979004",
+        "color": "Lt Renegade / Renegade",
+        "size": "NA",
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       }
@@ -9800,8 +9800,8 @@
         "variantSku": "X000010980005",
         "color": "Night Shade",
         "size": "NA",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 55,
         "gbpListPrice": 55
       },
@@ -9932,8 +9932,8 @@
         "variantSku": "X000007254014",
         "color": "Dark Jade",
         "size": "SM",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 40,
         "gbpListPrice": 40
       },
@@ -9950,8 +9950,8 @@
         "variantSku": "X000007254015",
         "color": "Dark Jade",
         "size": "LXL",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 40,
         "gbpListPrice": 40
       }
@@ -10035,8 +10035,8 @@
         "variantSku": "X000006539005",
         "color": "Black",
         "size": "S",
-        "stockStatus": "LowStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -10044,8 +10044,8 @@
         "variantSku": "X000006539046",
         "color": "Blurple",
         "size": "XS",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -10071,8 +10071,8 @@
         "variantSku": "X000006539047",
         "color": "Blurple",
         "size": "S",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -10089,8 +10089,8 @@
         "variantSku": "X000006539002",
         "color": "Black",
         "size": "M",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -10107,8 +10107,8 @@
         "variantSku": "X000006539004",
         "color": "Black",
         "size": "L",
-        "stockStatus": "InStock",
-        "inStock": true,
+        "stockStatus": "OutOfStock",
+        "inStock": false,
         "gbpPrice": 36,
         "gbpListPrice": 36
       },
@@ -11150,8 +11150,8 @@
         "variantSku": "X000010718003",
         "color": "Dark Jade",
         "size": "NA",
-        "stockStatus": "OutOfStock",
-        "inStock": false,
+        "stockStatus": "LowStock",
+        "inStock": true,
         "gbpPrice": 90,
         "gbpListPrice": 90
       },
@@ -11326,7 +11326,7 @@
       },
       {
         "title": "Materials",
-        "body": "Body: 200d weave, ALUULA 100AA, 130gsm - 100% Polyethylene · Contrast: 50d Plain Weave, ALUULA 52, 52gsm - 100% Polyethylene · Origin of fabric: CANADA · Origin of dyeing: CANADA · Origin of Manufacture: VIETNAM · May release plastic microfibres into the environment when washing"
+        "body": "Body: 200d weave, ALUULA 100AA, 130gsm - 100% Polyethylene · Contrast: ALUULA 52 - 100% Polyethylene · Origin of fabric: CANADA · Origin of dyeing: CANADA · Origin of Manufacture: VIETNAM · May release plastic microfibres into the environment when washing"
       },
       {
         "title": "Care",
@@ -11377,7 +11377,7 @@
         "variantSku": "X000010705001",
         "color": "Black",
         "size": "SRT",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220
@@ -11386,7 +11386,7 @@
         "variantSku": "X000010705003",
         "color": "Black",
         "size": "TALL",
-        "stockStatus": "InStock",
+        "stockStatus": "LowStock",
         "inStock": true,
         "gbpPrice": 220,
         "gbpListPrice": 220

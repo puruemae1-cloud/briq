@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:22:48Z",
+  "generatedAt": "2026-12-26T14:35:36Z",
   "limit": 4,
   "rails": {
     "luxury": {
@@ -46,14 +46,14 @@
     },
     "shoes": {
       "productIds": [
+        "ax-x000010504",
+        "ax-x000010502",
         "ps-tonal-black-chip-trainers",
-        "ps-black-sports-stripe-slides",
-        "ps-black-leather-wilbur-boots",
-        "ps-brown-temple-shoes"
+        "ps-black-sports-stripe-slides"
       ],
       "brands": [
-        "paul-smith",
-        "paul-smith",
+        "arcteryx",
+        "arcteryx",
         "paul-smith",
         "paul-smith"
       ]
@@ -88,6 +88,10 @@
     }
   },
   "brands": {
+    "arcteryx": [
+      "shoes",
+      "shoes"
+    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -107,8 +111,6 @@
       "bags"
     ],
     "paul-smith": [
-      "shoes",
-      "shoes",
       "shoes",
       "shoes"
     ],
