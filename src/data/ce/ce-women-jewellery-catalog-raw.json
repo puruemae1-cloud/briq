@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T18:18:26.961533+00:00",
+  "scrapedAt": "2026-12-26T13:52:02.580926+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/jewellery/?nav=A005-VIEW-ALL",
   "family": "ce-women-jewellery",
@@ -4426,7 +4426,7 @@
         "https://image.celine.com/asset/4c844d31-808b-4f10-8d12-6d784b7dc25e/B101Y6BRA-35OR_4_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/146c1fc4-664a-48ca-8043-d270f3efb47e/B101Y6BRA-35OR_5_SPR26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4435,7 +4435,7 @@
         "CHARMS NECKLACE IN BRASS WITH GOLD FINISH"
       ],
       "categoryLabel": "CHARMS",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "B101Y6BRA.36SI",
@@ -4710,7 +4710,7 @@
         "https://image.celine.com/asset/a50dd464-4368-4ede-b555-bda0362c0ef3/B10GK4W92-36BL_1_FW26_M_V1.jpg?V2",
         "https://image.celine.com/asset/f561067b-e7b8-4437-be3d-8f5f76f35603/B10GK4W92-36BL_2_FW26_M_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4719,7 +4719,7 @@
         "CELINE CHARMS TRIOMPHE NECKLACE IN COTTON AND BRASS WITH RHODIUM FINISH"
       ],
       "categoryLabel": "CHARMS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "B10LB5J63.35OR",
@@ -6310,7 +6310,7 @@
         },
         {
           "size": "52",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "54",
@@ -7203,14 +7203,14 @@
         "https://image.celine.com/asset/7f27d69c-d6f7-4868-8b3f-9d7ee4127d35/B10EF4V09-38DK_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/115c57f3-f925-41d7-afe6-8c0a5a5b06d0/B10EF4V09-38DK_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "52",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "54",

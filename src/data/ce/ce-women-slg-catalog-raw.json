@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T18:20:33.335494+00:00",
+  "scrapedAt": "2026-12-26T13:54:09.814935+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/small-leather-goods/?nav=A004-VIEW-ALL",
   "family": "ce-women-slg",
@@ -907,7 +907,7 @@
         "https://image.celine.com/asset/0ecb1149-f6c9-4df1-8c0f-fa0bcbd84423/10M103FVO-28PO_4_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/8305e404-b095-4a7d-9260-f150056b75ce/10M103FVO-28PO_5_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -916,7 +916,7 @@
         "COMPACT WALLET TRIOMPHE CHARMS IN GRAINED CALFSKIN"
       ],
       "categoryLabel": "WALLETS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "10M103FVO.27AG",
@@ -3662,7 +3662,7 @@
         "https://image.celine.com/asset/4244cd27-ae8b-4692-b98a-2f6b9ada8436/10P325669-GGH8_2_WI26_W_V1.jpg?V2",
         "https://image.celine.com/asset/4e65fa38-0818-48b3-9b0b-4ab79a6dd383/10P325669-GGH8_3_WI26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -3671,7 +3671,7 @@
         "MEDIUM CARD HOLDER IN Triomphe canvas and calfskin"
       ],
       "categoryLabel": "CARD HOLDERS",
-      "availabilityConfidence": "sfcc"
+      "availabilityConfidence": "sfcc_oos"
     },
     {
       "id": "L10085669.GGH8",
@@ -4949,7 +4949,7 @@
         "https://image.celine.com/asset/88eebfb6-3ef6-448e-937b-4c7845772f57/L10A32GW3-38NO_4_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/b9adbf65-0611-449e-aa2d-7ffbd4f84719/L10A32GW3-38NO_5_FALL26_W_V1.jpg?V2"
       ],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -4958,7 +4958,7 @@
         "COIN PURSE IN Triomphe Canvas"
       ],
       "categoryLabel": "COIN HOLDERS",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "10P625Q18.33VI",
@@ -6574,10 +6574,10 @@
         "/products/ce-pdp/10l033dpv-00wc/5.jpg"
       ],
       "remoteImages": [],
-      "availability": false,
+      "availability": true,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc_oos"
+      "availabilityConfidence": "sfcc"
     },
     {
       "id": "M10082T45.GGY0",

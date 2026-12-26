@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T18:16:55.408841+00:00",
+  "scrapedAt": "2026-12-26T13:50:30.907177+00:00",
   "brand": "Celine",
   "hub": "https://www.celine.com/en-gb/women/accessories/?nav=A007-VIEW-ALL",
   "family": "ce-women-accessories",
@@ -2816,11 +2816,11 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "70",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "75",
@@ -4310,7 +4310,7 @@
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -5645,7 +5645,7 @@
         },
         {
           "size": "70",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "75",
@@ -5665,7 +5665,7 @@
         },
         {
           "size": "95",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "100",
@@ -6397,7 +6397,7 @@
       "sizeStock": [
         {
           "size": "65",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "70",
@@ -7352,11 +7352,11 @@
         },
         {
           "size": "75",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "80",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "85",
@@ -7682,15 +7682,15 @@
         },
         {
           "size": "80",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "85",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "90",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "95",
@@ -9808,7 +9808,7 @@
         "https://image.celine.com/asset/937f9795-2282-4c1b-b5e7-21084cd5372c/2AW902Q53-GGO3_3_SPR26_W_V1.jpg?V2",
         "https://image.celine.com/asset/1a5953ec-469c-4a11-bef0-1942aef16440/2AW902Q53-GGO3_4_SPRING-26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [
         "CELINE",
         "WOMEN",
@@ -9817,11 +9817,11 @@
         "RANSOM FOULARD 90"
       ],
       "categoryLabel": "SILK SCARVES",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "ONE SIZE",
-          "inStock": true
+          "inStock": false
         }
       ]
     },
@@ -10925,11 +10925,11 @@
         },
         {
           "size": "7",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "7,5",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "8",
@@ -11872,7 +11872,7 @@
         },
         {
           "size": "7,5",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "8",
@@ -13324,14 +13324,14 @@
         "https://image.celine.com/asset/665a6262-3d62-4a9a-b603-db1657d8e521/AA0IA2U74-01RV_4_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/f12b897b-398c-4738-97b3-1e7f9cfffff3/AA0IA2U74-01RV_5_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "M",
@@ -13398,10 +13398,10 @@
         "https://image.celine.com/asset/52e3def1-c79a-4af6-861d-7dcc26c27d5d/AA0IA2U74-28RH_4_SUM26_W_V1.jpg?V2",
         "https://image.celine.com/asset/93b25d57-9256-41dd-8856-8be004775cd2/AA0IA2U74-28RH_5_SUM26_W_V1.jpg?V2"
       ],
-      "availability": true,
+      "availability": false,
       "breadcrumb": [],
       "categoryLabel": "",
-      "availabilityConfidence": "sfcc",
+      "availabilityConfidence": "sfcc_oos",
       "sizeStock": [
         {
           "size": "S",
@@ -13409,7 +13409,7 @@
         },
         {
           "size": "M",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "L",
@@ -13551,7 +13551,7 @@
       "sizeStock": [
         {
           "size": "S",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "M",
@@ -17327,7 +17327,7 @@
       "sizeStock": [
         {
           "size": "70",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "75",
@@ -17561,8 +17561,8 @@
         "https://image.celine.com/asset/9cd0b7e3-2de9-400f-858c-3e6387307a8a/B10A73APC-38TA-B10SY6ATZ-GKY5_3_SPRING-2027_W_V1.jpg?V2",
         "https://image.celine.com/asset/0bfa4208-1352-4bd0-8641-3b45ff992168/B10A73APC-38TA_4_FALL26_W_V1.jpg?V2"
       ],
-      "availability": true,
-      "availabilityConfidence": "sfcc",
+      "availability": false,
+      "availabilityConfidence": "sfcc_oos",
       "scrapeBlocked": true,
       "breadcrumb": [],
       "categoryLabel": ""
@@ -17619,8 +17619,8 @@
         "https://image.celine.com/asset/64ab6526-995f-4d9d-b983-01ec071865fd/B10A73APD-04NR_3_FALL26_W_V1.jpg?V2",
         "https://image.celine.com/asset/1128955a-daa2-4bdd-8d1d-6588c0528d23/B10A73APD-04NR-B10SY6ATZ-GKY6_4_SPRING-2027_W_V1.jpg?V2"
       ],
-      "availability": true,
-      "availabilityConfidence": "sfcc",
+      "availability": false,
+      "availabilityConfidence": "sfcc_oos",
       "scrapeBlocked": true,
       "breadcrumb": [],
       "categoryLabel": ""
