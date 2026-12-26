@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-26T06:40:11Z",
+  "generatedAt": "2026-12-26T14:05:40Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-barbour-13976984025",
-        "bo-barbour-13976984024",
-        "bo-burberry-13976984023",
-        "bo-burberry-13976984022"
+        "bo-kenzo-13977892550",
+        "bo-polo-ralph-lauren-13977865922",
+        "bo-polo-ralph-lauren-13977865921",
+        "bo-polo-ralph-lauren-13977865920"
       ],
       "brands": [
-        "바버",
-        "바버",
-        "burberry",
-        "burberry"
+        "겐조",
+        "폴로-랄프로렌",
+        "폴로-랄프로렌",
+        "폴로-랄프로렌"
       ]
     },
     "watches": {
@@ -32,10 +32,10 @@
     },
     "bags": {
       "productIds": [
-        "mb-pencil-case",
-        "mb-mini-soft-bayswater",
-        "mb-mini-islington-bucket",
-        "mb-lily-chain-tote"
+        "mb-xl-delilah",
+        "mb-woven-tote",
+        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
+        "mb-tree-tote-raffia"
       ],
       "brands": [
         "mulberry",
@@ -46,30 +46,30 @@
     },
     "shoes": {
       "productIds": [
-        "vw-sale-7101007nm-l00fc-off-black",
-        "vw-sale-72030047u-l00dy-brown",
-        "vw-sale-72050015u-c0092-black-white",
-        "vw-sale-72050015u-c0093-black"
+        "ps-tonal-black-chip-trainers",
+        "ps-black-sports-stripe-slides",
+        "ps-black-leather-wilbur-boots",
+        "ps-brown-temple-shoes"
+      ],
+      "brands": [
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "vw-sale-15010060-w01m0-primavera-cherubs",
+        "vw-sale-15010060-w01n4-white-blue",
+        "vw-sale-15010066-w01nl-forest-shadow",
+        "vw-sale-1501006c-w01r4-absence-of-models"
       ],
       "brands": [
         "vivienne-westwood",
         "vivienne-westwood",
         "vivienne-westwood",
         "vivienne-westwood"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "fm-5124273",
-        "fm-2159405",
-        "fm-5202398",
-        "fm-5124335"
-      ],
-      "brands": [
-        "포트넘-앤-메이슨",
-        "포트넘-앤-메이슨",
-        "포트넘-앤-메이슨",
-        "포트넘-앤-메이슨"
       ]
     },
     "sports": {
@@ -88,10 +88,6 @@
     }
   },
   "brands": {
-    "burberry": [
-      "luxury",
-      "luxury"
-    ],
     "christopher-ward": [
       "watches",
       "watches",
@@ -110,21 +106,25 @@
       "bags",
       "bags"
     ],
-    "vivienne-westwood": [
+    "paul-smith": [
       "shoes",
       "shoes",
       "shoes",
       "shoes"
     ],
-    "바버": [
-      "luxury",
-      "luxury"
-    ],
-    "포트넘-앤-메이슨": [
+    "vivienne-westwood": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
+    ],
+    "겐조": [
+      "luxury"
+    ],
+    "폴로-랄프로렌": [
+      "luxury",
+      "luxury",
+      "luxury"
     ]
   },
   "overlaps": {},
