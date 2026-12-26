@@ -38,6 +38,12 @@ FRIDAY = [
     ("weekly-di-sync.yml", "디올", "격주(홀수 ISO 주) 금 12:00 UTC / 13:00 UK(BST)"),
     ("weekly-bv-sync.yml", "보테가 베네타", "격주(홀수 ISO 주) 금 13:30 UTC / 14:30 UK(BST)"),
     ("weekly-al-sync.yml", "올세인츠", "격주(홀수 ISO 주) 금 14:00 UTC / 15:00 UK(BST)"),
+    ("weekly-ce-sync.yml", "셀린느", "격주(홀수 ISO 주) 금 13:00 UTC / 14:00 UK(BST)"),
+    ("weekly-vw-sync.yml", "비비안 웨스트우드", "격주(홀수 ISO 주) 금 13:30 UTC / 14:30 UK(BST)"),
+    ("weekly-ys-sync.yml", "생로랑", "격주(홀수 ISO 주) 금 14:00 UTC / 15:00 UK(BST)"),
+    ("weekly-mb-sync.yml", "멀버리", "격주(홀수 ISO 주) 금 14:30 UTC / 15:30 UK(BST)"),
+    ("weekly-listed-sync.yml", "기타 브랜드", "격주(홀수 ISO 주) 금 15:00 UTC / 16:00 UK(BST)"),
+    ("weekly-fl-sync.yml", "플라넬스", "격주(홀수 ISO 주) 금 15:30 UTC / 16:30 UK(BST)"),
 ]
 ALL = FRIDAY
 

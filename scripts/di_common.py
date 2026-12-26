@@ -5,6 +5,7 @@ from __future__ import annotations
 from briq_pricing import apply_site_price  # noqa: E402
 
 import json
+import os
 import re
 import time
 import urllib.error
@@ -1739,11 +1740,114 @@ def download_image(url: str, dest: Path, *, retries: int = 3) -> bool:
     return False
 
 
-# Public search-only Algolia keys (also inlined in window.__ENV__ on dior.com).
+# Dior rotates the browser search key. The live value is the secured key in
+# __NEXT_DATA__.props.pageProps.merchBrowserApiKey, and Algolia accepts it only
+# with a dior.com Referer. Never pin a copied key in this file.
 ALGOLIA_MERCH_APP_ID = "KPGNQ6FJI9"
-ALGOLIA_MERCH_API_KEY = "f5f95d38b9817d397651b87ba567669d"
 ALGOLIA_MERCH_INDEX = "merch_prod_live_en_gb"
 ALGOLIA_MERCH_INDEX_KO = "merch_prod_live_ko_kr"
+_MERCH_KEY: str | None = None
+_MERCH_KEY_AT = 0.0
+
+
+def _merch_key_from_html(html: str) -> str:
+    marker = 'id="__NEXT_DATA__"'
+    start = html.find(marker)
+    if start < 0:
+        return ""
+    start = html.find(">", start)
+    end = html.find("</script>", start)
+    if start < 0 or end < 0:
+        return ""
+    try:
+        data = json.loads(html[start + 1 : end])
+    except json.JSONDecodeError:
+        return ""
+    props = ((data.get("props") or {}).get("pageProps") or {})
+    key = str(props.get("merchBrowserApiKey") or "").strip()
+    return key
+
+
+def _fetch_merch_key_playwright() -> str:
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.webkit.launch(headless=True)
+        try:
+            context = browser.new_context(
+                user_agent=UA,
+                locale="en-GB",
+                viewport={"width": 1440, "height": 900},
+            )
+            page = context.new_page()
+            page.goto(f"{BASE}/{LANG}/fashion", wait_until="domcontentloaded", timeout=120000)
+            for label in ("Accept All Cookies", "Accept all", "Accept"):
+                try:
+                    page.get_by_role("button", name=label).click(timeout=2500)
+                    break
+                except Exception:
+                    continue
+            page.wait_for_timeout(1500)
+            key = page.evaluate(
+                "() => (window.__NEXT_DATA__ && window.__NEXT_DATA__.props"
+                " && window.__NEXT_DATA__.props.pageProps"
+                " && window.__NEXT_DATA__.props.pageProps.merchBrowserApiKey) || ''"
+            )
+            if not key:
+                key = _merch_key_from_html(page.content())
+        finally:
+            browser.close()
+    key = str(key or "").strip()
+    if len(key) < 32:
+        raise RuntimeError("Dior page did not expose a merch search key")
+    return key
+
+
+def algolia_merch_api_key(*, refresh: bool = False) -> str:
+    """Return a live Dior merch search key. Cached for the current process."""
+    global _MERCH_KEY, _MERCH_KEY_AT
+    env_key = (os.environ.get("DIOR_MERCH_API_KEY") or "").strip()
+    if env_key and not refresh:
+        _MERCH_KEY = env_key
+        return env_key
+    now = time.time()
+    if _MERCH_KEY and not refresh and now - _MERCH_KEY_AT < 25 * 60:
+        return _MERCH_KEY
+    _MERCH_KEY = _fetch_merch_key_playwright()
+    _MERCH_KEY_AT = now
+    return _MERCH_KEY
+
+
+def algolia_merch_headers() -> dict[str, str]:
+    return {
+        "Content-Type": "application/json",
+        "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
+        "X-Algolia-API-Key": algolia_merch_api_key(),
+        "Origin": "https://www.dior.com",
+        "Referer": "https://www.dior.com/",
+    }
+
+
+def algolia_merch_post(body: bytes, *, timeout: int = 45) -> dict:
+    """POST to the Dior merch index, refreshing the browser key once on 403."""
+    url = f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries"
+    last: Exception | None = None
+    for attempt in range(2):
+        req = urllib.request.Request(
+            url,
+            data=body,
+            headers=algolia_merch_headers(),
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as exc:
+            last = exc
+            if exc.code != 403 or attempt == 1:
+                raise
+            algolia_merch_api_key(refresh=True)
+    raise RuntimeError(f"Dior merch query failed: {last}")
 
 
 def dior_code_to_object_id(code: str) -> str:
@@ -1758,7 +1862,6 @@ def algolia_merch_hits_by_codes(codes: list[str], *, batch: int = 15) -> dict[st
     by_code: dict[str, dict] = {}
     oids = [dior_code_to_object_id(c) for c in codes if c]
     oid_to_code = {dior_code_to_object_id(c): c for c in codes if c}
-    url = f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries"
     for i in range(0, len(oids), batch):
         chunk = oids[i : i + batch]
         filt = " OR ".join(f"objectID:{oid}" for oid in chunk)
@@ -1772,18 +1875,7 @@ def algolia_merch_hits_by_codes(codes: list[str], *, batch: int = 15) -> dict[st
         body = json.dumps(
             {"requests": [{"indexName": ALGOLIA_MERCH_INDEX, "params": params}]}
         ).encode()
-        req = urllib.request.Request(
-            url,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-                "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            data = json.loads(resp.read())
+        data = algolia_merch_post(body)
         for h in (data.get("results") or [{}])[0].get("hits") or []:
             oid = h.get("objectID") or ""
             code = oid_to_code.get(oid)
@@ -1802,7 +1894,6 @@ def algolia_search_product_hits(
     """Search merch index for PRODUCT hits (used when a discovery PLP has no SSR grid)."""
     import urllib.parse
 
-    url = f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries"
     params = urllib.parse.urlencode(
         {
             "query": query,
@@ -1814,18 +1905,7 @@ def algolia_search_product_hits(
     body = json.dumps(
         {"requests": [{"indexName": ALGOLIA_MERCH_INDEX, "params": params}]}
     ).encode()
-    req = urllib.request.Request(
-        url,
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-            "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        data = json.loads(resp.read())
+    data = algolia_merch_post(body)
     hits = (data.get("results") or [{}])[0].get("hits") or []
     out: list[dict] = []
     for h in hits:

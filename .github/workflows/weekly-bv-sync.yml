@@ -6,9 +6,16 @@ on:
     # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
     - cron: "30 13 * * 5"
   workflow_dispatch:
+    inputs:
+      resume:
+        description: "1 = continue the current cycle after a time-budget pause"
+        required: false
+        default: "0"
+        type: string
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: weekly-bv-stock-sync
@@ -41,7 +48,8 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 720
+    # GitHub-hosted runners stop at 360 minutes regardless of a higher value.
+    timeout-minutes: 360
     steps:
       - name: Free runner disk space
         run: |
@@ -72,7 +80,14 @@ jobs:
       - name: Restore bv-pdp images from product-images tag
         run: python3 scripts/restore-product-images-tag.py --dirs bv-pdp
 
+      - name: Record job start
+        run: echo "JOB_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
       - name: Run BV weekly sync
+        id: sync
+        env:
+          BV_BUDGET_MIN: "220"
+          BV_RESUME: ${{ inputs.resume == '1' && '1' || '0' }}
         run: |
           chmod +x scripts/run-bv-weekly-sync.sh
           scripts/run-bv-weekly-sync.sh
@@ -109,3 +124,17 @@ jobs:
             scripts/restore-product-images-tag.py \
             scripts/verify-product-images.py \
             scripts/ci-commit-push.sh
+
+      - name: Continue remaining hubs in a new run
+        if: steps.sync.outputs.more == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'weekly-bv-sync.yml',
+              ref: 'main',
+              inputs: { resume: '1' },
+            });
+            core.info('Dispatched BV sync resume');

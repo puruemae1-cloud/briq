@@ -19,9 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from di_common import (  # noqa: E402
-    ALGOLIA_MERCH_API_KEY,
-    ALGOLIA_MERCH_APP_ID,
     ALGOLIA_MERCH_INDEX_KO,
+    algolia_merch_post,
     dior_code_to_object_id,
     gbp_to_krw,
     slugify,
@@ -41,7 +40,6 @@ def fetch_ko(codes: list[str]) -> dict[str, dict]:
     by: dict[str, dict] = {}
     oid_to = {dior_code_to_object_id(c): c for c in codes}
     oids = list(oid_to)
-    url = f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries"
     for i in range(0, len(oids), 12):
         chunk = oids[i : i + 12]
         filt = " OR ".join(f"objectID:{oid}" for oid in chunk)
@@ -55,18 +53,7 @@ def fetch_ko(codes: list[str]) -> dict[str, dict]:
         body = json.dumps(
             {"requests": [{"indexName": ALGOLIA_MERCH_INDEX_KO, "params": params}]}
         ).encode()
-        req = urllib.request.Request(
-            url,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-                "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=45) as r:
-            hits = json.loads(r.read())["results"][0].get("hits") or []
+        hits = algolia_merch_post(body, timeout=45)["results"][0].get("hits") or []
         for h in hits:
             code = oid_to.get(h.get("objectID") or "")
             if code:
@@ -87,18 +74,7 @@ def fetch_ko(codes: list[str]) -> dict[str, dict]:
         body = json.dumps(
             {"requests": [{"indexName": ALGOLIA_MERCH_INDEX_KO, "params": params}]}
         ).encode()
-        req = urllib.request.Request(
-            url,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-                "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=30) as r:
-            hits = json.loads(r.read())["results"][0].get("hits") or []
+        hits = algolia_merch_post(body, timeout=30)["results"][0].get("hits") or []
         for h in hits:
             if h.get("objectID") == oid:
                 by[code] = h

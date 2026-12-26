@@ -9,10 +9,13 @@ import json
 import os
 import subprocess
 import sys
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = ROOT / "src/data/bv/bv-catalog.json"
+PROGRESS = ROOT / "src/data/bv/weekly-progress.json"
 
 
 def run(cmd: list[str], env: dict[str, str]) -> None:
@@ -72,8 +75,49 @@ def main() -> None:
     before = stock_map(OUT_JSON)
     print(f"Previous catalogue SKUs: {len(before)}", flush=True)
 
-    run([sys.executable, "-u", "scripts/scrape-bv-hub.py", "--all"], env)
+    # GitHub-hosted runners stop at 6h. Finish hubs across resumed runs
+    # instead of cancelling the whole scrape with nothing committed.
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from bv_config import HUB_ORDER
+
+    cycle = datetime.now(timezone.utc).strftime("%G-W%V")
+    resume = os.environ.get("BV_RESUME") == "1"
+    progress = {"cycle": cycle, "done": []}
+    if resume and PROGRESS.exists():
+        try:
+            saved = json.loads(PROGRESS.read_text())
+        except json.JSONDecodeError:
+            saved = {}
+        if saved.get("cycle") == cycle:
+            progress = saved
+    done = [h for h in progress.get("done") or [] if h in HUB_ORDER]
+    started = int(os.environ.get("JOB_STARTED") or time.time())
+    budget_min = int(os.environ.get("BV_BUDGET_MIN") or "0")
+    more = False
+    for hub in HUB_ORDER:
+        if hub in done:
+            print(f"skip hub {hub} (already scraped this cycle)", flush=True)
+            continue
+        if budget_min and (time.time() - started) >= budget_min * 60:
+            more = True
+            print(f"BV budget reached before hub {hub}; remaining hubs resume next run", flush=True)
+            break
+        run([sys.executable, "-u", "scripts/scrape-bv-hub.py", "--hub", hub], env)
+        done.append(hub)
+        PROGRESS.write_text(json.dumps({"cycle": cycle, "done": done}, indent=2) + "\n")
     run([sys.executable, "-u", "scripts/build-bv-catalog.py"], env)
+    if more:
+        # Keep committed Korean copy; take stock/price/size updates from this partial build.
+        from ko_qa import find_hybrid_fields
+        from stock_only_fallback import apply_fallback
+
+        apply_fallback(OUT_JSON, lambda p: not find_hybrid_fields([p]))
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a", encoding="utf-8") as fh:
+                fh.write("more=true\n")
+        print("BV weekly sync paused for resume.", flush=True)
+        return
 
     after = stock_map(OUT_JSON)
     print_delta(before, after)

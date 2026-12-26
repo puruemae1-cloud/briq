@@ -81,7 +81,23 @@ jobs:
         run: python3 scripts/weekly-ax-stock-sync.py
 
       - name: Push PDP images to product-images tag
-        run: python3 scripts/push-product-images-tag.py --dirs ax-pdp axa-pdp axg-pdp
+        run: |
+          # Republishing every Arc'teryx PDP folder filled the runner and
+          # aborted the 2026-12-18 commit. Push only folders missing on the tag.
+          : > /tmp/ax-push.txt
+          for brand in ax axa axg; do
+            python3 scripts/verify-product-images.py --brand "$brand" --remote --skip-local --all-images \
+              --write-missing-dirs "/tmp/ax-missing-${brand}.txt" >/dev/null || true
+            if [ -s "/tmp/ax-missing-${brand}.txt" ]; then
+              cat "/tmp/ax-missing-${brand}.txt" >> /tmp/ax-push.txt
+            fi
+          done
+          if [ -s /tmp/ax-push.txt ]; then
+            echo "publishing $(wc -l < /tmp/ax-push.txt) missing ax folder listing(s)"
+            python3 scripts/push-product-images-tag.py --dirs ax-pdp axa-pdp axg-pdp --only-file /tmp/ax-push.txt
+          else
+            echo "every catalogue photo is already on the tag"
+          fi
 
       - name: Verify catalogue images are on the product-images tag
         run: python3 scripts/verify-product-images.py --brand ax --brand axa --brand axg --remote --skip-local --all-images

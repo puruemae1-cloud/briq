@@ -284,7 +284,7 @@ def fetch_sibling_hit(style_prefix: str) -> dict | None:
     import urllib.parse
     import urllib.request
 
-    from di_common import ALGOLIA_MERCH_API_KEY, ALGOLIA_MERCH_APP_ID, ALGOLIA_MERCH_INDEX
+    from di_common import ALGOLIA_MERCH_INDEX, algolia_merch_post
 
     if not style_prefix or len(style_prefix) < 6:
         return None
@@ -298,20 +298,8 @@ def fetch_sibling_hit(style_prefix: str) -> dict | None:
     body = json.dumps(
         {"requests": [{"indexName": ALGOLIA_MERCH_INDEX, "params": params}]}
     ).encode()
-    url = f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries"
-    req = urllib.request.Request(
-        url,
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-            "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-        },
-        method="POST",
-    )
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            hits = (json.loads(resp.read()).get("results") or [{}])[0].get("hits") or []
+        hits = (algolia_merch_post(body, timeout=30).get("results") or [{}])[0].get("hits") or []
     except Exception:
         return None
     scored = []

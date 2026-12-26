@@ -20,6 +20,7 @@ errors: list[str] = []
 # --- ProductDetail: ?color= before colorIdProp ---
 m = re.search(
     r"useSearchParams\(\);\s*"
+    r"(?:const \w+\s*=\s*[^;]+;\s*)*"
     r"const colorId\s*=\s*([^;]+);",
     DETAIL,
     re.S,

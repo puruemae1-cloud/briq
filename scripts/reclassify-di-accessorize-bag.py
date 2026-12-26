@@ -23,9 +23,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from di_common import (  # noqa: E402
     ACCESSORIZE_BAG_LEAVES,
     ACCESSORIZE_BAG_LVL2_TO_ID,
-    ALGOLIA_MERCH_API_KEY,
-    ALGOLIA_MERCH_APP_ID,
     ALGOLIA_MERCH_INDEX,
+    algolia_merch_post,
     PARENT_COLS_ACCESSORIZE_BAG,
     extract_next_data,
     BASE,
@@ -58,18 +57,7 @@ def fetch_hits_by_object_ids(oids: list[str]) -> list[dict]:
         body = json.dumps(
             {"requests": [{"indexName": ALGOLIA_MERCH_INDEX, "params": params}]}
         ).encode()
-        req = urllib.request.Request(
-            f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries",
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-                "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-            },
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=60) as r:
-            hits = json.loads(r.read())["results"][0].get("hits") or []
+        hits = algolia_merch_post(body, timeout=60)["results"][0].get("hits") or []
         out.extend(hits)
     return out
 

@@ -22,9 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from di_common import (  # noqa: E402
-    ALGOLIA_MERCH_API_KEY,
-    ALGOLIA_MERCH_APP_ID,
     ALGOLIA_MERCH_INDEX_KO,
+    algolia_merch_post,
     algolia_merch_hits_by_codes,
     algolia_variant_gbp,
     di_price_anomalies,
@@ -680,18 +679,7 @@ def fetch_ko_one(code: str) -> dict | None:
     body = json.dumps(
         {"requests": [{"indexName": ALGOLIA_MERCH_INDEX_KO, "params": params}]}
     ).encode()
-    req = urllib.request.Request(
-        f"https://{ALGOLIA_MERCH_APP_ID}-dsn.algolia.net/1/indexes/*/queries",
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "X-Algolia-Application-Id": ALGOLIA_MERCH_APP_ID,
-            "X-Algolia-API-Key": ALGOLIA_MERCH_API_KEY,
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        hits = json.loads(r.read())["results"][0].get("hits") or []
+    hits = algolia_merch_post(body, timeout=30)["results"][0].get("hits") or []
     ko_hit = None
     for h in hits:
         if h.get("objectID") == oid:

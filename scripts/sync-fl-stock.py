@@ -10,6 +10,9 @@ variant payloads (`isOnStock` + `size` + `sku`), then updates:
 Also adds missing in-stock sizes (cloned from a sibling variant) so sizes
 that returned to Flannels stock become buyable on Briq again.
 
+Price comes from the PDP `data-testvalue` (pence). When GBP changes, KRW is
+scaled from the catalogue's existing GBP→KRW ratio so the brand formula stays.
+
   python3 scripts/sync-fl-stock.py
   python3 scripts/sync-fl-stock.py --limit 20
   python3 scripts/sync-fl-stock.py --ids-file /tmp/fl-ids.txt
@@ -42,6 +45,7 @@ SIZE_PAIR_RE = re.compile(
 SIZE_LOOSE_RE = re.compile(
     r'\\"isOnStock\\":(true|false).{0,120}?\\"size\\":\\"([^\\"]+)\\".{0,60}?\\"sku\\":\\"([^\\"]+)\\"'
 )
+PRICE_RE = re.compile(r'data-testid="price"[^>]*data-testvalue="(\d+)"')
 
 
 def normalize_size(label: str | None) -> str:
@@ -115,7 +119,33 @@ def pdp_url(p: dict) -> str | None:
     return f"https://www.flannels.com/{slug}?colcode={code}"
 
 
-def fetch_sizes(session: cffi_requests.Session, url: str) -> list[tuple[bool, str, str]]:
+def parse_gbp(html: str) -> float | None:
+    found = PRICE_RE.findall(html)
+    if not found:
+        return None
+    # data-testvalue is integer pence.
+    pence = int(found[0])
+    if pence <= 0:
+        return None
+    return round(pence / 100.0, 2)
+
+
+def apply_gbp(product: dict, gbp: float) -> bool:
+    old = float(product.get("gbpPrice") or 0)
+    if old > 0 and abs(old - gbp) < 0.009:
+        return False
+    ratio = (gbp / old) if old > 0 else None
+    product["gbpPrice"] = gbp
+    if ratio and product.get("price"):
+        product["price"] = int(round(float(product["price"]) * ratio / 1000.0) * 1000)
+    for variant in product.get("variants") or []:
+        variant["gbpPrice"] = gbp
+        if ratio and variant.get("price"):
+            variant["price"] = int(round(float(variant["price"]) * ratio / 1000.0) * 1000)
+    return True
+
+
+def fetch_sizes(session: cffi_requests.Session, url: str) -> tuple[list[tuple[bool, str, str]], float | None]:
     r = session.get(
         url,
         timeout=TIMEOUT,
@@ -138,7 +168,7 @@ def fetch_sizes(session: cffi_requests.Session, url: str) -> list[tuple[bool, st
             continue
         seen.add(sku)
         out.append((stock == "true", size, sku))
-    return out
+    return out, parse_gbp(t)
 
 
 def clone_variant(template: dict, *, product_id: str, size: str, sku: str, in_stock: bool) -> dict:
@@ -325,6 +355,9 @@ def main() -> int:
             pid, live, msg = fut.result()
             done += 1
             p = by_id[pid]
+            gbp = None
+            if isinstance(live, tuple):
+                live, gbp = live
             if live is None:
                 fail += 1
                 print(f"FAIL {pid}: {msg}", flush=True)
@@ -337,6 +370,8 @@ def main() -> int:
                 if not live:
                     totals["empty_live"] += 1
                 stats = apply_stock(p, live)
+                if gbp is not None and apply_gbp(p, gbp):
+                    print(f"PRICE {pid}: £{gbp}", flush=True)
                 for k in ("flipped_true", "flipped_false", "added", "matched"):
                     totals[k] += stats[k]
                 if stats["flipped_true"] or stats["flipped_false"] or stats["added"]:

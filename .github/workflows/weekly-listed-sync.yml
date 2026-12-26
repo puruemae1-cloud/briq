@@ -1,0 +1,78 @@
+name: Biweekly listed-brand stock sync
+
+on:
+  schedule:
+    # Friday 15:00 UTC. Brands sold on Briq that previously had no weekly job.
+    # Bicester (`bo`) is blog-sourced and is not included.
+    - cron: "0 15 * * 5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-listed-stock-sync
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Odd ISO week only
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Manual run — syncing."
+            exit 0
+          fi
+          week=$(date -u +%V)
+          if [ $((10#$week % 2)) -eq 1 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "ISO week $week — syncing."
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "ISO week $week — skip (biweekly). No catalogue push."
+          fi
+
+  sync:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/powershell /usr/share/swift
+          df -h /
+
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: |
+          pip install "curl_cffi>=0.7.0" playwright
+          python3 -m playwright install --with-deps webkit
+
+      - name: Sync listed brands (stock, sizes, price)
+        run: python3 scripts/sync-listed-brand-stock.py
+
+      - name: Commit catalog updates
+        run: |
+          chmod +x scripts/ci-commit-push.sh
+          scripts/ci-commit-push.sh \
+            "chore: weekly listed-brand stock + price sync" \
+            src/data/lv src/data/ms src/data/mc src/data/bm src/data/ba \
+            src/data/hb src/data/fm src/data/of src/data/nq \
+            src/data/om src/data/th src/data/td src/data/iw src/data/rx src/data/pp \
+            scripts/sync-listed-brand-stock.py \
+            scripts/ci-commit-push.sh

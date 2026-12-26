@@ -48,7 +48,10 @@ jobs:
           # Full-history checkout + restored PDP images overflow the default
           # runner disk; drop preinstalled SDKs the syncs never use.
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
-            /opt/hostedtoolcache/CodeQL /usr/local/share/powershell /usr/share/swift
+            /opt/hostedtoolcache/CodeQL /usr/local/share/powershell /usr/share/swift \
+            /usr/local/share/boost /opt/pipx /opt/google /usr/local/lib/heroku
+          sudo docker image prune -af >/dev/null 2>&1 || true
+          sudo apt-get clean || true
           df -h /
 
       - name: Checkout

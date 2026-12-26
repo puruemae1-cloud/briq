@@ -22,8 +22,10 @@ git config user.email "briq-bot@users.noreply.github.com"
 for path in "$@"; do
   if [[ "$path" =~ ^src/data/([a-z]{2})/?$ ]]; then
     key="${BASH_REMATCH[1]}"
-    python3 scripts/extract-bags-catalogs.py "$key" >/dev/null
-    python3 scripts/extract-shoes-catalogs.py "$key" >/dev/null
+    # Keep slice failures visible. A silent redirect hid the step that
+    # aborted Saint Laurent / Paul Smith commits after a successful scrape.
+    python3 scripts/extract-bags-catalogs.py "$key"
+    python3 scripts/extract-shoes-catalogs.py "$key"
   fi
 done
 
