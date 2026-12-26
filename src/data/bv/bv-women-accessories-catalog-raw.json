@@ -1,7 +1,7 @@
 {
   "hub": "women-accessories",
   "category": "accessories",
-  "scrapedAt": "2026-12-04T23:30:36.721394+00:00",
+  "scrapedAt": "2026-12-26T16:35:37.048940+00:00",
   "leaves": [
     "bv-women-acc-key-rings",
     "bv-women-acc-belts",
@@ -13,12 +13,12 @@
   ],
   "leafCounts": {
     "bv-women-acc-key-rings": {
-      "official": 61,
-      "scraped": 61
+      "official": 79,
+      "scraped": 79
     },
     "bv-women-acc-belts": {
-      "official": 23,
-      "scraped": 23
+      "official": 28,
+      "scraped": 28
     },
     "bv-women-acc-tech": {
       "official": 3,
@@ -341,7 +341,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cat-charm-alabaster-espresso-dark-caramel-835969V5AM19562.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Alabaster/Espresso/Dark Caramel"
       ],
@@ -408,7 +408,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -1296,7 +1296,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cat-charm-black-835969V3D811000.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Unlined",
         "Colour: Black"
@@ -1360,7 +1360,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -1638,7 +1638,7 @@
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/795e4d8f-f530-4b74-b610-a27b35714d74/eCom/A006LVV6TO03770_A.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0903fda3-9162-4054-b7b8-40ea80698298/eCom/A006LVV6TO03770_B.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/b096950a-0c8b-402e-8df0-130361314ccf/eCom/A006LVV6TO03770_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b096950a-0c8b-402e-8df0-130361314ccf/eCom/A006LVV6TO03770_C.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/aea65b57-f1da-4ec4-9147-9204ff626338/eCom/A006LVV6TO03770_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c1972797-4526-41ef-b310-28c7e20c30a7/eCom/A006LVV6TO03770_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/795e4d8f-f530-4b74-b610-a27b35714d74/Small/A006LVV6TO03770_A.jpg?v=1"
@@ -1888,7 +1888,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/crab-charm-cardinal-black-876855V5FG08649.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Cardinal/Black"
       ],
@@ -1953,7 +1953,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -3362,7 +3362,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/onda-key-ring-deep-mahogany-867867V3D806149.html",
       "gbpPrice": 350.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Deep Mahogany",
         "Hardware: Brass Vibrato finish",
@@ -3426,7 +3426,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 350.0,
           "listGbpPrice": null
         }
@@ -3652,7 +3652,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/badge-holder-on-strap-fondant-855187V4L312113.html",
       "gbpPrice": 350.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Fondant"
@@ -3720,7 +3720,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 350.0,
           "listGbpPrice": null
         }
@@ -4815,7 +4815,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/double-knot-key-ring-black-619100V00508425.html",
       "gbpPrice": 290.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Hardware: Gold finish"
@@ -4880,7 +4880,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 290.0,
           "listGbpPrice": null
         }
@@ -6497,7 +6497,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/letter-i-charm-abyss-844681V3D814140.html",
       "gbpPrice": 380.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Unlined",
         "Colour: Abyss"
@@ -6550,20 +6550,18 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/19fcee41-d366-4a38-8801-a39660000e87/eCom/844681V3D814140_A.jpg?v=3",
-        "https://bottega-veneta.dam.kering.com/asset/046955a0-813d-4e01-87d5-2ee60971fc4a/eCom/844681V3D814140_B.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/19fcee41-d366-4a38-8801-a39660000e87/Small/844681V3D814140_A.jpg?v=3"
       ],
       "localImages": [
         "/products/bv-pdp/844681v3d814140/1.jpg",
-        "/products/bv-pdp/844681v3d814140/2.jpg",
-        "/products/bv-pdp/844681v3d814140/3.jpg"
+        "/products/bv-pdp/844681v3d814140/2.jpg"
       ],
       "sizes": [
         {
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         }
@@ -6909,7 +6907,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-belt-tannin-855245VCPP52387.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Tannin",
@@ -7031,7 +7029,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -7039,7 +7037,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -7076,7 +7074,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-belt-black-855245VCPP51208.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
@@ -7182,7 +7180,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -7652,7 +7650,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -7660,7 +7658,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -7668,7 +7666,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -7983,7 +7981,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -8099,7 +8097,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8131,7 +8129,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8407,7 +8405,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8415,7 +8413,7 @@
           "id": "75",
           "value": "75",
           "displayValue": "75",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8423,7 +8421,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8447,7 +8445,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -8707,7 +8705,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -8839,7 +8837,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -10279,7 +10277,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -10287,7 +10285,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -10303,7 +10301,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         }
@@ -10332,7 +10330,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/thin-watch-belt-black-805803V4R011019.html",
       "gbpPrice": 410.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
@@ -10441,7 +10439,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         },
@@ -10449,7 +10447,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         },
@@ -10457,7 +10455,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         },
@@ -10597,7 +10595,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -10613,7 +10611,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -10621,7 +10619,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -10629,7 +10627,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -10637,7 +10635,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -10763,7 +10761,7 @@
           "id": "65",
           "value": "65",
           "displayValue": "65",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -10771,7 +10769,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -10779,7 +10777,7 @@
           "id": "75",
           "value": "75",
           "displayValue": "75",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -10795,7 +10793,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -10811,7 +10809,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -13468,7 +13466,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cashmere-scarf-grey-melange-845572V3VU08519.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Grey Melange"
       ],
@@ -13534,7 +13532,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -14014,7 +14012,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-gloves-wine-A00A4MV6WU02203.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Wine"
       ],
@@ -14096,7 +14094,7 @@
           "id": "6_5",
           "value": "6_5",
           "displayValue": "6.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -14104,7 +14102,7 @@
           "id": "7",
           "value": "7",
           "displayValue": "7",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -14112,7 +14110,7 @@
           "id": "7_5",
           "value": "7_5",
           "displayValue": "7.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -14157,7 +14155,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-leather-gloves-dim-grey-A00A4MV6WU01033.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Dim Grey"
       ],
@@ -14249,7 +14247,7 @@
           "id": "7",
           "value": "7",
           "displayValue": "7",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -14265,7 +14263,7 @@
           "id": "8",
           "value": "8",
           "displayValue": "8",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -15173,7 +15171,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/wool-knit-beanie-thunder-A0099WV72Z01230.html",
       "gbpPrice": 180.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Thunder"
       ],
@@ -15262,7 +15260,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 180.0,
           "listGbpPrice": null
         },
@@ -15278,7 +15276,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 180.0,
           "listGbpPrice": null
         }
@@ -16658,7 +16656,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -20607,6 +20605,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/89416bd1-6b1a-4389-9abf-8d06e2b5e877/eCom/A00EPVV0HW52094_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5c94c1ff-9235-45a8-af75-a943d29e4f94/eCom/A00EPVV0HW52094_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/09184258-98cf-471c-bf68-7a8ca9d7b4c8/eCom/A00EPVV0HW52094_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a6d27223-e869-4360-b3df-846c7c1e2019/eCom/A00EPVV0HW52094_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/89416bd1-6b1a-4389-9abf-8d06e2b5e877/Small/A00EPVV0HW52094_A.jpg?v=1"
@@ -20615,7 +20614,8 @@
         "/products/bv-pdp/a00epvv0hw52094/1.jpg",
         "/products/bv-pdp/a00epvv0hw52094/2.jpg",
         "/products/bv-pdp/a00epvv0hw52094/3.jpg",
-        "/products/bv-pdp/a00epvv0hw52094/4.jpg"
+        "/products/bv-pdp/a00epvv0hw52094/4.jpg",
+        "/products/bv-pdp/a00epvv0hw52094/5.jpg"
       ],
       "sizes": [
         {
@@ -20646,7 +20646,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -20793,7 +20793,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -21703,7 +21703,7 @@
           "id": "7",
           "value": "7",
           "displayValue": "7",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -22087,6 +22087,1846 @@
       ],
       "leafId": "bv-women-acc-hats",
       "cgid": "women-hats",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENEV3D801962",
+      "sku": "A00ENEV3D801962",
+      "internalId": "814518203",
+      "name": "Letter B Charm",
+      "brand": "bottega veneta",
+      "color": "Concrete",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-b-charm-concrete-A00ENEV3D801962.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-b-charm-concrete-A00ENEV3D801962.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Concrete",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter B shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 5 cm | 2\"\n\n• Width: 4 cm | 1.6\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/d00fd646-6395-4a27-98bb-bf3318993d26/eCom/A00ENEV3D801962_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ff11d729-0e9f-40e0-ab6b-521f98c22207/eCom/A00ENEV3D801962_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d00fd646-6395-4a27-98bb-bf3318993d26/Small/A00ENEV3D801962_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enev3d801962/1.jpg",
+        "/products/bv-pdp/a00enev3d801962/2.jpg",
+        "/products/bv-pdp/a00enev3d801962/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENFV3D803816",
+      "sku": "A00ENFV3D803816",
+      "internalId": "814518204",
+      "name": "Letter C Charm",
+      "brand": "bottega veneta",
+      "color": "Basil",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-c-charm-basil-A00ENFV3D803816.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-c-charm-basil-A00ENFV3D803816.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Basil",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter C shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 5 cm | 2\"\n\n• Width: 4.5 cm | 1.8\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/9fb09082-77fe-48f7-a97c-f29d90b806af/eCom/A00ENFV3D803816_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9fb09082-77fe-48f7-a97c-f29d90b806af/Small/A00ENFV3D803816_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enfv3d803816/1.jpg",
+        "/products/bv-pdp/a00enfv3d803816/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENGV3D804086",
+      "sku": "A00ENGV3D804086",
+      "internalId": "814512238",
+      "name": "Letter D Charm",
+      "brand": "bottega veneta",
+      "color": "Grass",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-d-charm-grass-A00ENGV3D804086.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-d-charm-grass-A00ENGV3D804086.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Grass",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter D shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 2.9\"\n\n• Width: 6 cm | 2.3\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/e6482f55-766c-4198-914c-6d849bf22975/eCom/A00ENGV3D804086_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/217c770e-5825-43f1-b868-c5b29c87410f/eCom/A00ENGV3D804086_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e6482f55-766c-4198-914c-6d849bf22975/Small/A00ENGV3D804086_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00engv3d804086/1.jpg",
+        "/products/bv-pdp/a00engv3d804086/2.jpg",
+        "/products/bv-pdp/a00engv3d804086/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENPV3D809538",
+      "sku": "A00ENPV3D809538",
+      "internalId": "814512242",
+      "name": "Letter H Charm",
+      "brand": "bottega veneta",
+      "color": "Alabaster",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-h-charm-alabaster-A00ENPV3D809538.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-h-charm-alabaster-A00ENPV3D809538.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Alabaster",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter H shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 2.9\"\n\n• Width: 4 cm | 1.6\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/f5b50094-1c3c-4656-9828-d7939f30921a/eCom/A00ENPV3D809538_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f5b50094-1c3c-4656-9828-d7939f30921a/Small/A00ENPV3D809538_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enpv3d809538/1.jpg",
+        "/products/bv-pdp/a00enpv3d809538/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENQV3D806008",
+      "sku": "A00ENQV3D806008",
+      "internalId": "814512243",
+      "name": "Letter I Charm",
+      "brand": "bottega veneta",
+      "color": "Blossom pink",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-i-charm-blossom-pink-A00ENQV3D806008.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-i-charm-blossom-pink-A00ENQV3D806008.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Blossom Pink",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter I shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7 cm | 2.7\"\n\n• Width: 1.5 cm | 0.6\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/91135bf7-189e-470f-af8b-3739a7550106/eCom/A00ENQV3D806008_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a0d6faa3-5039-4a5e-ae43-9f0dfa643d2d/eCom/A00ENQV3D806008_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/91135bf7-189e-470f-af8b-3739a7550106/Small/A00ENQV3D806008_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enqv3d806008/1.jpg",
+        "/products/bv-pdp/a00enqv3d806008/2.jpg",
+        "/products/bv-pdp/a00enqv3d806008/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENSV3D802094",
+      "sku": "A00ENSV3D802094",
+      "internalId": "814512244",
+      "name": "Letter J Charm",
+      "brand": "bottega veneta",
+      "color": "Espresso",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-j-charm-espresso-A00ENSV3D802094.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-j-charm-espresso-A00ENSV3D802094.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Espresso",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter J shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 3\"\n\n• Width: 5 cm | 2\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/136c370f-adbd-44bb-b816-bdbd5bbe6404/eCom/A00ENSV3D802094_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/136c370f-adbd-44bb-b816-bdbd5bbe6404/Small/A00ENSV3D802094_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ensv3d802094/1.jpg",
+        "/products/bv-pdp/a00ensv3d802094/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENYV3D804070",
+      "sku": "A00ENYV3D804070",
+      "internalId": "814534626",
+      "name": "Letter N Charm",
+      "brand": "bottega veneta",
+      "color": "Spring leaf",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-n-charm-spring-leaf-A00ENYV3D804070.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-n-charm-spring-leaf-A00ENYV3D804070.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Spring Leaf",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter N shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 5 cm | 2\"\n\n• Width: 0 cm\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/d6fc145b-1369-497e-a93b-13f77c024a10/eCom/A00ENYV3D804070_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d6fc145b-1369-497e-a93b-13f77c024a10/Small/A00ENYV3D804070_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enyv3d804070/1.jpg",
+        "/products/bv-pdp/a00enyv3d804070/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00ENZV3D806149",
+      "sku": "A00ENZV3D806149",
+      "internalId": "814512247",
+      "name": "Letter O Charm",
+      "brand": "bottega veneta",
+      "color": "Deep mahogany",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-o-charm-deep-mahogany-A00ENZV3D806149.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-o-charm-deep-mahogany-A00ENZV3D806149.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Deep Mahogany",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter O shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 3\"\n\n• Width: 6.5 cm | 2.5\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/e194779b-0012-451f-90bc-6d2790499d14/eCom/A00ENZV3D806149_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d440bc45-a631-47c2-b4bd-789fce3919a2/eCom/A00ENZV3D806149_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e194779b-0012-451f-90bc-6d2790499d14/Small/A00ENZV3D806149_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00enzv3d806149/1.jpg",
+        "/products/bv-pdp/a00enzv3d806149/2.jpg",
+        "/products/bv-pdp/a00enzv3d806149/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EO4V3D806273",
+      "sku": "A00EO4V3D806273",
+      "internalId": "814512257",
+      "name": "Letter P Charm",
+      "brand": "bottega veneta",
+      "color": "Cardinal",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-p-charm-cardinal-A00EO4V3D806273.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-p-charm-cardinal-A00EO4V3D806273.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Cardinal",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter P shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 5.5 cm | 2.2\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/79ce5fef-2f74-4c51-b5c6-a59d16994c52/eCom/A00EO4V3D806273_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/8ee550ec-6c89-4de8-9e21-85520926c327/eCom/A00EO4V3D806273_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/79ce5fef-2f74-4c51-b5c6-a59d16994c52/Small/A00EO4V3D806273_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eo4v3d806273/1.jpg",
+        "/products/bv-pdp/a00eo4v3d806273/2.jpg",
+        "/products/bv-pdp/a00eo4v3d806273/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EO7V3D802094",
+      "sku": "A00EO7V3D802094",
+      "internalId": "814534627",
+      "name": "Letter S Charm",
+      "brand": "bottega veneta",
+      "color": "Espresso",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-s-charm-espresso-A00EO7V3D802094.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-s-charm-espresso-A00EO7V3D802094.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Espresso",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter S shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 5 cm | 2\"\n\n• Width: 0 cm\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/41d46a67-b6b4-49f6-9d68-b3540b443387/eCom/A00EO7V3D802094_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/41d46a67-b6b4-49f6-9d68-b3540b443387/Small/A00EO7V3D802094_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eo7v3d802094/1.jpg",
+        "/products/bv-pdp/a00eo7v3d802094/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EO9V3D809538",
+      "sku": "A00EO9V3D809538",
+      "internalId": "814512258",
+      "name": "Letter Q Charm",
+      "brand": "bottega veneta",
+      "color": "Alabaster",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-q-charm-alabaster-A00EO9V3D809538.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-q-charm-alabaster-A00EO9V3D809538.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Alabaster",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter Q shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 3\"\n\n• Width: 7.5 cm | 2.9\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/11903fb1-211c-4af1-af84-08fd0d802ce2/eCom/A00EO9V3D809538_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/11903fb1-211c-4af1-af84-08fd0d802ce2/Small/A00EO9V3D809538_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eo9v3d809538/1.jpg",
+        "/products/bv-pdp/a00eo9v3d809538/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOBV3D801962",
+      "sku": "A00EOBV3D801962",
+      "internalId": "814512249",
+      "name": "Letter T Charm",
+      "brand": "bottega veneta",
+      "color": "Concrete",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-t-charm-concrete-A00EOBV3D801962.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-t-charm-concrete-A00EOBV3D801962.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Concrete",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter T shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 5 cm | 2\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/57f80763-0716-48dc-8aef-76c3e524661a/eCom/A00EOBV3D801962_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/11998aa6-1cb2-4898-8b28-60bd6bc857ed/eCom/A00EOBV3D801962_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/57f80763-0716-48dc-8aef-76c3e524661a/Small/A00EOBV3D801962_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eobv3d801962/1.jpg",
+        "/products/bv-pdp/a00eobv3d801962/2.jpg",
+        "/products/bv-pdp/a00eobv3d801962/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOCV3D803816",
+      "sku": "A00EOCV3D803816",
+      "internalId": "814512250",
+      "name": "Letter U Charm",
+      "brand": "bottega veneta",
+      "color": "Basil",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-u-charm-basil-A00EOCV3D803816.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-u-charm-basil-A00EOCV3D803816.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Basil",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter U shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7 cm | 2.7\"\n\n• Width: 6.5 cm | 2.5\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/e3f4f69d-bee0-41d7-bce5-7308c68a6a32/eCom/A00EOCV3D803816_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e3f4f69d-bee0-41d7-bce5-7308c68a6a32/Small/A00EOCV3D803816_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eocv3d803816/1.jpg",
+        "/products/bv-pdp/a00eocv3d803816/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOEV3D804086",
+      "sku": "A00EOEV3D804086",
+      "internalId": "814512251",
+      "name": "Letter V Charm",
+      "brand": "bottega veneta",
+      "color": "Grass",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-v-charm-grass-A00EOEV3D804086.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-v-charm-grass-A00EOEV3D804086.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Grass",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter V shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7 cm | 2.7\"\n\n• Width: 7 cm | 2.7\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/644c1fa7-334d-430e-a1cb-24ac0d9d0ea1/eCom/A00EOEV3D804086_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/de6bfc7c-95ef-4b7c-aa4c-a42aa926bd00/eCom/A00EOEV3D804086_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/644c1fa7-334d-430e-a1cb-24ac0d9d0ea1/Small/A00EOEV3D804086_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eoev3d804086/1.jpg",
+        "/products/bv-pdp/a00eoev3d804086/2.jpg",
+        "/products/bv-pdp/a00eoev3d804086/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOFV3D804070",
+      "sku": "A00EOFV3D804070",
+      "internalId": "814512252",
+      "name": "Letter W Charm",
+      "brand": "bottega veneta",
+      "color": "Spring leaf",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-w-charm-spring-leaf-A00EOFV3D804070.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-w-charm-spring-leaf-A00EOFV3D804070.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Spring Leaf",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter W shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 8.5 cm | 3.3\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/f8e15f2c-d9b8-44bc-9ec1-e78960acfd08/eCom/A00EOFV3D804070_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b9e03e20-1a70-46ac-8dbb-ed8a4724a258/eCom/A00EOFV3D804070_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f8e15f2c-d9b8-44bc-9ec1-e78960acfd08/Small/A00EOFV3D804070_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eofv3d804070/1.jpg",
+        "/products/bv-pdp/a00eofv3d804070/2.jpg",
+        "/products/bv-pdp/a00eofv3d804070/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOHV3D806149",
+      "sku": "A00EOHV3D806149",
+      "internalId": "814512253",
+      "name": "Letter X Charm",
+      "brand": "bottega veneta",
+      "color": "Deep mahogany",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-x-charm-deep-mahogany-A00EOHV3D806149.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-x-charm-deep-mahogany-A00EOHV3D806149.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Deep Mahogany",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter X shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 3\"\n\n• Width: 7.5 cm | 2.9\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/c2066778-54c2-4967-b2d9-517e4cdf0449/eCom/A00EOHV3D806149_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c2066778-54c2-4967-b2d9-517e4cdf0449/Small/A00EOHV3D806149_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eohv3d806149/1.jpg",
+        "/products/bv-pdp/a00eohv3d806149/2.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOJV3D806273",
+      "sku": "A00EOJV3D806273",
+      "internalId": "814512254",
+      "name": "Letter Y Charm",
+      "brand": "bottega veneta",
+      "color": "Cardinal",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-y-charm-cardinal-A00EOJV3D806273.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-y-charm-cardinal-A00EOJV3D806273.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Cardinal",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter Y shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 7.5 cm | 3\"\n\n• Width: 7 cm | 2.7\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/2a12124b-93b1-4441-aefa-7ca5c85dd308/eCom/A00EOJV3D806273_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5fa6031d-74fb-4beb-912b-659fc6378e88/eCom/A00EOJV3D806273_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2a12124b-93b1-4441-aefa-7ca5c85dd308/Small/A00EOJV3D806273_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eojv3d806273/1.jpg",
+        "/products/bv-pdp/a00eojv3d806273/2.jpg",
+        "/products/bv-pdp/a00eojv3d806273/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EOKV3D809538",
+      "sku": "A00EOKV3D809538",
+      "internalId": "814512255",
+      "name": "Letter Z Charm",
+      "brand": "bottega veneta",
+      "color": "Alabaster",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/letter-z-charm-alabaster-A00EOKV3D809538.html",
+      "url": "https://www.bottegaveneta.com/en-gb/letter-z-charm-alabaster-A00EOKV3D809538.html",
+      "gbpPrice": 350.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Alabaster",
+        "Lining: Unlined",
+        "Hardware: Gold finish"
+      ],
+      "longDescription": [
+        "Letter charm in Intreccio nappa leather with metal hook",
+        "Functional metal hook for easy attachment to bags and accessories"
+      ],
+      "compactedLongDesc": "Charm realised in Intreccio nappa leather with letter Z shape, featuring a metal hook.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 8 cm | 3.1\"\n\n• Width: 5 cm | 2\"\n\n• Depth: 1.5 cm | 0.6\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/82751697-0fba-454e-abb9-5ebae30da7f9/eCom/A00EOKV3D809538_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0c6c008f-37f6-4535-9243-ea794d4ff74b/eCom/A00EOKV3D809538_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/82751697-0fba-454e-abb9-5ebae30da7f9/Small/A00EOKV3D809538_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00eokv3d809538/1.jpg",
+        "/products/bv-pdp/a00eokv3d809538/2.jpg",
+        "/products/bv-pdp/a00eokv3d809538/3.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 350.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-key-rings"
+      ],
+      "leafId": "bv-women-acc-key-rings",
+      "cgid": "women-key-rings",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "806097VCPP54049",
+      "sku": "806097VCPP54049",
+      "internalId": "806097VCPP54049",
+      "name": "Andiamo Belt",
+      "brand": "bottega veneta",
+      "color": "Olive stone",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/andiamo-belt-olive-stone-806097VCPP54049.html",
+      "url": "https://www.bottegaveneta.com/en-gb/andiamo-belt-olive-stone-806097VCPP54049.html",
+      "gbpPrice": 710.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Olive Stone",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato leather belt",
+        "Metal knot buckle",
+        "Pin closure",
+        "Adjustment system on the back"
+      ],
+      "compactedLongDesc": "Belt in Intrecciato nappa leather with signature knot buckle.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 3 cm | 1.2\"\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "default-W-BELTS",
+      "sizeGuide": {
+        "id": "default-W-BELTS",
+        "titleKo": "Women's Belts",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "사이즈"
+        ],
+        "rows": [
+          [
+            "65",
+            "S"
+          ],
+          [
+            "70",
+            "S"
+          ],
+          [
+            "75",
+            "S"
+          ],
+          [
+            "80",
+            "M"
+          ],
+          [
+            "85",
+            "M"
+          ],
+          [
+            "90",
+            "M"
+          ],
+          [
+            "95",
+            "L"
+          ],
+          [
+            "100",
+            "L"
+          ],
+          [
+            "105",
+            "L"
+          ],
+          [
+            "110",
+            "L"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/ab8098a5-49f7-46af-b399-d10f7b1bb1c8/eCom/806097VCPP54049_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/076f1d16-3378-44f7-9ba1-582bb7279375/eCom/806097VCPP54049_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c890a3c5-129a-49e9-945f-2d3df75f0898/eCom/806097VCPP54049_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ab8098a5-49f7-46af-b399-d10f7b1bb1c8/Small/806097VCPP54049_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/806097vcpp54049/1.jpg",
+        "/products/bv-pdp/806097vcpp54049/2.jpg",
+        "/products/bv-pdp/806097vcpp54049/3.jpg",
+        "/products/bv-pdp/806097vcpp54049/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "70",
+          "value": "70",
+          "displayValue": "70",
+          "inStock": true,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "75",
+          "value": "75",
+          "displayValue": "75",
+          "inStock": true,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "80",
+          "value": "80",
+          "displayValue": "80",
+          "inStock": true,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "85",
+          "value": "85",
+          "displayValue": "85",
+          "inStock": true,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "90",
+          "value": "90",
+          "displayValue": "90",
+          "inStock": true,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "95",
+          "value": "95",
+          "displayValue": "95",
+          "inStock": false,
+          "gbpPrice": 710.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-belts"
+      ],
+      "leafId": "bv-women-acc-belts",
+      "cgid": "women-belts",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EHCV0HW51007",
+      "sku": "A00EHCV0HW51007",
+      "internalId": "A00EHCV0HW51007",
+      "name": "Verde Belt",
+      "brand": "bottega veneta",
+      "color": "Black",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/verde-belt-black-A00EHCV0HW51007.html",
+      "url": "https://www.bottegaveneta.com/en-gb/verde-belt-black-A00EHCV0HW51007.html",
+      "gbpPrice": 670.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Black",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo leather belt",
+        "Intrecciato engraved metal buckle",
+        "Pin closure"
+      ],
+      "compactedLongDesc": "Belt in Intrecciato piccolo nappa leather with engraved metal buckle.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 2.5 cm | 1\"\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "default-W-BELTS",
+      "sizeGuide": {
+        "id": "default-W-BELTS",
+        "titleKo": "Women's Belts",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "사이즈"
+        ],
+        "rows": [
+          [
+            "65",
+            "S"
+          ],
+          [
+            "70",
+            "S"
+          ],
+          [
+            "75",
+            "S"
+          ],
+          [
+            "80",
+            "M"
+          ],
+          [
+            "85",
+            "M"
+          ],
+          [
+            "90",
+            "M"
+          ],
+          [
+            "95",
+            "L"
+          ],
+          [
+            "100",
+            "L"
+          ],
+          [
+            "105",
+            "L"
+          ],
+          [
+            "110",
+            "L"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/40f4467d-0e41-46ca-818f-26583da99b81/eCom/A00EHCV0HW51007_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a8455ad3-4545-4b8f-9fb5-200c0a25d12c/eCom/A00EHCV0HW51007_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/37f2e30e-864c-4bf9-8750-038c1674e29e/eCom/A00EHCV0HW51007_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/73373bbf-5d6d-4440-a833-df04f692e8d3/eCom/A00EHCV0HW51007_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/05d3c8e2-b31c-4fd9-a30c-6348b195376e/eCom/A00EHCV0HW51007_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/40f4467d-0e41-46ca-818f-26583da99b81/Small/A00EHCV0HW51007_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ehcv0hw51007/1.jpg",
+        "/products/bv-pdp/a00ehcv0hw51007/2.jpg",
+        "/products/bv-pdp/a00ehcv0hw51007/3.jpg",
+        "/products/bv-pdp/a00ehcv0hw51007/4.jpg",
+        "/products/bv-pdp/a00ehcv0hw51007/5.jpg",
+        "/products/bv-pdp/a00ehcv0hw51007/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "70",
+          "value": "70",
+          "displayValue": "70",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "75",
+          "value": "75",
+          "displayValue": "75",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "80",
+          "value": "80",
+          "displayValue": "80",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "85",
+          "value": "85",
+          "displayValue": "85",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "90",
+          "value": "90",
+          "displayValue": "90",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "95",
+          "value": "95",
+          "displayValue": "95",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-belts"
+      ],
+      "leafId": "bv-women-acc-belts",
+      "cgid": "women-belts",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EPXV7G522840",
+      "sku": "A00EPXV7G522840",
+      "internalId": "A00EPXV7G522840",
+      "name": "Verde Belt",
+      "brand": "bottega veneta",
+      "color": "Bark",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/verde-belt-bark-A00EPXV7G522840.html",
+      "url": "https://www.bottegaveneta.com/en-gb/verde-belt-bark-A00EPXV7G522840.html",
+      "gbpPrice": 440.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Bark",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Calfskin leather belt",
+        "Intrecciato engraved metal buckle",
+        "Pin closure"
+      ],
+      "compactedLongDesc": "Belt in nappa leather with engraved metal buckle.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 1.5 cm | 0.6\"\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "default-W-BELTS",
+      "sizeGuide": {
+        "id": "default-W-BELTS",
+        "titleKo": "Women's Belts",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "사이즈"
+        ],
+        "rows": [
+          [
+            "65",
+            "S"
+          ],
+          [
+            "70",
+            "S"
+          ],
+          [
+            "75",
+            "S"
+          ],
+          [
+            "80",
+            "M"
+          ],
+          [
+            "85",
+            "M"
+          ],
+          [
+            "90",
+            "M"
+          ],
+          [
+            "95",
+            "L"
+          ],
+          [
+            "100",
+            "L"
+          ],
+          [
+            "105",
+            "L"
+          ],
+          [
+            "110",
+            "L"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/735f4d79-b99d-42fd-9b10-996c6960b1fd/eCom/A00EPXV7G522840_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7f84c285-10ed-406a-a5fe-910bb5b12383/eCom/A00EPXV7G522840_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0f977694-6cd9-486b-9a2c-8f7397370048/eCom/A00EPXV7G522840_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/79f51fe2-12f1-411e-8cc4-21f62414e1f6/eCom/A00EPXV7G522840_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/735f4d79-b99d-42fd-9b10-996c6960b1fd/Small/A00EPXV7G522840_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00epxv7g522840/1.jpg",
+        "/products/bv-pdp/a00epxv7g522840/2.jpg",
+        "/products/bv-pdp/a00epxv7g522840/3.jpg",
+        "/products/bv-pdp/a00epxv7g522840/4.jpg",
+        "/products/bv-pdp/a00epxv7g522840/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "70",
+          "value": "70",
+          "displayValue": "70",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "75",
+          "value": "75",
+          "displayValue": "75",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "80",
+          "value": "80",
+          "displayValue": "80",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "85",
+          "value": "85",
+          "displayValue": "85",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "90",
+          "value": "90",
+          "displayValue": "90",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "95",
+          "value": "95",
+          "displayValue": "95",
+          "inStock": true,
+          "gbpPrice": 440.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-belts"
+      ],
+      "leafId": "bv-women-acc-belts",
+      "cgid": "women-belts",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00EHCV0HW56149",
+      "sku": "A00EHCV0HW56149",
+      "internalId": "A00EHCV0HW56149",
+      "name": "Verde Belt",
+      "brand": "bottega veneta",
+      "color": "Deep mahogany",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/verde-belt-deep-mahogany-A00EHCV0HW56149.html",
+      "url": "https://www.bottegaveneta.com/en-gb/verde-belt-deep-mahogany-A00EHCV0HW56149.html",
+      "gbpPrice": 670.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Deep Mahogany",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo leather belt",
+        "Intrecciato engraved metal buckle",
+        "Pin closure"
+      ],
+      "compactedLongDesc": "Belt in Intrecciato piccolo nappa leather with engraved metal buckle.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 2.5 cm | 1\"\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "default-W-BELTS",
+      "sizeGuide": {
+        "id": "default-W-BELTS",
+        "titleKo": "Women's Belts",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "사이즈"
+        ],
+        "rows": [
+          [
+            "65",
+            "S"
+          ],
+          [
+            "70",
+            "S"
+          ],
+          [
+            "75",
+            "S"
+          ],
+          [
+            "80",
+            "M"
+          ],
+          [
+            "85",
+            "M"
+          ],
+          [
+            "90",
+            "M"
+          ],
+          [
+            "95",
+            "L"
+          ],
+          [
+            "100",
+            "L"
+          ],
+          [
+            "105",
+            "L"
+          ],
+          [
+            "110",
+            "L"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/25757582-d0b8-4530-90f4-c152685e997b/eCom/A00EHCV0HW56149_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/29ca9ce2-0629-4d57-856e-d0123816fc6c/eCom/A00EHCV0HW56149_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/82581e6f-96f7-4983-bae4-43d3c4a517b5/eCom/A00EHCV0HW56149_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e2b4ccf3-546f-4d38-9ef8-a08b0989bb25/eCom/A00EHCV0HW56149_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/caf0f4c2-b5e6-4e5d-93b1-addb0d38e4c0/eCom/A00EHCV0HW56149_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/25757582-d0b8-4530-90f4-c152685e997b/Small/A00EHCV0HW56149_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ehcv0hw56149/1.jpg",
+        "/products/bv-pdp/a00ehcv0hw56149/2.jpg",
+        "/products/bv-pdp/a00ehcv0hw56149/3.jpg",
+        "/products/bv-pdp/a00ehcv0hw56149/4.jpg",
+        "/products/bv-pdp/a00ehcv0hw56149/5.jpg",
+        "/products/bv-pdp/a00ehcv0hw56149/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "70",
+          "value": "70",
+          "displayValue": "70",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "75",
+          "value": "75",
+          "displayValue": "75",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "80",
+          "value": "80",
+          "displayValue": "80",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "85",
+          "value": "85",
+          "displayValue": "85",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "90",
+          "value": "90",
+          "displayValue": "90",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "95",
+          "value": "95",
+          "displayValue": "95",
+          "inStock": true,
+          "gbpPrice": 670.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-belts"
+      ],
+      "leafId": "bv-women-acc-belts",
+      "cgid": "women-belts",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "871643V0HW53816",
+      "sku": "871643V0HW53816",
+      "internalId": "871643V0HW53816",
+      "name": "Solo Belt",
+      "brand": "bottega veneta",
+      "color": "Basil",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/solo-belt-basil-871643V0HW53816.html",
+      "url": "https://www.bottegaveneta.com/en-gb/solo-belt-basil-871643V0HW53816.html",
+      "gbpPrice": 560.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Basil",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo leather belt",
+        "Metal buckle",
+        "Prong closure"
+      ],
+      "compactedLongDesc": "Belt in Intrecciato piccolo nappa leather with metal buckle.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 2 cm | 0.8\"\n\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "default-W-BELTS",
+      "sizeGuide": {
+        "id": "default-W-BELTS",
+        "titleKo": "Women's Belts",
+        "noteKo": "보테가 베네타 공홈 사이즈 가이드 기준입니다.",
+        "headers": [
+          "BV",
+          "사이즈"
+        ],
+        "rows": [
+          [
+            "65",
+            "S"
+          ],
+          [
+            "70",
+            "S"
+          ],
+          [
+            "75",
+            "S"
+          ],
+          [
+            "80",
+            "M"
+          ],
+          [
+            "85",
+            "M"
+          ],
+          [
+            "90",
+            "M"
+          ],
+          [
+            "95",
+            "L"
+          ],
+          [
+            "100",
+            "L"
+          ],
+          [
+            "105",
+            "L"
+          ],
+          [
+            "110",
+            "L"
+          ]
+        ]
+      },
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/09f29873-9344-48d5-ba22-35de73e914b5/eCom/871643V0HW53816_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4460ba48-6b58-4ec9-aad2-eeba4ebf464d/eCom/871643V0HW53816_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/18db09c0-ad07-444b-90a0-cc1462a7445c/eCom/871643V0HW53816_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/09f29873-9344-48d5-ba22-35de73e914b5/Small/871643V0HW53816_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/871643v0hw53816/1.jpg",
+        "/products/bv-pdp/871643v0hw53816/2.jpg",
+        "/products/bv-pdp/871643v0hw53816/3.jpg",
+        "/products/bv-pdp/871643v0hw53816/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "70",
+          "value": "70",
+          "displayValue": "70",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "75",
+          "value": "75",
+          "displayValue": "75",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "80",
+          "value": "80",
+          "displayValue": "80",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "85",
+          "value": "85",
+          "displayValue": "85",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "90",
+          "value": "90",
+          "displayValue": "90",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        },
+        {
+          "id": "95",
+          "value": "95",
+          "displayValue": "95",
+          "inStock": true,
+          "gbpPrice": 560.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-accessories",
+        "bv-women-acc-belts"
+      ],
+      "leafId": "bv-women-acc-belts",
+      "cgid": "women-belts",
       "hubCategory": "accessories"
     }
   ]

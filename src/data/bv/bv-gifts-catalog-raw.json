@@ -1,7 +1,7 @@
 {
   "hub": "gifts",
   "category": "accessories",
-  "scrapedAt": "2026-12-04T23:56:50.985392+00:00",
+  "scrapedAt": "2026-12-26T17:01:33.498800+00:00",
   "leaves": [
     "bv-gifts-her-bags",
     "bv-gifts-her-shoes",
@@ -36,8 +36,8 @@
       "scraped": 76
     },
     "bv-gifts-him-bags": {
-      "official": 92,
-      "scraped": 92
+      "official": 93,
+      "scraped": 93
     },
     "bv-gifts-him-shoes": {
       "official": 80,
@@ -1308,7 +1308,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-clutch-25-deep-mahogany-A005POV0HW06147.html",
       "gbpPrice": 2580.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Deep Mahogany",
@@ -1348,7 +1348,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2580.0,
           "listGbpPrice": null
         }
@@ -1708,7 +1708,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/nodo-shoulder-bag-silica-grey-876370V0HW01743.html",
       "gbpPrice": 1740.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silica Grey",
         "Hardware: Gold",
@@ -1748,7 +1748,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1740.0,
           "listGbpPrice": null
         }
@@ -2061,7 +2061,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/giorno-cloudy-indigo--gravel-857657V6FQ14545.html",
       "gbpPrice": 2850.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Nylon",
         "Colour: Cloudy indigo/Gravel"
@@ -2102,7 +2102,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2850.0,
           "listGbpPrice": null
         }
@@ -3713,7 +3713,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/east-west-andiamo-fondant-766010VCPP12272.html",
       "gbpPrice": 4010.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin bonded Intrecciato",
         "Colour: Fondant",
@@ -3756,7 +3756,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         }
@@ -5615,7 +5615,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-pouch-on-chain-black-844107VCPP21019.html",
       "gbpPrice": 2050.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
@@ -5655,7 +5655,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2050.0,
           "listGbpPrice": null
         }
@@ -7602,7 +7602,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -7839,7 +7839,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -8253,7 +8253,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -8496,7 +8496,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -8692,7 +8692,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -8732,7 +8732,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -9364,7 +9364,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         },
@@ -11174,7 +11174,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -12052,7 +12052,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -12763,7 +12763,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -13477,7 +13477,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -13509,7 +13509,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -13708,7 +13708,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         },
@@ -14146,7 +14146,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -15313,7 +15313,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -15510,7 +15510,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -15558,7 +15558,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         }
@@ -16660,7 +16660,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -17380,7 +17380,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         }
@@ -18964,7 +18964,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         }
@@ -19202,7 +19202,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -20831,7 +20831,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-tri-fold-wallet-obsidian-grey-824968VCPP21698.html",
       "gbpPrice": 800.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Obsidian Grey",
         "Hardware: Silver",
@@ -20868,7 +20868,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         }
@@ -21264,7 +21264,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-small-bi-fold-wallet-obsidian-grey-876351VCPP21698.html",
       "gbpPrice": 740.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Obsidian Grey",
         "Hardware: Silver",
@@ -21301,7 +21301,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 740.0,
           "listGbpPrice": null
         }
@@ -21328,7 +21328,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-wallet-organizer-obsidian-grey-876345VCPP21698.html",
       "gbpPrice": 1160.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Obsidian Grey",
         "Hardware: Silver",
@@ -21365,7 +21365,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         }
@@ -21456,7 +21456,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-silica-grey-742330VCPP31743.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silica Grey",
         "Hardware: Gold",
@@ -21493,7 +21493,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -21646,7 +21646,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-boat-pouch-black-876344VCPP01019.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Hardware: Brass finish",
@@ -21684,7 +21684,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         }
@@ -21965,7 +21965,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-wallet-organiser-black-876345VCPP21019.html",
       "gbpPrice": 1160.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Hardware: Brass finish",
@@ -22002,7 +22002,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         }
@@ -24684,7 +24684,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cassette-medium-bi-fold-wallet-black-750262VCQC18425.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
@@ -24720,7 +24720,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -24974,7 +24974,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-disc-earrings-yellow-gold-876606VAHU08120.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -25102,7 +25102,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -25129,7 +25129,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/candy-claw-earrings-yellow-gold-A005U2VAHU08120.html",
       "gbpPrice": 540.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -25253,7 +25253,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 540.0,
           "listGbpPrice": null
         }
@@ -25280,7 +25280,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/candy-claw-earrings-silver-A005U2V50708117.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -25402,7 +25402,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -25579,7 +25579,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-drop-earrings-glacial-black-A005VVV2KC34897.html",
       "gbpPrice": 900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Glacial/Black"
       ],
@@ -25705,7 +25705,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         }
@@ -25732,7 +25732,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-glacial-black-775219V2KC34897.html",
       "gbpPrice": 900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Glacial/Black"
       ],
@@ -25873,7 +25873,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         },
@@ -25881,7 +25881,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         },
@@ -25889,7 +25889,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 900.0,
           "listGbpPrice": null
         }
@@ -25916,7 +25916,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/blown-earrings-yellow-gold-A009Z3VAHU08120.html",
       "gbpPrice": 2500.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -26041,7 +26041,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2500.0,
           "listGbpPrice": null
         }
@@ -26219,7 +26219,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-claw-earrings-silver-A005U3V50708117.html",
       "gbpPrice": 630.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -26343,7 +26343,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 630.0,
           "listGbpPrice": null
         }
@@ -26522,7 +26522,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/medium-disc-earrings-yellow-gold-876608VAHU08120.html",
       "gbpPrice": 720.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -26650,7 +26650,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 720.0,
           "listGbpPrice": null
         }
@@ -26982,7 +26982,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-drop-earrings-crave-black-A005VTV31P16199.html",
       "gbpPrice": 670.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Crave/Black"
       ],
@@ -27109,7 +27109,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -27440,7 +27440,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-stud-earrings-yellow-gold-865799VAHU08120.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -27564,7 +27564,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         }
@@ -27591,7 +27591,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-earrings-yellow-gold-A005T3VAHU08120.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -27715,7 +27715,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -27742,7 +27742,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-ring-yellow-gold-857312VAHU08120.html",
       "gbpPrice": 1250.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -27889,7 +27889,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1250.0,
           "listGbpPrice": null
         },
@@ -29723,7 +29723,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-prisma-earrings-silver-865923V50708117.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -29850,7 +29850,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -29877,7 +29877,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-prisma-earrings-yellow-gold-865923VAHU08120.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -30002,7 +30002,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -30029,7 +30029,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/prisma-stud-earrings-steel-865926V1A923976.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Steel",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -30154,7 +30154,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -30181,7 +30181,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-prisma-earrings-silver-865925V50708117.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -30306,7 +30306,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -30975,7 +30975,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-prisma-earrings-yellow-gold-865925VAHU08120.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -31100,7 +31100,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -31127,7 +31127,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-prisma-earrings-taffy-865927V1A919203.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Taffy",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -31254,7 +31254,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -31900,7 +31900,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/leather-knot-bracelet-fondant-846029VAHUA2113.html",
       "gbpPrice": 430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Fondant"
       ],
@@ -32022,7 +32022,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -32030,7 +32030,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -32038,7 +32038,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         }
@@ -32534,7 +32534,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-drop-earrings-silver-716783V50708117.html",
       "gbpPrice": 540.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -32656,7 +32656,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 540.0,
           "listGbpPrice": null
         }
@@ -32831,7 +32831,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-chain-earrings-silver-A005VWV50708117.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -32953,7 +32953,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         }
@@ -33145,7 +33145,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-bracelet-yellow-gold-857253VAHU08120.html",
       "gbpPrice": 400.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -33277,7 +33277,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 400.0,
           "listGbpPrice": null
         },
@@ -33285,7 +33285,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 400.0,
           "listGbpPrice": null
         }
@@ -33500,7 +33500,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-yellow-gold-857255VAHU08120.html",
       "gbpPrice": 250.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -33641,7 +33641,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 250.0,
           "listGbpPrice": null
         },
@@ -33649,7 +33649,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 250.0,
           "listGbpPrice": null
         },
@@ -34601,7 +34601,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-bracelet-silver-815933V50708117.html",
       "gbpPrice": 470.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Silver"
       ],
@@ -34724,7 +34724,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -34732,7 +34732,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -34740,7 +34740,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         }
@@ -35392,7 +35392,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-ring-yellow-gold-815946VAHU08120.html",
       "gbpPrice": 470.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Yellow Gold"
       ],
@@ -35536,7 +35536,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -35552,7 +35552,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -36211,7 +36211,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-drop-earrings-silver-720038V50708117.html",
       "gbpPrice": 860.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -36335,7 +36335,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 860.0,
           "listGbpPrice": null
         }
@@ -36513,7 +36513,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-ring-yellow-gold-718670VAHU08120.html",
       "gbpPrice": 520.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -36647,7 +36647,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 520.0,
           "listGbpPrice": null
         },
@@ -36655,7 +36655,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 520.0,
           "listGbpPrice": null
         },
@@ -37342,7 +37342,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-necklace-silver-815932V50708117.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Silver"
       ],
@@ -37465,7 +37465,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         }
@@ -37494,7 +37494,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-necklace-silver-yellow-gold-795801V507D8119.html",
       "gbpPrice": 1170.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver/Yellow Gold"
       ],
@@ -37615,7 +37615,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1170.0,
           "listGbpPrice": null
         }
@@ -37642,7 +37642,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-bracelet-silver-yellow-gold-795803V507D8119.html",
       "gbpPrice": 720.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver/Yellow Gold"
       ],
@@ -37768,7 +37768,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 720.0,
           "listGbpPrice": null
         },
@@ -37776,7 +37776,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 720.0,
           "listGbpPrice": null
         },
@@ -37784,7 +37784,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 720.0,
           "listGbpPrice": null
         }
@@ -38135,7 +38135,7 @@
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/795e4d8f-f530-4b74-b610-a27b35714d74/eCom/A006LVV6TO03770_A.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0903fda3-9162-4054-b7b8-40ea80698298/eCom/A006LVV6TO03770_B.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/b096950a-0c8b-402e-8df0-130361314ccf/eCom/A006LVV6TO03770_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b096950a-0c8b-402e-8df0-130361314ccf/eCom/A006LVV6TO03770_C.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/aea65b57-f1da-4ec4-9147-9204ff626338/eCom/A006LVV6TO03770_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c1972797-4526-41ef-b310-28c7e20c30a7/eCom/A006LVV6TO03770_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/795e4d8f-f530-4b74-b610-a27b35714d74/Small/A006LVV6TO03770_A.jpg?v=1"
@@ -38386,7 +38386,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cat-charm-alabaster-espresso-dark-caramel-835969V5AM19562.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Alabaster/Espresso/Dark Caramel"
       ],
@@ -38453,7 +38453,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -39129,7 +39129,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-belt-tannin-855245VCPP52387.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Tannin",
@@ -39251,7 +39251,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -39259,7 +39259,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -39679,7 +39679,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/wool-knit-beanie-thunder-A0099WV72Z01230.html",
       "gbpPrice": 180.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Thunder"
       ],
@@ -39768,7 +39768,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 180.0,
           "listGbpPrice": null
         },
@@ -39784,7 +39784,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 180.0,
           "listGbpPrice": null
         }
@@ -40023,7 +40023,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -40031,7 +40031,7 @@
           "id": "75",
           "value": "75",
           "displayValue": "75",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -40039,7 +40039,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -40063,7 +40063,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -40185,7 +40185,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -40217,7 +40217,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -41535,7 +41535,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -42022,7 +42022,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -44519,7 +44519,7 @@
           "id": "70",
           "value": "70",
           "displayValue": "70",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -44527,7 +44527,7 @@
           "id": "75",
           "value": "75",
           "displayValue": "75",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -44535,7 +44535,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -44551,7 +44551,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         },
@@ -44594,7 +44594,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71Q08803.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -44636,7 +44636,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -44997,7 +44997,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/diago-tote-bark-green-843840V4FW03770.html",
       "gbpPrice": 3210.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Bark Green",
@@ -45040,7 +45040,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3210.0,
           "listGbpPrice": null
         }
@@ -46277,7 +46277,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-andiamo-black-766019VCPP11249.html",
       "gbpPrice": 6680.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin bonded Intrecciato",
         "Colour: Black",
@@ -46322,7 +46322,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 6680.0,
           "listGbpPrice": null
         }
@@ -46349,7 +46349,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-andiamo-voyager-black-815782V2HLD1208.html",
       "gbpPrice": 7040.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -46392,7 +46392,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 7040.0,
           "listGbpPrice": null
         }
@@ -46612,7 +46612,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-intrecciato-duffle-black-781069V2HL18803.html",
       "gbpPrice": 5260.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Black",
@@ -46652,7 +46652,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5260.0,
           "listGbpPrice": null
         }
@@ -46679,7 +46679,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger-midnight-843836V5KD04330.html",
       "gbpPrice": 2770.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Midnight",
@@ -46720,7 +46720,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2770.0,
           "listGbpPrice": null
         }
@@ -50274,7 +50274,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -51031,7 +51031,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -52722,7 +52722,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -52730,7 +52730,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -52978,7 +52978,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -53208,7 +53208,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         },
@@ -53267,7 +53267,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/haddock-lace-up-ankle-boot-dark-caramel-837876V3QE09866.html",
       "gbpPrice": 1600.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Dark Caramel",
@@ -53436,7 +53436,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1600.0,
           "listGbpPrice": null
         },
@@ -53676,7 +53676,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -53684,7 +53684,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -53918,7 +53918,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -53926,7 +53926,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -53942,7 +53942,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -54158,7 +54158,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -54679,7 +54679,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -54687,7 +54687,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -54888,7 +54888,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -54904,7 +54904,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -54971,7 +54971,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/palazzo-slipper-espresso-867804V6X212006.html",
       "gbpPrice": 890.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Espresso",
@@ -55166,7 +55166,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -55454,7 +55454,7 @@
           "id": "44_5",
           "value": "44_5",
           "displayValue": "44.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -55478,7 +55478,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -55721,7 +55721,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 860.0,
           "listGbpPrice": null
         },
@@ -56970,7 +56970,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -57186,7 +57186,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -57202,7 +57202,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -57261,7 +57261,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/palazzo-slipper-espresso-867804V2ED02006.html",
       "gbpPrice": 890.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Espresso",
@@ -57442,7 +57442,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -57466,7 +57466,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -57682,7 +57682,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -57898,7 +57898,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -57922,7 +57922,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -57930,7 +57930,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -57973,7 +57973,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sampieri-thong-black-867559V00P51000.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Black",
@@ -58156,7 +58156,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -58180,7 +58180,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -58882,7 +58882,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -58898,7 +58898,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -59637,7 +59637,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -61119,7 +61119,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -61127,7 +61127,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         },
@@ -61334,7 +61334,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -62291,7 +62291,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -62307,7 +62307,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -62315,7 +62315,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -62323,7 +62323,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -63053,7 +63053,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -63293,7 +63293,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -64489,7 +64489,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -64513,7 +64513,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         }
@@ -65932,7 +65932,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -67482,7 +67482,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -67514,7 +67514,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -67810,7 +67810,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -68621,7 +68621,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -68629,7 +68629,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -68984,7 +68984,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/woven-mycelium-bi-fold-wallet-shamrock-876811V6U303107.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Shamrock",
         "Lining: Mycelium"
@@ -69018,7 +69018,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -69045,7 +69045,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/woven-mycelium-flap-card-case-shamrock-A0069JV6U303107.html",
       "gbpPrice": 440.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Shamrock",
         "Lining: Mycelium"
@@ -69079,7 +69079,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 440.0,
           "listGbpPrice": null
         }
@@ -69470,7 +69470,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/woven-mycelium-credit-card-case-shamrock-876803V6U303107.html",
       "gbpPrice": 350.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Shamrock",
         "Lining: Mycelium"
@@ -69502,7 +69502,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 350.0,
           "listGbpPrice": null
         }
@@ -70200,7 +70200,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-travel-pouch-black-A000DPV6PC18803.html",
       "gbpPrice": 1610.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Hardware: Silver finish",
         "Colour: Black",
@@ -70239,7 +70239,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1610.0,
           "listGbpPrice": null
         }
@@ -70944,7 +70944,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-bi-fold-wallet-with-coin-purse-black-midnight-805654V5I411148.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black/Midnight",
         "Hardware: Silver finish",
@@ -70979,7 +70979,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -72672,7 +72672,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-fondant-827554V5I512145.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Fondant",
@@ -72704,7 +72704,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 320.0,
           "listGbpPrice": null
         }
@@ -73600,7 +73600,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/chain-necklace-silver-875948V50708117.html",
       "gbpPrice": 720.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -73720,7 +73720,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 720.0,
           "listGbpPrice": null
         }
@@ -73896,7 +73896,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneta-bracelet-silver-865855V50708117.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -74018,7 +74018,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -74026,7 +74026,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -74560,7 +74560,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/rope-leather-bracelet-tannin-876412V507C2388.html",
       "gbpPrice": 380.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Tannin"
       ],
@@ -74684,7 +74684,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -74876,7 +74876,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneta-chain-necklace-silver-876163V50708117.html",
       "gbpPrice": 450.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -74998,7 +74998,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 450.0,
           "listGbpPrice": null
         }
@@ -75025,7 +75025,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneta-ring-silver-865872V50708117.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -75146,7 +75146,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -75154,7 +75154,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -75162,7 +75162,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -75170,7 +75170,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -75178,7 +75178,7 @@
           "id": "21",
           "value": "21",
           "displayValue": "21",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -75401,7 +75401,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/leather-bracelet-fondant-844783V507C2113.html",
       "gbpPrice": 360.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Fondant"
       ],
@@ -75523,7 +75523,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         },
@@ -75539,7 +75539,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 360.0,
           "listGbpPrice": null
         }
@@ -75731,7 +75731,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/leather-bracelet-fondant-829387V507C2113.html",
       "gbpPrice": 500.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Fondant"
       ],
@@ -75855,7 +75855,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -75863,7 +75863,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -76236,7 +76236,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/friendship-bracelet-black-815941V58O11000.html",
       "gbpPrice": 260.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Black"
       ],
@@ -76361,7 +76361,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 260.0,
           "listGbpPrice": null
         }
@@ -76388,7 +76388,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-bracelet-silver-815934V50708117.html",
       "gbpPrice": 380.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Silver"
       ],
@@ -76510,7 +76510,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -76518,7 +76518,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -76553,7 +76553,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-necklace-silver-838326V50708117.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -76675,7 +76675,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -76868,7 +76868,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-small-earrings-silver-795574V50708117.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -76997,7 +76997,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 320.0,
           "listGbpPrice": null
         }
@@ -77216,7 +77216,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-ring-silver-838190V50708117.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -77373,7 +77373,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         },
@@ -77408,7 +77408,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-ring-silver-795575V50708117.html",
       "gbpPrice": 680.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -77555,7 +77555,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 680.0,
           "listGbpPrice": null
         },
@@ -77563,7 +77563,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 680.0,
           "listGbpPrice": null
         },
@@ -77571,7 +77571,7 @@
           "id": "21",
           "value": "21",
           "displayValue": "21",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 680.0,
           "listGbpPrice": null
         }
@@ -77598,7 +77598,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/leather-bracelet-fondant-838329V507C2113.html",
       "gbpPrice": 380.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Fondant"
       ],
@@ -77720,7 +77720,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -77728,7 +77728,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         },
@@ -77736,7 +77736,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 380.0,
           "listGbpPrice": null
         }
@@ -77763,7 +77763,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/braid-leather-bracelet-black-775231V507C1000.html",
       "gbpPrice": 410.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Size XS dimensions: 18.5 cm | 7.3\"",
@@ -77889,7 +77889,7 @@
           "id": "XS",
           "value": "XS",
           "displayValue": "XS",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         },
@@ -78254,7 +78254,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-suede-leather-gloves-double-black-A00A1RV6WU11010.html",
       "gbpPrice": 700.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Double Black"
       ],
@@ -78328,7 +78328,7 @@
           "id": "8",
           "value": "8",
           "displayValue": "8",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 700.0,
           "listGbpPrice": null
         },
@@ -78336,7 +78336,7 @@
           "id": "8_5",
           "value": "8_5",
           "displayValue": "8.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 700.0,
           "listGbpPrice": null
         },
@@ -78344,7 +78344,7 @@
           "id": "9",
           "value": "9",
           "displayValue": "9",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 700.0,
           "listGbpPrice": null
         },
@@ -78352,7 +78352,7 @@
           "id": "9_5",
           "value": "9_5",
           "displayValue": "9.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 700.0,
           "listGbpPrice": null
         }
@@ -78748,7 +78748,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/solo-belt-black-nero-opaco-876749V5B718966.html",
       "gbpPrice": 560.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black/Nero Opaco",
         "Hardware: Silver finish",
@@ -78861,7 +78861,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -78869,7 +78869,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -78877,7 +78877,7 @@
           "id": "105",
           "value": "105",
           "displayValue": "105",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -79405,7 +79405,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/dash-oval-sunglasses-gold-brown-872418V44501251.html",
       "gbpPrice": 415.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Gold/Brown"
       ],
@@ -79441,7 +79441,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 415.0,
           "listGbpPrice": null
         }
@@ -79468,7 +79468,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/dash-oval-sunglasses-silver-green-872418V44501427.html",
       "gbpPrice": 415.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver/Green"
       ],
@@ -79504,7 +79504,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 415.0,
           "listGbpPrice": null
         }
@@ -80514,7 +80514,7 @@
           "id": "9_5",
           "value": "9_5",
           "displayValue": "9.5",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 670.0,
           "listGbpPrice": null
         }
@@ -81193,7 +81193,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/odyssey-intrecciato-cabin-suitcase-black-A00B7ZV56Y18803.html",
       "gbpPrice": 6640.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -81240,7 +81240,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 6640.0,
           "listGbpPrice": null
         }
@@ -81665,7 +81665,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-gold-804928V4PD18922.html",
       "gbpPrice": 3830.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Gold",
@@ -81704,7 +81704,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3830.0,
           "listGbpPrice": null
         }
@@ -82163,6 +82163,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/fb440c54-968a-4d63-af3f-c22f3e33ac0f/eCom/A00AEGV79U36360_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4b6fc612-e0ba-4366-9aef-2d839b91ab68/eCom/A00AEGV79U36360_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/e627df48-15e9-406e-b1a9-fca0b7565f50/eCom/A00AEGV79U36360_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/07e8e1f4-1610-4697-b940-211172f2daa5/eCom/A00AEGV79U36360_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/fb440c54-968a-4d63-af3f-c22f3e33ac0f/Small/A00AEGV79U36360_A.jpg?v=1"
@@ -82171,7 +82172,8 @@
         "/products/bv-pdp/a00aegv79u36360/1.jpg",
         "/products/bv-pdp/a00aegv79u36360/2.jpg",
         "/products/bv-pdp/a00aegv79u36360/3.jpg",
-        "/products/bv-pdp/a00aegv79u36360/4.jpg"
+        "/products/bv-pdp/a00aegv79u36360/4.jpg",
+        "/products/bv-pdp/a00aegv79u36360/5.jpg"
       ],
       "sizes": [
         {
@@ -83273,7 +83275,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-dustbag-silver-816987V5XF08101.html",
       "gbpPrice": 1610.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Nylon",
         "Colour: Silver",
@@ -83311,7 +83313,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1610.0,
           "listGbpPrice": null
         }
@@ -83338,7 +83340,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/dustbag-notte-gold-844626V5XF08472.html",
       "gbpPrice": 2630.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Nylon",
         "Colour: Gold",
@@ -83379,7 +83381,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2630.0,
           "listGbpPrice": null
         }
@@ -83749,7 +83751,7 @@
       "listGbpPrice": null,
       "inStock": false,
       "shortDescription": [
-        "Lining: Suede",
+        "Lining: Nylon",
         "Colour: Black",
         "Hardware: Gold finish"
       ],
@@ -84349,7 +84351,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/mini-jodie-deep-mahogany-651876VCPP56146.html",
       "gbpPrice": 2320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Deep Mahogany",
@@ -84384,7 +84386,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2320.0,
           "listGbpPrice": null
         }
@@ -85324,7 +85326,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -85527,7 +85529,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -85535,7 +85537,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -85737,7 +85739,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -85948,7 +85950,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -86399,7 +86401,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -86560,6 +86562,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/60b5e3ed-ec48-47aa-bab8-2e0891a23670/eCom/A00J7JV2ED06176_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/165b2ee0-b720-4ae4-970b-9b37396c0941/eCom/A00J7JV2ED06176_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/da3ea97b-cc3e-4825-8dbd-f1100a7615f2/eCom/A00J7JV2ED06176_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/5688002a-961d-42ae-a854-46cad9c2b194/eCom/A00J7JV2ED06176_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/60b5e3ed-ec48-47aa-bab8-2e0891a23670/Small/A00J7JV2ED06176_A.jpg?v=1"
@@ -86568,14 +86571,15 @@
         "/products/bv-pdp/a00j7jv2ed06176/1.jpg",
         "/products/bv-pdp/a00j7jv2ed06176/2.jpg",
         "/products/bv-pdp/a00j7jv2ed06176/3.jpg",
-        "/products/bv-pdp/a00j7jv2ed06176/4.jpg"
+        "/products/bv-pdp/a00j7jv2ed06176/4.jpg",
+        "/products/bv-pdp/a00j7jv2ed06176/5.jpg"
       ],
       "sizes": [
         {
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -86655,7 +86659,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -86663,7 +86667,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         }
@@ -86849,7 +86853,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -87564,7 +87568,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneziana-mary-jane-ballerina-blush-A009XSV6IR05672.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Color: Blush",
@@ -87727,7 +87731,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -87735,7 +87739,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -87743,7 +87747,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         }
@@ -87770,7 +87774,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneziana-mary-jane-ballerina-cardinal-A009XSV6IR06260.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Color: Cardinal",
@@ -87933,7 +87937,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -88373,7 +88377,7 @@
           "id": "36_5",
           "value": "36_5",
           "displayValue": "36.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -88488,7 +88492,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-small-bi-fold-wallet-supermoon-silver-876351V4PJ28034.html",
       "gbpPrice": 820.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Supermoon/Silver",
         "Hardware: Vintage Silver finish",
@@ -88525,7 +88529,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         }
@@ -88742,7 +88746,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-credit-card-case-radar-796324VCPP36360.html",
       "gbpPrice": 320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Radar",
         "Lining: Calfskin"
@@ -88773,7 +88777,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 320.0,
           "listGbpPrice": null
         }
@@ -88800,7 +88804,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-radar-742330VCPP36360.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Radar",
         "Hardware: Gold finish",
@@ -88837,7 +88841,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -88864,7 +88868,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-bi-fold-wallet-radar-749940VCPP26360.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Radar",
         "Hardware: Gold finish",
@@ -88901,7 +88905,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -88928,7 +88932,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-passport-case-radar-749954VCPP26360.html",
       "gbpPrice": 410.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Radar",
         "Hardware: Gold finish",
@@ -88962,7 +88966,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         }
@@ -89054,7 +89058,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-deep-mahogany-742330VCPP32247.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Deep Mahogany",
@@ -89090,7 +89094,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -89117,7 +89121,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-bi-fold-wallet-deep-mahogany-749940VCPP26146.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Deep Mahogany",
@@ -89154,7 +89158,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -90033,7 +90037,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -90041,7 +90045,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -90049,7 +90053,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         }
@@ -90076,7 +90080,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-obsidian-grey-radar-A006VUV3AF01701.html",
       "gbpPrice": 4010.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Obsidian Grey/Radar",
@@ -90117,7 +90121,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         }
@@ -90277,7 +90281,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-black-795287V2HL18803.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -90315,7 +90319,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -90542,16 +90546,11 @@
       "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-black-781053V2HL18803.html",
       "gbpPrice": 4370.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Black",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -90589,7 +90588,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4370.0,
           "listGbpPrice": null
         }
@@ -90825,12 +90824,7 @@
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Fondant",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -91033,6 +91027,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/fc565127-7b51-4125-83af-5915fa095139/eCom/A007OHV2ED01663_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3c7df624-cca8-4bef-9d30-55fb5c323080/eCom/A007OHV2ED01663_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a8169081-1f31-4d4c-85b1-7bb193b6fdd2/eCom/A007OHV2ED01663_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/4bbc3e8f-df6f-48f8-aec9-d1fea1d0cae7/eCom/A007OHV2ED01663_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/fc565127-7b51-4125-83af-5915fa095139/Small/A007OHV2ED01663_A.jpg?v=1"
@@ -91041,7 +91036,8 @@
         "/products/bv-pdp/a007ohv2ed01663/1.jpg",
         "/products/bv-pdp/a007ohv2ed01663/2.jpg",
         "/products/bv-pdp/a007ohv2ed01663/3.jpg",
-        "/products/bv-pdp/a007ohv2ed01663/4.jpg"
+        "/products/bv-pdp/a007ohv2ed01663/4.jpg",
+        "/products/bv-pdp/a007ohv2ed01663/5.jpg"
       ],
       "sizes": [
         {
@@ -91080,7 +91076,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -91088,7 +91084,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -91292,7 +91288,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -91308,7 +91304,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         },
@@ -91882,7 +91878,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-passport-case-obsidian-grey-radar-749441V77U11935.html",
       "gbpPrice": 440.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Obsidian Grey/Radar",
         "Lining: Calfskin"
@@ -91915,7 +91911,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 440.0,
           "listGbpPrice": null
         }
@@ -92249,7 +92245,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-travel-pouch-black-729295VCPQ18803.html",
       "gbpPrice": 1430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Nylon",
         "Colour: Black",
@@ -92286,7 +92282,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1430.0,
           "listGbpPrice": null
         }
@@ -93570,7 +93566,7 @@
       "listGbpPrice": null,
       "inStock": true,
       "shortDescription": [
-        "Lining: Suede",
+        "Lining: Nylon",
         "Colour: Fondant",
         "Hardware: Gold finish"
       ],
@@ -93659,8 +93655,10 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/32a26cce-1328-42f4-bbb2-a0912b3f093a/eCom/A00CI3V08Z02801_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/75b8a12b-14ca-4a86-8654-74ca6366c595/eCom/A00CI3V08Z02801_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/84246490-b36f-4840-b486-38fba6c86397/eCom/A00CI3V08Z02801_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/2536cf1c-e2b9-4554-84a5-c26b5ec52245/eCom/A00CI3V08Z02801_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9d8db46a-7702-4a5b-9e03-4b63f7938ecf/eCom/A00CI3V08Z02801_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9225964e-c642-402a-8fe0-fa215738aaeb/eCom/A00CI3V08Z02801_F.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/32a26cce-1328-42f4-bbb2-a0912b3f093a/Small/A00CI3V08Z02801_A.jpg?v=1"
       ],
@@ -93669,7 +93667,9 @@
         "/products/bv-pdp/a00ci3v08z02801/2.jpg",
         "/products/bv-pdp/a00ci3v08z02801/3.jpg",
         "/products/bv-pdp/a00ci3v08z02801/4.jpg",
-        "/products/bv-pdp/a00ci3v08z02801/5.jpg"
+        "/products/bv-pdp/a00ci3v08z02801/5.jpg",
+        "/products/bv-pdp/a00ci3v08z02801/6.jpg",
+        "/products/bv-pdp/a00ci3v08z02801/7.jpg"
       ],
       "sizes": [
         {
@@ -93725,8 +93725,10 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/d0ee49e3-8839-4bb1-9b59-982bf99ec4c9/eCom/A00CI3V08Z01019_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/cf4c6790-8b5a-4b05-b7c2-d2239c04265e/eCom/A00CI3V08Z01019_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8734022c-5fdb-4142-94d3-0464047c4d78/eCom/A00CI3V08Z01019_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/11f3c617-68cb-4e3b-9f8c-5ac2491ad850/eCom/A00CI3V08Z01019_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/785af98e-c2ac-4443-bc1d-119ad7332810/eCom/A00CI3V08Z01019_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/3f8f6300-f69c-4c0a-99fb-add9a4a69725/eCom/A00CI3V08Z01019_F.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d0ee49e3-8839-4bb1-9b59-982bf99ec4c9/Small/A00CI3V08Z01019_A.jpg?v=1"
       ],
@@ -93735,7 +93737,9 @@
         "/products/bv-pdp/a00ci3v08z01019/2.jpg",
         "/products/bv-pdp/a00ci3v08z01019/3.jpg",
         "/products/bv-pdp/a00ci3v08z01019/4.jpg",
-        "/products/bv-pdp/a00ci3v08z01019/5.jpg"
+        "/products/bv-pdp/a00ci3v08z01019/5.jpg",
+        "/products/bv-pdp/a00ci3v08z01019/6.jpg",
+        "/products/bv-pdp/a00ci3v08z01019/7.jpg"
       ],
       "sizes": [
         {
@@ -93917,15 +93921,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/97ae27ef-499b-47f4-89db-8b1a7c98cbc7/eCom/A005PEV0HW02801_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/4a765fe0-123b-46f5-83b5-b4acb9f4dd72/eCom/A005PEV0HW02801_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9e7f2a1f-9111-442d-87e2-b96baf202650/eCom/A005PEV0HW02801_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/b2bb1376-f486-4f13-bddb-560464100a90/eCom/A005PEV0HW02801_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5247dcb4-9b80-4685-a373-6c49f9c9393e/eCom/A005PEV0HW02801_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/97ae27ef-499b-47f4-89db-8b1a7c98cbc7/Small/A005PEV0HW02801_A.jpg?v=2"
       ],
       "localImages": [
         "/products/bv-pdp/a005pev0hw02801/1.jpg",
         "/products/bv-pdp/a005pev0hw02801/2.jpg",
         "/products/bv-pdp/a005pev0hw02801/3.jpg",
-        "/products/bv-pdp/a005pev0hw02801/4.jpg"
+        "/products/bv-pdp/a005pev0hw02801/4.jpg",
+        "/products/bv-pdp/a005pev0hw02801/5.jpg",
+        "/products/bv-pdp/a005pev0hw02801/6.jpg"
       ],
       "sizes": [
         {
@@ -94044,15 +94052,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/d56bd99b-4d7c-40f9-9a8a-c27339078aaf/eCom/A0062ZV5KD02840_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4e738b4b-0836-4a00-ab81-a2e4115575f7/eCom/A0062ZV5KD02840_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/dd61d286-c539-42fd-94bf-ddb110467ddd/eCom/A0062ZV5KD02840_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/e09514a8-fa97-4354-8960-6c526c85f923/eCom/A0062ZV5KD02840_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2d165192-fcef-47be-9bf6-d916f0fd02d4/eCom/A0062ZV5KD02840_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d56bd99b-4d7c-40f9-9a8a-c27339078aaf/Small/A0062ZV5KD02840_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/a0062zv5kd02840/1.jpg",
         "/products/bv-pdp/a0062zv5kd02840/2.jpg",
         "/products/bv-pdp/a0062zv5kd02840/3.jpg",
-        "/products/bv-pdp/a0062zv5kd02840/4.jpg"
+        "/products/bv-pdp/a0062zv5kd02840/4.jpg",
+        "/products/bv-pdp/a0062zv5kd02840/5.jpg",
+        "/products/bv-pdp/a0062zv5kd02840/6.jpg"
       ],
       "sizes": [
         {
@@ -94107,8 +94119,10 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/c59245b8-963e-4c35-820e-35ec82a4f1ca/eCom/A00E7ZV7G511007_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/73566f59-f312-470f-afa5-94fb0b9276b7/eCom/A00E7ZV7G511007_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/1703dce3-39c1-4fc5-af37-5a3979e1031f/eCom/A00E7ZV7G511007_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8742d8c2-4c38-4a50-ac56-3649fd5e7584/eCom/A00E7ZV7G511007_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4cbb9247-92dc-4f70-991d-1478de45d831/eCom/A00E7ZV7G511007_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/5e4854dd-5287-4859-8808-f2ea67938695/eCom/A00E7ZV7G511007_F.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c59245b8-963e-4c35-820e-35ec82a4f1ca/Small/A00E7ZV7G511007_A.jpg?v=1"
       ],
@@ -94117,7 +94131,9 @@
         "/products/bv-pdp/a00e7zv7g511007/2.jpg",
         "/products/bv-pdp/a00e7zv7g511007/3.jpg",
         "/products/bv-pdp/a00e7zv7g511007/4.jpg",
-        "/products/bv-pdp/a00e7zv7g511007/5.jpg"
+        "/products/bv-pdp/a00e7zv7g511007/5.jpg",
+        "/products/bv-pdp/a00e7zv7g511007/6.jpg",
+        "/products/bv-pdp/a00e7zv7g511007/7.jpg"
       ],
       "sizes": [
         {
@@ -94172,9 +94188,12 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/13daf497-1541-41c2-bdc8-48ed40f76e5a/eCom/A00E80V7G516149_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1764cfff-bdca-44c1-a8c0-0d82280d3cff/eCom/A00E80V7G516149_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/458a31a2-6859-417b-9476-623a82375a0c/eCom/A00E80V7G516149_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/4a022bcd-50e2-44c8-9197-58e838968b63/eCom/A00E80V7G516149_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/54019ece-3001-4fac-91a9-4f9ff1c185c8/eCom/A00E80V7G516149_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/5a1f9e2a-76b8-435d-a3f3-c3129994582b/eCom/A00E80V7G516149_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2e966436-9594-4e24-a48f-46763c78329c/eCom/A00E80V7G516149_G.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/13daf497-1541-41c2-bdc8-48ed40f76e5a/Small/A00E80V7G516149_A.jpg?v=1"
       ],
       "localImages": [
@@ -94182,7 +94201,10 @@
         "/products/bv-pdp/a00e80v7g516149/2.jpg",
         "/products/bv-pdp/a00e80v7g516149/3.jpg",
         "/products/bv-pdp/a00e80v7g516149/4.jpg",
-        "/products/bv-pdp/a00e80v7g516149/5.jpg"
+        "/products/bv-pdp/a00e80v7g516149/5.jpg",
+        "/products/bv-pdp/a00e80v7g516149/6.jpg",
+        "/products/bv-pdp/a00e80v7g516149/7.jpg",
+        "/products/bv-pdp/a00e80v7g516149/8.jpg"
       ],
       "sizes": [
         {
@@ -94423,6 +94445,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8fbcb447-c6ff-4e7e-a8cc-aefe37864995/eCom/844249V4SC02801_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/53d6e320-7a73-45e7-92d3-cd0fd0609a7a/eCom/844249V4SC02801_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/4dd785c3-874d-40b4-8bb2-abb5734c6ea7/eCom/844249V4SC02801_C.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/7d192717-9fe4-404c-8413-0c2e6db208ce/eCom/844249V4SC02801_D.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/8fbcb447-c6ff-4e7e-a8cc-aefe37864995/Small/844249V4SC02801_A.jpg?v=2"
@@ -94431,7 +94454,8 @@
         "/products/bv-pdp/844249v4sc02801/1.jpg",
         "/products/bv-pdp/844249v4sc02801/2.jpg",
         "/products/bv-pdp/844249v4sc02801/3.jpg",
-        "/products/bv-pdp/844249v4sc02801/4.jpg"
+        "/products/bv-pdp/844249v4sc02801/4.jpg",
+        "/products/bv-pdp/844249v4sc02801/5.jpg"
       ],
       "sizes": [
         {
@@ -94610,15 +94634,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/fd05666d-2913-4b9b-a1ce-39af5cdb903c/eCom/A005POV0P644430_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1cddc58e-914f-4159-807e-b8070a6b2b29/eCom/A005POV0P644430_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a01d26af-2b83-4ab4-a354-c53179cffd59/eCom/A005POV0P644430_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/97c635c2-49b3-44ac-b8a4-bc219cd56668/eCom/A005POV0P644430_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/73f223d9-0452-4b40-aeef-8220ded905c2/eCom/A005POV0P644430_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/fd05666d-2913-4b9b-a1ce-39af5cdb903c/Small/A005POV0P644430_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/a005pov0p644430/1.jpg",
         "/products/bv-pdp/a005pov0p644430/2.jpg",
         "/products/bv-pdp/a005pov0p644430/3.jpg",
-        "/products/bv-pdp/a005pov0p644430/4.jpg"
+        "/products/bv-pdp/a005pov0p644430/4.jpg",
+        "/products/bv-pdp/a005pov0p644430/5.jpg",
+        "/products/bv-pdp/a005pov0p644430/6.jpg"
       ],
       "sizes": [
         {
@@ -94853,7 +94881,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/baby-madison-tiramisu-light-brown-A00CQ7V7FH12472.html",
       "gbpPrice": 3740.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Tiramisu/Light Brown",
@@ -94894,7 +94922,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3740.0,
           "listGbpPrice": null
         }
@@ -95007,15 +95035,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/20b65321-10ee-4cf4-88c2-c11366050a90/eCom/A00ECFV60G01000_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/846280da-4d7d-4979-9c05-3b0c3e640fe7/eCom/A00ECFV60G01000_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0f8d81d9-0fb4-4040-adcf-f8db73f5b4cb/eCom/A00ECFV60G01000_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/bd199c70-6266-451c-bfcd-aa0dfe079e3b/eCom/A00ECFV60G01000_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f5b89698-ac42-46c8-9712-45ded96169ab/eCom/A00ECFV60G01000_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/20b65321-10ee-4cf4-88c2-c11366050a90/Small/A00ECFV60G01000_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/a00ecfv60g01000/1.jpg",
         "/products/bv-pdp/a00ecfv60g01000/2.jpg",
         "/products/bv-pdp/a00ecfv60g01000/3.jpg",
-        "/products/bv-pdp/a00ecfv60g01000/4.jpg"
+        "/products/bv-pdp/a00ecfv60g01000/4.jpg",
+        "/products/bv-pdp/a00ecfv60g01000/5.jpg",
+        "/products/bv-pdp/a00ecfv60g01000/6.jpg"
       ],
       "sizes": [
         {
@@ -95449,7 +95481,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -95682,7 +95714,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         },
@@ -95690,7 +95722,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 820.0,
           "listGbpPrice": null
         }
@@ -95717,7 +95749,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/rosa-ballerina-tiramisu-A00CXFV7FV02445.html",
       "gbpPrice": 980.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Tiramisu",
@@ -95843,6 +95875,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/a116c031-6b22-4e3e-bf33-aa47207e2917/eCom/A00CXFV7FV02445_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/fb60c470-340b-49c8-aa64-2531731d51ab/eCom/A00CXFV7FV02445_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d725151c-2503-470f-bdb7-fe21f0976fab/eCom/A00CXFV7FV02445_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9614cdbf-3977-48c4-8594-e112de80520b/eCom/A00CXFV7FV02445_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a116c031-6b22-4e3e-bf33-aa47207e2917/Small/A00CXFV7FV02445_A.jpg?v=1"
@@ -95851,7 +95884,8 @@
         "/products/bv-pdp/a00cxfv7fv02445/1.jpg",
         "/products/bv-pdp/a00cxfv7fv02445/2.jpg",
         "/products/bv-pdp/a00cxfv7fv02445/3.jpg",
-        "/products/bv-pdp/a00cxfv7fv02445/4.jpg"
+        "/products/bv-pdp/a00cxfv7fv02445/4.jpg",
+        "/products/bv-pdp/a00cxfv7fv02445/5.jpg"
       ],
       "sizes": [
         {
@@ -95866,7 +95900,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -95874,7 +95908,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -95890,7 +95924,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -95906,7 +95940,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -96068,6 +96102,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/0ea904af-80fc-42a5-9409-7f539bf171c9/eCom/A00BKHV2ED02761_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/352a1f60-4940-43f7-80da-be4e2944b566/eCom/A00BKHV2ED02761_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0a4db05d-b1da-4b6f-9ab0-381c86d136a0/eCom/A00BKHV2ED02761_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a1d09c7c-2b8a-46ac-82b7-2a01493b07df/eCom/A00BKHV2ED02761_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0ea904af-80fc-42a5-9409-7f539bf171c9/Small/A00BKHV2ED02761_A.jpg?v=1"
@@ -96076,7 +96111,8 @@
         "/products/bv-pdp/a00bkhv2ed02761/1.jpg",
         "/products/bv-pdp/a00bkhv2ed02761/2.jpg",
         "/products/bv-pdp/a00bkhv2ed02761/3.jpg",
-        "/products/bv-pdp/a00bkhv2ed02761/4.jpg"
+        "/products/bv-pdp/a00bkhv2ed02761/4.jpg",
+        "/products/bv-pdp/a00bkhv2ed02761/5.jpg"
       ],
       "sizes": [
         {
@@ -96099,7 +96135,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1160.0,
           "listGbpPrice": null
         },
@@ -96518,6 +96554,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/e3ed4896-be26-498f-9a31-a1dfa1d2e624/eCom/A00BKIV74J29866_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a5dfa5da-50e0-417c-8ca2-3fa58ce7929e/eCom/A00BKIV74J29866_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/43d53440-d1fa-4a0d-8d75-dfbadecaccd1/eCom/A00BKIV74J29866_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/f2deed8d-352d-45eb-a12b-b5b3a28e98ed/eCom/A00BKIV74J29866_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/e3ed4896-be26-498f-9a31-a1dfa1d2e624/Small/A00BKIV74J29866_A.jpg?v=1"
@@ -96526,7 +96563,8 @@
         "/products/bv-pdp/a00bkiv74j29866/1.jpg",
         "/products/bv-pdp/a00bkiv74j29866/2.jpg",
         "/products/bv-pdp/a00bkiv74j29866/3.jpg",
-        "/products/bv-pdp/a00bkiv74j29866/4.jpg"
+        "/products/bv-pdp/a00bkiv74j29866/4.jpg",
+        "/products/bv-pdp/a00bkiv74j29866/5.jpg"
       ],
       "sizes": [
         {
@@ -96951,6 +96989,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/83b29c8a-6ad7-42ae-b372-738b54e67f80/eCom/A007CFV7CA28042_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/36d8082d-3c6e-4137-aa05-249d9093bb14/eCom/A007CFV7CA28042_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/f87bd055-876e-480b-866f-7df0670e92e8/eCom/A007CFV7CA28042_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/ed5f4c05-fbdd-46fd-a435-8c7f54bbdbdf/eCom/A007CFV7CA28042_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/83b29c8a-6ad7-42ae-b372-738b54e67f80/Small/A007CFV7CA28042_A.jpg?v=1"
@@ -96959,7 +96998,8 @@
         "/products/bv-pdp/a007cfv7ca28042/1.jpg",
         "/products/bv-pdp/a007cfv7ca28042/2.jpg",
         "/products/bv-pdp/a007cfv7ca28042/3.jpg",
-        "/products/bv-pdp/a007cfv7ca28042/4.jpg"
+        "/products/bv-pdp/a007cfv7ca28042/4.jpg",
+        "/products/bv-pdp/a007cfv7ca28042/5.jpg"
       ],
       "sizes": [
         {
@@ -97406,7 +97446,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -97414,7 +97454,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -97885,7 +97925,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/snuggle-ankle-boot-light-cocoa-bark-bark-A00J5RV7JE12481.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Technical fabric",
         "Colour: Light Cocoa/Bark/Bark",
@@ -98030,7 +98070,7 @@
           "id": "36_37",
           "value": "36_37",
           "displayValue": "36.37",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -98444,7 +98484,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -98452,7 +98492,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         },
@@ -98492,7 +98532,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         }
@@ -98869,10 +98909,10 @@
         ]
       },
       "imageUrls": [
-        "https://bottega-veneta.dam.kering.com/asset/10b458aa-03c4-44b9-8d88-9194000b7a04/eCom/755915V2X406656_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/10b458aa-03c4-44b9-8d88-9194000b7a04/eCom/755915V2X406656_A.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/f1a9295a-b567-4771-a068-0f88333f74a8/eCom/755915V2X406656_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/b38741d3-709d-46df-8e53-5bdb1e7cfe75/eCom/755915V2X406656_E.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/10b458aa-03c4-44b9-8d88-9194000b7a04/Small/755915V2X406656_A.jpg?v=1"
+        "https://bottega-veneta.dam.kering.com/asset/10b458aa-03c4-44b9-8d88-9194000b7a04/Small/755915V2X406656_A.jpg?v=2"
       ],
       "localImages": [
         "/products/bv-pdp/755915v2x406656/1.jpg",
@@ -99311,6 +99351,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/85ebc3af-817d-4a9f-882a-59b61c0ad3ee/eCom/868206V6X212761_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/557c0a75-f996-4072-8fe1-bede7ba95cb9/eCom/868206V6X212761_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/caf87d92-5a06-4a77-8339-d9ec37bca866/eCom/868206V6X212761_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/3fcbe337-91a7-40f6-ba51-7f1ffff0800d/eCom/868206V6X212761_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/85ebc3af-817d-4a9f-882a-59b61c0ad3ee/Small/868206V6X212761_A.jpg?v=1"
@@ -99319,7 +99360,8 @@
         "/products/bv-pdp/868206v6x212761/1.jpg",
         "/products/bv-pdp/868206v6x212761/2.jpg",
         "/products/bv-pdp/868206v6x212761/3.jpg",
-        "/products/bv-pdp/868206v6x212761/4.jpg"
+        "/products/bv-pdp/868206v6x212761/4.jpg",
+        "/products/bv-pdp/868206v6x212761/5.jpg"
       ],
       "sizes": [
         {
@@ -99551,11 +99593,11 @@
         ]
       },
       "imageUrls": [
-        "https://bottega-veneta.dam.kering.com/asset/1fb8075f-68ed-4032-94d7-956ad66acff6/eCom/876126VBSDO2761_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1fb8075f-68ed-4032-94d7-956ad66acff6/eCom/876126VBSDO2761_A.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/bc0c948d-6355-4261-849a-dad9972b9867/eCom/876126VBSDO2761_C.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/a0753606-3ebf-439b-9b1f-17c105d1a672/eCom/876126VBSDO2761_D.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/db0c1273-a41c-46a7-afb6-b2a0a3f15279/eCom/876126VBSDO2761_E.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/1fb8075f-68ed-4032-94d7-956ad66acff6/Small/876126VBSDO2761_A.jpg?v=1"
+        "https://bottega-veneta.dam.kering.com/asset/a0753606-3ebf-439b-9b1f-17c105d1a672/eCom/876126VBSDO2761_D.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/db0c1273-a41c-46a7-afb6-b2a0a3f15279/eCom/876126VBSDO2761_E.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/1fb8075f-68ed-4032-94d7-956ad66acff6/Small/876126VBSDO2761_A.jpg?v=2"
       ],
       "localImages": [
         "/products/bv-pdp/876126vbsdo2761/1.jpg",
@@ -100121,7 +100163,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -100137,7 +100179,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -100196,7 +100238,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/gino-lace-up-shoe-black-A00EE2V3XZ01000.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Black",
@@ -100363,7 +100405,7 @@
           "id": "38",
           "value": "38",
           "displayValue": "38",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -100379,7 +100421,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -100605,7 +100647,7 @@
           "id": "38_5",
           "value": "38_5",
           "displayValue": "38.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -100621,7 +100663,7 @@
           "id": "39_5",
           "value": "39_5",
           "displayValue": "39.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         },
@@ -100653,7 +100695,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 890.0,
           "listGbpPrice": null
         }
@@ -100878,7 +100920,7 @@
           "id": "39_5",
           "value": "39_5",
           "displayValue": "39.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -100894,7 +100936,7 @@
           "id": "40_5",
           "value": "40_5",
           "displayValue": "40.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -101297,7 +101339,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -101321,7 +101363,7 @@
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -101329,7 +101371,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -101337,7 +101379,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -101507,7 +101549,7 @@
           "id": "35",
           "value": "35",
           "displayValue": "35",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -101515,7 +101557,7 @@
           "id": "36",
           "value": "36",
           "displayValue": "36",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -101563,7 +101605,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         }
@@ -101755,7 +101797,7 @@
           "id": "37",
           "value": "37",
           "displayValue": "37",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 850.0,
           "listGbpPrice": null
         },
@@ -104712,7 +104754,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -104825,6 +104867,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/89416bd1-6b1a-4389-9abf-8d06e2b5e877/eCom/A00EPVV0HW52094_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5c94c1ff-9235-45a8-af75-a943d29e4f94/eCom/A00EPVV0HW52094_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/09184258-98cf-471c-bf68-7a8ca9d7b4c8/eCom/A00EPVV0HW52094_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a6d27223-e869-4360-b3df-846c7c1e2019/eCom/A00EPVV0HW52094_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/89416bd1-6b1a-4389-9abf-8d06e2b5e877/Small/A00EPVV0HW52094_A.jpg?v=1"
@@ -104833,7 +104876,8 @@
         "/products/bv-pdp/a00epvv0hw52094/1.jpg",
         "/products/bv-pdp/a00epvv0hw52094/2.jpg",
         "/products/bv-pdp/a00epvv0hw52094/3.jpg",
-        "/products/bv-pdp/a00epvv0hw52094/4.jpg"
+        "/products/bv-pdp/a00epvv0hw52094/4.jpg",
+        "/products/bv-pdp/a00epvv0hw52094/5.jpg"
       ],
       "sizes": [
         {
@@ -104864,7 +104908,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -105255,7 +105299,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71R08966.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -105299,7 +105343,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -105393,7 +105437,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-volcanic-grey-755923V2HL11972.html",
       "gbpPrice": 2140.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Volcanic Grey",
@@ -105428,7 +105472,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2140.0,
           "listGbpPrice": null
         }
@@ -105455,7 +105499,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-volcanic-grey-795287V2HL11972.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Volcanic Grey",
@@ -105476,6 +105520,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8c3028e5-c7fe-40ce-9d42-80061cb6d6d5/eCom/795287V2HL11972_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/580be839-c6ac-4368-bbe4-d6b11ba1ead9/eCom/795287V2HL11972_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/1225c9f1-9fc6-4be5-8338-6cf5fe189a9e/eCom/795287V2HL11972_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/cdb35a2a-0020-459b-a5ce-6422df6947d7/eCom/795287V2HL11972_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8c3028e5-c7fe-40ce-9d42-80061cb6d6d5/Small/795287V2HL11972_A.jpg?v=1"
@@ -105484,14 +105529,15 @@
         "/products/bv-pdp/795287v2hl11972/1.jpg",
         "/products/bv-pdp/795287v2hl11972/2.jpg",
         "/products/bv-pdp/795287v2hl11972/3.jpg",
-        "/products/bv-pdp/795287v2hl11972/4.jpg"
+        "/products/bv-pdp/795287v2hl11972/4.jpg",
+        "/products/bv-pdp/795287v2hl11972/5.jpg"
       ],
       "sizes": [
         {
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -105539,15 +105585,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/09ddf44d-c8d8-482f-a09e-3ab32ae3128a/eCom/795628V71R08966_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/aa878eb1-3273-436b-bdfb-698ac164eb77/eCom/795628V71R08966_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/60dab955-f194-4ffc-8aa3-86592fa54ad1/eCom/795628V71R08966_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c87836ae-97ef-468f-a7d0-d0e13c52cbff/eCom/795628V71R08966_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d3cea71c-91fd-4220-94d1-835c9317b06f/eCom/795628V71R08966_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/09ddf44d-c8d8-482f-a09e-3ab32ae3128a/Small/795628V71R08966_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/795628v71r08966/1.jpg",
         "/products/bv-pdp/795628v71r08966/2.jpg",
         "/products/bv-pdp/795628v71r08966/3.jpg",
-        "/products/bv-pdp/795628v71r08966/4.jpg"
+        "/products/bv-pdp/795628v71r08966/4.jpg",
+        "/products/bv-pdp/795628v71r08966/5.jpg",
+        "/products/bv-pdp/795628v71r08966/6.jpg"
       ],
       "sizes": [
         {
@@ -105668,8 +105718,10 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/6fbb1c03-1d70-4295-8966-e061fda0b12f/eCom/A00DTUV4RT08803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a8ffaa6e-1a93-46f6-be2c-8c40355eb340/eCom/A00DTUV4RT08803_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0a9a56f9-ecf4-4e2f-af08-ebfbbb75f766/eCom/A00DTUV4RT08803_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d3710327-196b-41bc-a352-3c1697e60b1d/eCom/A00DTUV4RT08803_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/39a2a5de-8841-4033-a286-e80307af8bec/eCom/A00DTUV4RT08803_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/49469e21-6b3b-4ebb-98a4-debdfaf160c1/eCom/A00DTUV4RT08803_F.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/6fbb1c03-1d70-4295-8966-e061fda0b12f/Small/A00DTUV4RT08803_A.jpg?v=1"
       ],
@@ -105678,7 +105730,9 @@
         "/products/bv-pdp/a00dtuv4rt08803/2.jpg",
         "/products/bv-pdp/a00dtuv4rt08803/3.jpg",
         "/products/bv-pdp/a00dtuv4rt08803/4.jpg",
-        "/products/bv-pdp/a00dtuv4rt08803/5.jpg"
+        "/products/bv-pdp/a00dtuv4rt08803/5.jpg",
+        "/products/bv-pdp/a00dtuv4rt08803/6.jpg",
+        "/products/bv-pdp/a00dtuv4rt08803/7.jpg"
       ],
       "sizes": [
         {
@@ -105712,7 +105766,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-vaporetto-espresso-A00DTUV4RT02008.html",
       "gbpPrice": 4640.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Espresso",
@@ -105751,7 +105805,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4640.0,
           "listGbpPrice": null
         }
@@ -105869,6 +105923,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/5e95ced0-29ed-464f-8c7b-424111a48ac4/eCom/876359V4RT31982_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5b17f751-6627-4590-853b-fdd5fe0156bd/eCom/876359V4RT31982_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/46773cd8-9a64-423f-8d23-01710964c193/eCom/876359V4RT31982_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/894a5873-f8dc-4b60-adba-0f0ab909be9a/eCom/876359V4RT31982_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/41a52081-34f9-416d-a028-243997769aa9/eCom/876359V4RT31982_F.jpg?v=1",
@@ -105879,7 +105934,8 @@
         "/products/bv-pdp/876359v4rt31982/2.jpg",
         "/products/bv-pdp/876359v4rt31982/3.jpg",
         "/products/bv-pdp/876359v4rt31982/4.jpg",
-        "/products/bv-pdp/876359v4rt31982/5.jpg"
+        "/products/bv-pdp/876359v4rt31982/5.jpg",
+        "/products/bv-pdp/876359v4rt31982/6.jpg"
       ],
       "sizes": [
         {
@@ -105998,7 +106054,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/ce584f57-03c3-4669-9d1b-7b5ffdfa563c/eCom/815748V4TD13519_A.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/28110660-4d99-4f01-942b-bbcb37157f81/eCom/815748V4TD13519_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/28110660-4d99-4f01-942b-bbcb37157f81/eCom/815748V4TD13519_B.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/d3a77548-58a5-4df6-a6ab-3c77dfe2cf3a/eCom/815748V4TD13519_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/020cc09c-6d27-44bf-a1e7-edd04b4b16eb/eCom/815748V4TD13519_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/ce584f57-03c3-4669-9d1b-7b5ffdfa563c/Small/815748V4TD13519_A.jpg?v=1"
@@ -106062,15 +106118,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8bc1cceb-7067-47f0-b002-e5de9bd59bd5/eCom/827066V7H914451_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/293568e0-5a8e-4f7a-9bff-c9e1366e54dc/eCom/827066V7H914451_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/10af3acc-8f1c-4900-94e8-44723ef56c5d/eCom/827066V7H914451_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/2df32438-6837-48a4-a88b-0f6a8a742a08/eCom/827066V7H914451_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2af7ef0b-ae87-424e-a7b2-ff9046c6c0e8/eCom/827066V7H914451_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8bc1cceb-7067-47f0-b002-e5de9bd59bd5/Small/827066V7H914451_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/827066v7h914451/1.jpg",
         "/products/bv-pdp/827066v7h914451/2.jpg",
         "/products/bv-pdp/827066v7h914451/3.jpg",
-        "/products/bv-pdp/827066v7h914451/4.jpg"
+        "/products/bv-pdp/827066v7h914451/4.jpg",
+        "/products/bv-pdp/827066v7h914451/5.jpg",
+        "/products/bv-pdp/827066v7h914451/6.jpg"
       ],
       "sizes": [
         {
@@ -106326,6 +106386,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/7b2bea4b-2e2c-49b2-ad88-d578375abfea/eCom/837364V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9dbf9129-6fda-4c0a-9225-dba3e381156c/eCom/837364V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d15ab416-2677-4025-89e6-aa2d95ca4cb6/eCom/837364V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/57064634-3ac6-4a96-8780-24551d8f96cb/eCom/837364V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/7b2bea4b-2e2c-49b2-ad88-d578375abfea/Small/837364V4FV14435_A.jpg?v=1"
@@ -106334,7 +106395,8 @@
         "/products/bv-pdp/837364v4fv14435/1.jpg",
         "/products/bv-pdp/837364v4fv14435/2.jpg",
         "/products/bv-pdp/837364v4fv14435/3.jpg",
-        "/products/bv-pdp/837364v4fv14435/4.jpg"
+        "/products/bv-pdp/837364v4fv14435/4.jpg",
+        "/products/bv-pdp/837364v4fv14435/5.jpg"
       ],
       "sizes": [
         {
@@ -106389,6 +106451,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/44ae2596-7929-4dc5-a7d3-e29c850e7750/eCom/837112V7H801983_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5128edbb-54c3-4913-a893-5f460013eac7/eCom/837112V7H801983_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c42a1acc-8036-408f-a91e-a23beac4b9d3/eCom/837112V7H801983_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a1e68884-0931-45d7-ad0b-4eff641da8e6/eCom/837112V7H801983_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/b81a918c-e7c7-43d2-a9fc-0f18d81201e5/eCom/837112V7H801983_H.jpg?v=1",
@@ -106399,7 +106462,8 @@
         "/products/bv-pdp/837112v7h801983/2.jpg",
         "/products/bv-pdp/837112v7h801983/3.jpg",
         "/products/bv-pdp/837112v7h801983/4.jpg",
-        "/products/bv-pdp/837112v7h801983/5.jpg"
+        "/products/bv-pdp/837112v7h801983/5.jpg",
+        "/products/bv-pdp/837112v7h801983/6.jpg"
       ],
       "sizes": [
         {
@@ -106433,7 +106497,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-andiamo-messenger-black-A00DR5V71R08966.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -106472,7 +106536,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -106520,6 +106584,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/fdcc072f-6172-462f-958b-29d029cdfab1/eCom/A00E84V00101972_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7f2c1b08-19cf-42c3-b2af-0263a54f654d/eCom/A00E84V00101972_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/57000609-734e-44e8-ba48-cf57ea1f4256/eCom/A00E84V00101972_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/caa04d21-446e-42bd-93c6-913eb1e177a5/eCom/A00E84V00101972_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9208c603-e474-42c3-8867-118a1b859f77/eCom/A00E84V00101972_E.jpg?v=1",
@@ -106530,7 +106595,8 @@
         "/products/bv-pdp/a00e84v00101972/2.jpg",
         "/products/bv-pdp/a00e84v00101972/3.jpg",
         "/products/bv-pdp/a00e84v00101972/4.jpg",
-        "/products/bv-pdp/a00e84v00101972/5.jpg"
+        "/products/bv-pdp/a00e84v00101972/5.jpg",
+        "/products/bv-pdp/a00e84v00101972/6.jpg"
       ],
       "sizes": [
         {
@@ -106585,6 +106651,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/28681415-e96f-4f40-9040-d28be08e56b9/eCom/A00E84V00108803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4c44e560-3016-40d5-aa28-0d8313e0e87d/eCom/A00E84V00108803_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/937ee208-e818-43ca-b980-0b328a8f6e59/eCom/A00E84V00108803_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/430598d8-0481-4674-aec2-4dfbe67660d9/eCom/A00E84V00108803_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/28681415-e96f-4f40-9040-d28be08e56b9/Small/A00E84V00108803_A.jpg?v=1"
@@ -106593,7 +106660,8 @@
         "/products/bv-pdp/a00e84v00108803/1.jpg",
         "/products/bv-pdp/a00e84v00108803/2.jpg",
         "/products/bv-pdp/a00e84v00108803/3.jpg",
-        "/products/bv-pdp/a00e84v00108803/4.jpg"
+        "/products/bv-pdp/a00e84v00108803/4.jpg",
+        "/products/bv-pdp/a00e84v00108803/5.jpg"
       ],
       "sizes": [
         {
@@ -106692,7 +106760,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/quotidiano-cross-body-bag-black-A00E7YV5KD08803.html",
       "gbpPrice": 2050.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Lining: Suede",
@@ -106730,7 +106798,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2050.0,
           "listGbpPrice": null
         }
@@ -106777,6 +106845,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/7f3c8fc0-b883-49e4-8cc3-de9c02e6937b/eCom/815796V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/84eeaddf-7d3c-47ce-b68f-bedc239755a5/eCom/815796V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/286c8696-e9c0-490f-a028-c00ebd2ba72b/eCom/815796V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9e8ec09d-8601-490c-9c76-b58143f7ef17/eCom/815796V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/291b3ceb-14b7-495c-9cd6-8b8066d336d1/eCom/815796V4FV14435_F.jpg?v=1",
@@ -106789,7 +106858,8 @@
         "/products/bv-pdp/815796v4fv14435/3.jpg",
         "/products/bv-pdp/815796v4fv14435/4.jpg",
         "/products/bv-pdp/815796v4fv14435/5.jpg",
-        "/products/bv-pdp/815796v4fv14435/6.jpg"
+        "/products/bv-pdp/815796v4fv14435/6.jpg",
+        "/products/bv-pdp/815796v4fv14435/7.jpg"
       ],
       "sizes": [
         {
@@ -106823,7 +106893,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/corriere-volcanic-grey-867484V60G01972.html",
       "gbpPrice": 3740.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Volcanic Grey",
@@ -106862,7 +106932,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3740.0,
           "listGbpPrice": null
         }
@@ -106954,7 +107024,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/diago-deep-sea-795637V4FV14435.html",
       "gbpPrice": 2220.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin bonded Intreccio",
         "Colour: Deep Sea",
@@ -106974,6 +107044,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8ed4a741-af58-4240-a325-b105b003502b/eCom/795637V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/56e008a3-d2ee-4440-b40d-76a9ffaf21b5/eCom/795637V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/41d1ae1c-c3de-46d8-8e68-52d632ed603e/eCom/795637V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d9ebf820-d9a9-4689-9ced-05185d479c5e/eCom/795637V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/10e890d8-89da-4d96-b6c0-7a140ea65abf/eCom/795637V4FV14435_E.jpg?v=1",
@@ -106986,14 +107057,15 @@
         "/products/bv-pdp/795637v4fv14435/3.jpg",
         "/products/bv-pdp/795637v4fv14435/4.jpg",
         "/products/bv-pdp/795637v4fv14435/5.jpg",
-        "/products/bv-pdp/795637v4fv14435/6.jpg"
+        "/products/bv-pdp/795637v4fv14435/6.jpg",
+        "/products/bv-pdp/795637v4fv14435/7.jpg"
       ],
       "sizes": [
         {
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2220.0,
           "listGbpPrice": null
         }
@@ -107040,6 +107112,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/21132862-7585-4d6c-aa5a-c3cde352b289/eCom/A00E82V4R408803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2972e094-b4bb-46c3-a9b6-7edb2670b21d/eCom/A00E82V4R408803_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/72a2dd01-f951-48fb-980c-48b119ba5753/eCom/A00E82V4R408803_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0018960b-f735-4768-ad99-8c61a1180c38/eCom/A00E82V4R408803_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/692255f3-f91f-4620-b1bc-8542f5fb7c7c/eCom/A00E82V4R408803_F.jpg?v=1",
@@ -107050,7 +107123,8 @@
         "/products/bv-pdp/a00e82v4r408803/2.jpg",
         "/products/bv-pdp/a00e82v4r408803/3.jpg",
         "/products/bv-pdp/a00e82v4r408803/4.jpg",
-        "/products/bv-pdp/a00e82v4r408803/5.jpg"
+        "/products/bv-pdp/a00e82v4r408803/5.jpg",
+        "/products/bv-pdp/a00e82v4r408803/6.jpg"
       ],
       "sizes": [
         {
@@ -107222,6 +107296,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/9099a8b6-5a7a-48da-8e40-a2c13e594d60/eCom/741357V2X403467_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7f7aa06c-d08a-4b9e-83dd-474fd718949f/eCom/741357V2X403467_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/106645d3-5ca3-4272-b09c-87221ab20311/eCom/741357V2X403467_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d7038970-108b-4e7d-9639-f52cabc65b09/eCom/741357V2X403467_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9099a8b6-5a7a-48da-8e40-a2c13e594d60/Small/741357V2X403467_A.jpg?v=1"
@@ -107230,7 +107305,8 @@
         "/products/bv-pdp/741357v2x403467/1.jpg",
         "/products/bv-pdp/741357v2x403467/2.jpg",
         "/products/bv-pdp/741357v2x403467/3.jpg",
-        "/products/bv-pdp/741357v2x403467/4.jpg"
+        "/products/bv-pdp/741357v2x403467/4.jpg",
+        "/products/bv-pdp/741357v2x403467/5.jpg"
       ],
       "sizes": [
         {
@@ -107245,7 +107321,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -107497,7 +107573,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         },
@@ -107773,7 +107849,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -108215,7 +108291,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -108223,7 +108299,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 980.0,
           "listGbpPrice": null
         },
@@ -108443,7 +108519,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -108459,7 +108535,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -108901,7 +108977,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -109114,6 +109190,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/c44291f2-37bb-40f5-bdd2-219a4eb8f561/eCom/876113V6VE04398_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/067313a0-4727-4834-8322-0f40da637080/eCom/876113V6VE04398_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/3ebb60e0-c490-4067-ba02-6a8b8812a1c8/eCom/876113V6VE04398_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/49c4543c-a83e-4265-9d09-6dc16f9a97d5/eCom/876113V6VE04398_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c44291f2-37bb-40f5-bdd2-219a4eb8f561/Small/876113V6VE04398_A.jpg?v=1"
@@ -109122,14 +109199,15 @@
         "/products/bv-pdp/876113v6ve04398/1.jpg",
         "/products/bv-pdp/876113v6ve04398/2.jpg",
         "/products/bv-pdp/876113v6ve04398/3.jpg",
-        "/products/bv-pdp/876113v6ve04398/4.jpg"
+        "/products/bv-pdp/876113v6ve04398/4.jpg",
+        "/products/bv-pdp/876113v6ve04398/5.jpg"
       ],
       "sizes": [
         {
           "id": "39",
           "value": "39",
           "displayValue": "39",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 880.0,
           "listGbpPrice": null
         },
@@ -109352,6 +109430,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/b6302c19-e064-48bb-88cb-4d507a289fe5/eCom/A00J6SV7JE11687_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ad20ad27-e389-44c1-8aa8-1bd77905f7db/eCom/A00J6SV7JE11687_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/e7a5b763-4f13-4f9d-a09a-e12481905db4/eCom/A00J6SV7JE11687_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/0fd20be2-e238-46ee-b28b-362d8feac5d3/eCom/A00J6SV7JE11687_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/64ae87c1-f4df-4b49-ba42-073142fab0de/eCom/A00J6SV7JE11687_H.jpg?v=1",
@@ -109362,7 +109441,8 @@
         "/products/bv-pdp/a00j6sv7je11687/2.jpg",
         "/products/bv-pdp/a00j6sv7je11687/3.jpg",
         "/products/bv-pdp/a00j6sv7je11687/4.jpg",
-        "/products/bv-pdp/a00j6sv7je11687/5.jpg"
+        "/products/bv-pdp/a00j6sv7je11687/5.jpg",
+        "/products/bv-pdp/a00j6sv7je11687/6.jpg"
       ],
       "sizes": [
         {
@@ -109412,7 +109492,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/snuggle-ankle-boot-light-cocoa-bark-A00J6SV7JE12481.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Technical fabric with lambskin insole",
         "Colour: Light Cocoa/Bark",
@@ -109577,7 +109657,7 @@
           "id": "42_43",
           "value": "42_43",
           "displayValue": "42.43",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         },
@@ -110055,7 +110135,7 @@
           "id": "43_5",
           "value": "43_5",
           "displayValue": "43.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -110071,7 +110151,7 @@
           "id": "44_5",
           "value": "44_5",
           "displayValue": "44.5",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1110.0,
           "listGbpPrice": null
         },
@@ -110268,6 +110348,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/3dc0544a-b0bf-45b3-87ea-7f40a29761b2/eCom/867806V2ED04398_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d0c6ed32-b6b9-45f6-a014-ba9d3f756699/eCom/867806V2ED04398_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8eeb0343-f8b0-4ca6-a925-18c1ba71a453/eCom/867806V2ED04398_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/f8e1d179-ddaf-49e7-9c6a-5fa5768b81e0/eCom/867806V2ED04398_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/3dc0544a-b0bf-45b3-87ea-7f40a29761b2/Small/867806V2ED04398_A.jpg?v=1"
@@ -110276,7 +110357,8 @@
         "/products/bv-pdp/867806v2ed04398/1.jpg",
         "/products/bv-pdp/867806v2ed04398/2.jpg",
         "/products/bv-pdp/867806v2ed04398/3.jpg",
-        "/products/bv-pdp/867806v2ed04398/4.jpg"
+        "/products/bv-pdp/867806v2ed04398/4.jpg",
+        "/products/bv-pdp/867806v2ed04398/5.jpg"
       ],
       "sizes": [
         {
@@ -110299,7 +110381,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1030.0,
           "listGbpPrice": null
         },
@@ -110520,6 +110602,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8cd87b20-228c-4cb4-86b6-5ef50785a959/eCom/A00CVAV55V01000_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6f0385d3-e8d1-41b0-b133-a0535a30aab9/eCom/A00CVAV55V01000_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/dd8b5355-d99c-4c66-a76a-d8aca7f6d62a/eCom/A00CVAV55V01000_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a6aa7207-39ad-4269-bf7a-f058743a3f72/eCom/A00CVAV55V01000_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8cd87b20-228c-4cb4-86b6-5ef50785a959/Small/A00CVAV55V01000_A.jpg?v=1"
@@ -110528,7 +110611,8 @@
         "/products/bv-pdp/a00cvav55v01000/1.jpg",
         "/products/bv-pdp/a00cvav55v01000/2.jpg",
         "/products/bv-pdp/a00cvav55v01000/3.jpg",
-        "/products/bv-pdp/a00cvav55v01000/4.jpg"
+        "/products/bv-pdp/a00cvav55v01000/4.jpg",
+        "/products/bv-pdp/a00cvav55v01000/5.jpg"
       ],
       "sizes": [
         {
@@ -111052,6 +111136,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/4439c72f-3150-4c6d-941c-2728ad032b98/eCom/786883V4TL34018_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e47c61c2-9de8-4b3b-8dbf-fb81d2aec4f9/eCom/786883V4TL34018_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/da3faeb8-6039-4580-bd40-1368cdb85aaa/eCom/786883V4TL34018_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/535f0489-9f7b-48ce-9251-4966a5f6edb1/eCom/786883V4TL34018_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/4439c72f-3150-4c6d-941c-2728ad032b98/Small/786883V4TL34018_A.jpg?v=1"
@@ -111060,7 +111145,8 @@
         "/products/bv-pdp/786883v4tl34018/1.jpg",
         "/products/bv-pdp/786883v4tl34018/2.jpg",
         "/products/bv-pdp/786883v4tl34018/3.jpg",
-        "/products/bv-pdp/786883v4tl34018/4.jpg"
+        "/products/bv-pdp/786883v4tl34018/4.jpg",
+        "/products/bv-pdp/786883v4tl34018/5.jpg"
       ],
       "sizes": [
         {
@@ -111142,7 +111228,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/gino-chelsea-ankle-boot-black-A00E2KV3OA01000.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Black",
@@ -111299,7 +111385,7 @@
           "id": "40",
           "value": "40",
           "displayValue": "40",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -111315,7 +111401,7 @@
           "id": "42",
           "value": "42",
           "displayValue": "42",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -111323,7 +111409,7 @@
           "id": "43",
           "value": "43",
           "displayValue": "43",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -111331,7 +111417,7 @@
           "id": "44",
           "value": "44",
           "displayValue": "44",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -111339,7 +111425,7 @@
           "id": "45",
           "value": "45",
           "displayValue": "45",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         },
@@ -111347,7 +111433,7 @@
           "id": "46",
           "value": "46",
           "displayValue": "46",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         }
@@ -111514,6 +111600,7 @@
       },
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/cee6e2f1-41d9-4a48-a20c-0b99daab9ace/eCom/A00E3CV6HP01000_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c256093d-ab1a-4f66-bf01-9eb9505a658f/eCom/A00E3CV6HP01000_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/1645cfb6-8442-49ab-8edb-4a466f6e10b2/eCom/A00E3CV6HP01000_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/922f1e32-6624-4582-aa27-d0ae256cb4b0/eCom/A00E3CV6HP01000_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/cee6e2f1-41d9-4a48-a20c-0b99daab9ace/Small/A00E3CV6HP01000_A.jpg?v=1"
@@ -111522,7 +111609,8 @@
         "/products/bv-pdp/a00e3cv6hp01000/1.jpg",
         "/products/bv-pdp/a00e3cv6hp01000/2.jpg",
         "/products/bv-pdp/a00e3cv6hp01000/3.jpg",
-        "/products/bv-pdp/a00e3cv6hp01000/4.jpg"
+        "/products/bv-pdp/a00e3cv6hp01000/4.jpg",
+        "/products/bv-pdp/a00e3cv6hp01000/5.jpg"
       ],
       "sizes": [
         {
@@ -111537,7 +111625,7 @@
           "id": "41",
           "value": "41",
           "displayValue": "41",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1610.0,
           "listGbpPrice": null
         },
@@ -112210,16 +112298,18 @@
         ]
       },
       "imageUrls": [
-        "https://bottega-veneta.dam.kering.com/asset/681021f5-e02b-4bbd-a2a1-2ddd8c855dd8/eCom/A00J6OV2AS03161_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/681021f5-e02b-4bbd-a2a1-2ddd8c855dd8/eCom/A00J6OV2AS03161_A.jpg?v=2",
+        "https://bottega-veneta.dam.kering.com/asset/762e07d7-b612-484d-961b-8e185bb18bcb/eCom/A00J6OV2AS03161_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d7959a82-af1c-453c-a1aa-629051b3b55f/eCom/A00J6OV2AS03161_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a4033f72-bdaf-42d3-a528-cfc1b4fd785a/eCom/A00J6OV2AS03161_E.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/681021f5-e02b-4bbd-a2a1-2ddd8c855dd8/Small/A00J6OV2AS03161_A.jpg?v=1"
+        "https://bottega-veneta.dam.kering.com/asset/681021f5-e02b-4bbd-a2a1-2ddd8c855dd8/Small/A00J6OV2AS03161_A.jpg?v=2"
       ],
       "localImages": [
         "/products/bv-pdp/a00j6ov2as03161/1.jpg",
         "/products/bv-pdp/a00j6ov2as03161/2.jpg",
         "/products/bv-pdp/a00j6ov2as03161/3.jpg",
-        "/products/bv-pdp/a00j6ov2as03161/4.jpg"
+        "/products/bv-pdp/a00j6ov2as03161/4.jpg",
+        "/products/bv-pdp/a00j6ov2as03161/5.jpg"
       ],
       "sizes": [
         {
@@ -112364,6 +112454,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/913a541b-b1b3-487c-bf74-cd5e00600549/eCom/876093V6TO24447_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/954d1557-ae46-48ab-8867-7cb000520417/eCom/876093V6TO24447_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/4d2a6304-8f7a-4bdf-a903-998c0267ea7d/eCom/876093V6TO24447_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9deaa2c7-beb8-4f86-9e1b-30682feacdbf/eCom/876093V6TO24447_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/5287fe97-89d1-4e66-baad-40aef5cab940/eCom/876093V6TO24447_F.jpg?v=1",
@@ -112374,7 +112465,8 @@
         "/products/bv-pdp/876093v6to24447/2.jpg",
         "/products/bv-pdp/876093v6to24447/3.jpg",
         "/products/bv-pdp/876093v6to24447/4.jpg",
-        "/products/bv-pdp/876093v6to24447/5.jpg"
+        "/products/bv-pdp/876093v6to24447/5.jpg",
+        "/products/bv-pdp/876093v6to24447/6.jpg"
       ],
       "sizes": [
         {
@@ -112597,7 +112689,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-zip-around-wallet-black-814838VCPQ48966.html",
       "gbpPrice": 730.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Lining: Calfskin",
@@ -112632,7 +112724,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 730.0,
           "listGbpPrice": null
         }
@@ -112827,7 +112919,8 @@
         "bottega-veneta",
         "bv-gifts",
         "bv-gifts-him",
-        "bv-gifts-him-wallets"
+        "bv-gifts-him-wallets",
+        "bv-gifts-him-bags"
       ],
       "leafId": "bv-gifts-him-wallets",
       "cgid": "men-gifting-wallets",
@@ -113027,7 +113120,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-flap-card-case-volcanic-grey-basil-749417VCPQ61975.html",
       "gbpPrice": 440.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Volcanic Grey/Basil",
         "Lining: Calfskin"
@@ -113060,7 +113153,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 440.0,
           "listGbpPrice": null
         }
@@ -113266,7 +113359,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-travel-pouch-volcanic-grey-basil-729295VCPQD1977.html",
       "gbpPrice": 1520.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Volcanic Grey/Basil",
         "Lining: Light Paper Nylon",
@@ -113301,7 +113394,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1520.0,
           "listGbpPrice": null
         }
@@ -113450,7 +113543,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-black-775546VCPQ48966.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Lining: Calfskin",
@@ -113487,7 +113580,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -113639,7 +113732,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-business-card-case-volcanic-grey-basil-814657VCPQD1977.html",
       "gbpPrice": 470.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Volcanic Grey/Basil",
         "Lining: Calfskin",
@@ -113673,7 +113766,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 470.0,
           "listGbpPrice": null
         }
@@ -114382,7 +114475,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-ring-silver-A006DVV50708117.html",
       "gbpPrice": 430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Silver"
       ],
@@ -114512,7 +114605,7 @@
           "id": "13",
           "value": "13",
           "displayValue": "13",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -114520,7 +114613,7 @@
           "id": "15",
           "value": "15",
           "displayValue": "15",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -114528,7 +114621,7 @@
           "id": "17",
           "value": "17",
           "displayValue": "17",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -114536,7 +114629,7 @@
           "id": "19",
           "value": "19",
           "displayValue": "19",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -114826,7 +114919,7 @@
           "id": "105",
           "value": "105",
           "displayValue": "105",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -114966,7 +115059,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -114982,7 +115075,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -114998,7 +115091,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -115014,7 +115107,7 @@
           "id": "110",
           "value": "110",
           "displayValue": "110",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -115022,7 +115115,7 @@
           "id": "115",
           "value": "115",
           "displayValue": "115",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         }
@@ -115153,7 +115246,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -115161,7 +115254,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -115169,7 +115262,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -115193,7 +115286,7 @@
           "id": "110",
           "value": "110",
           "displayValue": "110",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -115201,7 +115294,7 @@
           "id": "115",
           "value": "115",
           "displayValue": "115",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         },
@@ -115209,7 +115302,7 @@
           "id": "120",
           "value": "120",
           "displayValue": "120",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         }
@@ -116139,7 +116232,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-boat-pouch-fondant-muse-brass-876344VCPP02190.html",
       "gbpPrice": 1340.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [],
       "longDescription": [
         "Intrecciato nappa leather pouch with metal knot detail",
@@ -116173,7 +116266,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1340.0,
           "listGbpPrice": null
         }
@@ -116828,7 +116921,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-medium-bi-fold-wallet-terra-pink-749940V75F15149.html",
       "gbpPrice": 620.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Terra Pink",
         "Hardware: Gold",
@@ -116865,7 +116958,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         }
@@ -116951,7 +117044,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-bi-fold-wallet-terra-pink-742330V75F15149.html",
       "gbpPrice": 530.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Terra Pink",
         "Hardware: Gold",
@@ -116988,7 +117081,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 530.0,
           "listGbpPrice": null
         }
@@ -117200,7 +117293,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-earrings-cardinal-865952VAHU46260.html",
       "gbpPrice": 700.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Cardinal",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -117234,7 +117327,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 700.0,
           "listGbpPrice": null
         }
@@ -117261,7 +117354,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-earrings-yellow-gold-865951VAHU08120.html",
       "gbpPrice": 800.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -117294,7 +117387,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         }
@@ -117321,7 +117414,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-pendant-earrings-yellow-gold-875867VAHU08120.html",
       "gbpPrice": 760.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -117357,7 +117450,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         }
@@ -117384,7 +117477,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-necklace-yellow-gold-815932VAHU08120.html",
       "gbpPrice": 500.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Color: Yellow Gold"
       ],
@@ -117417,7 +117510,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 500.0,
           "listGbpPrice": null
         }
@@ -117503,7 +117596,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/drop-earrings-transparent-786247VBOH68340.html",
       "gbpPrice": 590.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Transparent",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -117538,7 +117631,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 590.0,
           "listGbpPrice": null
         }
@@ -117565,7 +117658,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/claw-earrings-chili-A005UAV50818822.html",
       "gbpPrice": 1430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Chili"
       ],
@@ -117602,7 +117695,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1430.0,
           "listGbpPrice": null
         }
@@ -117690,7 +117783,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/claw-earrings-azurite-A005UCV1OY24170.html",
       "gbpPrice": 1700.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Azurite"
       ],
@@ -117724,7 +117817,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1700.0,
           "listGbpPrice": null
         }
@@ -117751,7 +117844,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/claw-earrings-ruby-red-A005UCV1OY36396.html",
       "gbpPrice": 1790.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Ruby Red"
       ],
@@ -117787,7 +117880,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1790.0,
           "listGbpPrice": null
         }
@@ -117814,7 +117907,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-single-earring-bitter-chocolate-871904V2KC22029.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Bitter Chocolate",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -117847,7 +117940,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -117874,7 +117967,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-single-earring-cardinal-871904V2KC26260.html",
       "gbpPrice": 1070.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Cardinal",
         "Due to hygiene-related reasons, this piece may not be returned"
@@ -117907,7 +118000,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1070.0,
           "listGbpPrice": null
         }
@@ -117997,7 +118090,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sardine-leather-necklace-nero-857315VAHUA1000.html",
       "gbpPrice": 800.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Nero"
       ],
@@ -118034,7 +118127,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 800.0,
           "listGbpPrice": null
         }
@@ -118061,7 +118154,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/sardine-leather-necklace-mirth-washed-857315V507C5307.html",
       "gbpPrice": 760.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Mirth Washed"
       ],
@@ -118096,7 +118189,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 760.0,
           "listGbpPrice": null
         }
@@ -118123,7 +118216,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-fin-earrings-yellow-gold-786204VAHU08120.html",
       "gbpPrice": 590.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -118155,7 +118248,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 590.0,
           "listGbpPrice": null
         }
@@ -118243,7 +118336,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/knot-bracelet-yellow-gold-865797VAHU08120.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Yellow Gold"
       ],
@@ -118283,7 +118376,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         },
@@ -118318,7 +118411,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/leather-knot-bracelet-pale-brown-846029VAHUA2785.html",
       "gbpPrice": 430.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Pale Brown"
       ],
@@ -118360,7 +118453,7 @@
           "id": "M",
           "value": "M",
           "displayValue": "M",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 430.0,
           "listGbpPrice": null
         },
@@ -118557,7 +118650,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/blown-earrings-transparent-A00A0VV1A928340.html",
       "gbpPrice": 2410.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Transparent"
       ],
@@ -118590,7 +118683,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2410.0,
           "listGbpPrice": null
         }
@@ -118617,7 +118710,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/blown-earrings-taffy-A00A0VV1A919203.html",
       "gbpPrice": 2500.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Taffy"
       ],
@@ -118652,7 +118745,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2500.0,
           "listGbpPrice": null
         }
@@ -119058,7 +119151,7 @@
           "id": "S",
           "value": "S",
           "displayValue": "S",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 620.0,
           "listGbpPrice": null
         },
@@ -119390,7 +119483,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-belt-black-855245VCPP51208.html",
       "gbpPrice": 710.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Black",
@@ -119496,7 +119589,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -119870,7 +119963,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -119878,7 +119971,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -119894,7 +119987,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -119902,7 +119995,7 @@
           "id": "105",
           "value": "105",
           "displayValue": "105",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 710.0,
           "listGbpPrice": null
         },
@@ -119953,7 +120046,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/tile-belt-black-brown-A007A7V77G11101.html",
       "gbpPrice": 580.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black/Brown",
         "Hardware: Silver",
@@ -120048,7 +120141,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -120064,7 +120157,7 @@
           "id": "95",
           "value": "95",
           "displayValue": "95",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -120072,7 +120165,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -120080,7 +120173,7 @@
           "id": "105",
           "value": "105",
           "displayValue": "105",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         },
@@ -120104,7 +120197,7 @@
           "id": "120",
           "value": "120",
           "displayValue": "120",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 580.0,
           "listGbpPrice": null
         }
@@ -120241,7 +120334,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -120257,7 +120350,7 @@
           "id": "100",
           "value": "100",
           "displayValue": "100",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -120265,7 +120358,7 @@
           "id": "105",
           "value": "105",
           "displayValue": "105",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -120273,7 +120366,7 @@
           "id": "110",
           "value": "110",
           "displayValue": "110",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 525.0,
           "listGbpPrice": null
         },
@@ -120403,7 +120496,7 @@
           "id": "80",
           "value": "80",
           "displayValue": "80",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -120411,7 +120504,7 @@
           "id": "85",
           "value": "85",
           "displayValue": "85",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -120419,7 +120512,7 @@
           "id": "90",
           "value": "90",
           "displayValue": "90",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -120451,7 +120544,7 @@
           "id": "110",
           "value": "110",
           "displayValue": "110",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -120459,7 +120552,7 @@
           "id": "115",
           "value": "115",
           "displayValue": "115",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         },
@@ -120467,7 +120560,7 @@
           "id": "120",
           "value": "120",
           "displayValue": "120",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 560.0,
           "listGbpPrice": null
         }
@@ -120480,6 +120573,70 @@
       ],
       "leafId": "bv-gifts-him-accessories",
       "cgid": "men-gifting-accessories",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A00LTWV5ZZ04486",
+      "sku": "A00LTWV5ZZ04486",
+      "internalId": "814728322",
+      "name": "Giorno",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/giorno-deep-sea-A00LTWV5ZZ04486.html",
+      "url": "https://www.bottegaveneta.com/en-gb/giorno-deep-sea-A00LTWV5ZZ04486.html",
+      "gbpPrice": 2770.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Deep Sea"
+      ],
+      "longDescription": [
+        "Intrecciato suede pouch with flap",
+        "One main compartment",
+        "Drawstring closure",
+        "Leather loop attachment for shoulder carry"
+      ],
+      "compactedLongDesc": "Pouch in Intrecciato suede with flap and drawstring closure, featuring a loop attachment for shoulder carry.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "",
+      "sizeModel": "",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/ab1dede8-9718-4339-9234-4a502cc64396/eCom/A00LTWV5ZZ04486_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0e5b94e5-a042-4fb0-a665-a75998b75366/eCom/A00LTWV5ZZ04486_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/01e3926d-a143-4590-b017-4f248326256c/eCom/A00LTWV5ZZ04486_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/edc4b90f-c836-422d-b36c-a3abd94257bc/eCom/A00LTWV5ZZ04486_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/ab1dede8-9718-4339-9234-4a502cc64396/Small/A00LTWV5ZZ04486_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ltwv5zz04486/1.jpg",
+        "/products/bv-pdp/a00ltwv5zz04486/2.jpg",
+        "/products/bv-pdp/a00ltwv5zz04486/3.jpg",
+        "/products/bv-pdp/a00ltwv5zz04486/4.jpg",
+        "/products/bv-pdp/a00ltwv5zz04486/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": false,
+          "gbpPrice": 2770.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bv-gifts",
+        "bv-gifts-her",
+        "bv-gifts-her-bags"
+      ],
+      "leafId": "bv-gifts-her-bags",
+      "cgid": "women-gifting-bags",
       "hubCategory": "accessories"
     }
   ]

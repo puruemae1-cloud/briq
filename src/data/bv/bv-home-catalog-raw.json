@@ -1,7 +1,7 @@
 {
   "hub": "home",
   "category": "accessories",
-  "scrapedAt": "2026-12-04T23:35:48.541477+00:00",
+  "scrapedAt": "2026-12-26T16:40:17.539439+00:00",
   "leaves": [
     "bv-home-leather",
     "bv-home-textiles",
@@ -2870,7 +2870,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cashmere-blanket-with-intreccio-motif-red-798326V4KA06112.html",
       "gbpPrice": 2240.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Jacquard logo detail",
         "Colour: Red"
@@ -2904,7 +2904,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2240.0,
           "listGbpPrice": null
         }
@@ -4212,7 +4212,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/playing-cards-parakeet-858799V1GM03708.html",
       "gbpPrice": 490.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Lambskin",
         "Colour: Parakeet"
@@ -4256,7 +4256,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -5407,7 +5407,7 @@
           "id": "L",
           "value": "L",
           "displayValue": "L",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 490.0,
           "listGbpPrice": null
         }
@@ -6227,7 +6227,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intreccio-leather-bowl-sea-salt-A00F7AV68A09196.html",
       "gbpPrice": 2500.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Colour: Sea Salt"
       ],
@@ -6259,7 +6259,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2500.0,
           "listGbpPrice": null
         }

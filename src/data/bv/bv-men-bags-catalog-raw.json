@@ -1,7 +1,7 @@
 {
   "hub": "men-bags",
   "category": "bags",
-  "scrapedAt": "2026-12-04T22:11:45.017872+00:00",
+  "scrapedAt": "2026-12-26T15:12:39.199590+00:00",
   "leaves": [
     "bv-men-bags-intrecciato",
     "bv-men-bags-diago",
@@ -18,48 +18,48 @@
   ],
   "leafCounts": {
     "bv-men-bags-intrecciato": {
-      "official": 48,
-      "scraped": 48
+      "official": 54,
+      "scraped": 54
     },
     "bv-men-bags-diago": {
-      "official": 27,
-      "scraped": 27
+      "official": 30,
+      "scraped": 30
     },
     "bv-men-bags-veneto": {
-      "official": 20,
-      "scraped": 20
+      "official": 24,
+      "scraped": 24
     },
     "bv-men-bags-andiamo": {
-      "official": 10,
-      "scraped": 10
+      "official": 11,
+      "scraped": 11
     },
     "bv-men-bags-cabat": {
-      "official": 4,
-      "scraped": 4
+      "official": 5,
+      "scraped": 5
     },
     "bv-men-bags-getaway": {
       "official": 9,
       "scraped": 9
     },
     "bv-men-bags-crossbody": {
-      "official": 61,
-      "scraped": 61
+      "official": 63,
+      "scraped": 63
     },
     "bv-men-bags-tote": {
-      "official": 49,
-      "scraped": 49
+      "official": 48,
+      "scraped": 48
     },
     "bv-men-bags-backpack": {
       "official": 12,
       "scraped": 12
     },
     "bv-men-bags-belt": {
-      "official": 6,
-      "scraped": 6
+      "official": 7,
+      "scraped": 7
     },
     "bv-men-bags-briefcase": {
-      "official": 4,
-      "scraped": 4
+      "official": 6,
+      "scraped": 6
     },
     "bv-men-bags-document-case": {
       "official": 4,
@@ -203,8 +203,8 @@
         "bv-men-bags-crossbody",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
       "hubCategory": "bags"
     },
     {
@@ -273,8 +273,8 @@
         "bv-men-bags-crossbody",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
       "hubCategory": "bags"
     },
     {
@@ -484,8 +484,8 @@
         "bv-men-bags-intrecciato",
         "bv-men-bags-backpack"
       ],
-      "leafId": "bv-men-bags-backpack",
-      "cgid": "men-backpacks",
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
       "hubCategory": "bags"
     },
     {
@@ -917,7 +917,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71Q08803.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -959,7 +959,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -1875,16 +1875,11 @@
       "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-black-781053V2HL18803.html",
       "gbpPrice": 4370.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Black",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -1922,7 +1917,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4370.0,
           "listGbpPrice": null
         }
@@ -2180,12 +2175,7 @@
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Fondant",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -2249,7 +2239,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-black-795287V2HL18803.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -2287,7 +2277,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -2454,7 +2444,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-intrecciato-duffle-black-781069V2HL18803.html",
       "gbpPrice": 5260.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Black",
@@ -2494,7 +2484,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 5260.0,
           "listGbpPrice": null
         }
@@ -2522,7 +2512,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-mini-bag-with-flap-midnight-857931V2HL04330.html",
       "gbpPrice": 1730.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Midnight",
         "Hardware: Silver finish",
@@ -2564,7 +2554,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1730.0,
           "listGbpPrice": null
         }
@@ -2980,8 +2970,8 @@
         "bv-men-bags-intrecciato",
         "bv-men-bags-crossbody"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
       "hubCategory": "bags"
     },
     {
@@ -3126,7 +3116,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-black-755923V4G318803.html",
       "gbpPrice": 2140.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -3163,7 +3153,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 2140.0,
           "listGbpPrice": null
         }
@@ -3725,8 +3715,8 @@
         "bv-men-bags-diago",
         "bv-men-bags-crossbody"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-diago",
+      "cgid": "men-diago",
       "hubCategory": "bags"
     },
     {
@@ -4226,7 +4216,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/diago-tote-bark-green-843840V4FW03770.html",
       "gbpPrice": 3210.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Bark Green",
@@ -4269,7 +4259,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3210.0,
           "listGbpPrice": null
         }
@@ -4825,8 +4815,8 @@
         "bv-men-bags-diago",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-diago",
+      "cgid": "men-diago",
       "hubCategory": "bags"
     },
     {
@@ -4894,8 +4884,8 @@
         "bv-men-bags-crossbody",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
       "hubCategory": "bags"
     },
     {
@@ -5666,7 +5656,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger-midnight-843836V5KD04330.html",
       "gbpPrice": 2770.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Midnight",
@@ -5707,7 +5697,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2770.0,
           "listGbpPrice": null
         }
@@ -6208,8 +6198,8 @@
         "bv-men-bags-veneto",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-veneto",
+      "cgid": "men-veneto",
       "hubCategory": "bags"
     },
     {
@@ -6812,8 +6802,8 @@
         "bv-men-bags-veneto",
         "bv-men-bags-crossbody"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-veneto",
+      "cgid": "men-veneto",
       "hubCategory": "bags"
     },
     {
@@ -6945,8 +6935,8 @@
         "bv-men-bags-veneto",
         "bv-men-bags-crossbody"
       ],
-      "leafId": "bv-men-bags-crossbody",
-      "cgid": "men-crossbody-bags",
+      "leafId": "bv-men-bags-veneto",
+      "cgid": "men-veneto",
       "hubCategory": "bags"
     },
     {
@@ -7441,7 +7431,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-andiamo-messenger-black-815781V2HLD1208.html",
       "gbpPrice": 3830.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -7484,7 +7474,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3830.0,
           "listGbpPrice": null
         }
@@ -7588,7 +7578,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-andiamo-voyager-black-815782V2HLD1208.html",
       "gbpPrice": 7040.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -7631,7 +7621,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 7040.0,
           "listGbpPrice": null
         }
@@ -7814,7 +7804,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/large-andiamo-black-766019VCPP11249.html",
       "gbpPrice": 6680.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Lambskin bonded Intrecciato",
         "Colour: Black",
@@ -7859,7 +7849,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 6680.0,
           "listGbpPrice": null
         }
@@ -7941,10 +7931,11 @@
         "bottega-veneta-bags",
         "bv-men",
         "bv-men-bags",
-        "bv-men-bags-andiamo"
+        "bv-men-bags-andiamo",
+        "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-andiamo",
-      "cgid": "men-andiamo",
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
       "hubCategory": "bags"
     },
     {
@@ -10577,7 +10568,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-traveler-bark-green-815748V4TD13770.html",
       "gbpPrice": 3120.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Bark Green",
@@ -10616,7 +10607,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3120.0,
           "listGbpPrice": null
         }
@@ -12085,7 +12076,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-mini-bag-with-flap-espresso-A006XHV71S22008.html",
       "gbpPrice": 1960.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Espresso",
         "Hardware: Silver",
@@ -12127,7 +12118,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1960.0,
           "listGbpPrice": null
         }
@@ -12156,7 +12147,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/mini-veneto-messenger-bark-green-A006ARV5KD03770.html",
       "gbpPrice": 2320.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Bark Green",
@@ -12195,7 +12186,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2320.0,
           "listGbpPrice": null
         }
@@ -12364,7 +12355,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneto-large-messenger-bark-green-876350V5KD03770.html",
       "gbpPrice": 3740.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Bark Green",
@@ -12405,7 +12396,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 3740.0,
           "listGbpPrice": null
         }
@@ -12502,7 +12493,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/dustbag-bike-espresso-876011V2HL02008.html",
       "gbpPrice": 1870.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Espresso",
         "Hardware: Silver",
@@ -12544,7 +12535,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1870.0,
           "listGbpPrice": null
         }
@@ -13128,7 +13119,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/odyssey-intrecciato-cabin-suitcase-black-A00B7ZV56Y18803.html",
       "gbpPrice": 6640.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -13175,7 +13166,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 6640.0,
           "listGbpPrice": null
         }
@@ -13680,7 +13671,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-obsidian-grey-radar-A006VUV3AF01701.html",
       "gbpPrice": 4010.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Obsidian Grey/Radar",
@@ -13721,7 +13712,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
           "listGbpPrice": null
         }
@@ -13803,8 +13794,8 @@
         "bv-men-bags-diago",
         "bv-men-bags-tote"
       ],
-      "leafId": "bv-men-bags-tote",
-      "cgid": "men-tote-bags",
+      "leafId": "bv-men-bags-diago",
+      "cgid": "men-diago",
       "hubCategory": "bags"
     },
     {
@@ -13819,7 +13810,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-volcanic-grey-795287V2HL11972.html",
       "gbpPrice": 4900.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Volcanic Grey",
@@ -13840,6 +13831,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8c3028e5-c7fe-40ce-9d42-80061cb6d6d5/eCom/795287V2HL11972_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/580be839-c6ac-4368-bbe4-d6b11ba1ead9/eCom/795287V2HL11972_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/1225c9f1-9fc6-4be5-8338-6cf5fe189a9e/eCom/795287V2HL11972_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/cdb35a2a-0020-459b-a5ce-6422df6947d7/eCom/795287V2HL11972_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8c3028e5-c7fe-40ce-9d42-80061cb6d6d5/Small/795287V2HL11972_A.jpg?v=1"
@@ -13848,14 +13840,15 @@
         "/products/bv-pdp/795287v2hl11972/1.jpg",
         "/products/bv-pdp/795287v2hl11972/2.jpg",
         "/products/bv-pdp/795287v2hl11972/3.jpg",
-        "/products/bv-pdp/795287v2hl11972/4.jpg"
+        "/products/bv-pdp/795287v2hl11972/4.jpg",
+        "/products/bv-pdp/795287v2hl11972/5.jpg"
       ],
       "sizes": [
         {
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4900.0,
           "listGbpPrice": null
         }
@@ -13905,6 +13898,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/5e95ced0-29ed-464f-8c7b-424111a48ac4/eCom/876359V4RT31982_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5b17f751-6627-4590-853b-fdd5fe0156bd/eCom/876359V4RT31982_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/46773cd8-9a64-423f-8d23-01710964c193/eCom/876359V4RT31982_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/894a5873-f8dc-4b60-adba-0f0ab909be9a/eCom/876359V4RT31982_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/41a52081-34f9-416d-a028-243997769aa9/eCom/876359V4RT31982_F.jpg?v=1",
@@ -13915,7 +13909,8 @@
         "/products/bv-pdp/876359v4rt31982/2.jpg",
         "/products/bv-pdp/876359v4rt31982/3.jpg",
         "/products/bv-pdp/876359v4rt31982/4.jpg",
-        "/products/bv-pdp/876359v4rt31982/5.jpg"
+        "/products/bv-pdp/876359v4rt31982/5.jpg",
+        "/products/bv-pdp/876359v4rt31982/6.jpg"
       ],
       "sizes": [
         {
@@ -14020,7 +14015,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71R08966.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -14064,7 +14059,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -14183,15 +14178,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/09ddf44d-c8d8-482f-a09e-3ab32ae3128a/eCom/795628V71R08966_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/aa878eb1-3273-436b-bdfb-698ac164eb77/eCom/795628V71R08966_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/60dab955-f194-4ffc-8aa3-86592fa54ad1/eCom/795628V71R08966_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c87836ae-97ef-468f-a7d0-d0e13c52cbff/eCom/795628V71R08966_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d3cea71c-91fd-4220-94d1-835c9317b06f/eCom/795628V71R08966_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/09ddf44d-c8d8-482f-a09e-3ab32ae3128a/Small/795628V71R08966_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/795628v71r08966/1.jpg",
         "/products/bv-pdp/795628v71r08966/2.jpg",
         "/products/bv-pdp/795628v71r08966/3.jpg",
-        "/products/bv-pdp/795628v71r08966/4.jpg"
+        "/products/bv-pdp/795628v71r08966/4.jpg",
+        "/products/bv-pdp/795628v71r08966/5.jpg",
+        "/products/bv-pdp/795628v71r08966/6.jpg"
       ],
       "sizes": [
         {
@@ -14317,6 +14316,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/28681415-e96f-4f40-9040-d28be08e56b9/eCom/A00E84V00108803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4c44e560-3016-40d5-aa28-0d8313e0e87d/eCom/A00E84V00108803_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/937ee208-e818-43ca-b980-0b328a8f6e59/eCom/A00E84V00108803_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/430598d8-0481-4674-aec2-4dfbe67660d9/eCom/A00E84V00108803_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/28681415-e96f-4f40-9040-d28be08e56b9/Small/A00E84V00108803_A.jpg?v=1"
@@ -14325,7 +14325,8 @@
         "/products/bv-pdp/a00e84v00108803/1.jpg",
         "/products/bv-pdp/a00e84v00108803/2.jpg",
         "/products/bv-pdp/a00e84v00108803/3.jpg",
-        "/products/bv-pdp/a00e84v00108803/4.jpg"
+        "/products/bv-pdp/a00e84v00108803/4.jpg",
+        "/products/bv-pdp/a00e84v00108803/5.jpg"
       ],
       "sizes": [
         {
@@ -14382,6 +14383,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/fdcc072f-6172-462f-958b-29d029cdfab1/eCom/A00E84V00101972_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7f2c1b08-19cf-42c3-b2af-0263a54f654d/eCom/A00E84V00101972_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/57000609-734e-44e8-ba48-cf57ea1f4256/eCom/A00E84V00101972_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/caa04d21-446e-42bd-93c6-913eb1e177a5/eCom/A00E84V00101972_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9208c603-e474-42c3-8867-118a1b859f77/eCom/A00E84V00101972_E.jpg?v=1",
@@ -14392,7 +14394,8 @@
         "/products/bv-pdp/a00e84v00101972/2.jpg",
         "/products/bv-pdp/a00e84v00101972/3.jpg",
         "/products/bv-pdp/a00e84v00101972/4.jpg",
-        "/products/bv-pdp/a00e84v00101972/5.jpg"
+        "/products/bv-pdp/a00e84v00101972/5.jpg",
+        "/products/bv-pdp/a00e84v00101972/6.jpg"
       ],
       "sizes": [
         {
@@ -14428,7 +14431,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-volcanic-grey-755923V2HL11972.html",
       "gbpPrice": 2140.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Volcanic Grey",
@@ -14463,7 +14466,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2140.0,
           "listGbpPrice": null
         }
@@ -14512,6 +14515,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/7f3c8fc0-b883-49e4-8cc3-de9c02e6937b/eCom/815796V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/84eeaddf-7d3c-47ce-b68f-bedc239755a5/eCom/815796V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/286c8696-e9c0-490f-a028-c00ebd2ba72b/eCom/815796V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/9e8ec09d-8601-490c-9c76-b58143f7ef17/eCom/815796V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/291b3ceb-14b7-495c-9cd6-8b8066d336d1/eCom/815796V4FV14435_F.jpg?v=1",
@@ -14524,7 +14528,8 @@
         "/products/bv-pdp/815796v4fv14435/3.jpg",
         "/products/bv-pdp/815796v4fv14435/4.jpg",
         "/products/bv-pdp/815796v4fv14435/5.jpg",
-        "/products/bv-pdp/815796v4fv14435/6.jpg"
+        "/products/bv-pdp/815796v4fv14435/6.jpg",
+        "/products/bv-pdp/815796v4fv14435/7.jpg"
       ],
       "sizes": [
         {
@@ -14560,7 +14565,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/diago-deep-sea-795637V4FV14435.html",
       "gbpPrice": 2220.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin bonded Intreccio",
         "Colour: Deep Sea",
@@ -14580,6 +14585,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8ed4a741-af58-4240-a325-b105b003502b/eCom/795637V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/56e008a3-d2ee-4440-b40d-76a9ffaf21b5/eCom/795637V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/41d1ae1c-c3de-46d8-8e68-52d632ed603e/eCom/795637V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d9ebf820-d9a9-4689-9ced-05185d479c5e/eCom/795637V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/10e890d8-89da-4d96-b6c0-7a140ea65abf/eCom/795637V4FV14435_E.jpg?v=1",
@@ -14592,14 +14598,15 @@
         "/products/bv-pdp/795637v4fv14435/3.jpg",
         "/products/bv-pdp/795637v4fv14435/4.jpg",
         "/products/bv-pdp/795637v4fv14435/5.jpg",
-        "/products/bv-pdp/795637v4fv14435/6.jpg"
+        "/products/bv-pdp/795637v4fv14435/6.jpg",
+        "/products/bv-pdp/795637v4fv14435/7.jpg"
       ],
       "sizes": [
         {
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2220.0,
           "listGbpPrice": null
         }
@@ -14648,6 +14655,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/7b2bea4b-2e2c-49b2-ad88-d578375abfea/eCom/837364V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9dbf9129-6fda-4c0a-9225-dba3e381156c/eCom/837364V4FV14435_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/d15ab416-2677-4025-89e6-aa2d95ca4cb6/eCom/837364V4FV14435_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/57064634-3ac6-4a96-8780-24551d8f96cb/eCom/837364V4FV14435_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/7b2bea4b-2e2c-49b2-ad88-d578375abfea/Small/837364V4FV14435_A.jpg?v=1"
@@ -14656,7 +14664,8 @@
         "/products/bv-pdp/837364v4fv14435/1.jpg",
         "/products/bv-pdp/837364v4fv14435/2.jpg",
         "/products/bv-pdp/837364v4fv14435/3.jpg",
-        "/products/bv-pdp/837364v4fv14435/4.jpg"
+        "/products/bv-pdp/837364v4fv14435/4.jpg",
+        "/products/bv-pdp/837364v4fv14435/5.jpg"
       ],
       "sizes": [
         {
@@ -14714,6 +14723,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/44ae2596-7929-4dc5-a7d3-e29c850e7750/eCom/837112V7H801983_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5128edbb-54c3-4913-a893-5f460013eac7/eCom/837112V7H801983_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/c42a1acc-8036-408f-a91e-a23beac4b9d3/eCom/837112V7H801983_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/a1e68884-0931-45d7-ad0b-4eff641da8e6/eCom/837112V7H801983_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/b81a918c-e7c7-43d2-a9fc-0f18d81201e5/eCom/837112V7H801983_H.jpg?v=1",
@@ -14724,7 +14734,8 @@
         "/products/bv-pdp/837112v7h801983/2.jpg",
         "/products/bv-pdp/837112v7h801983/3.jpg",
         "/products/bv-pdp/837112v7h801983/4.jpg",
-        "/products/bv-pdp/837112v7h801983/5.jpg"
+        "/products/bv-pdp/837112v7h801983/5.jpg",
+        "/products/bv-pdp/837112v7h801983/6.jpg"
       ],
       "sizes": [
         {
@@ -14760,7 +14771,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/veneto-large-messenger-olive-stone-876350V5KD04053.html",
       "gbpPrice": 3740.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Olive Stone",
@@ -14801,7 +14812,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3740.0,
           "listGbpPrice": null
         }
@@ -14811,10 +14822,11 @@
         "bottega-veneta-bags",
         "bv-men",
         "bv-men-bags",
-        "bv-men-bags-veneto"
+        "bv-men-bags-veneto",
+        "bv-men-bags-crossbody"
       ],
-      "leafId": "bv-men-bags-veneto",
-      "cgid": "men-veneto",
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
       "hubCategory": "bags"
     },
     {
@@ -14849,15 +14861,19 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/8bc1cceb-7067-47f0-b002-e5de9bd59bd5/eCom/827066V7H914451_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/293568e0-5a8e-4f7a-9bff-c9e1366e54dc/eCom/827066V7H914451_B.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/10af3acc-8f1c-4900-94e8-44723ef56c5d/eCom/827066V7H914451_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/2df32438-6837-48a4-a88b-0f6a8a742a08/eCom/827066V7H914451_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2af7ef0b-ae87-424e-a7b2-ff9046c6c0e8/eCom/827066V7H914451_E.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/8bc1cceb-7067-47f0-b002-e5de9bd59bd5/Small/827066V7H914451_A.jpg?v=1"
       ],
       "localImages": [
         "/products/bv-pdp/827066v7h914451/1.jpg",
         "/products/bv-pdp/827066v7h914451/2.jpg",
         "/products/bv-pdp/827066v7h914451/3.jpg",
-        "/products/bv-pdp/827066v7h914451/4.jpg"
+        "/products/bv-pdp/827066v7h914451/4.jpg",
+        "/products/bv-pdp/827066v7h914451/5.jpg",
+        "/products/bv-pdp/827066v7h914451/6.jpg"
       ],
       "sizes": [
         {
@@ -14893,7 +14909,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/small-andiamo-messenger-black-A00DR5V71R08966.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -14932,7 +14948,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -14962,7 +14978,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/quotidiano-cross-body-bag-black-A00E7YV5KD08803.html",
       "gbpPrice": 2050.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Colour: Black",
         "Lining: Suede",
@@ -15000,7 +15016,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 2050.0,
           "listGbpPrice": null
         }
@@ -15116,7 +15132,7 @@
       "sizeGuide": null,
       "imageUrls": [
         "https://bottega-veneta.dam.kering.com/asset/ce584f57-03c3-4669-9d1b-7b5ffdfa563c/eCom/815748V4TD13519_A.jpg?v=1",
-        "https://bottega-veneta.dam.kering.com/asset/28110660-4d99-4f01-942b-bbcb37157f81/eCom/815748V4TD13519_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/28110660-4d99-4f01-942b-bbcb37157f81/eCom/815748V4TD13519_B.jpg?v=2",
         "https://bottega-veneta.dam.kering.com/asset/d3a77548-58a5-4df6-a6ab-3c77dfe2cf3a/eCom/815748V4TD13519_C.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/020cc09c-6d27-44bf-a1e7-edd04b4b16eb/eCom/815748V4TD13519_D.jpg?v=1",
         "https://bottega-veneta.dam.kering.com/asset/ce584f57-03c3-4669-9d1b-7b5ffdfa563c/Small/815748V4TD13519_A.jpg?v=1"
@@ -15429,7 +15445,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/corriere-volcanic-grey-867484V60G01972.html",
       "gbpPrice": 3740.0,
       "listGbpPrice": null,
-      "inStock": false,
+      "inStock": true,
       "shortDescription": [
         "Lining: Suede",
         "Colour: Volcanic Grey",
@@ -15468,7 +15484,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": false,
+          "inStock": true,
           "gbpPrice": 3740.0,
           "listGbpPrice": null
         }
@@ -15692,7 +15708,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/andiamo-voyager-midnight-827066V2HLD4329.html",
       "gbpPrice": 6770.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Midnight",
@@ -15729,7 +15745,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 6770.0,
           "listGbpPrice": null
         }
@@ -15875,6 +15891,1095 @@
       ],
       "leafId": "bv-men-bags-tote",
       "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "828527V7FW34080",
+      "sku": "828527V7FW34080",
+      "internalId": "814514496",
+      "name": "Intrecciato Backpack",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-backpack-indigo-abyss-828527V7FW34080.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-backpack-indigo-abyss-828527V7FW34080.html",
+      "gbpPrice": 3300.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato denim bouclé backpack",
+        "Single exterior zipped pocket with leather loop detail",
+        "Single interior laptop compartment",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Backpack in Intrecciato denim bouclé.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 46 cm | 18.1\"\n\n• Width: 30 cm | 11.8\"\n\n• Depth: 14 cm | 5.5\"\n\n• Handle drop: 6 cm | 2.3\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/66806668-81de-4a59-8e0a-45b9c1ce7887/eCom/828527V7FW34080_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/52881d81-b080-41ac-9f08-ebd6edf9baaf/eCom/828527V7FW34080_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1043fd36-22e1-4bb8-9b8d-5e4725f2a679/eCom/828527V7FW34080_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4d4ed98e-1af4-492c-93be-d69b1b0fc6e5/eCom/828527V7FW34080_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0cb9b202-1b59-4f1a-8684-bd97b24243e7/eCom/828527V7FW34080_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/66806668-81de-4a59-8e0a-45b9c1ce7887/Small/828527V7FW34080_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/828527v7fw34080/1.jpg",
+        "/products/bv-pdp/828527v7fw34080/2.jpg",
+        "/products/bv-pdp/828527v7fw34080/3.jpg",
+        "/products/bv-pdp/828527v7fw34080/4.jpg",
+        "/products/bv-pdp/828527v7fw34080/5.jpg",
+        "/products/bv-pdp/828527v7fw34080/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3300.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato",
+        "bv-men-bags-backpack"
+      ],
+      "leafId": "bv-men-bags-backpack",
+      "cgid": "men-backpacks",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "755923V7FW24080",
+      "sku": "755923V7FW24080",
+      "internalId": "814524108",
+      "name": "Small Intrecciato Camera Bag",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-indigo-abyss-755923V7FW24080.html",
+      "url": "https://www.bottegaveneta.com/en-gb/small-intrecciato-camera-bag-indigo-abyss-755923V7FW24080.html",
+      "gbpPrice": 1960.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Small Intrecciato denim bouclé cross-body bag with detachable strap and metal D-ring",
+        "One interior flat pocket",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Cross-body bag in Intrecciato denim bouclé with detachable strap.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 15 cm | 5.9\"\n\n• Width: 24.5 cm | 9.6\"\n\n• Depth: 6 cm | 2.3\"\n\n• Strap drop: 55 cm | 21.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/9d791b41-65bd-4c59-9cdd-79454dea369f/eCom/755923V7FW24080_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/969f50dd-48e8-4d72-a508-5cec83de61dd/eCom/755923V7FW24080_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/8f47fcc8-d92d-466a-a4a6-1c54228bcf4a/eCom/755923V7FW24080_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4c79be34-063a-4d10-bfde-ef39a96fe668/eCom/755923V7FW24080_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9d791b41-65bd-4c59-9cdd-79454dea369f/Small/755923V7FW24080_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/755923v7fw24080/1.jpg",
+        "/products/bv-pdp/755923v7fw24080/2.jpg",
+        "/products/bv-pdp/755923v7fw24080/3.jpg",
+        "/products/bv-pdp/755923v7fw24080/4.jpg",
+        "/products/bv-pdp/755923v7fw24080/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1960.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato",
+        "bv-men-bags-crossbody"
+      ],
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "795287V7FW24080",
+      "sku": "795287V7FW24080",
+      "internalId": "814514379",
+      "name": "Intrecciato Cabin Duffle",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-indigo-abyss-795287V7FW24080.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-indigo-abyss-795287V7FW24080.html",
+      "gbpPrice": 4720.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato denim bouclé duffle bag with adjustable and detachable strap",
+        "Single exterior side zipped pocket",
+        "One interior zipped pocket, double flat open pockets",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Duffle bag in Intrecciato denim bouclé with adjustable and detachable strap.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 29 cm | 11.4\"\n\n• Width: 55 cm | 21.6\"\n\n• Depth: 24 cm | 9.4\"\n\n• Handle drop: 15 cm | 5.9\"\n\n• Strap drop: 53 cm | 20.9\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/6a699e96-22c3-4ba8-8e8b-d672a5061ce2/eCom/795287V7FW24080_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/172305f5-0cbd-4df3-a8a7-ec66048318d9/eCom/795287V7FW24080_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e81f0cd4-be8a-41c0-834e-745eb64da6be/eCom/795287V7FW24080_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7a44bd6e-d16e-495b-ba91-ed53e0909ab4/eCom/795287V7FW24080_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5d66028b-217c-4f72-a4f2-a36c1cc6372a/eCom/795287V7FW24080_H.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6a699e96-22c3-4ba8-8e8b-d672a5061ce2/Small/795287V7FW24080_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/795287v7fw24080/1.jpg",
+        "/products/bv-pdp/795287v7fw24080/2.jpg",
+        "/products/bv-pdp/795287v7fw24080/3.jpg",
+        "/products/bv-pdp/795287v7fw24080/4.jpg",
+        "/products/bv-pdp/795287v7fw24080/5.jpg",
+        "/products/bv-pdp/795287v7fw24080/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 4720.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato"
+      ],
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A00EWGV4RT03021",
+      "sku": "A00EWGV4RT03021",
+      "internalId": "814512319",
+      "name": "Intrecciato 1975 Cross-Body Clutch",
+      "brand": "bottega veneta",
+      "color": "Basil",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-cross-body-clutch-basil-A00EWGV4RT03021.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-cross-body-clutch-basil-A00EWGV4RT03021.html",
+      "gbpPrice": 3300.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Basil",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato silky calf cross-body clutch",
+        "Seamless stitch-free construction",
+        "Adjustable and detachable strap and additional detachable leather handle",
+        "Three-compartment construction",
+        "Central zipped compartment with one zipped pocket",
+        "Two open side compartments for enhanced organization"
+      ],
+      "compactedLongDesc": "Clutch made using seamless Intrecciato craft in silky calf leather, with adjustable and detachable strap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 18.5 cm | 7.3\"\n\n• Width: 28 cm | 11\"\n\n• Depth: 6 cm | 2.3\"\n\n• Handle drop: 22 cm | 8.7\"\n\n• Strap drop: 47 cm | 18.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/237b3053-8b06-49bf-a45d-399b607adf74/eCom/A00EWGV4RT03021_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0a67dc18-8d5e-4faf-ac67-add45943a137/eCom/A00EWGV4RT03021_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/139443c8-2167-483b-807a-6eba13f3bbfc/eCom/A00EWGV4RT03021_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f26ce68a-f6f4-43a6-a00c-9de5a9abffc0/eCom/A00EWGV4RT03021_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/237b3053-8b06-49bf-a45d-399b607adf74/Small/A00EWGV4RT03021_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ewgv4rt03021/1.jpg",
+        "/products/bv-pdp/a00ewgv4rt03021/2.jpg",
+        "/products/bv-pdp/a00ewgv4rt03021/3.jpg",
+        "/products/bv-pdp/a00ewgv4rt03021/4.jpg",
+        "/products/bv-pdp/a00ewgv4rt03021/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3300.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato"
+      ],
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A00EWFV4RT08803",
+      "sku": "A00EWFV4RT08803",
+      "internalId": "814512317",
+      "name": "Intrecciato 1975 Briefcase",
+      "brand": "bottega veneta",
+      "color": "Black",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-briefcase-black-A00EWFV4RT08803.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-briefcase-black-A00EWFV4RT08803.html",
+      "gbpPrice": 4190.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Black",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato silky calf briefcase",
+        "Seamless stitch-free construction",
+        "Adjustable and detachable strap",
+        "Three-compartment construction",
+        "Central zipped compartment featuring one zipped pocket and two flat open pockets",
+        "Two open side compartments for enhanced organization"
+      ],
+      "compactedLongDesc": "Briefacase made using seamless Intrecciato craft in silky calfskin leather, featuring an adjustable and detachable strap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 25 cm | 9.8\"\n\n• Width: 37 cm | 14.6\"\n\n• Depth: 8 cm | 3.1\"\n\n• Handle drop: 5.5 cm | 2.2\"\n\n• Strap drop: 47 cm | 18.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/624c338d-b7eb-44a9-9368-5378f36635bb/eCom/A00EWFV4RT08803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/fe1b47d2-056a-4014-a8dc-11efb453e51e/eCom/A00EWFV4RT08803_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/18085389-4cad-4533-99b2-5522f97b42ee/eCom/A00EWFV4RT08803_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/43c661d6-c619-48d3-820c-fadaa46f0b9f/eCom/A00EWFV4RT08803_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/bcb8b13f-110c-4752-b749-598c4de893cd/eCom/A00EWFV4RT08803_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/624c338d-b7eb-44a9-9368-5378f36635bb/Small/A00EWFV4RT08803_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ewfv4rt08803/1.jpg",
+        "/products/bv-pdp/a00ewfv4rt08803/2.jpg",
+        "/products/bv-pdp/a00ewfv4rt08803/3.jpg",
+        "/products/bv-pdp/a00ewfv4rt08803/4.jpg",
+        "/products/bv-pdp/a00ewfv4rt08803/5.jpg",
+        "/products/bv-pdp/a00ewfv4rt08803/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 4190.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato",
+        "bv-men-bags-briefcase"
+      ],
+      "leafId": "bv-men-bags-briefcase",
+      "cgid": "men-briefcases",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A00EWGV4RT08803",
+      "sku": "A00EWGV4RT08803",
+      "internalId": "814539431",
+      "name": "Intrecciato 1975 Cross-Body Clutch",
+      "brand": "bottega veneta",
+      "color": "Black",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-cross-body-clutch-black-A00EWGV4RT08803.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-1975-cross-body-clutch-black-A00EWGV4RT08803.html",
+      "gbpPrice": 3300.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Black",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato silky calf cross-body clutch",
+        "Seamless stitch-free construction",
+        "Adjustable and detachable strap and additional detachable leather handle",
+        "Three-compartment construction",
+        "Central zipped compartment with one zipped pocket",
+        "Two open side compartments for enhanced organization"
+      ],
+      "compactedLongDesc": "Clutch made using seamless Intrecciato craft in silky calf leather, with adjustable and detachable strap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 18.5 cm | 7.3\"\n\n• Width: 28 cm | 11\"\n\n• Depth: 6 cm | 2.3\"\n\n• Handle drop: 22 cm | 8.7\"\n\n• Strap drop: 47 cm | 18.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/c7546335-d555-46f1-9312-14e0a41f7596/eCom/A00EWGV4RT08803_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2445393c-e993-4891-83e6-dd970e015c54/eCom/A00EWGV4RT08803_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b87da13a-d1ca-4f66-8847-2ed93a2cdb0a/eCom/A00EWGV4RT08803_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/27b7f466-fc87-40d6-ae4a-b0bcf802fdc6/eCom/A00EWGV4RT08803_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/734a9616-6017-48e1-b200-acaf3b2f6d07/eCom/A00EWGV4RT08803_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5e51bff6-9151-4402-8c1b-daf91a9f12ab/eCom/A00EWGV4RT08803_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c7546335-d555-46f1-9312-14e0a41f7596/Small/A00EWGV4RT08803_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a00ewgv4rt08803/1.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/2.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/3.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/4.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/5.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/6.jpg",
+        "/products/bv-pdp/a00ewgv4rt08803/7.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3300.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-intrecciato"
+      ],
+      "leafId": "bv-men-bags-intrecciato",
+      "cgid": "men-intrecciato",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A006APV4FV04435",
+      "sku": "A006APV4FV04435",
+      "internalId": "814513780",
+      "name": "Diago Briefcase",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/diago-briefcase-deep-sea-A006APV4FV04435.html",
+      "url": "https://www.bottegaveneta.com/en-gb/diago-briefcase-deep-sea-A006APV4FV04435.html",
+      "gbpPrice": 3210.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Deep Sea",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Grained Intreccio leather briefcase with adjustable and detachable strap",
+        "One interior zipped pocket and two flat pockets",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Briefcase in grained Intreccio leather with adjustable and detachable strap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
+      "sizeModel": "• Height: 30 cm | 11.8\"\n\n• Width: 41 cm | 16.1\"\n\n• Depth: 6 cm | 2.3\"\n\n• Handle drop: 15.5 cm | 6.1\"\n\n• Strap drop: 52 cm | 20.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/b6244c56-f8f0-4246-8a63-695641ef7d63/eCom/A006APV4FV04435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c470169b-a495-4f80-aa30-bd1745946e83/eCom/A006APV4FV04435_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9dfbd52d-ded0-4d5c-b1ab-cb73a99cc55d/eCom/A006APV4FV04435_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/18b8c93f-a140-450c-8827-76f5f5b8f513/eCom/A006APV4FV04435_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b6244c56-f8f0-4246-8a63-695641ef7d63/Small/A006APV4FV04435_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a006apv4fv04435/1.jpg",
+        "/products/bv-pdp/a006apv4fv04435/2.jpg",
+        "/products/bv-pdp/a006apv4fv04435/3.jpg",
+        "/products/bv-pdp/a006apv4fv04435/4.jpg",
+        "/products/bv-pdp/a006apv4fv04435/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-diago",
+        "bv-men-bags-briefcase"
+      ],
+      "leafId": "bv-men-bags-briefcase",
+      "cgid": "men-briefcases",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "805773V4FV14435",
+      "sku": "805773V4FV14435",
+      "internalId": "814514447",
+      "name": "Diago Belt-Bag",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/diago-belt-bag-deep-sea-805773V4FV14435.html",
+      "url": "https://www.bottegaveneta.com/en-gb/diago-belt-bag-deep-sea-805773V4FV14435.html",
+      "gbpPrice": 1710.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Calfskin bonded Intreccio",
+        "Colour: Deep Sea",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Grained Intreccio leather belt bag with adjustable strap",
+        "Single interior open pocket",
+        "Magnetic closure"
+      ],
+      "compactedLongDesc": "Belt bag in grained Intreccio leather.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 10 cm | 4\"\n\n• Width: 19 cm | 7.5\"\n\n• Depth: 5 cm | 2\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/71bd02a7-d4b0-489c-b2c3-d07aad16376d/eCom/805773V4FV14435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/83b2dafd-50bc-4a1d-8864-0b55448afb3e/eCom/805773V4FV14435_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6d06dde0-f759-4136-85ec-d1dabeac82f1/eCom/805773V4FV14435_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/02e0f517-57fc-4b54-b993-2855c0542d74/eCom/805773V4FV14435_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/cb11179d-c100-407b-9137-a096d77d9903/eCom/805773V4FV14435_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/71bd02a7-d4b0-489c-b2c3-d07aad16376d/Small/805773V4FV14435_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/805773v4fv14435/1.jpg",
+        "/products/bv-pdp/805773v4fv14435/2.jpg",
+        "/products/bv-pdp/805773v4fv14435/3.jpg",
+        "/products/bv-pdp/805773v4fv14435/4.jpg",
+        "/products/bv-pdp/805773v4fv14435/5.jpg",
+        "/products/bv-pdp/805773v4fv14435/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 1710.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-diago",
+        "bv-men-bags-belt"
+      ],
+      "leafId": "bv-men-bags-belt",
+      "cgid": "men-belt-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A0053EV4FV04435",
+      "sku": "A0053EV4FV04435",
+      "internalId": "814513778",
+      "name": "Diago Backpack",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/diago-backpack-deep-sea-A0053EV4FV04435.html",
+      "url": "https://www.bottegaveneta.com/en-gb/diago-backpack-deep-sea-A0053EV4FV04435.html",
+      "gbpPrice": 3460.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Deep Sea",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Grained leather backpack with Intreccio leather flap",
+        "Single exterior front zipped pocket",
+        "One interior zipped pocket, one flat open pocket and one interior padded laptop compartment",
+        "Magnetic closure"
+      ],
+      "compactedLongDesc": "Backpack in grained leather featuring Intreccio flap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 45 cm | 17.7\"\n\n• Width: 34 cm | 13.4\"\n\n• Depth: 17 cm | 6.7\"\n\n• Handle drop: 7.5 cm | 2.9\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/a085d2e8-b517-4f24-83be-1ae5e8416514/eCom/A0053EV4FV04435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/aad0904a-a46b-4e66-af05-602447837a88/eCom/A0053EV4FV04435_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/83e9ffc3-fab0-4629-a0ce-a0de8c568590/eCom/A0053EV4FV04435_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2095e2b3-25b9-422c-9e83-a250cf90c27f/eCom/A0053EV4FV04435_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/be3d8666-96bc-496e-83cc-c463ecf5f8a6/eCom/A0053EV4FV04435_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a085d2e8-b517-4f24-83be-1ae5e8416514/Small/A0053EV4FV04435_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a0053ev4fv04435/1.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/2.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/3.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/4.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/5.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3460.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-diago",
+        "bv-men-bags-backpack"
+      ],
+      "leafId": "bv-men-bags-backpack",
+      "cgid": "men-backpacks",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "876338V5KD04053",
+      "sku": "876338V5KD04053",
+      "internalId": "814515499",
+      "name": "Veneto Small Tote",
+      "brand": "bottega veneta",
+      "color": "Olive stone",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/veneto-small-tote-olive-stone-876338V5KD04053.html",
+      "url": "https://www.bottegaveneta.com/en-gb/veneto-small-tote-olive-stone-876338V5KD04053.html",
+      "gbpPrice": 3210.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Olive Stone",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato nappa flat tote bag",
+        "One interior zipped pocket and two flat open pockets"
+      ],
+      "compactedLongDesc": "Flat tote bag with seamless straps in soft Intrecciato nappa leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 39 cm | 15.3\"\n\n• Width: 35 cm | 13.8\"\n\n• Depth: 2 cm | 0.8\"\n\n• Handle drop: 30 cm | 11.8\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/441b3d6e-5c63-4c56-adce-cab7773980e9/eCom/876338V5KD04053_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2f978b1f-fc50-42b2-8518-1dcb32b0718f/eCom/876338V5KD04053_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6aa93b30-a44e-4a8f-ae30-4122c8cee3c9/eCom/876338V5KD04053_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/177ebd71-4f66-48b4-baa9-7a52f303f756/eCom/876338V5KD04053_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/441b3d6e-5c63-4c56-adce-cab7773980e9/Small/876338V5KD04053_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/876338v5kd04053/1.jpg",
+        "/products/bv-pdp/876338v5kd04053/2.jpg",
+        "/products/bv-pdp/876338v5kd04053/3.jpg",
+        "/products/bv-pdp/876338v5kd04053/4.jpg",
+        "/products/bv-pdp/876338v5kd04053/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3210.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-veneto",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "826877V5KD04053",
+      "sku": "826877V5KD04053",
+      "internalId": "814514490",
+      "name": "Veneto",
+      "brand": "bottega veneta",
+      "color": "Olive stone",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/veneto-olive-stone-826877V5KD04053.html",
+      "url": "https://www.bottegaveneta.com/en-gb/veneto-olive-stone-826877V5KD04053.html",
+      "gbpPrice": 2940.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Olive Stone",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato nappa cross-body bag",
+        "One interior zipped pocket",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Cross-body bag with rounded shape in Intrecciato nappa leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 24 cm | 9.4\"\n\n• Width: 38 cm | 15\"\n\n• Depth: 2 cm | 0.8\"\n\n• Strap drop: 50 cm | 19.7\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/3f32feee-8dfa-4f82-9ec2-62e814a87322/eCom/826877V5KD04053_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0c1dd0d7-8262-473f-98e7-ad7c7bf0b679/eCom/826877V5KD04053_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a53f8a47-78fc-4628-88b4-49c0cac8e4cc/eCom/826877V5KD04053_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3f32feee-8dfa-4f82-9ec2-62e814a87322/Small/826877V5KD04053_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/826877v5kd04053/1.jpg",
+        "/products/bv-pdp/826877v5kd04053/2.jpg",
+        "/products/bv-pdp/826877v5kd04053/3.jpg",
+        "/products/bv-pdp/826877v5kd04053/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2940.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-veneto",
+        "bv-men-bags-crossbody"
+      ],
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "A006ARV5KD04053",
+      "sku": "A006ARV5KD04053",
+      "internalId": "814513782",
+      "name": "Mini Veneto Messenger",
+      "brand": "bottega veneta",
+      "color": "Olive stone",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/mini-veneto-messenger-olive-stone-A006ARV5KD04053.html",
+      "url": "https://www.bottegaveneta.com/en-gb/mini-veneto-messenger-olive-stone-A006ARV5KD04053.html",
+      "gbpPrice": 2320.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Olive Stone",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Mini Intrecciato nappa messenger bag with flap",
+        "One interior zipped pocket",
+        "Flap closure, secured by magnets"
+      ],
+      "compactedLongDesc": "Messenger bag with flap and rounded shape in soft Intrecciato nappa leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "USE AND CARE\n\nThis item is the product of artisanal craftsmanship and made with our finest materials. Any variations or irregularities are normal characteristics that make each piece unique. \n\nStore and handle with care. We recommend using the fabric bag provided. Avoid contact with any liquids, moisture, direct sunlight, sources of heat and abrasive surfaces.",
+      "sizeModel": "• Height: 16 cm | 6.3\"\n\n• Width: 19 cm | 7.5\"\n\n• Depth: 6 cm | 2.3\"\n\n• Strap drop: 56 cm | 22\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/7a40bdc4-fb1e-4bdb-8592-ba6935ec4491/eCom/A006ARV5KD04053_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/52b20e65-7f97-4ac6-bef3-c10fe10a5c2b/eCom/A006ARV5KD04053_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a192f90c-58cb-4e8b-9430-45fed6ad9ee8/eCom/A006ARV5KD04053_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/f631b2a6-36b7-4f7f-b5b4-92966e75195d/eCom/A006ARV5KD04053_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7a40bdc4-fb1e-4bdb-8592-ba6935ec4491/Small/A006ARV5KD04053_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a006arv5kd04053/1.jpg",
+        "/products/bv-pdp/a006arv5kd04053/2.jpg",
+        "/products/bv-pdp/a006arv5kd04053/3.jpg",
+        "/products/bv-pdp/a006arv5kd04053/4.jpg",
+        "/products/bv-pdp/a006arv5kd04053/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2320.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-veneto",
+        "bv-men-bags-crossbody"
+      ],
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "843836V5KD04053",
+      "sku": "843836V5KD04053",
+      "internalId": "814514589",
+      "name": "Veneto Messenger",
+      "brand": "bottega veneta",
+      "color": "Olive stone",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/veneto-messenger-olive-stone-843836V5KD04053.html",
+      "url": "https://www.bottegaveneta.com/en-gb/veneto-messenger-olive-stone-843836V5KD04053.html",
+      "gbpPrice": 2770.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Suede",
+        "Colour: Olive Stone",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato nappa messenger bag with flap",
+        "One interior zipped pocket and one open pocket",
+        "Flap closure"
+      ],
+      "compactedLongDesc": "Messenger bag with flap and rounded shape in soft Intrecciato nappa leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "USE AND CARE\n\nThis is the product of artisanal craftsmanship made with our finest materials.\nAny variations, marks, veining, or irregularities are unique characteristics we embrace.\nStore and treat with particular care, avoiding excessive handling.\nThis item is not suitable for children, it may contain small parts. Avoid contact with any liquids, moisture, direct sunlight, heat, creams, oils, make-up, perfumes and abrasive surfaces.",
+      "sizeModel": "• Height: 18.5 cm | 7.3\"\n\n• Width: 26 cm | 10.2\"\n\n• Depth: 5 cm | 2\"\n\n• Strap drop: 52 cm | 20.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/01fa9ed2-c30d-442c-9cf1-858b4ddad91b/eCom/843836V5KD04053_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/094a901f-65cf-40b1-b9c2-4ab72f9c89d6/eCom/843836V5KD04053_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/9a312594-a162-4aca-9edb-fdf35d8de04b/eCom/843836V5KD04053_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4ddf508e-8925-4915-b955-c82bbd5ba28d/eCom/843836V5KD04053_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/643c92f2-bddd-49a5-b9c4-2b9eedc343f7/eCom/843836V5KD04053_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2010accd-9b57-4e18-9bc9-fa02e9033c42/eCom/843836V5KD04053_G.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/01fa9ed2-c30d-442c-9cf1-858b4ddad91b/Small/843836V5KD04053_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/843836v5kd04053/1.jpg",
+        "/products/bv-pdp/843836v5kd04053/2.jpg",
+        "/products/bv-pdp/843836v5kd04053/3.jpg",
+        "/products/bv-pdp/843836v5kd04053/4.jpg",
+        "/products/bv-pdp/843836v5kd04053/5.jpg",
+        "/products/bv-pdp/843836v5kd04053/6.jpg",
+        "/products/bv-pdp/843836v5kd04053/7.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2770.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-veneto",
+        "bv-men-bags-crossbody"
+      ],
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "807715V7FW24082",
+      "sku": "807715V7FW24082",
+      "internalId": "814514464",
+      "name": "Andiamo Messenger",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/andiamo-messenger-indigo-abyss-807715V7FW24082.html",
+      "url": "https://www.bottegaveneta.com/en-gb/andiamo-messenger-indigo-abyss-807715V7FW24082.html",
+      "gbpPrice": 4460.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato denim bouclé messenger with adjustable and detachable cross-body strap",
+        "Two interior compartments with two flat open pockets and one zipped pocket",
+        "Flap closure"
+      ],
+      "compactedLongDesc": "Messenger in Intrecciato denim bouclé with signature knot detail, featuring an adjustable and detachable cross-body strap.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 26 cm | 10.2\"\n\n• Width: 37 cm | 14.6\"\n\n• Depth: 13 cm | 5.1\"\n\n• Strap drop: 42 cm | 16.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/cacf3c20-a7c2-4a53-a938-7d475b8823b8/eCom/807715V7FW24082_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2d6d9c1e-03c7-4a34-83c2-a8491d7456d2/eCom/807715V7FW24082_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/c8a334b9-813c-4367-8460-7d58d1504ee7/eCom/807715V7FW24082_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e12f57cc-182b-42d5-ace3-10ded8845bf2/eCom/807715V7FW24082_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/dad4bb31-5f78-43d6-8454-c6866f2ba7ae/eCom/807715V7FW24082_E.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/3404352e-5658-4626-8629-0f99ee5263a3/eCom/807715V7FW24082_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7c300706-f2fa-41a7-9f41-bdf2ac27cc0a/eCom/807715V7FW24082_H.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/cacf3c20-a7c2-4a53-a938-7d475b8823b8/Small/807715V7FW24082_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/807715v7fw24082/1.jpg",
+        "/products/bv-pdp/807715v7fw24082/2.jpg",
+        "/products/bv-pdp/807715v7fw24082/3.jpg",
+        "/products/bv-pdp/807715v7fw24082/4.jpg",
+        "/products/bv-pdp/807715v7fw24082/5.jpg",
+        "/products/bv-pdp/807715v7fw24082/6.jpg",
+        "/products/bv-pdp/807715v7fw24082/7.jpg",
+        "/products/bv-pdp/807715v7fw24082/8.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 4460.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-andiamo",
+        "bv-men-bags-crossbody",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "608811V91314435",
+      "sku": "608811V91314435",
+      "internalId": "814514238",
+      "name": "Large Cabat",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/large-cabat-deep-sea-608811V91314435.html",
+      "url": "https://www.bottegaveneta.com/en-gb/large-cabat-deep-sea-608811V91314435.html",
+      "gbpPrice": 9740.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Lambskin bonded Intreccio",
+        "Colour: Deep Sea",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Large Intreccio leather tote bag",
+        "Two interior flat open pockets and one zipped pocket",
+        "Collapsible hidden handles for shoulder carry"
+      ],
+      "compactedLongDesc": "Tote bag made with Intreccio craft in leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 33 cm | 13\"\n\n• Width: 45 cm | 17.7\"\n\n• Depth: 20 cm | 7.9\"\n\n• Handle drop: 18 cm | 7.1\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/76125c53-1547-42b6-a612-0ce092d14f33/eCom/608811V91314435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/05c3ed6b-83ee-4d7d-8b89-e17700b1d722/eCom/608811V91314435_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/16b4384b-fe31-4f53-9138-da17dc66845e/eCom/608811V91314435_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a9859ba4-73c4-4bc0-b276-9b707d8dce6f/eCom/608811V91314435_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/76125c53-1547-42b6-a612-0ce092d14f33/Small/608811V91314435_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/608811v91314435/1.jpg",
+        "/products/bv-pdp/608811v91314435/2.jpg",
+        "/products/bv-pdp/608811v91314435/3.jpg",
+        "/products/bv-pdp/608811v91314435/4.jpg",
+        "/products/bv-pdp/608811v91314435/5.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 9740.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-cabat",
+        "bv-men-bags-tote"
+      ],
+      "leafId": "bv-men-bags-tote",
+      "cgid": "men-tote-bags",
+      "hubCategory": "bags"
+    },
+    {
+      "id": "795637V7H801983",
+      "sku": "795637V7H801983",
+      "internalId": "814539588",
+      "name": "Diago",
+      "brand": "bottega veneta",
+      "color": "Concrete",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/diago-concrete-795637V7H801983.html",
+      "url": "https://www.bottegaveneta.com/en-gb/diago-concrete-795637V7H801983.html",
+      "gbpPrice": 2400.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Calfskin bonded Intreccio",
+        "Colour: Concrete",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Grained Intreccio nubuck cross-body bag with contrasted stitching",
+        "Adjustable strap",
+        "Single interior zipped pocket",
+        "Magnetic closure"
+      ],
+      "compactedLongDesc": "Cross-body bag in grained Intreccio nubuck leather with contrasted stitching.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 16.5 cm | 6.5\"\n\n• Width: 22.5 cm | 8.9\"\n\n• Depth: 5.5 cm | 2.1\"\n\n• Strap drop: 57.5 cm | 22.4\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/d5019b17-f0e7-4c31-9848-63c8fc4e5dc6/eCom/795637V7H801983_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/98db074b-ff43-4f21-99e8-76b47353c95f/eCom/795637V7H801983_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/926ea23a-e584-4f59-96a6-a18db7e8d891/eCom/795637V7H801983_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/023bb89c-dc3c-483e-b8f3-6ee26d591501/eCom/795637V7H801983_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/05a37910-4ee5-4b36-9728-497327f44b5b/eCom/795637V7H801983_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d5019b17-f0e7-4c31-9848-63c8fc4e5dc6/Small/795637V7H801983_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/795637v7h801983/1.jpg",
+        "/products/bv-pdp/795637v7h801983/2.jpg",
+        "/products/bv-pdp/795637v7h801983/3.jpg",
+        "/products/bv-pdp/795637v7h801983/4.jpg",
+        "/products/bv-pdp/795637v7h801983/5.jpg",
+        "/products/bv-pdp/795637v7h801983/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 2400.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-bags",
+        "bv-men",
+        "bv-men-bags",
+        "bv-men-bags-crossbody"
+      ],
+      "leafId": "bv-men-bags-crossbody",
+      "cgid": "men-crossbody-bags",
       "hubCategory": "bags"
     }
   ]

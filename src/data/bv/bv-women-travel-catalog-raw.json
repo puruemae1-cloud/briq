@@ -1,14 +1,14 @@
 {
   "hub": "women-travel",
   "category": "accessories",
-  "scrapedAt": "2026-12-04T23:28:03.167312+00:00",
+  "scrapedAt": "2026-12-26T16:32:39.936136+00:00",
   "leaves": [
     "bv-women-travel"
   ],
   "leafCounts": {
     "bv-women-travel": {
-      "official": 43,
-      "scraped": 43
+      "official": 47,
+      "scraped": 47
     }
   },
   "products": [
@@ -1073,12 +1073,7 @@
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Fondant",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -1141,16 +1136,11 @@
       "url": "https://www.bottegaveneta.com/en-gb/medium-intrecciato-duffle-black-781053V2HL18803.html",
       "gbpPrice": 4370.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Bonded suede",
         "Colour: Black",
-        "Hardware: Silver finish",
-        "Height: 27 cm | 10.6\"",
-        "Width: 50 cm | 19.7\"",
-        "Depth: 24 cm | 9.4\"",
-        "Handle drop: 15 cm | 5.9\"",
-        "Strap drop: 55 cm | 21.6\""
+        "Hardware: Silver finish"
       ],
       "longDescription": [
         "Medium intrecciato leather duffle bag with detachable strap",
@@ -1188,7 +1178,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4370.0,
           "listGbpPrice": null
         }
@@ -2647,7 +2637,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-travel-pouch-black-A000DPV6PC18803.html",
       "gbpPrice": 1610.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Hardware: Silver finish",
         "Colour: Black",
@@ -2686,7 +2676,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 1610.0,
           "listGbpPrice": null
         }
@@ -2895,7 +2885,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-black-805971V71Q08803.html",
       "gbpPrice": 4190.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -2937,7 +2927,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4190.0,
           "listGbpPrice": null
         }
@@ -3614,7 +3604,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/cassette-passport-case-emerald-green-814698VCQC13049.html",
       "gbpPrice": 410.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Calfskin",
         "Colour: Emerald Green",
@@ -3645,7 +3635,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 410.0,
           "listGbpPrice": null
         }
@@ -4392,7 +4382,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/odyssey-intrecciato-cabin-suitcase-black-A00B7ZV56Y18803.html",
       "gbpPrice": 6640.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Black",
@@ -4439,7 +4429,7 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 6640.0,
           "listGbpPrice": null
         }
@@ -4605,7 +4595,7 @@
       "url": "https://www.bottegaveneta.com/en-gb/intrecciato-back-to-school-backpack-obsidian-grey-radar-A006VUV3AF01701.html",
       "gbpPrice": 4010.0,
       "listGbpPrice": null,
-      "inStock": true,
+      "inStock": false,
       "shortDescription": [
         "Lining: Canvas",
         "Colour: Obsidian Grey/Radar",
@@ -4646,8 +4636,333 @@
           "id": "U",
           "value": "U",
           "displayValue": "U",
-          "inStock": true,
+          "inStock": false,
           "gbpPrice": 4010.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-travel"
+      ],
+      "leafId": "bv-women-travel",
+      "cgid": "women-travel",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "795287V7FW24080",
+      "sku": "795287V7FW24080",
+      "internalId": "814514379",
+      "name": "Intrecciato Cabin Duffle",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-indigo-abyss-795287V7FW24080.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-cabin-duffle-indigo-abyss-795287V7FW24080.html",
+      "gbpPrice": 4720.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato denim bouclé duffle bag with adjustable and detachable strap",
+        "Single exterior side zipped pocket",
+        "One interior zipped pocket, double flat open pockets",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Duffle bag in Intrecciato denim bouclé with adjustable and detachable strap.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 29 cm | 11.4\"\n\n• Width: 55 cm | 21.6\"\n\n• Depth: 24 cm | 9.4\"\n\n• Handle drop: 15 cm | 5.9\"\n\n• Strap drop: 53 cm | 20.9\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/6a699e96-22c3-4ba8-8e8b-d672a5061ce2/eCom/795287V7FW24080_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/172305f5-0cbd-4df3-a8a7-ec66048318d9/eCom/795287V7FW24080_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e81f0cd4-be8a-41c0-834e-745eb64da6be/eCom/795287V7FW24080_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/7a44bd6e-d16e-495b-ba91-ed53e0909ab4/eCom/795287V7FW24080_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/5d66028b-217c-4f72-a4f2-a36c1cc6372a/eCom/795287V7FW24080_H.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/6a699e96-22c3-4ba8-8e8b-d672a5061ce2/Small/795287V7FW24080_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/795287v7fw24080/1.jpg",
+        "/products/bv-pdp/795287v7fw24080/2.jpg",
+        "/products/bv-pdp/795287v7fw24080/3.jpg",
+        "/products/bv-pdp/795287v7fw24080/4.jpg",
+        "/products/bv-pdp/795287v7fw24080/5.jpg",
+        "/products/bv-pdp/795287v7fw24080/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 4720.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-travel"
+      ],
+      "leafId": "bv-women-travel",
+      "cgid": "women-travel",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "827681V6PD14447",
+      "sku": "827681V6PD14447",
+      "internalId": "814514494",
+      "name": "Intrecciato Piccolo Badge Holder",
+      "brand": "bottega veneta",
+      "color": "Deep sea/bark",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-badge-holder-deep-sea-bark-827681V6PD14447.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-piccolo-badge-holder-deep-sea-bark-827681V6PD14447.html",
+      "gbpPrice": 410.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Colour: Deep Sea/Bark",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato piccolo bi-colour calfskin leather badge holder",
+        "One card compartment",
+        "Leather lanyard",
+        "Our VN Preserve calfskin leather is realised through the BioBasedLeather® process, which ensures a limited presence of petrol-based components and exclusive reliance on renewable energy sources"
+      ],
+      "compactedLongDesc": "Badge holder in Intrecciato piccolo calf leather with contrasted interior.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 10.5 cm | 4.1\"\n\n• Width: 7 cm | 2.7\"\n\n• Depth: 0.5 cm | 0.2\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/2bdff7df-f2a5-493c-a286-c3b039647848/eCom/827681V6PD14447_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/b3c252d4-cb77-4e5f-a9c2-8c354d40d03a/eCom/827681V6PD14447_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/526ff945-f9d6-4783-8008-c6a1bee772d5/eCom/827681V6PD14447_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2bdff7df-f2a5-493c-a286-c3b039647848/Small/827681V6PD14447_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/827681v6pd14447/1.jpg",
+        "/products/bv-pdp/827681v6pd14447/2.jpg",
+        "/products/bv-pdp/827681v6pd14447/3.jpg",
+        "/products/bv-pdp/827681v6pd14447/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 410.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-travel"
+      ],
+      "leafId": "bv-women-travel",
+      "cgid": "women-travel",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "A0053EV4FV04435",
+      "sku": "A0053EV4FV04435",
+      "internalId": "814513778",
+      "name": "Diago Backpack",
+      "brand": "bottega veneta",
+      "color": "Deep sea",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/diago-backpack-deep-sea-A0053EV4FV04435.html",
+      "url": "https://www.bottegaveneta.com/en-gb/diago-backpack-deep-sea-A0053EV4FV04435.html",
+      "gbpPrice": 3460.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Deep Sea",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Grained leather backpack with Intreccio leather flap",
+        "Single exterior front zipped pocket",
+        "One interior zipped pocket, one flat open pocket and one interior padded laptop compartment",
+        "Magnetic closure"
+      ],
+      "compactedLongDesc": "Backpack in grained leather featuring Intreccio flap.",
+      "composition": "• Material: calfskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 45 cm | 17.7\"\n\n• Width: 34 cm | 13.4\"\n\n• Depth: 17 cm | 6.7\"\n\n• Handle drop: 7.5 cm | 2.9\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/a085d2e8-b517-4f24-83be-1ae5e8416514/eCom/A0053EV4FV04435_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/aad0904a-a46b-4e66-af05-602447837a88/eCom/A0053EV4FV04435_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/83e9ffc3-fab0-4629-a0ce-a0de8c568590/eCom/A0053EV4FV04435_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/2095e2b3-25b9-422c-9e83-a250cf90c27f/eCom/A0053EV4FV04435_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/be3d8666-96bc-496e-83cc-c463ecf5f8a6/eCom/A0053EV4FV04435_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/a085d2e8-b517-4f24-83be-1ae5e8416514/Small/A0053EV4FV04435_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/a0053ev4fv04435/1.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/2.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/3.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/4.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/5.jpg",
+        "/products/bv-pdp/a0053ev4fv04435/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3460.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-travel"
+      ],
+      "leafId": "bv-women-travel",
+      "cgid": "women-travel",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "828527V7FW34080",
+      "sku": "828527V7FW34080",
+      "internalId": "814514496",
+      "name": "Intrecciato Backpack",
+      "brand": "bottega veneta",
+      "color": "Indigo/abyss",
+      "gender": "Men",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-backpack-indigo-abyss-828527V7FW34080.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-backpack-indigo-abyss-828527V7FW34080.html",
+      "gbpPrice": 3300.0,
+      "listGbpPrice": null,
+      "inStock": true,
+      "shortDescription": [
+        "Lining: Canvas",
+        "Colour: Indigo/Abyss",
+        "Hardware: Silver finish"
+      ],
+      "longDescription": [
+        "Intrecciato denim bouclé backpack",
+        "Single exterior zipped pocket with leather loop detail",
+        "Single interior laptop compartment",
+        "Zip closure"
+      ],
+      "compactedLongDesc": "Backpack in Intrecciato denim bouclé.",
+      "composition": "• Material: cotton, polyester, polyamide, other fibres",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 46 cm | 18.1\"\n\n• Width: 30 cm | 11.8\"\n\n• Depth: 14 cm | 5.5\"\n\n• Handle drop: 6 cm | 2.3\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/66806668-81de-4a59-8e0a-45b9c1ce7887/eCom/828527V7FW34080_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/52881d81-b080-41ac-9f08-ebd6edf9baaf/eCom/828527V7FW34080_B.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/1043fd36-22e1-4bb8-9b8d-5e4725f2a679/eCom/828527V7FW34080_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/4d4ed98e-1af4-492c-93be-d69b1b0fc6e5/eCom/828527V7FW34080_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/0cb9b202-1b59-4f1a-8684-bd97b24243e7/eCom/828527V7FW34080_F.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/66806668-81de-4a59-8e0a-45b9c1ce7887/Small/828527V7FW34080_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/828527v7fw34080/1.jpg",
+        "/products/bv-pdp/828527v7fw34080/2.jpg",
+        "/products/bv-pdp/828527v7fw34080/3.jpg",
+        "/products/bv-pdp/828527v7fw34080/4.jpg",
+        "/products/bv-pdp/828527v7fw34080/5.jpg",
+        "/products/bv-pdp/828527v7fw34080/6.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": true,
+          "gbpPrice": 3300.0,
+          "listGbpPrice": null
+        }
+      ],
+      "collections": [
+        "bottega-veneta",
+        "bottega-veneta-accessories",
+        "bv-women",
+        "bv-women-travel"
+      ],
+      "leafId": "bv-women-travel",
+      "cgid": "women-travel",
+      "hubCategory": "accessories"
+    },
+    {
+      "id": "764044VCPP64201",
+      "sku": "764044VCPP64201",
+      "internalId": "814514347",
+      "name": "Intrecciato Small Half-Moon Beauty Pouch",
+      "brand": "bottega veneta",
+      "color": "Basil/blossom pink",
+      "gender": "Women",
+      "link": "https://www.bottegaveneta.com/en-gb/intrecciato-small-half-moon-beauty-pouch-basil-blossom-pink-764044VCPP64201.html",
+      "url": "https://www.bottegaveneta.com/en-gb/intrecciato-small-half-moon-beauty-pouch-basil-blossom-pink-764044VCPP64201.html",
+      "gbpPrice": 650.0,
+      "listGbpPrice": null,
+      "inStock": false,
+      "shortDescription": [
+        "Colour: Basil/Blossom Pink",
+        "Hardware: Gold finish",
+        "Lining: Calfskin"
+      ],
+      "longDescription": [
+        "Intrecciato bi-colour calfskin leather small pouch",
+        "One main compartment",
+        "Zipped closure"
+      ],
+      "compactedLongDesc": "Beauty pouch with half-moon shape in bi-colour Intrecciato calf leather.",
+      "composition": "• Material: lambskin",
+      "material": "",
+      "productCare": "WEAR AND CARE\n\nThis is the product of Italian craftsmanship made in a natural leather. Any variations, veining, marks, or irregularities are unique characteristics we embrace. \n\nStore and handle with care. Avoid contact with any liquids, creams, oils, make-up, perfumes, direct sunlight, heat and abrasive surfaces.",
+      "sizeModel": "• Height: 10.5 cm | 4.1\"\n\n• Width: 16.5 cm | 6.5\"\n\n• Depth: 9 cm | 3.5\"",
+      "sizeChartId": "",
+      "sizeGuide": null,
+      "imageUrls": [
+        "https://bottega-veneta.dam.kering.com/asset/d6f79772-c310-44b4-a675-7bf5a2bafe1c/eCom/764044VCPP64201_A.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/385e2167-d86d-46bf-810f-a0f56413efaa/eCom/764044VCPP64201_C.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/e9a39c44-4aad-43d9-9981-b8849b76a3e9/eCom/764044VCPP64201_D.jpg?v=1",
+        "https://bottega-veneta.dam.kering.com/asset/d6f79772-c310-44b4-a675-7bf5a2bafe1c/Small/764044VCPP64201_A.jpg?v=1"
+      ],
+      "localImages": [
+        "/products/bv-pdp/764044vcpp64201/1.jpg",
+        "/products/bv-pdp/764044vcpp64201/2.jpg",
+        "/products/bv-pdp/764044vcpp64201/3.jpg",
+        "/products/bv-pdp/764044vcpp64201/4.jpg"
+      ],
+      "sizes": [
+        {
+          "id": "U",
+          "value": "U",
+          "displayValue": "U",
+          "inStock": false,
+          "gbpPrice": 650.0,
           "listGbpPrice": null
         }
       ],
