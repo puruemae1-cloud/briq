@@ -836827,10 +836827,118 @@
           "/products/di-pdp/711b66a6m47-x0200/5.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B66A6M47_X0200",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X0200",
         "colorNameKo": "화이트",
         "size": "38",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b66a6m47-x0200-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "711B66A6M470010",
+        "gbpPrice": 3200.0,
+        "price": 6612000,
+        "image": "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+        "images": [
+          "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/2.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/3.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/4.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B66A6M47_X0200",
+        "inStock": true,
+        "colorKey": "X0200",
+        "colorNameKo": "화이트",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b66a6m47-x0200-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "711B66A6M470006",
+        "gbpPrice": 3200.0,
+        "price": 6612000,
+        "image": "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+        "images": [
+          "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/2.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/3.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/4.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B66A6M47_X0200",
+        "inStock": false,
+        "colorKey": "X0200",
+        "colorNameKo": "화이트",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b66a6m47-x0200-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "711B66A6M470011",
+        "gbpPrice": 3200.0,
+        "price": 6612000,
+        "image": "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+        "images": [
+          "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/2.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/3.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/4.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B66A6M47_X0200",
+        "inStock": false,
+        "colorKey": "X0200",
+        "colorNameKo": "화이트",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b66a6m47-x0200-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "711B66A6M470007",
+        "gbpPrice": 3200.0,
+        "price": 6612000,
+        "image": "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+        "images": [
+          "/products/di-pdp/711b66a6m47-x0200/1.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/2.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/3.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/4.jpg",
+          "/products/di-pdp/711b66a6m47-x0200/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B66A6M47_X0200",
+        "inStock": false,
+        "colorKey": "X0200",
+        "colorNameKo": "화이트",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -836958,7 +837066,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-711b81a6t34-x4210",
@@ -837014,7 +837123,7 @@
           "/products/di-pdp/711b81a6t34-x4210/5.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B81A6T34_X4210",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X4210",
         "colorNameKo": "핑크",
         "size": "34",
@@ -837099,6 +837208,87 @@
         "colorKey": "X4210",
         "colorNameKo": "핑크",
         "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b81a6t34-x4210-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "711B81A6T340014",
+        "gbpPrice": 1700.0,
+        "price": 3506000,
+        "image": "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+        "images": [
+          "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/2.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/3.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/4.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B81A6T34_X4210",
+        "inStock": true,
+        "colorKey": "X4210",
+        "colorNameKo": "핑크",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b81a6t34-x4210-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "711B81A6T340005",
+        "gbpPrice": 1700.0,
+        "price": 3506000,
+        "image": "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+        "images": [
+          "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/2.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/3.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/4.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B81A6T34_X4210",
+        "inStock": false,
+        "colorKey": "X4210",
+        "colorNameKo": "핑크",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711b81a6t34-x4210-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "711B81A6T340009",
+        "gbpPrice": 1700.0,
+        "price": 3506000,
+        "image": "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+        "images": [
+          "/products/di-pdp/711b81a6t34-x4210/1.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/2.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/3.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/4.jpg",
+          "/products/di-pdp/711b81a6t34-x4210/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711B81A6T34_X4210",
+        "inStock": false,
+        "colorKey": "X4210",
+        "colorNameKo": "핑크",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -837225,7 +837415,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-711b81a6t34-x5160",
@@ -837966,7 +838157,7 @@
           "/products/di-pdp/712c40a3p76-x5370/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5370",
         "colorNameKo": "블루",
         "size": "34",
@@ -837992,7 +838183,7 @@
           "/products/di-pdp/712c40a3p76-x5370/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X5370",
         "colorNameKo": "블루",
         "size": "36",
@@ -838018,10 +838209,114 @@
           "/products/di-pdp/712c40a3p76-x5370/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X5370",
         "colorNameKo": "블루",
         "size": "38",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712c40a3p76-x5370-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "712C40A3P760006",
+        "gbpPrice": 2250.0,
+        "price": 4646000,
+        "image": "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/2.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
+        "inStock": true,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712c40a3p76-x5370-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712C40A3P760001",
+        "gbpPrice": 2250.0,
+        "price": 4646000,
+        "image": "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/2.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
+        "inStock": true,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712c40a3p76-x5370-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712C40A3P760003",
+        "gbpPrice": 2250.0,
+        "price": 4646000,
+        "image": "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/2.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
+        "inStock": true,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-shirts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712c40a3p76-x5370-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712C40A3P760004",
+        "gbpPrice": 2250.0,
+        "price": 4646000,
+        "image": "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712c40a3p76-x5370/1.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/2.jpg",
+          "/products/di-pdp/712c40a3p76-x5370/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712C40A3P76_X5370",
+        "inStock": false,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -838144,7 +838439,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-714s95b0w22-x5810",
@@ -854467,7 +854763,7 @@
           "/products/di-pdp/711j19a1i51-x8810/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711J19A1I51_X8810",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X8810",
         "colorNameKo": "그레이",
         "size": "34",
@@ -854519,7 +854815,7 @@
           "/products/di-pdp/711j19a1i51-x8810/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711J19A1I51_X8810",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X8810",
         "colorNameKo": "그레이",
         "size": "38",
@@ -854549,6 +854845,58 @@
         "colorKey": "X8810",
         "colorNameKo": "그레이",
         "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-skirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711j19a1i51-x8810-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "711J19A1I510008",
+        "gbpPrice": 2050.0,
+        "price": 4237000,
+        "image": "/products/di-pdp/711j19a1i51-x8810/1.jpg",
+        "images": [
+          "/products/di-pdp/711j19a1i51-x8810/1.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/2.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/3.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711J19A1I51_X8810",
+        "inStock": true,
+        "colorKey": "X8810",
+        "colorNameKo": "그레이",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-skirts",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711j19a1i51-x8810-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "711J19A1I510003",
+        "gbpPrice": 2050.0,
+        "price": 4237000,
+        "image": "/products/di-pdp/711j19a1i51-x8810/1.jpg",
+        "images": [
+          "/products/di-pdp/711j19a1i51-x8810/1.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/2.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/3.jpg",
+          "/products/di-pdp/711j19a1i51-x8810/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711J19A1I51_X8810",
+        "inStock": false,
+        "colorKey": "X8810",
+        "colorNameKo": "그레이",
+        "size": "44",
         "diCollections": [
           "dior",
           "di-womens",
@@ -854672,7 +855020,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-651j20a3k28-x5450",
@@ -859479,7 +859828,7 @@
           "/products/di-pdp/712p74a3q04-x5850/5.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P74A3Q04_X5850",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5850",
         "colorNameKo": "블루",
         "size": "32",
@@ -859507,7 +859856,7 @@
           "/products/di-pdp/712p74a3q04-x5850/5.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P74A3Q04_X5850",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5850",
         "colorNameKo": "블루",
         "size": "34",
@@ -859619,10 +859968,66 @@
           "/products/di-pdp/712p74a3q04-x5850/5.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P74A3Q04_X5850",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X5850",
         "colorNameKo": "블루",
         "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p74a3q04-x5850-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P74A3Q040007",
+        "gbpPrice": 1450.0,
+        "price": 2992000,
+        "image": "/products/di-pdp/712p74a3q04-x5850/1.jpg",
+        "images": [
+          "/products/di-pdp/712p74a3q04-x5850/1.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/2.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/3.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/4.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P74A3Q04_X5850",
+        "inStock": true,
+        "colorKey": "X5850",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p74a3q04-x5850-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712P74A3Q040009",
+        "gbpPrice": 1450.0,
+        "price": 2992000,
+        "image": "/products/di-pdp/712p74a3q04-x5850/1.jpg",
+        "images": [
+          "/products/di-pdp/712p74a3q04-x5850/1.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/2.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/3.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/4.jpg",
+          "/products/di-pdp/712p74a3q04-x5850/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P74A3Q04_X5850",
+        "inStock": false,
+        "colorKey": "X5850",
+        "colorNameKo": "블루",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -859732,7 +860137,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712p90a3j21-x5390",
@@ -859791,7 +860197,7 @@
           "/products/di-pdp/712p90a3j21-x5390/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3J21_X5390",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5390",
         "colorNameKo": "블루",
         "size": "32",
@@ -859820,7 +860226,7 @@
           "/products/di-pdp/712p90a3j21-x5390/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3J21_X5390",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5390",
         "colorNameKo": "블루",
         "size": "34",
@@ -859849,7 +860255,7 @@
           "/products/di-pdp/712p90a3j21-x5390/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3J21_X5390",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X5390",
         "colorNameKo": "블루",
         "size": "36",
@@ -859940,6 +860346,64 @@
         "colorKey": "X5390",
         "colorNameKo": "블루",
         "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3j21-x5390-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P90A3J210005",
+        "gbpPrice": 1450.0,
+        "price": 2992000,
+        "image": "/products/di-pdp/712p90a3j21-x5390/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3j21-x5390/1.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/2.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/3.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/4.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/5.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3J21_X5390",
+        "inStock": true,
+        "colorKey": "X5390",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3j21-x5390-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712P90A3J210009",
+        "gbpPrice": 1450.0,
+        "price": 2992000,
+        "image": "/products/di-pdp/712p90a3j21-x5390/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3j21-x5390/1.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/2.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/3.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/4.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/5.jpg",
+          "/products/di-pdp/712p90a3j21-x5390/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3J21_X5390",
+        "inStock": true,
+        "colorKey": "X5390",
+        "colorNameKo": "블루",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -860055,7 +860519,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-717p12a3407-x4000",
@@ -860469,35 +860934,6 @@
     "registeredAt": "2026-12-26T17:56:39.000Z",
     "variants": [
       {
-        "id": "di-712p90a3a42-x1810-sz-32",
-        "name": "32",
-        "nameKo": "32",
-        "sku": "712P90A3A420013",
-        "gbpPrice": 1550.0,
-        "price": 3202000,
-        "image": "/products/di-pdp/712p90a3a42-x1810/1.jpg",
-        "images": [
-          "/products/di-pdp/712p90a3a42-x1810/1.jpg",
-          "/products/di-pdp/712p90a3a42-x1810/2.jpg",
-          "/products/di-pdp/712p90a3a42-x1810/3.jpg",
-          "/products/di-pdp/712p90a3a42-x1810/4.jpg",
-          "/products/di-pdp/712p90a3a42-x1810/5.jpg",
-          "/products/di-pdp/712p90a3a42-x1810/6.jpg"
-        ],
-        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3A42_X1810",
-        "inStock": true,
-        "colorKey": "X1810",
-        "colorNameKo": "베이지",
-        "size": "32",
-        "diCollections": [
-          "dior",
-          "di-womens",
-          "di-women-trousers-shorts",
-          "di-women-denim",
-          "di-women-rtw-all"
-        ]
-      },
-      {
         "id": "di-712p90a3a42-x1810-sz-34",
         "name": "34",
         "nameKo": "34",
@@ -860514,7 +860950,7 @@
           "/products/di-pdp/712p90a3a42-x1810/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3A42_X1810",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "X1810",
         "colorNameKo": "베이지",
         "size": "34",
@@ -860641,6 +861077,35 @@
           "di-women-denim",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-712p90a3a42-x1810-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P90A3A420005",
+        "gbpPrice": 1550.0,
+        "price": 3202000,
+        "image": "/products/di-pdp/712p90a3a42-x1810/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3a42-x1810/1.jpg",
+          "/products/di-pdp/712p90a3a42-x1810/2.jpg",
+          "/products/di-pdp/712p90a3a42-x1810/3.jpg",
+          "/products/di-pdp/712p90a3a42-x1810/4.jpg",
+          "/products/di-pdp/712p90a3a42-x1810/5.jpg",
+          "/products/di-pdp/712p90a3a42-x1810/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3A42_X1810",
+        "inStock": false,
+        "colorKey": "X1810",
+        "colorNameKo": "베이지",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -860748,7 +861213,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712p90a3p76-x5370",
@@ -860865,7 +861331,7 @@
           "/products/di-pdp/712p90a3p76-x5370/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3P76_X5370",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X5370",
         "colorNameKo": "블루",
         "size": "36",
@@ -860952,10 +861418,68 @@
           "/products/di-pdp/712p90a3p76-x5370/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3P76_X5370",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X5370",
         "colorNameKo": "블루",
         "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3p76-x5370-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P90A3P760009",
+        "gbpPrice": 1700.0,
+        "price": 3506000,
+        "image": "/products/di-pdp/712p90a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3p76-x5370/1.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/2.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/3.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/4.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/5.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3P76_X5370",
+        "inStock": false,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3p76-x5370-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712P90A3P760003",
+        "gbpPrice": 1700.0,
+        "price": 3506000,
+        "image": "/products/di-pdp/712p90a3p76-x5370/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3p76-x5370/1.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/2.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/3.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/4.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/5.jpg",
+          "/products/di-pdp/712p90a3p76-x5370/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3P76_X5370",
+        "inStock": false,
+        "colorKey": "X5370",
+        "colorNameKo": "블루",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -861070,7 +861594,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712p90a3y85-x0880",
@@ -861110,6 +861635,33 @@
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3Y85_X0880",
     "registeredAt": "2026-12-26T17:56:39.000Z",
     "variants": [
+      {
+        "id": "di-712p90a3y85-x0880-sz-32",
+        "name": "32",
+        "nameKo": "32",
+        "sku": "712P90A3Y850006",
+        "gbpPrice": 1900.0,
+        "price": 3924000,
+        "image": "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/2.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/3.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3Y85_X0880",
+        "inStock": false,
+        "colorKey": "X0880",
+        "colorNameKo": "화이트",
+        "size": "32",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
       {
         "id": "di-712p90a3y85-x0880-sz-34",
         "name": "34",
@@ -861210,6 +861762,87 @@
         "colorKey": "X0880",
         "colorNameKo": "화이트",
         "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3y85-x0880-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712P90A3Y850007",
+        "gbpPrice": 1900.0,
+        "price": 3924000,
+        "image": "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/2.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/3.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3Y85_X0880",
+        "inStock": false,
+        "colorKey": "X0880",
+        "colorNameKo": "화이트",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3y85-x0880-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P90A3Y850008",
+        "gbpPrice": 1900.0,
+        "price": 3924000,
+        "image": "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/2.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/3.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3Y85_X0880",
+        "inStock": false,
+        "colorKey": "X0880",
+        "colorNameKo": "화이트",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p90a3y85-x0880-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712P90A3Y850001",
+        "gbpPrice": 1900.0,
+        "price": 3924000,
+        "image": "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+        "images": [
+          "/products/di-pdp/712p90a3y85-x0880/1.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/2.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/3.jpg",
+          "/products/di-pdp/712p90a3y85-x0880/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P90A3Y85_X0880",
+        "inStock": false,
+        "colorKey": "X0880",
+        "colorNameKo": "화이트",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -861319,7 +861952,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712p52x3l79-x5200",
@@ -861729,6 +862363,35 @@
     "registeredAt": "2026-12-26T17:56:40.000Z",
     "variants": [
       {
+        "id": "di-712p64a3y80-x8150-sz-32",
+        "name": "32",
+        "nameKo": "32",
+        "sku": "712P64A3Y800003",
+        "gbpPrice": 1600.0,
+        "price": 3306000,
+        "image": "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/2.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/3.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/4.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/5.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P64A3Y80_X8150",
+        "inStock": false,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "32",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
         "id": "di-712p64a3y80-x8150-sz-34",
         "name": "34",
         "nameKo": "34",
@@ -861803,10 +862466,97 @@
           "/products/di-pdp/712p64a3y80-x8150/6.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P64A3Y80_X8150",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X8150",
         "colorNameKo": "블루",
         "size": "38",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p64a3y80-x8150-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "712P64A3Y800004",
+        "gbpPrice": 1600.0,
+        "price": 3306000,
+        "image": "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/2.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/3.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/4.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/5.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P64A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p64a3y80-x8150-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712P64A3Y800009",
+        "gbpPrice": 1600.0,
+        "price": 3306000,
+        "image": "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/2.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/3.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/4.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/5.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P64A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-trousers-shorts",
+          "di-women-denim",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712p64a3y80-x8150-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712P64A3Y800007",
+        "gbpPrice": 1600.0,
+        "price": 3306000,
+        "image": "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712p64a3y80-x8150/1.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/2.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/3.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/4.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/5.jpg",
+          "/products/di-pdp/712p64a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712P64A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "44",
         "diCollections": [
           "dior",
           "di-womens",
@@ -861922,7 +862672,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-711p01a1463-x0200",
@@ -863755,6 +864506,93 @@
           "di-women-jackets",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-712v80a3y80-x8150-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "712V80A3Y800005",
+        "gbpPrice": 2500.0,
+        "price": 5158000,
+        "image": "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/2.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/3.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/4.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/5.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V80A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v80a3y80-x8150-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712V80A3Y800008",
+        "gbpPrice": 2500.0,
+        "price": 5158000,
+        "image": "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/2.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/3.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/4.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/5.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V80A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v80a3y80-x8150-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712V80A3Y800001",
+        "gbpPrice": 2500.0,
+        "price": 5158000,
+        "image": "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+        "images": [
+          "/products/di-pdp/712v80a3y80-x8150/1.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/2.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/3.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/4.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/5.jpg",
+          "/products/di-pdp/712v80a3y80-x8150/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V80A3Y80_X8150",
+        "inStock": true,
+        "colorKey": "X8150",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -863864,7 +864702,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712v58a3p79-x5400",
@@ -864050,6 +864889,64 @@
           "di-women-jackets",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-712v58a3p79-x5400-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712V58A3P790007",
+        "gbpPrice": 3700.0,
+        "price": 7638000,
+        "image": "/products/di-pdp/712v58a3p79-x5400/1.jpg",
+        "images": [
+          "/products/di-pdp/712v58a3p79-x5400/1.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/2.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/3.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/4.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/5.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V58A3P79_X5400",
+        "inStock": true,
+        "colorKey": "X5400",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v58a3p79-x5400-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712V58A3P790008",
+        "gbpPrice": 3700.0,
+        "price": 7638000,
+        "image": "/products/di-pdp/712v58a3p79-x5400/1.jpg",
+        "images": [
+          "/products/di-pdp/712v58a3p79-x5400/1.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/2.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/3.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/4.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/5.jpg",
+          "/products/di-pdp/712v58a3p79-x5400/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V58A3P79_X5400",
+        "inStock": true,
+        "colorKey": "X5400",
+        "colorNameKo": "블루",
+        "size": "46",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -864157,7 +865054,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712v31a3q04-x5850",
@@ -864668,6 +865566,62 @@
           "di-women-jackets",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-712v11a3a42-x1810-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712V11A3A420004",
+        "gbpPrice": 2000.0,
+        "price": 4132000,
+        "image": "/products/di-pdp/712v11a3a42-x1810/1.jpg",
+        "images": [
+          "/products/di-pdp/712v11a3a42-x1810/1.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/2.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/3.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/4.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V11A3A42_X1810",
+        "inStock": true,
+        "colorKey": "X1810",
+        "colorNameKo": "베이지",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v11a3a42-x1810-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712V11A3A420002",
+        "gbpPrice": 2000.0,
+        "price": 4132000,
+        "image": "/products/di-pdp/712v11a3a42-x1810/1.jpg",
+        "images": [
+          "/products/di-pdp/712v11a3a42-x1810/1.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/2.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/3.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/4.jpg",
+          "/products/di-pdp/712v11a3a42-x1810/5.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V11A3A42_X1810",
+        "inStock": false,
+        "colorKey": "X1810",
+        "colorNameKo": "베이지",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -864770,7 +865724,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-712v46a3y87-x1970",
@@ -864933,10 +865888,64 @@
           "/products/di-pdp/712v46a3y87-x1970/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V46A3Y87_X1970",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X1970",
         "colorNameKo": "베이지",
         "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v46a3y87-x1970-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712V46A3Y870007",
+        "gbpPrice": 2000.0,
+        "price": 4132000,
+        "image": "/products/di-pdp/712v46a3y87-x1970/1.jpg",
+        "images": [
+          "/products/di-pdp/712v46a3y87-x1970/1.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/2.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/3.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V46A3Y87_X1970",
+        "inStock": false,
+        "colorKey": "X1970",
+        "colorNameKo": "베이지",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-denim",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v46a3y87-x1970-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "712V46A3Y870008",
+        "gbpPrice": 2000.0,
+        "price": 4132000,
+        "image": "/products/di-pdp/712v46a3y87-x1970/1.jpg",
+        "images": [
+          "/products/di-pdp/712v46a3y87-x1970/1.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/2.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/3.jpg",
+          "/products/di-pdp/712v46a3y87-x1970/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V46A3Y87_X1970",
+        "inStock": false,
+        "colorKey": "X1970",
+        "colorNameKo": "베이지",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -865046,7 +866055,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-652v81a3i53-x5420",
@@ -870421,6 +871431,62 @@
           "di-women-jackets",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-711v34a1i51-x8810-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "711V34A1I510002",
+        "gbpPrice": 5200.0,
+        "price": 10735000,
+        "image": "/products/di-pdp/711v34a1i51-x8810/1.jpg",
+        "images": [
+          "/products/di-pdp/711v34a1i51-x8810/1.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/2.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/3.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/4.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/5.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711V34A1I51_X8810",
+        "inStock": true,
+        "colorKey": "X8810",
+        "colorNameKo": "그레이",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-711v34a1i51-x8810-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "711V34A1I510005",
+        "gbpPrice": 5200.0,
+        "price": 10735000,
+        "image": "/products/di-pdp/711v34a1i51-x8810/1.jpg",
+        "images": [
+          "/products/di-pdp/711v34a1i51-x8810/1.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/2.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/3.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/4.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/5.jpg",
+          "/products/di-pdp/711v34a1i51-x8810/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/711V34A1I51_X8810",
+        "inStock": true,
+        "colorKey": "X8810",
+        "colorNameKo": "그레이",
+        "size": "46",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -870547,7 +871613,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-711v06b1i02-x9300",
@@ -873174,6 +874241,58 @@
           "di-women-jackets",
           "di-women-rtw-all"
         ]
+      },
+      {
+        "id": "di-712v44x3l79-x5200-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "712V44X3L790002",
+        "gbpPrice": 2600.0,
+        "price": 5368000,
+        "image": "/products/di-pdp/712v44x3l79-x5200/1.jpg",
+        "images": [
+          "/products/di-pdp/712v44x3l79-x5200/1.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/2.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/3.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V44X3L79_X5200",
+        "inStock": true,
+        "colorKey": "X5200",
+        "colorNameKo": "블루",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-712v44x3l79-x5200-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "712V44X3L790007",
+        "gbpPrice": 2600.0,
+        "price": 5368000,
+        "image": "/products/di-pdp/712v44x3l79-x5200/1.jpg",
+        "images": [
+          "/products/di-pdp/712v44x3l79-x5200/1.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/2.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/3.jpg",
+          "/products/di-pdp/712v44x3l79-x5200/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/712V44X3L79_X5200",
+        "inStock": false,
+        "colorKey": "X5200",
+        "colorNameKo": "블루",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
       }
     ],
     "storySections": [
@@ -873297,7 +874416,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-710m47a0d57-x9000",
@@ -880279,7 +881399,7 @@
           "/products/di-pdp/845v02al200-x9000/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X9000",
         "colorNameKo": "블랙",
         "size": "34",
@@ -880305,7 +881425,7 @@
           "/products/di-pdp/845v02al200-x9000/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X9000",
         "colorNameKo": "블랙",
         "size": "36",
@@ -880331,7 +881451,7 @@
           "/products/di-pdp/845v02al200-x9000/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X9000",
         "colorNameKo": "블랙",
         "size": "38",
@@ -880357,10 +881477,88 @@
           "/products/di-pdp/845v02al200-x9000/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "X9000",
         "colorNameKo": "블랙",
         "size": "40",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-845v02al200-x9000-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "845V02AL2000005",
+        "gbpPrice": 4400.0,
+        "price": 9082000,
+        "image": "/products/di-pdp/845v02al200-x9000/1.jpg",
+        "images": [
+          "/products/di-pdp/845v02al200-x9000/1.jpg",
+          "/products/di-pdp/845v02al200-x9000/2.jpg",
+          "/products/di-pdp/845v02al200-x9000/3.jpg",
+          "/products/di-pdp/845v02al200-x9000/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
+        "inStock": true,
+        "colorKey": "X9000",
+        "colorNameKo": "블랙",
+        "size": "42",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-845v02al200-x9000-sz-44",
+        "name": "44",
+        "nameKo": "44",
+        "sku": "845V02AL2000006",
+        "gbpPrice": 4400.0,
+        "price": 9082000,
+        "image": "/products/di-pdp/845v02al200-x9000/1.jpg",
+        "images": [
+          "/products/di-pdp/845v02al200-x9000/1.jpg",
+          "/products/di-pdp/845v02al200-x9000/2.jpg",
+          "/products/di-pdp/845v02al200-x9000/3.jpg",
+          "/products/di-pdp/845v02al200-x9000/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
+        "inStock": true,
+        "colorKey": "X9000",
+        "colorNameKo": "블랙",
+        "size": "44",
+        "diCollections": [
+          "dior",
+          "di-womens",
+          "di-women-jackets",
+          "di-women-rtw-all"
+        ]
+      },
+      {
+        "id": "di-845v02al200-x9000-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "845V02AL2000007",
+        "gbpPrice": 4400.0,
+        "price": 9082000,
+        "image": "/products/di-pdp/845v02al200-x9000/1.jpg",
+        "images": [
+          "/products/di-pdp/845v02al200-x9000/1.jpg",
+          "/products/di-pdp/845v02al200-x9000/2.jpg",
+          "/products/di-pdp/845v02al200-x9000/3.jpg",
+          "/products/di-pdp/845v02al200-x9000/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/845V02AL200_X9000",
+        "inStock": false,
+        "colorKey": "X9000",
+        "colorNameKo": "블랙",
+        "size": "46",
         "diCollections": [
           "dior",
           "di-womens",
@@ -880485,7 +881683,8 @@
           "116"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-210m31a1375-x1444",
@@ -1440485,10 +1441684,10 @@
     "registeredAt": "2026-12-26T17:59:05.000Z",
     "variants": [
       {
-        "id": "di-kdf197vea-s23t-os",
-        "name": "One Size",
-        "nameKo": "원 사이즈",
-        "sku": "KDF197VEA_S23T",
+        "id": "di-kdf197vea-s23t-sz-34",
+        "name": "34",
+        "nameKo": "34",
+        "sku": "KDF197VEA90034",
         "gbpPrice": 890.0,
         "price": 1834000,
         "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
@@ -1440506,7 +1441705,503 @@
         "inStock": true,
         "colorKey": "S23T",
         "colorNameKo": "Beige",
-        "size": "OS",
+        "size": "34",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-34-5",
+        "name": "34.5",
+        "nameKo": "34.5",
+        "sku": "KDF197VEA900345",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "34.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-35",
+        "name": "35",
+        "nameKo": "35",
+        "sku": "KDF197VEA90035",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "35",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-35-5",
+        "name": "35.5",
+        "nameKo": "35.5",
+        "sku": "KDF197VEA900355",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "35.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-36",
+        "name": "36",
+        "nameKo": "36",
+        "sku": "KDF197VEA90036",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "36",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-36-5",
+        "name": "36.5",
+        "nameKo": "36.5",
+        "sku": "KDF197VEA900365",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "36.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-37",
+        "name": "37",
+        "nameKo": "37",
+        "sku": "KDF197VEA90037",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "37",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-37-5",
+        "name": "37.5",
+        "nameKo": "37.5",
+        "sku": "KDF197VEA900375",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "37.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "KDF197VEA90038",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-38-5",
+        "name": "38.5",
+        "nameKo": "38.5",
+        "sku": "KDF197VEA900385",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "38.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-39",
+        "name": "39",
+        "nameKo": "39",
+        "sku": "KDF197VEA90039",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "39",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "KDF197VEA900395",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "KDF197VEA90040",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "KDF197VEA900405",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-41",
+        "name": "41",
+        "nameKo": "41",
+        "sku": "KDF197VEA90041",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "41",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "KDF197VEA900415",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "KDF197VEA90042",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "42",
         "diCollections": [
           "dior",
           "dior-shoes",
@@ -1440715,7 +1442410,8 @@
         "labelKo": "제조국",
         "valueKo": "이탈리아"
       }
-    ]
+    ],
+    "inStock": true
   },
   {
     "id": "di-kcf208vcr-s900",
@@ -1453668,10 +1455364,10 @@
     "registeredAt": "2026-12-26T17:59:22.000Z",
     "variants": [
       {
-        "id": "di-kcf202vvv-s45b-os",
-        "name": "One Size",
-        "nameKo": "원 사이즈",
-        "sku": "KCF202VVV_S45B",
+        "id": "di-kcf202vvv-s45b-sz-34",
+        "name": "34",
+        "nameKo": "34",
+        "sku": "KCF202VVV90034",
         "gbpPrice": 780.0,
         "price": 1615000,
         "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
@@ -1453691,7 +1455387,535 @@
         "inStock": true,
         "colorKey": "S45B",
         "colorNameKo": "Blue",
-        "size": "OS",
+        "size": "34",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-34-5",
+        "name": "34.5",
+        "nameKo": "34.5",
+        "sku": "KCF202VVV900345",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "34.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-35",
+        "name": "35",
+        "nameKo": "35",
+        "sku": "KCF202VVV90035",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "35",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-35-5",
+        "name": "35.5",
+        "nameKo": "35.5",
+        "sku": "KCF202VVV900355",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "35.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-36",
+        "name": "36",
+        "nameKo": "36",
+        "sku": "KCF202VVV90036",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "36",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-36-5",
+        "name": "36.5",
+        "nameKo": "36.5",
+        "sku": "KCF202VVV900365",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "36.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-37",
+        "name": "37",
+        "nameKo": "37",
+        "sku": "KCF202VVV90037",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "37",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-37-5",
+        "name": "37.5",
+        "nameKo": "37.5",
+        "sku": "KCF202VVV900375",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "37.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "KCF202VVV90038",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-38-5",
+        "name": "38.5",
+        "nameKo": "38.5",
+        "sku": "KCF202VVV900385",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "38.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-39",
+        "name": "39",
+        "nameKo": "39",
+        "sku": "KCF202VVV90039",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "39",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "KCF202VVV900395",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "KCF202VVV90040",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "KCF202VVV900405",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-41",
+        "name": "41",
+        "nameKo": "41",
+        "sku": "KCF202VVV90041",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "41",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "KCF202VVV900415",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "KCF202VVV90042",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "42",
         "diCollections": [
           "dior",
           "dior-shoes",
@@ -1453900,7 +1456124,8 @@
         "labelKo": "제조국",
         "valueKo": "이탈리아"
       }
-    ]
+    ],
+    "inStock": true
   },
   {
     "id": "di-kcf226srm-s900",
