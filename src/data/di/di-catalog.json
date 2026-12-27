@@ -1097821,8 +1097821,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097850,8 +1097850,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097879,8 +1097879,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097908,8 +1097908,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097937,8 +1097937,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097966,8 +1097966,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1097995,8 +1097995,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1098038,7 +1098038,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4709pdsed-h00n",
@@ -1102314,7 +1102373,7 @@
         "name": "85 cm",
         "nameKo": "85 cm",
         "sku": "4573PDMAS00N85",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102336,8 +1102395,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102345,7 +1102404,7 @@
         "name": "90 cm",
         "nameKo": "90 cm",
         "sku": "4573PDMAS00N90",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102367,8 +1102426,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102376,7 +1102435,7 @@
         "name": "95 cm",
         "nameKo": "95 cm",
         "sku": "4573PDMAS00N95",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102398,8 +1102457,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102407,7 +1102466,7 @@
         "name": "100 cm",
         "nameKo": "100 cm",
         "sku": "4573PDMAS00N100",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102429,8 +1102488,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102438,7 +1102497,7 @@
         "name": "105 cm",
         "nameKo": "105 cm",
         "sku": "4573PDMAS00N105",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102460,8 +1102519,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102469,7 +1102528,7 @@
         "name": "110 cm",
         "nameKo": "110 cm",
         "sku": "4573PDMAS00N110",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102491,8 +1102550,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1102500,7 +1102559,7 @@
         "name": "115 cm",
         "nameKo": "115 cm",
         "sku": "4573PDMAS00N115",
-        "gbpPrice": 500.0,
+        "gbpPrice": 0.0,
         "price": 1036000,
         "image": "/products/di-pdp/4573pdmas-h00n/1.jpg",
         "images": [
@@ -1102522,8 +1102581,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1102568,7 +1102627,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4585pdtol-h00n",
@@ -1105191,8 +1105309,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105223,8 +1105341,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105255,8 +1105373,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105287,8 +1105405,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105319,8 +1105437,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105351,8 +1105469,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105383,8 +1105501,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1105415,8 +1105533,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1105463,7 +1105581,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4333plyse-h03e",
@@ -1106472,8 +1106649,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106504,8 +1106681,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106536,8 +1106713,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106568,8 +1106745,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106600,8 +1106777,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106632,8 +1106809,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106664,8 +1106841,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106696,8 +1106873,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106728,8 +1106905,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106760,8 +1106937,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1106807,7 +1106984,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4333rudor-h03e",
@@ -1106877,8 +1107113,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106909,8 +1107145,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106941,8 +1107177,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1106973,8 +1107209,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107005,8 +1107241,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107037,8 +1107273,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107069,8 +1107305,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107101,8 +1107337,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107133,8 +1107369,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107165,8 +1107401,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1107212,7 +1107448,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4333ruflg-h00n",
@@ -1107284,8 +1107579,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107317,8 +1107612,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107350,8 +1107645,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107383,8 +1107678,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107416,8 +1107711,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107449,8 +1107744,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107482,8 +1107777,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107515,8 +1107810,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107548,8 +1107843,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1107581,8 +1107876,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1107628,7 +1107923,66 @@
       }
     ],
     "registeredAt": "2026-09-03T22:06:28.000Z",
-    "inStock": true
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4403plxqu-h41q",
@@ -1140933,7 +1141287,36 @@
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4561RNIDC_H00N",
     "variants": [
       {
-        "id": "di-4561rnidc-h00n-sz-80",
+        "id": "di-4561rnidc-h00n-sz-75-cm",
+        "name": "75 cm",
+        "nameKo": "75 cm",
+        "sku": "4561RNIDC00N75",
+        "gbpPrice": 500.0,
+        "price": 1036000,
+        "image": "/products/di-pdp/4561rnidc-h00n/1.jpg",
+        "images": [
+          "/products/di-pdp/4561rnidc-h00n/1.jpg",
+          "/products/di-pdp/4561rnidc-h00n/2.jpg",
+          "/products/di-pdp/4561rnidc-h00n/3.jpg",
+          "/products/di-pdp/4561rnidc-h00n/4.jpg",
+          "/products/di-pdp/4561rnidc-h00n/5.jpg",
+          "/products/di-pdp/4561rnidc-h00n/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4561RNIDC_H00N",
+        "inStock": true,
+        "colorKey": "H00N",
+        "colorNameKo": "기본",
+        "size": "75 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4561rnidc-h00n-sz-80-cm",
         "name": "80 cm",
         "nameKo": "80 cm",
         "sku": "4561RNIDC00N80",
@@ -1140962,7 +1141345,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-85",
+        "id": "di-4561rnidc-h00n-sz-85-cm",
         "name": "85 cm",
         "nameKo": "85 cm",
         "sku": "4561RNIDC00N85",
@@ -1140991,7 +1141374,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-90",
+        "id": "di-4561rnidc-h00n-sz-90-cm",
         "name": "90 cm",
         "nameKo": "90 cm",
         "sku": "4561RNIDC00N90",
@@ -1141020,7 +1141403,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-95",
+        "id": "di-4561rnidc-h00n-sz-95-cm",
         "name": "95 cm",
         "nameKo": "95 cm",
         "sku": "4561RNIDC00N95",
@@ -1141049,7 +1141432,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-100",
+        "id": "di-4561rnidc-h00n-sz-100-cm",
         "name": "100 cm",
         "nameKo": "100 cm",
         "sku": "4561RNIDC00N100",
@@ -1141078,7 +1141461,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-105",
+        "id": "di-4561rnidc-h00n-sz-105-cm",
         "name": "105 cm",
         "nameKo": "105 cm",
         "sku": "4561RNIDC00N105",
@@ -1141107,7 +1141490,7 @@
         ]
       },
       {
-        "id": "di-4561rnidc-h00n-sz-110",
+        "id": "di-4561rnidc-h00n-sz-110-cm",
         "name": "110 cm",
         "nameKo": "110 cm",
         "sku": "4561RNIDC00N110",
@@ -1141127,6 +1141510,64 @@
         "colorKey": "H00N",
         "colorNameKo": "기본",
         "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4561rnidc-h00n-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4561RNIDC00N115",
+        "gbpPrice": 500.0,
+        "price": 1036000,
+        "image": "/products/di-pdp/4561rnidc-h00n/1.jpg",
+        "images": [
+          "/products/di-pdp/4561rnidc-h00n/1.jpg",
+          "/products/di-pdp/4561rnidc-h00n/2.jpg",
+          "/products/di-pdp/4561rnidc-h00n/3.jpg",
+          "/products/di-pdp/4561rnidc-h00n/4.jpg",
+          "/products/di-pdp/4561rnidc-h00n/5.jpg",
+          "/products/di-pdp/4561rnidc-h00n/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4561RNIDC_H00N",
+        "inStock": true,
+        "colorKey": "H00N",
+        "colorNameKo": "기본",
+        "size": "115 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4561rnidc-h00n-sz-120-cm",
+        "name": "120 cm",
+        "nameKo": "120 cm",
+        "sku": "4561RNIDC00N120",
+        "gbpPrice": 500.0,
+        "price": 1036000,
+        "image": "/products/di-pdp/4561rnidc-h00n/1.jpg",
+        "images": [
+          "/products/di-pdp/4561rnidc-h00n/1.jpg",
+          "/products/di-pdp/4561rnidc-h00n/2.jpg",
+          "/products/di-pdp/4561rnidc-h00n/3.jpg",
+          "/products/di-pdp/4561rnidc-h00n/4.jpg",
+          "/products/di-pdp/4561rnidc-h00n/5.jpg",
+          "/products/di-pdp/4561rnidc-h00n/6.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4561RNIDC_H00N",
+        "inStock": false,
+        "colorKey": "H00N",
+        "colorNameKo": "기본",
+        "size": "120 cm",
         "diCollections": [
           "dior",
           "dior-accessories",
@@ -1141228,7 +1141669,8 @@
           "47.2"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-68e0002a3013-c187",
@@ -1151033,7 +1151475,69 @@
     "registeredAt": "2026-10-02T21:42:08.000Z",
     "variants": [
       {
-        "id": "di-4800zzmms-h08g-sz-85",
+        "id": "di-4800zzmms-h08g-sz-75-cm",
+        "name": "75 cm",
+        "nameKo": "75 cm",
+        "sku": "4800ZZMMS08G75",
+        "gbpPrice": 390.0,
+        "price": 808000,
+        "image": "/products/di-pdp/4800zzmms-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4800zzmms-h08g/1.jpg",
+          "/products/di-pdp/4800zzmms-h08g/2.jpg",
+          "/products/di-pdp/4800zzmms-h08g/3.jpg",
+          "/products/di-pdp/4800zzmms-h08g/4.jpg",
+          "/products/di-pdp/4800zzmms-h08g/5.jpg",
+          "/products/di-pdp/4800zzmms-h08g/6.jpg",
+          "/products/di-pdp/4800zzmms-h08g/7.jpg",
+          "/products/di-pdp/4800zzmms-h08g/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4800ZZMMS_H08G",
+        "inStock": true,
+        "colorKey": "H08G",
+        "colorNameKo": "기본",
+        "size": "75 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4800zzmms-h08g-sz-80-cm",
+        "name": "80 cm",
+        "nameKo": "80 cm",
+        "sku": "4800ZZMMS08G80",
+        "gbpPrice": 390.0,
+        "price": 808000,
+        "image": "/products/di-pdp/4800zzmms-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4800zzmms-h08g/1.jpg",
+          "/products/di-pdp/4800zzmms-h08g/2.jpg",
+          "/products/di-pdp/4800zzmms-h08g/3.jpg",
+          "/products/di-pdp/4800zzmms-h08g/4.jpg",
+          "/products/di-pdp/4800zzmms-h08g/5.jpg",
+          "/products/di-pdp/4800zzmms-h08g/6.jpg",
+          "/products/di-pdp/4800zzmms-h08g/7.jpg",
+          "/products/di-pdp/4800zzmms-h08g/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4800ZZMMS_H08G",
+        "inStock": false,
+        "colorKey": "H08G",
+        "colorNameKo": "기본",
+        "size": "80 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4800zzmms-h08g-sz-85-cm",
         "name": "85 cm",
         "nameKo": "85 cm",
         "sku": "4800ZZMMS08G85",
@@ -1151064,7 +1151568,7 @@
         ]
       },
       {
-        "id": "di-4800zzmms-h08g-sz-90",
+        "id": "di-4800zzmms-h08g-sz-90-cm",
         "name": "90 cm",
         "nameKo": "90 cm",
         "sku": "4800ZZMMS08G90",
@@ -1151095,7 +1151599,7 @@
         ]
       },
       {
-        "id": "di-4800zzmms-h08g-sz-95",
+        "id": "di-4800zzmms-h08g-sz-95-cm",
         "name": "95 cm",
         "nameKo": "95 cm",
         "sku": "4800ZZMMS08G95",
@@ -1151126,7 +1151630,7 @@
         ]
       },
       {
-        "id": "di-4800zzmms-h08g-sz-100",
+        "id": "di-4800zzmms-h08g-sz-100-cm",
         "name": "100 cm",
         "nameKo": "100 cm",
         "sku": "4800ZZMMS08G100",
@@ -1151157,7 +1151661,7 @@
         ]
       },
       {
-        "id": "di-4800zzmms-h08g-sz-105",
+        "id": "di-4800zzmms-h08g-sz-105-cm",
         "name": "105 cm",
         "nameKo": "105 cm",
         "sku": "4800ZZMMS08G105",
@@ -1151179,6 +1151683,68 @@
         "colorKey": "H08G",
         "colorNameKo": "기본",
         "size": "105 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4800zzmms-h08g-sz-110-cm",
+        "name": "110 cm",
+        "nameKo": "110 cm",
+        "sku": "4800ZZMMS08G110",
+        "gbpPrice": 390.0,
+        "price": 808000,
+        "image": "/products/di-pdp/4800zzmms-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4800zzmms-h08g/1.jpg",
+          "/products/di-pdp/4800zzmms-h08g/2.jpg",
+          "/products/di-pdp/4800zzmms-h08g/3.jpg",
+          "/products/di-pdp/4800zzmms-h08g/4.jpg",
+          "/products/di-pdp/4800zzmms-h08g/5.jpg",
+          "/products/di-pdp/4800zzmms-h08g/6.jpg",
+          "/products/di-pdp/4800zzmms-h08g/7.jpg",
+          "/products/di-pdp/4800zzmms-h08g/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4800ZZMMS_H08G",
+        "inStock": true,
+        "colorKey": "H08G",
+        "colorNameKo": "기본",
+        "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4800zzmms-h08g-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4800ZZMMS08G115",
+        "gbpPrice": 390.0,
+        "price": 808000,
+        "image": "/products/di-pdp/4800zzmms-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4800zzmms-h08g/1.jpg",
+          "/products/di-pdp/4800zzmms-h08g/2.jpg",
+          "/products/di-pdp/4800zzmms-h08g/3.jpg",
+          "/products/di-pdp/4800zzmms-h08g/4.jpg",
+          "/products/di-pdp/4800zzmms-h08g/5.jpg",
+          "/products/di-pdp/4800zzmms-h08g/6.jpg",
+          "/products/di-pdp/4800zzmms-h08g/7.jpg",
+          "/products/di-pdp/4800zzmms-h08g/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4800ZZMMS_H08G",
+        "inStock": true,
+        "colorKey": "H08G",
+        "colorNameKo": "기본",
+        "size": "115 cm",
         "diCollections": [
           "dior",
           "dior-accessories",
@@ -1151284,7 +1151850,8 @@
           "47.2"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-darca1ixr-10f1",
@@ -1151863,6 +1152430,33 @@
     "registeredAt": "2026-12-27T01:39:55.000Z",
     "variants": [
       {
+        "id": "di-4709pdsed-h08g-sz-80-cm",
+        "name": "80 cm",
+        "nameKo": "80 cm",
+        "sku": "4709PDSED08G80",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709pdsed-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4709pdsed-h08g/1.jpg",
+          "/products/di-pdp/4709pdsed-h08g/2.jpg",
+          "/products/di-pdp/4709pdsed-h08g/3.jpg",
+          "/products/di-pdp/4709pdsed-h08g/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H08G",
+        "inStock": false,
+        "colorKey": "H08G",
+        "colorNameKo": "그레이",
+        "size": "80 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-essentials"
+        ]
+      },
+      {
         "id": "di-4709pdsed-h08g-sz-85-cm",
         "name": "85 cm",
         "nameKo": "85 cm",
@@ -1151877,7 +1152471,7 @@
           "/products/di-pdp/4709pdsed-h08g/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H08G",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H08G",
         "colorNameKo": "그레이",
         "size": "85 cm",
@@ -1151885,8 +1152479,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1151912,8 +1152506,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1151939,8 +1152533,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1151966,8 +1152560,8 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
         ]
       },
       {
@@ -1151985,7 +1152579,7 @@
           "/products/di-pdp/4709pdsed-h08g/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H08G",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H08G",
         "colorNameKo": "그레이",
         "size": "105 cm",
@@ -1151993,8 +1152587,62 @@
           "dior",
           "dior-accessories",
           "di-men-accessories",
-          "di-men-essentials",
-          "di-men-belts"
+          "di-men-belts",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-4709pdsed-h08g-sz-110-cm",
+        "name": "110 cm",
+        "nameKo": "110 cm",
+        "sku": "4709PDSED08G110",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709pdsed-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4709pdsed-h08g/1.jpg",
+          "/products/di-pdp/4709pdsed-h08g/2.jpg",
+          "/products/di-pdp/4709pdsed-h08g/3.jpg",
+          "/products/di-pdp/4709pdsed-h08g/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H08G",
+        "inStock": false,
+        "colorKey": "H08G",
+        "colorNameKo": "그레이",
+        "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-4709pdsed-h08g-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4709PDSED08G115",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709pdsed-h08g/1.jpg",
+        "images": [
+          "/products/di-pdp/4709pdsed-h08g/1.jpg",
+          "/products/di-pdp/4709pdsed-h08g/2.jpg",
+          "/products/di-pdp/4709pdsed-h08g/3.jpg",
+          "/products/di-pdp/4709pdsed-h08g/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H08G",
+        "inStock": false,
+        "colorKey": "H08G",
+        "colorNameKo": "그레이",
+        "size": "115 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1152027,7 +1152675,67 @@
         "labelKo": "제조국",
         "valueKo": "이탈리아"
       }
-    ]
+    ],
+    "inStock": true,
+    "sizeChart": {
+      "id": "di-belts",
+      "titleKo": "디올 벨트 사이즈 가이드",
+      "noteKo": "dior.com 벨트 사이즈는 센티미터(cm) 허리 길이 기준입니다. Briq 사이즈 선택란의 숫자는 공홈과 동일한 cm 표기이며, US(inch)는 dior.com US PDP 사이즈 선택란에 함께 표시되는 환산값입니다. 중간 사이즈일 경우 더 큰 쪽을 권장합니다. S·M·L 표기 벨트는 해당 문자 사이즈를 그대로 선택하세요.",
+      "headers": [
+        "SIZE (CM)",
+        "US (inch)"
+      ],
+      "rows": [
+        [
+          "65",
+          "25.6"
+        ],
+        [
+          "70",
+          "27.6"
+        ],
+        [
+          "75",
+          "29.5"
+        ],
+        [
+          "80",
+          "31.5"
+        ],
+        [
+          "85",
+          "33.5"
+        ],
+        [
+          "90",
+          "35.4"
+        ],
+        [
+          "95",
+          "37.4"
+        ],
+        [
+          "100",
+          "39.4"
+        ],
+        [
+          "105",
+          "41.3"
+        ],
+        [
+          "110",
+          "43.3"
+        ],
+        [
+          "115",
+          "45.3"
+        ],
+        [
+          "120",
+          "47.2"
+        ]
+      ]
+    }
   },
   {
     "id": "di-4709rvsed-h03e",
@@ -1152065,6 +1152773,32 @@
     "registeredAt": "2026-12-27T02:53:26.000Z",
     "variants": [
       {
+        "id": "di-4709rvsed-h03e-sz-75-cm",
+        "name": "75 cm",
+        "nameKo": "75 cm",
+        "sku": "4709RVSED03E75",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709rvsed-h03e/1.jpg",
+        "images": [
+          "/products/di-pdp/4709rvsed-h03e/1.jpg",
+          "/products/di-pdp/4709rvsed-h03e/2.jpg",
+          "/products/di-pdp/4709rvsed-h03e/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709RVSED_H03E",
+        "inStock": false,
+        "colorKey": "H03E",
+        "colorNameKo": "블랙",
+        "size": "75 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
         "id": "di-4709rvsed-h03e-sz-80-cm",
         "name": "80 cm",
         "nameKo": "80 cm",
@@ -1152078,7 +1152812,7 @@
           "/products/di-pdp/4709rvsed-h03e/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709RVSED_H03E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H03E",
         "colorNameKo": "블랙",
         "size": "80 cm",
@@ -1152182,7 +1152916,7 @@
           "/products/di-pdp/4709rvsed-h03e/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709RVSED_H03E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H03E",
         "colorNameKo": "블랙",
         "size": "100 cm",
@@ -1152212,6 +1152946,58 @@
         "colorKey": "H03E",
         "colorNameKo": "블랙",
         "size": "105 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4709rvsed-h03e-sz-110-cm",
+        "name": "110 cm",
+        "nameKo": "110 cm",
+        "sku": "4709RVSED03E110",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709rvsed-h03e/1.jpg",
+        "images": [
+          "/products/di-pdp/4709rvsed-h03e/1.jpg",
+          "/products/di-pdp/4709rvsed-h03e/2.jpg",
+          "/products/di-pdp/4709rvsed-h03e/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709RVSED_H03E",
+        "inStock": false,
+        "colorKey": "H03E",
+        "colorNameKo": "블랙",
+        "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4709rvsed-h03e-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4709RVSED03E115",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709rvsed-h03e/1.jpg",
+        "images": [
+          "/products/di-pdp/4709rvsed-h03e/1.jpg",
+          "/products/di-pdp/4709rvsed-h03e/2.jpg",
+          "/products/di-pdp/4709rvsed-h03e/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709RVSED_H03E",
+        "inStock": false,
+        "colorKey": "H03E",
+        "colorNameKo": "블랙",
+        "size": "115 cm",
         "diCollections": [
           "dior",
           "dior-accessories",
@@ -1152294,7 +1153080,8 @@
           "47.2"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-4709pdsed-h56e",
@@ -1152347,7 +1153134,7 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "80 cm",
@@ -1152374,7 +1153161,7 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "85 cm",
@@ -1152401,7 +1153188,7 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "90 cm",
@@ -1152428,7 +1153215,7 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "95 cm",
@@ -1152455,7 +1153242,7 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "100 cm",
@@ -1152482,10 +1153269,64 @@
           "/products/di-pdp/4709pdsed-h56e/4.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H56E",
         "colorNameKo": "블루",
         "size": "105 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4709pdsed-h56e-sz-110-cm",
+        "name": "110 cm",
+        "nameKo": "110 cm",
+        "sku": "4709PDSED56E110",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709pdsed-h56e/1.jpg",
+        "images": [
+          "/products/di-pdp/4709pdsed-h56e/1.jpg",
+          "/products/di-pdp/4709pdsed-h56e/2.jpg",
+          "/products/di-pdp/4709pdsed-h56e/3.jpg",
+          "/products/di-pdp/4709pdsed-h56e/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
+        "inStock": false,
+        "colorKey": "H56E",
+        "colorNameKo": "블루",
+        "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4709pdsed-h56e-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4709PDSED56E115",
+        "gbpPrice": 540.0,
+        "price": 1112000,
+        "image": "/products/di-pdp/4709pdsed-h56e/1.jpg",
+        "images": [
+          "/products/di-pdp/4709pdsed-h56e/1.jpg",
+          "/products/di-pdp/4709pdsed-h56e/2.jpg",
+          "/products/di-pdp/4709pdsed-h56e/3.jpg",
+          "/products/di-pdp/4709pdsed-h56e/4.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4709PDSED_H56E",
+        "inStock": false,
+        "colorKey": "H56E",
+        "colorNameKo": "블루",
+        "size": "115 cm",
         "diCollections": [
           "dior",
           "dior-accessories",
@@ -1152583,7 +1153424,8 @@
         "labelKo": "제조국",
         "valueKo": "이탈리아"
       }
-    ]
+    ],
+    "inStock": false
   },
   {
     "id": "di-4997pemre-h03m",
@@ -1154140,6 +1154982,30 @@
     "registeredAt": "2026-12-27T01:40:00.000Z",
     "variants": [
       {
+        "id": "di-4802zzlgb-h00n-sz-75-cm",
+        "name": "75 cm",
+        "nameKo": "75 cm",
+        "sku": "4802ZZLGB00N75",
+        "gbpPrice": 330.0,
+        "price": 684000,
+        "image": "/products/di-pdp/4802zzlgb-h00n/1.jpg",
+        "images": [
+          "/products/di-pdp/4802zzlgb-h00n/1.jpg",
+          "/products/di-pdp/4802zzlgb-h00n/2.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4802ZZLGB_H00N",
+        "inStock": true,
+        "colorKey": "H00N",
+        "colorNameKo": "블랙",
+        "size": "75 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts"
+        ]
+      },
+      {
         "id": "di-4802zzlgb-h00n-sz-80-cm",
         "name": "80 cm",
         "nameKo": "80 cm",
@@ -1154152,7 +1155018,7 @@
           "/products/di-pdp/4802zzlgb-h00n/2.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4802ZZLGB_H00N",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H00N",
         "colorNameKo": "블랙",
         "size": "80 cm",
@@ -1154296,7 +1155162,7 @@
           "/products/di-pdp/4802zzlgb-h00n/2.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4802ZZLGB_H00N",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H00N",
         "colorNameKo": "블랙",
         "size": "110 cm",
@@ -1154320,10 +1155186,34 @@
           "/products/di-pdp/4802zzlgb-h00n/2.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4802ZZLGB_H00N",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H00N",
         "colorNameKo": "블랙",
         "size": "115 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts"
+        ]
+      },
+      {
+        "id": "di-4802zzlgb-h00n-sz-120-cm",
+        "name": "120 cm",
+        "nameKo": "120 cm",
+        "sku": "4802ZZLGB00N120",
+        "gbpPrice": 330.0,
+        "price": 684000,
+        "image": "/products/di-pdp/4802zzlgb-h00n/1.jpg",
+        "images": [
+          "/products/di-pdp/4802zzlgb-h00n/1.jpg",
+          "/products/di-pdp/4802zzlgb-h00n/2.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4802ZZLGB_H00N",
+        "inStock": false,
+        "colorKey": "H00N",
+        "colorNameKo": "블랙",
+        "size": "120 cm",
         "diCollections": [
           "dior",
           "dior-accessories",
@@ -1154413,7 +1155303,8 @@
         "labelKo": "제조국",
         "valueKo": "이탈리아"
       }
-    ]
+    ],
+    "inStock": true
   },
   {
     "id": "di-4814zzdog-h869",
@@ -1154450,6 +1155341,32 @@
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4814ZZDOG_H869",
     "registeredAt": "2026-12-27T02:53:31.000Z",
     "variants": [
+      {
+        "id": "di-4814zzdog-h869-sz-80-cm",
+        "name": "80 cm",
+        "nameKo": "80 cm",
+        "sku": "4814ZZDOG86980",
+        "gbpPrice": 340.0,
+        "price": 703000,
+        "image": "/products/di-pdp/4814zzdog-h869/1.jpg",
+        "images": [
+          "/products/di-pdp/4814zzdog-h869/1.jpg",
+          "/products/di-pdp/4814zzdog-h869/2.jpg",
+          "/products/di-pdp/4814zzdog-h869/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4814ZZDOG_H869",
+        "inStock": false,
+        "colorKey": "H869",
+        "colorNameKo": "그레이",
+        "size": "80 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
       {
         "id": "di-4814zzdog-h869-sz-85-cm",
         "name": "85 cm",
@@ -1154579,6 +1155496,58 @@
           "di-men-belts",
           "di-men-acc-all"
         ]
+      },
+      {
+        "id": "di-4814zzdog-h869-sz-110-cm",
+        "name": "110 cm",
+        "nameKo": "110 cm",
+        "sku": "4814ZZDOG869110",
+        "gbpPrice": 340.0,
+        "price": 703000,
+        "image": "/products/di-pdp/4814zzdog-h869/1.jpg",
+        "images": [
+          "/products/di-pdp/4814zzdog-h869/1.jpg",
+          "/products/di-pdp/4814zzdog-h869/2.jpg",
+          "/products/di-pdp/4814zzdog-h869/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4814ZZDOG_H869",
+        "inStock": true,
+        "colorKey": "H869",
+        "colorNameKo": "그레이",
+        "size": "110 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
+      },
+      {
+        "id": "di-4814zzdog-h869-sz-115-cm",
+        "name": "115 cm",
+        "nameKo": "115 cm",
+        "sku": "4814ZZDOG869115",
+        "gbpPrice": 340.0,
+        "price": 703000,
+        "image": "/products/di-pdp/4814zzdog-h869/1.jpg",
+        "images": [
+          "/products/di-pdp/4814zzdog-h869/1.jpg",
+          "/products/di-pdp/4814zzdog-h869/2.jpg",
+          "/products/di-pdp/4814zzdog-h869/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/4814ZZDOG_H869",
+        "inStock": true,
+        "colorKey": "H869",
+        "colorNameKo": "그레이",
+        "size": "115 cm",
+        "diCollections": [
+          "dior",
+          "dior-accessories",
+          "di-men-accessories",
+          "di-men-belts",
+          "di-men-acc-all"
+        ]
       }
     ],
     "storySections": [
@@ -1154652,7 +1155621,8 @@
           "47.2"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-68c1047b6055-c583",
@@ -1234642,7 +1235612,7 @@
     ],
     "accent": "#243028",
     "gbpPrice": 1000.0,
-    "price": 2062000,
+    "price": 2024000,
     "sku": "3SN323ZCY_H068",
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H068",
     "registeredAt": "2026-12-27T02:53:49.000Z",
@@ -1234652,8 +1235622,8 @@
         "name": "38",
         "nameKo": "38",
         "sku": "3SN323ZCY06838",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234692,8 +1235662,8 @@
         "name": "39",
         "nameKo": "39",
         "sku": "3SN323ZCY06839",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234732,8 +1235702,8 @@
         "name": "40",
         "nameKo": "40",
         "sku": "3SN323ZCY06840",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234772,8 +1235742,8 @@
         "name": "40.5",
         "nameKo": "40.5",
         "sku": "3SN323ZCY068405",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234812,8 +1235782,8 @@
         "name": "41",
         "nameKo": "41",
         "sku": "3SN323ZCY06841",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234852,8 +1235822,8 @@
         "name": "41.5",
         "nameKo": "41.5",
         "sku": "3SN323ZCY068415",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234875,7 +1235845,7 @@
           "/products/di-pdp/3sn323zcy-h068/17.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H068",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H068",
         "colorNameKo": "화이트",
         "size": "41.5",
@@ -1234892,8 +1235862,8 @@
         "name": "42",
         "nameKo": "42",
         "sku": "3SN323ZCY06842",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234932,8 +1235902,8 @@
         "name": "42.5",
         "nameKo": "42.5",
         "sku": "3SN323ZCY068425",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1234972,8 +1235942,8 @@
         "name": "43",
         "nameKo": "43",
         "sku": "3SN323ZCY06843",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1235012,8 +1235982,8 @@
         "name": "43.5",
         "nameKo": "43.5",
         "sku": "3SN323ZCY068435",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1235052,8 +1236022,8 @@
         "name": "44",
         "nameKo": "44",
         "sku": "3SN323ZCY06844",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1235088,12 +1236058,52 @@
         ]
       },
       {
+        "id": "di-3sn323zcy-h068-sz-44-5",
+        "name": "44.5",
+        "nameKo": "44.5",
+        "sku": "3SN323ZCY068445",
+        "gbpPrice": 980.0,
+        "price": 2024000,
+        "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn323zcy-h068/1.jpg",
+          "/products/di-pdp/3sn323zcy-h068/2.jpg",
+          "/products/di-pdp/3sn323zcy-h068/3.jpg",
+          "/products/di-pdp/3sn323zcy-h068/4.jpg",
+          "/products/di-pdp/3sn323zcy-h068/5.jpg",
+          "/products/di-pdp/3sn323zcy-h068/6.jpg",
+          "/products/di-pdp/3sn323zcy-h068/7.jpg",
+          "/products/di-pdp/3sn323zcy-h068/8.jpg",
+          "/products/di-pdp/3sn323zcy-h068/9.jpg",
+          "/products/di-pdp/3sn323zcy-h068/10.jpg",
+          "/products/di-pdp/3sn323zcy-h068/11.jpg",
+          "/products/di-pdp/3sn323zcy-h068/12.jpg",
+          "/products/di-pdp/3sn323zcy-h068/13.jpg",
+          "/products/di-pdp/3sn323zcy-h068/14.jpg",
+          "/products/di-pdp/3sn323zcy-h068/15.jpg",
+          "/products/di-pdp/3sn323zcy-h068/16.jpg",
+          "/products/di-pdp/3sn323zcy-h068/17.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H068",
+        "inStock": true,
+        "colorKey": "H068",
+        "colorNameKo": "화이트",
+        "size": "44.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-shoes-all"
+        ]
+      },
+      {
         "id": "di-3sn323zcy-h068-sz-45",
         "name": "45",
         "nameKo": "45",
         "sku": "3SN323ZCY06845",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1235132,8 +1236142,8 @@
         "name": "46",
         "nameKo": "46",
         "sku": "3SN323ZCY06846",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h068/1.jpg",
@@ -1235155,10 +1236165,50 @@
           "/products/di-pdp/3sn323zcy-h068/17.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H068",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H068",
         "colorNameKo": "화이트",
         "size": "46",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-shoes-all"
+        ]
+      },
+      {
+        "id": "di-3sn323zcy-h068-sz-47",
+        "name": "47",
+        "nameKo": "47",
+        "sku": "3SN323ZCY06847",
+        "gbpPrice": 980.0,
+        "price": 2024000,
+        "image": "/products/di-pdp/3sn323zcy-h068/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn323zcy-h068/1.jpg",
+          "/products/di-pdp/3sn323zcy-h068/2.jpg",
+          "/products/di-pdp/3sn323zcy-h068/3.jpg",
+          "/products/di-pdp/3sn323zcy-h068/4.jpg",
+          "/products/di-pdp/3sn323zcy-h068/5.jpg",
+          "/products/di-pdp/3sn323zcy-h068/6.jpg",
+          "/products/di-pdp/3sn323zcy-h068/7.jpg",
+          "/products/di-pdp/3sn323zcy-h068/8.jpg",
+          "/products/di-pdp/3sn323zcy-h068/9.jpg",
+          "/products/di-pdp/3sn323zcy-h068/10.jpg",
+          "/products/di-pdp/3sn323zcy-h068/11.jpg",
+          "/products/di-pdp/3sn323zcy-h068/12.jpg",
+          "/products/di-pdp/3sn323zcy-h068/13.jpg",
+          "/products/di-pdp/3sn323zcy-h068/14.jpg",
+          "/products/di-pdp/3sn323zcy-h068/15.jpg",
+          "/products/di-pdp/3sn323zcy-h068/16.jpg",
+          "/products/di-pdp/3sn323zcy-h068/17.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H068",
+        "inStock": true,
+        "colorKey": "H068",
+        "colorNameKo": "화이트",
+        "size": "47",
         "diCollections": [
           "dior",
           "dior-shoes",
@@ -1235204,164 +1236254,237 @@
       "이탈리아 제조"
     ],
     "sizeChart": {
-      "id": "di-women-shoes",
-      "titleKo": "디올 여성 슈즈 사이즈 가이드",
-      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(37·38.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·JP·CN은 공식 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
+      "id": "di-men-shoes",
+      "titleKo": "디올 남성 슈즈 사이즈 가이드",
+      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(41·42.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·발길이(cm)는 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
       "headers": [
         "Dior Size (IT/EU/FR)",
         "UK",
         "US-AU",
         "KR (mm)",
-        "JP",
-        "CN"
+        "발길이 (cm)"
       ],
       "rows": [
         [
-          "34",
-          "1.5",
-          "4",
-          "210",
-          "21",
-          "34.5"
-        ],
-        [
-          "34.5",
-          "2",
-          "4.5",
-          "215",
-          "21.5",
-          "35"
-        ],
-        [
           "35",
-          "2.5",
-          "5",
-          "220",
-          "22",
-          "35.5"
+          "1",
+          "2",
+          "200",
+          "22.2"
         ],
         [
           "35.5",
-          "3",
-          "5.5",
-          "225",
-          "22.5",
-          "36"
+          "1.5",
+          "2.5",
+          "205",
+          "22.6"
         ],
         [
           "36",
-          "3.5",
-          "6",
-          "230",
-          "23",
-          "36.5"
+          "2",
+          "3",
+          "210",
+          "22.9"
         ],
         [
           "36.5",
-          "4",
-          "6.5",
-          "235",
-          "23.5",
-          "37"
+          "2.5",
+          "3.5",
+          "215",
+          "23.3"
         ],
         [
           "37",
-          "4.5",
-          "7",
-          "240",
-          "24",
-          "37.5"
+          "3",
+          "4",
+          "220",
+          "23.7"
         ],
         [
           "37.5",
-          "5",
-          "7.5",
-          "245",
-          "24.5",
-          "38"
+          "3.5",
+          "4.5",
+          "225",
+          "24.0"
         ],
         [
           "38",
-          "5.5",
-          "8",
-          "250",
-          "25",
-          "38.5"
+          "4",
+          "5",
+          "230",
+          "24.4"
         ],
         [
           "38.5",
-          "6",
-          "8.5",
-          "255",
-          "25.5",
-          "39"
+          "4.5",
+          "5.5",
+          "235",
+          "24.7"
         ],
         [
           "39",
-          "6.5",
-          "9",
-          "260",
-          "26",
-          "39.5"
+          "5",
+          "6",
+          "240",
+          "25.1"
         ],
         [
           "39.5",
-          "7",
-          "9.5",
-          "265",
-          "26.5",
-          "40"
+          "5.5",
+          "6.5",
+          "245",
+          "25.4"
         ],
         [
           "40",
-          "7.5",
-          "10",
-          "270",
-          "27",
-          "40.5"
+          "6",
+          "7",
+          "250",
+          "25.8"
         ],
         [
           "40.5",
-          "8",
-          "10.5",
-          "275",
-          "27.5",
-          "41"
+          "6.5",
+          "7.5",
+          "255",
+          "26.1"
         ],
         [
           "41",
-          "8.5",
-          "11",
-          "280",
-          "28",
-          "41.5"
+          "7",
+          "8",
+          "260",
+          "26.5"
         ],
         [
           "41.5",
-          "9",
-          "11.5",
-          "285",
-          "28.5",
-          "42"
+          "7.5",
+          "8.5",
+          "265",
+          "26.8"
         ],
         [
           "42",
-          "9.5",
-          "12",
-          "290",
-          "29",
-          "42.5"
+          "8",
+          "9",
+          "270",
+          "27.2"
         ],
         [
           "42.5",
+          "8.5",
+          "9.5",
+          "275",
+          "27.6"
+        ],
+        [
+          "43",
+          "9",
           "10",
-          "12.5",
+          "280",
+          "27.9"
+        ],
+        [
+          "43.5",
+          "9.5",
+          "10.5",
+          "285",
+          "28.3"
+        ],
+        [
+          "44",
+          "10",
+          "11",
+          "290",
+          "28.6"
+        ],
+        [
+          "44.5",
+          "10.5",
+          "11.5",
           "295",
-          "29.5",
-          "43"
+          "29.0"
+        ],
+        [
+          "45",
+          "11",
+          "12",
+          "300",
+          "29.3"
+        ],
+        [
+          "45.5",
+          "11.5",
+          "12.5",
+          "305",
+          "29.7"
+        ],
+        [
+          "46",
+          "12",
+          "13",
+          "310",
+          "30.0"
+        ],
+        [
+          "46.5",
+          "12.5",
+          "13.5",
+          "315",
+          "30.4"
+        ],
+        [
+          "47",
+          "13",
+          "14",
+          "320",
+          "30.8"
+        ],
+        [
+          "47.5",
+          "13.5",
+          "14.5",
+          "325",
+          "31.1"
+        ],
+        [
+          "48",
+          "14",
+          "15",
+          "330",
+          "31.5"
+        ],
+        [
+          "48.5",
+          "14.5",
+          "15.5",
+          "335",
+          "31.8"
+        ],
+        [
+          "49",
+          "15",
+          "16",
+          "340",
+          "32.2"
+        ],
+        [
+          "49.5",
+          "15.5",
+          "16.5",
+          "345",
+          "32.5"
+        ],
+        [
+          "50",
+          "16",
+          "17",
+          "350",
+          "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn323zcy-h968",
@@ -1235408,7 +1236531,7 @@
     ],
     "accent": "#3A2F28",
     "gbpPrice": 1000.0,
-    "price": 2062000,
+    "price": 2024000,
     "sku": "3SN323ZCY_H968",
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H968",
     "registeredAt": "2026-12-27T02:53:50.000Z",
@@ -1235418,8 +1236541,8 @@
         "name": "38",
         "nameKo": "38",
         "sku": "3SN323ZCY96838",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235441,7 +1236564,7 @@
           "/products/di-pdp/3sn323zcy-h968/17.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H968",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H968",
         "colorNameKo": "블랙",
         "size": "38",
@@ -1235458,8 +1236581,8 @@
         "name": "39",
         "nameKo": "39",
         "sku": "3SN323ZCY96839",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235498,8 +1236621,8 @@
         "name": "40",
         "nameKo": "40",
         "sku": "3SN323ZCY96840",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235538,8 +1236661,8 @@
         "name": "40.5",
         "nameKo": "40.5",
         "sku": "3SN323ZCY968405",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235578,8 +1236701,8 @@
         "name": "41",
         "nameKo": "41",
         "sku": "3SN323ZCY96841",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235618,8 +1236741,8 @@
         "name": "41.5",
         "nameKo": "41.5",
         "sku": "3SN323ZCY968415",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235658,8 +1236781,8 @@
         "name": "42",
         "nameKo": "42",
         "sku": "3SN323ZCY96842",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235698,8 +1236821,8 @@
         "name": "42.5",
         "nameKo": "42.5",
         "sku": "3SN323ZCY968425",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235738,8 +1236861,8 @@
         "name": "43",
         "nameKo": "43",
         "sku": "3SN323ZCY96843",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235778,8 +1236901,8 @@
         "name": "43.5",
         "nameKo": "43.5",
         "sku": "3SN323ZCY968435",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235818,8 +1236941,8 @@
         "name": "44",
         "nameKo": "44",
         "sku": "3SN323ZCY96844",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235854,12 +1236977,52 @@
         ]
       },
       {
+        "id": "di-3sn323zcy-h968-sz-44-5",
+        "name": "44.5",
+        "nameKo": "44.5",
+        "sku": "3SN323ZCY968445",
+        "gbpPrice": 980.0,
+        "price": 2024000,
+        "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn323zcy-h968/1.jpg",
+          "/products/di-pdp/3sn323zcy-h968/2.jpg",
+          "/products/di-pdp/3sn323zcy-h968/3.jpg",
+          "/products/di-pdp/3sn323zcy-h968/4.jpg",
+          "/products/di-pdp/3sn323zcy-h968/5.jpg",
+          "/products/di-pdp/3sn323zcy-h968/6.jpg",
+          "/products/di-pdp/3sn323zcy-h968/7.jpg",
+          "/products/di-pdp/3sn323zcy-h968/8.jpg",
+          "/products/di-pdp/3sn323zcy-h968/9.jpg",
+          "/products/di-pdp/3sn323zcy-h968/10.jpg",
+          "/products/di-pdp/3sn323zcy-h968/11.jpg",
+          "/products/di-pdp/3sn323zcy-h968/12.jpg",
+          "/products/di-pdp/3sn323zcy-h968/13.jpg",
+          "/products/di-pdp/3sn323zcy-h968/14.jpg",
+          "/products/di-pdp/3sn323zcy-h968/15.jpg",
+          "/products/di-pdp/3sn323zcy-h968/16.jpg",
+          "/products/di-pdp/3sn323zcy-h968/17.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "44.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-shoes-all"
+        ]
+      },
+      {
         "id": "di-3sn323zcy-h968-sz-45",
         "name": "45",
         "nameKo": "45",
         "sku": "3SN323ZCY96845",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235898,8 +1237061,8 @@
         "name": "46",
         "nameKo": "46",
         "sku": "3SN323ZCY96846",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1235938,8 +1237101,8 @@
         "name": "47",
         "nameKo": "47",
         "sku": "3SN323ZCY96847",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h968/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h968/1.jpg",
@@ -1236010,164 +1237173,237 @@
       "이탈리아 제조"
     ],
     "sizeChart": {
-      "id": "di-women-shoes",
-      "titleKo": "디올 여성 슈즈 사이즈 가이드",
-      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(37·38.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·JP·CN은 공식 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
+      "id": "di-men-shoes",
+      "titleKo": "디올 남성 슈즈 사이즈 가이드",
+      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(41·42.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·발길이(cm)는 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
       "headers": [
         "Dior Size (IT/EU/FR)",
         "UK",
         "US-AU",
         "KR (mm)",
-        "JP",
-        "CN"
+        "발길이 (cm)"
       ],
       "rows": [
         [
-          "34",
-          "1.5",
-          "4",
-          "210",
-          "21",
-          "34.5"
-        ],
-        [
-          "34.5",
-          "2",
-          "4.5",
-          "215",
-          "21.5",
-          "35"
-        ],
-        [
           "35",
-          "2.5",
-          "5",
-          "220",
-          "22",
-          "35.5"
+          "1",
+          "2",
+          "200",
+          "22.2"
         ],
         [
           "35.5",
-          "3",
-          "5.5",
-          "225",
-          "22.5",
-          "36"
+          "1.5",
+          "2.5",
+          "205",
+          "22.6"
         ],
         [
           "36",
-          "3.5",
-          "6",
-          "230",
-          "23",
-          "36.5"
+          "2",
+          "3",
+          "210",
+          "22.9"
         ],
         [
           "36.5",
-          "4",
-          "6.5",
-          "235",
-          "23.5",
-          "37"
+          "2.5",
+          "3.5",
+          "215",
+          "23.3"
         ],
         [
           "37",
-          "4.5",
-          "7",
-          "240",
-          "24",
-          "37.5"
+          "3",
+          "4",
+          "220",
+          "23.7"
         ],
         [
           "37.5",
-          "5",
-          "7.5",
-          "245",
-          "24.5",
-          "38"
+          "3.5",
+          "4.5",
+          "225",
+          "24.0"
         ],
         [
           "38",
-          "5.5",
-          "8",
-          "250",
-          "25",
-          "38.5"
+          "4",
+          "5",
+          "230",
+          "24.4"
         ],
         [
           "38.5",
-          "6",
-          "8.5",
-          "255",
-          "25.5",
-          "39"
+          "4.5",
+          "5.5",
+          "235",
+          "24.7"
         ],
         [
           "39",
-          "6.5",
-          "9",
-          "260",
-          "26",
-          "39.5"
+          "5",
+          "6",
+          "240",
+          "25.1"
         ],
         [
           "39.5",
-          "7",
-          "9.5",
-          "265",
-          "26.5",
-          "40"
+          "5.5",
+          "6.5",
+          "245",
+          "25.4"
         ],
         [
           "40",
-          "7.5",
-          "10",
-          "270",
-          "27",
-          "40.5"
+          "6",
+          "7",
+          "250",
+          "25.8"
         ],
         [
           "40.5",
-          "8",
-          "10.5",
-          "275",
-          "27.5",
-          "41"
+          "6.5",
+          "7.5",
+          "255",
+          "26.1"
         ],
         [
           "41",
-          "8.5",
-          "11",
-          "280",
-          "28",
-          "41.5"
+          "7",
+          "8",
+          "260",
+          "26.5"
         ],
         [
           "41.5",
-          "9",
-          "11.5",
-          "285",
-          "28.5",
-          "42"
+          "7.5",
+          "8.5",
+          "265",
+          "26.8"
         ],
         [
           "42",
-          "9.5",
-          "12",
-          "290",
-          "29",
-          "42.5"
+          "8",
+          "9",
+          "270",
+          "27.2"
         ],
         [
           "42.5",
+          "8.5",
+          "9.5",
+          "275",
+          "27.6"
+        ],
+        [
+          "43",
+          "9",
           "10",
-          "12.5",
+          "280",
+          "27.9"
+        ],
+        [
+          "43.5",
+          "9.5",
+          "10.5",
+          "285",
+          "28.3"
+        ],
+        [
+          "44",
+          "10",
+          "11",
+          "290",
+          "28.6"
+        ],
+        [
+          "44.5",
+          "10.5",
+          "11.5",
           "295",
-          "29.5",
-          "43"
+          "29.0"
+        ],
+        [
+          "45",
+          "11",
+          "12",
+          "300",
+          "29.3"
+        ],
+        [
+          "45.5",
+          "11.5",
+          "12.5",
+          "305",
+          "29.7"
+        ],
+        [
+          "46",
+          "12",
+          "13",
+          "310",
+          "30.0"
+        ],
+        [
+          "46.5",
+          "12.5",
+          "13.5",
+          "315",
+          "30.4"
+        ],
+        [
+          "47",
+          "13",
+          "14",
+          "320",
+          "30.8"
+        ],
+        [
+          "47.5",
+          "13.5",
+          "14.5",
+          "325",
+          "31.1"
+        ],
+        [
+          "48",
+          "14",
+          "15",
+          "330",
+          "31.5"
+        ],
+        [
+          "48.5",
+          "14.5",
+          "15.5",
+          "335",
+          "31.8"
+        ],
+        [
+          "49",
+          "15",
+          "16",
+          "340",
+          "32.2"
+        ],
+        [
+          "49.5",
+          "15.5",
+          "16.5",
+          "345",
+          "32.5"
+        ],
+        [
+          "50",
+          "16",
+          "17",
+          "350",
+          "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn323zcy-h860",
@@ -1236214,7 +1237450,7 @@
     ],
     "accent": "#1E2830",
     "gbpPrice": 1000.0,
-    "price": 2062000,
+    "price": 2024000,
     "sku": "3SN323ZCY_H860",
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H860",
     "registeredAt": "2026-12-27T02:53:51.000Z",
@@ -1236224,8 +1237460,8 @@
         "name": "38",
         "nameKo": "38",
         "sku": "3SN323ZCY86038",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236264,8 +1237500,8 @@
         "name": "39",
         "nameKo": "39",
         "sku": "3SN323ZCY86039",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236300,12 +1237536,52 @@
         ]
       },
       {
+        "id": "di-3sn323zcy-h860-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "3SN323ZCY860395",
+        "gbpPrice": 980.0,
+        "price": 2024000,
+        "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn323zcy-h860/1.jpg",
+          "/products/di-pdp/3sn323zcy-h860/2.jpg",
+          "/products/di-pdp/3sn323zcy-h860/3.jpg",
+          "/products/di-pdp/3sn323zcy-h860/4.jpg",
+          "/products/di-pdp/3sn323zcy-h860/5.jpg",
+          "/products/di-pdp/3sn323zcy-h860/6.jpg",
+          "/products/di-pdp/3sn323zcy-h860/7.jpg",
+          "/products/di-pdp/3sn323zcy-h860/8.jpg",
+          "/products/di-pdp/3sn323zcy-h860/9.jpg",
+          "/products/di-pdp/3sn323zcy-h860/10.jpg",
+          "/products/di-pdp/3sn323zcy-h860/11.jpg",
+          "/products/di-pdp/3sn323zcy-h860/12.jpg",
+          "/products/di-pdp/3sn323zcy-h860/13.jpg",
+          "/products/di-pdp/3sn323zcy-h860/14.jpg",
+          "/products/di-pdp/3sn323zcy-h860/15.jpg",
+          "/products/di-pdp/3sn323zcy-h860/16.jpg",
+          "/products/di-pdp/3sn323zcy-h860/17.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H860",
+        "inStock": true,
+        "colorKey": "H860",
+        "colorNameKo": "그레이",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-shoes-all"
+        ]
+      },
+      {
         "id": "di-3sn323zcy-h860-sz-40",
         "name": "40",
         "nameKo": "40",
         "sku": "3SN323ZCY86040",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236344,8 +1237620,8 @@
         "name": "40.5",
         "nameKo": "40.5",
         "sku": "3SN323ZCY860405",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236367,7 +1237643,7 @@
           "/products/di-pdp/3sn323zcy-h860/17.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H860",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H860",
         "colorNameKo": "그레이",
         "size": "40.5",
@@ -1236384,8 +1237660,8 @@
         "name": "41",
         "nameKo": "41",
         "sku": "3SN323ZCY86041",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236424,8 +1237700,8 @@
         "name": "41.5",
         "nameKo": "41.5",
         "sku": "3SN323ZCY860415",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236464,8 +1237740,8 @@
         "name": "42",
         "nameKo": "42",
         "sku": "3SN323ZCY86042",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236504,8 +1237780,8 @@
         "name": "42.5",
         "nameKo": "42.5",
         "sku": "3SN323ZCY860425",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236544,8 +1237820,8 @@
         "name": "43",
         "nameKo": "43",
         "sku": "3SN323ZCY86043",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236584,8 +1237860,8 @@
         "name": "43.5",
         "nameKo": "43.5",
         "sku": "3SN323ZCY860435",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236624,8 +1237900,8 @@
         "name": "44",
         "nameKo": "44",
         "sku": "3SN323ZCY86044",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236660,12 +1237936,52 @@
         ]
       },
       {
+        "id": "di-3sn323zcy-h860-sz-44-5",
+        "name": "44.5",
+        "nameKo": "44.5",
+        "sku": "3SN323ZCY860445",
+        "gbpPrice": 980.0,
+        "price": 2024000,
+        "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn323zcy-h860/1.jpg",
+          "/products/di-pdp/3sn323zcy-h860/2.jpg",
+          "/products/di-pdp/3sn323zcy-h860/3.jpg",
+          "/products/di-pdp/3sn323zcy-h860/4.jpg",
+          "/products/di-pdp/3sn323zcy-h860/5.jpg",
+          "/products/di-pdp/3sn323zcy-h860/6.jpg",
+          "/products/di-pdp/3sn323zcy-h860/7.jpg",
+          "/products/di-pdp/3sn323zcy-h860/8.jpg",
+          "/products/di-pdp/3sn323zcy-h860/9.jpg",
+          "/products/di-pdp/3sn323zcy-h860/10.jpg",
+          "/products/di-pdp/3sn323zcy-h860/11.jpg",
+          "/products/di-pdp/3sn323zcy-h860/12.jpg",
+          "/products/di-pdp/3sn323zcy-h860/13.jpg",
+          "/products/di-pdp/3sn323zcy-h860/14.jpg",
+          "/products/di-pdp/3sn323zcy-h860/15.jpg",
+          "/products/di-pdp/3sn323zcy-h860/16.jpg",
+          "/products/di-pdp/3sn323zcy-h860/17.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H860",
+        "inStock": true,
+        "colorKey": "H860",
+        "colorNameKo": "그레이",
+        "size": "44.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-shoes-all"
+        ]
+      },
+      {
         "id": "di-3sn323zcy-h860-sz-45",
         "name": "45",
         "nameKo": "45",
         "sku": "3SN323ZCY86045",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236704,8 +1238020,8 @@
         "name": "46",
         "nameKo": "46",
         "sku": "3SN323ZCY86046",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236744,8 +1238060,8 @@
         "name": "47",
         "nameKo": "47",
         "sku": "3SN323ZCY86047",
-        "gbpPrice": 1000.0,
-        "price": 2062000,
+        "gbpPrice": 980.0,
+        "price": 2024000,
         "image": "/products/di-pdp/3sn323zcy-h860/1.jpg",
         "images": [
           "/products/di-pdp/3sn323zcy-h860/1.jpg",
@@ -1236767,7 +1238083,7 @@
           "/products/di-pdp/3sn323zcy-h860/17.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN323ZCY_H860",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H860",
         "colorNameKo": "그레이",
         "size": "47",
@@ -1236816,164 +1238132,237 @@
       "이탈리아 제조"
     ],
     "sizeChart": {
-      "id": "di-women-shoes",
-      "titleKo": "디올 여성 슈즈 사이즈 가이드",
-      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(37·38.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·JP·CN은 공식 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
+      "id": "di-men-shoes",
+      "titleKo": "디올 남성 슈즈 사이즈 가이드",
+      "noteKo": "dior.com(영국) 공식 Size Chart입니다. Briq 사이즈 선택란의 숫자(41·42.5 등)는 아래 Dior Size (IT/EU/FR) 열과 대응합니다. UK·US-AU·KR(mm)·발길이(cm)는 환산값이며, 모델·라스트에 따라 핏이 다를 수 있으니 참고용으로 확인해 주세요.",
       "headers": [
         "Dior Size (IT/EU/FR)",
         "UK",
         "US-AU",
         "KR (mm)",
-        "JP",
-        "CN"
+        "발길이 (cm)"
       ],
       "rows": [
         [
-          "34",
-          "1.5",
-          "4",
-          "210",
-          "21",
-          "34.5"
-        ],
-        [
-          "34.5",
-          "2",
-          "4.5",
-          "215",
-          "21.5",
-          "35"
-        ],
-        [
           "35",
-          "2.5",
-          "5",
-          "220",
-          "22",
-          "35.5"
+          "1",
+          "2",
+          "200",
+          "22.2"
         ],
         [
           "35.5",
-          "3",
-          "5.5",
-          "225",
-          "22.5",
-          "36"
+          "1.5",
+          "2.5",
+          "205",
+          "22.6"
         ],
         [
           "36",
-          "3.5",
-          "6",
-          "230",
-          "23",
-          "36.5"
+          "2",
+          "3",
+          "210",
+          "22.9"
         ],
         [
           "36.5",
-          "4",
-          "6.5",
-          "235",
-          "23.5",
-          "37"
+          "2.5",
+          "3.5",
+          "215",
+          "23.3"
         ],
         [
           "37",
-          "4.5",
-          "7",
-          "240",
-          "24",
-          "37.5"
+          "3",
+          "4",
+          "220",
+          "23.7"
         ],
         [
           "37.5",
-          "5",
-          "7.5",
-          "245",
-          "24.5",
-          "38"
+          "3.5",
+          "4.5",
+          "225",
+          "24.0"
         ],
         [
           "38",
-          "5.5",
-          "8",
-          "250",
-          "25",
-          "38.5"
+          "4",
+          "5",
+          "230",
+          "24.4"
         ],
         [
           "38.5",
-          "6",
-          "8.5",
-          "255",
-          "25.5",
-          "39"
+          "4.5",
+          "5.5",
+          "235",
+          "24.7"
         ],
         [
           "39",
-          "6.5",
-          "9",
-          "260",
-          "26",
-          "39.5"
+          "5",
+          "6",
+          "240",
+          "25.1"
         ],
         [
           "39.5",
-          "7",
-          "9.5",
-          "265",
-          "26.5",
-          "40"
+          "5.5",
+          "6.5",
+          "245",
+          "25.4"
         ],
         [
           "40",
-          "7.5",
-          "10",
-          "270",
-          "27",
-          "40.5"
+          "6",
+          "7",
+          "250",
+          "25.8"
         ],
         [
           "40.5",
-          "8",
-          "10.5",
-          "275",
-          "27.5",
-          "41"
+          "6.5",
+          "7.5",
+          "255",
+          "26.1"
         ],
         [
           "41",
-          "8.5",
-          "11",
-          "280",
-          "28",
-          "41.5"
+          "7",
+          "8",
+          "260",
+          "26.5"
         ],
         [
           "41.5",
-          "9",
-          "11.5",
-          "285",
-          "28.5",
-          "42"
+          "7.5",
+          "8.5",
+          "265",
+          "26.8"
         ],
         [
           "42",
-          "9.5",
-          "12",
-          "290",
-          "29",
-          "42.5"
+          "8",
+          "9",
+          "270",
+          "27.2"
         ],
         [
           "42.5",
+          "8.5",
+          "9.5",
+          "275",
+          "27.6"
+        ],
+        [
+          "43",
+          "9",
           "10",
-          "12.5",
+          "280",
+          "27.9"
+        ],
+        [
+          "43.5",
+          "9.5",
+          "10.5",
+          "285",
+          "28.3"
+        ],
+        [
+          "44",
+          "10",
+          "11",
+          "290",
+          "28.6"
+        ],
+        [
+          "44.5",
+          "10.5",
+          "11.5",
           "295",
-          "29.5",
-          "43"
+          "29.0"
+        ],
+        [
+          "45",
+          "11",
+          "12",
+          "300",
+          "29.3"
+        ],
+        [
+          "45.5",
+          "11.5",
+          "12.5",
+          "305",
+          "29.7"
+        ],
+        [
+          "46",
+          "12",
+          "13",
+          "310",
+          "30.0"
+        ],
+        [
+          "46.5",
+          "12.5",
+          "13.5",
+          "315",
+          "30.4"
+        ],
+        [
+          "47",
+          "13",
+          "14",
+          "320",
+          "30.8"
+        ],
+        [
+          "47.5",
+          "13.5",
+          "14.5",
+          "325",
+          "31.1"
+        ],
+        [
+          "48",
+          "14",
+          "15",
+          "330",
+          "31.5"
+        ],
+        [
+          "48.5",
+          "14.5",
+          "15.5",
+          "335",
+          "31.8"
+        ],
+        [
+          "49",
+          "15",
+          "16",
+          "340",
+          "32.2"
+        ],
+        [
+          "49.5",
+          "15.5",
+          "16.5",
+          "345",
+          "32.5"
+        ],
+        [
+          "50",
+          "16",
+          "17",
+          "350",
+          "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn323aay-h514",
@@ -1339517,7 +1340906,7 @@
     ],
     "accent": "#243028",
     "gbpPrice": 760.0,
-    "price": 1568000,
+    "price": 1586000,
     "sku": "3SN386AIR_H52D",
     "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
     "registeredAt": "2026-12-26T23:59:00.000Z",
@@ -1339527,8 +1340916,8 @@
         "name": "39",
         "nameKo": "39",
         "sku": "3SN386AIR52D39",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339536,7 +1340925,7 @@
           "/products/di-pdp/3sn386air-h52d/3.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
-        "inStock": true,
+        "inStock": false,
         "colorKey": "H52D",
         "colorNameKo": "블루",
         "size": "39",
@@ -1339544,8 +1340933,8 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1339553,8 +1340942,8 @@
         "name": "40",
         "nameKo": "40",
         "sku": "3SN386AIR52D40",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339570,8 +1340959,34 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "3SN386AIR52D405",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": false,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1339579,8 +1340994,8 @@
         "name": "41",
         "nameKo": "41",
         "sku": "3SN386AIR52D41",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339596,8 +1341011,34 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "3SN386AIR52D415",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": true,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1339605,8 +1341046,8 @@
         "name": "42",
         "nameKo": "42",
         "sku": "3SN386AIR52D42",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339622,8 +1341063,34 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-42-5",
+        "name": "42.5",
+        "nameKo": "42.5",
+        "sku": "3SN386AIR52D425",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": true,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "42.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1339631,8 +1341098,8 @@
         "name": "43",
         "nameKo": "43",
         "sku": "3SN386AIR52D43",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339648,8 +1341115,8 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1339657,8 +1341124,8 @@
         "name": "44",
         "nameKo": "44",
         "sku": "3SN386AIR52D44",
-        "gbpPrice": 760.0,
-        "price": 1568000,
+        "gbpPrice": 770.0,
+        "price": 1586000,
         "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
         "images": [
           "/products/di-pdp/3sn386air-h52d/1.jpg",
@@ -1339674,8 +1341141,86 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-45",
+        "name": "45",
+        "nameKo": "45",
+        "sku": "3SN386AIR52D45",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": true,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "45",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "3SN386AIR52D46",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": true,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "46",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn386air-h52d-sz-47",
+        "name": "47",
+        "nameKo": "47",
+        "sku": "3SN386AIR52D47",
+        "gbpPrice": 770.0,
+        "price": 1586000,
+        "image": "/products/di-pdp/3sn386air-h52d/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn386air-h52d/1.jpg",
+          "/products/di-pdp/3sn386air-h52d/2.jpg",
+          "/products/di-pdp/3sn386air-h52d/3.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN386AIR_H52D",
+        "inStock": false,
+        "colorKey": "H52D",
+        "colorNameKo": "블루",
+        "size": "47",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1339931,7 +1341476,8 @@
           "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn380aia-h81b",
@@ -1571543,10 +1573089,10 @@
     "registeredAt": "2026-12-27T02:54:50.000Z",
     "variants": [
       {
-        "id": "di-kdf197vea-s23t-os",
-        "name": "One Size",
-        "nameKo": "원 사이즈",
-        "sku": "KDF197VEA_S23T",
+        "id": "di-kdf197vea-s23t-sz-34",
+        "name": "34",
+        "nameKo": "34",
+        "sku": "KDF197VEA90034",
         "gbpPrice": 890.0,
         "price": 1834000,
         "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
@@ -1571564,7 +1573110,503 @@
         "inStock": true,
         "colorKey": "S23T",
         "colorNameKo": "Beige",
-        "size": "OS",
+        "size": "34",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-34-5",
+        "name": "34.5",
+        "nameKo": "34.5",
+        "sku": "KDF197VEA900345",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "34.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-35",
+        "name": "35",
+        "nameKo": "35",
+        "sku": "KDF197VEA90035",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "35",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-35-5",
+        "name": "35.5",
+        "nameKo": "35.5",
+        "sku": "KDF197VEA900355",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "35.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-36",
+        "name": "36",
+        "nameKo": "36",
+        "sku": "KDF197VEA90036",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "36",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-36-5",
+        "name": "36.5",
+        "nameKo": "36.5",
+        "sku": "KDF197VEA900365",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "36.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-37",
+        "name": "37",
+        "nameKo": "37",
+        "sku": "KDF197VEA90037",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "37",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-37-5",
+        "name": "37.5",
+        "nameKo": "37.5",
+        "sku": "KDF197VEA900375",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "37.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "KDF197VEA90038",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-38-5",
+        "name": "38.5",
+        "nameKo": "38.5",
+        "sku": "KDF197VEA900385",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "38.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-39",
+        "name": "39",
+        "nameKo": "39",
+        "sku": "KDF197VEA90039",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "39",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "KDF197VEA900395",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "KDF197VEA90040",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "KDF197VEA900405",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-41",
+        "name": "41",
+        "nameKo": "41",
+        "sku": "KDF197VEA90041",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "41",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "KDF197VEA900415",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-loafers-flats",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kdf197vea-s23t-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "KDF197VEA90042",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/kdf197vea-s23t/1.jpg",
+        "images": [
+          "/products/di-pdp/kdf197vea-s23t/1.jpg",
+          "/products/di-pdp/kdf197vea-s23t/2.jpg",
+          "/products/di-pdp/kdf197vea-s23t/3.jpg",
+          "/products/di-pdp/kdf197vea-s23t/4.jpg",
+          "/products/di-pdp/kdf197vea-s23t/5.jpg",
+          "/products/di-pdp/kdf197vea-s23t/6.jpg",
+          "/products/di-pdp/kdf197vea-s23t/7.jpg",
+          "/products/di-pdp/kdf197vea-s23t/8.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KDF197VEA_S23T",
+        "inStock": true,
+        "colorKey": "S23T",
+        "colorNameKo": "Beige",
+        "size": "42",
         "diCollections": [
           "dior",
           "dior-shoes",
@@ -1571754,7 +1573796,8 @@
           "43"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-kcf208vcr-s900",
@@ -1585106,10 +1587149,10 @@
     "registeredAt": "2026-12-27T02:55:07.000Z",
     "variants": [
       {
-        "id": "di-kcf202vvv-s45b-os",
-        "name": "One Size",
-        "nameKo": "원 사이즈",
-        "sku": "KCF202VVV_S45B",
+        "id": "di-kcf202vvv-s45b-sz-34",
+        "name": "34",
+        "nameKo": "34",
+        "sku": "KCF202VVV90034",
         "gbpPrice": 780.0,
         "price": 1615000,
         "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
@@ -1585129,7 +1587172,535 @@
         "inStock": true,
         "colorKey": "S45B",
         "colorNameKo": "Blue",
-        "size": "OS",
+        "size": "34",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-34-5",
+        "name": "34.5",
+        "nameKo": "34.5",
+        "sku": "KCF202VVV900345",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "34.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-35",
+        "name": "35",
+        "nameKo": "35",
+        "sku": "KCF202VVV90035",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "35",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-35-5",
+        "name": "35.5",
+        "nameKo": "35.5",
+        "sku": "KCF202VVV900355",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "35.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-36",
+        "name": "36",
+        "nameKo": "36",
+        "sku": "KCF202VVV90036",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "36",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-36-5",
+        "name": "36.5",
+        "nameKo": "36.5",
+        "sku": "KCF202VVV900365",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "36.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-37",
+        "name": "37",
+        "nameKo": "37",
+        "sku": "KCF202VVV90037",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "37",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-37-5",
+        "name": "37.5",
+        "nameKo": "37.5",
+        "sku": "KCF202VVV900375",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "37.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "KCF202VVV90038",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-38-5",
+        "name": "38.5",
+        "nameKo": "38.5",
+        "sku": "KCF202VVV900385",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "38.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-39",
+        "name": "39",
+        "nameKo": "39",
+        "sku": "KCF202VVV90039",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "39",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "KCF202VVV900395",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-40",
+        "name": "40",
+        "nameKo": "40",
+        "sku": "KCF202VVV90040",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "40",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "KCF202VVV900405",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-41",
+        "name": "41",
+        "nameKo": "41",
+        "sku": "KCF202VVV90041",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "41",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "KCF202VVV900415",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-women-shoes",
+          "di-women-ballerinas",
+          "di-women-shoes-all"
+        ]
+      },
+      {
+        "id": "di-kcf202vvv-s45b-sz-42",
+        "name": "42",
+        "nameKo": "42",
+        "sku": "KCF202VVV90042",
+        "gbpPrice": 780.0,
+        "price": 1615000,
+        "image": "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+        "images": [
+          "/products/di-pdp/kcf202vvv-s45b/1.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/2.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/3.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/4.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/5.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/6.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/7.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/8.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/9.jpg",
+          "/products/di-pdp/kcf202vvv-s45b/10.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/KCF202VVV_S45B",
+        "inStock": true,
+        "colorKey": "S45B",
+        "colorNameKo": "Blue",
+        "size": "42",
         "diCollections": [
           "dior",
           "dior-shoes",
@@ -1585319,7 +1587890,8 @@
           "43"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-kcf226srm-s900",
@@ -1746008,6 +1748580,41 @@
     "registeredAt": "2026-12-27T02:57:01.000Z",
     "variants": [
       {
+        "id": "di-3sn342abf-h968-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "3SN342ABF96838",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
         "id": "di-3sn342abf-h968-sz-39",
         "name": "39",
         "nameKo": "39",
@@ -1746038,8 +1748645,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-39-5",
+        "name": "39.5",
+        "nameKo": "39.5",
+        "sku": "3SN342ABF968395",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": false,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "39.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746073,8 +1748715,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "3SN342ABF968405",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746108,8 +1748785,8 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746135,7 +1748812,7 @@
           "/products/di-pdp/3sn342abf-h968/12.jpg"
         ],
         "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
-        "inStock": false,
+        "inStock": true,
         "colorKey": "H968",
         "colorNameKo": "블랙",
         "size": "41.5",
@@ -1746143,8 +1748820,8 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746178,8 +1748855,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-42-5",
+        "name": "42.5",
+        "nameKo": "42.5",
+        "sku": "3SN342ABF968425",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "42.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746213,8 +1748925,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-43-5",
+        "name": "43.5",
+        "nameKo": "43.5",
+        "sku": "3SN342ABF968435",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "43.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746248,8 +1748995,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-44-5",
+        "name": "44.5",
+        "nameKo": "44.5",
+        "sku": "3SN342ABF968445",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "44.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746283,8 +1749065,78 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "3SN342ABF96846",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "46",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h968-sz-47",
+        "name": "47",
+        "nameKo": "47",
+        "sku": "3SN342ABF96847",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h968/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h968/1.jpg",
+          "/products/di-pdp/3sn342abf-h968/2.jpg",
+          "/products/di-pdp/3sn342abf-h968/3.jpg",
+          "/products/di-pdp/3sn342abf-h968/4.jpg",
+          "/products/di-pdp/3sn342abf-h968/5.jpg",
+          "/products/di-pdp/3sn342abf-h968/6.jpg",
+          "/products/di-pdp/3sn342abf-h968/7.jpg",
+          "/products/di-pdp/3sn342abf-h968/8.jpg",
+          "/products/di-pdp/3sn342abf-h968/9.jpg",
+          "/products/di-pdp/3sn342abf-h968/10.jpg",
+          "/products/di-pdp/3sn342abf-h968/11.jpg",
+          "/products/di-pdp/3sn342abf-h968/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H968",
+        "inStock": true,
+        "colorKey": "H968",
+        "colorNameKo": "블랙",
+        "size": "47",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1746553,7 +1749405,8 @@
           "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn342abf-h014",
@@ -1746601,6 +1749454,41 @@
     "registeredAt": "2026-12-27T02:57:01.000Z",
     "variants": [
       {
+        "id": "di-3sn342abf-h014-sz-38",
+        "name": "38",
+        "nameKo": "38",
+        "sku": "3SN342ABF01438",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "38",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
         "id": "di-3sn342abf-h014-sz-39",
         "name": "39",
         "nameKo": "39",
@@ -1746631,8 +1749519,8 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746666,8 +1749554,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-40-5",
+        "name": "40.5",
+        "nameKo": "40.5",
+        "sku": "3SN342ABF014405",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "40.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746701,8 +1749624,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-41-5",
+        "name": "41.5",
+        "nameKo": "41.5",
+        "sku": "3SN342ABF014415",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "41.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746736,8 +1749694,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-42-5",
+        "name": "42.5",
+        "nameKo": "42.5",
+        "sku": "3SN342ABF014425",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "42.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746771,8 +1749764,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-43-5",
+        "name": "43.5",
+        "nameKo": "43.5",
+        "sku": "3SN342ABF014435",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "43.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746806,8 +1749834,43 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-44-5",
+        "name": "44.5",
+        "nameKo": "44.5",
+        "sku": "3SN342ABF014445",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "44.5",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       },
       {
@@ -1746841,8 +1749904,78 @@
           "dior",
           "dior-shoes",
           "di-men-shoes",
-          "di-men-essentials",
-          "di-men-sneakers"
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-46",
+        "name": "46",
+        "nameKo": "46",
+        "sku": "3SN342ABF01446",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "46",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
+        ]
+      },
+      {
+        "id": "di-3sn342abf-h014-sz-47",
+        "name": "47",
+        "nameKo": "47",
+        "sku": "3SN342ABF01447",
+        "gbpPrice": 890.0,
+        "price": 1834000,
+        "image": "/products/di-pdp/3sn342abf-h014/1.jpg",
+        "images": [
+          "/products/di-pdp/3sn342abf-h014/1.jpg",
+          "/products/di-pdp/3sn342abf-h014/2.jpg",
+          "/products/di-pdp/3sn342abf-h014/3.jpg",
+          "/products/di-pdp/3sn342abf-h014/4.jpg",
+          "/products/di-pdp/3sn342abf-h014/5.jpg",
+          "/products/di-pdp/3sn342abf-h014/6.jpg",
+          "/products/di-pdp/3sn342abf-h014/7.jpg",
+          "/products/di-pdp/3sn342abf-h014/8.jpg",
+          "/products/di-pdp/3sn342abf-h014/9.jpg",
+          "/products/di-pdp/3sn342abf-h014/10.jpg",
+          "/products/di-pdp/3sn342abf-h014/11.jpg",
+          "/products/di-pdp/3sn342abf-h014/12.jpg"
+        ],
+        "sourceUrl": "https://www.dior.com/en_gb/fashion/products/3SN342ABF_H014",
+        "inStock": true,
+        "colorKey": "H014",
+        "colorNameKo": "화이트",
+        "size": "47",
+        "diCollections": [
+          "dior",
+          "dior-shoes",
+          "di-men-shoes",
+          "di-men-sneakers",
+          "di-men-essentials"
         ]
       }
     ],
@@ -1747111,7 +1750244,8 @@
           "32.9"
         ]
       ]
-    }
+    },
+    "inStock": true
   },
   {
     "id": "di-3sn356zrh-h069",
