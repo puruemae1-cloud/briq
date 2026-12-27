@@ -139,6 +139,11 @@ function SizePicker({
 const DUTY_INCLUDED = "관부가세가 포함된 제품입니다.";
 const DUTY_EXCLUDED = "관부가세가 미포함된 제품입니다.";
 
+/** Capacity options whose duty differs per size, listed small → large. */
+const CAPACITY_DUTY: Record<string, Record<string, "in" | "out">> = {
+  "bo-acqua-di-parma-13978566212": { "50ml": "in", "100ml": "out", "180ml": "out" },
+};
+
 function productDutyKind(description?: string): "in" | "out" | null {
   if (!description) return null;
   if (description.includes(DUTY_EXCLUDED)) return "out";
@@ -335,8 +340,11 @@ export function ProductDetail({
         const prev = bySize.get(key);
         if (!prev || (!prev.inStock && v.inStock)) bySize.set(key, v);
       }
+      const capacityOrder = Object.keys(CAPACITY_DUTY[product.id] ?? {});
       g.variants = [...bySize.values()].sort((a, b) =>
-        compareAxSizes(a.size || "", b.size || ""),
+        capacityOrder.length
+          ? capacityOrder.indexOf(a.size || "") - capacityOrder.indexOf(b.size || "")
+          : compareAxSizes(a.size || "", b.size || ""),
       );
     }
     if (isCw) {
@@ -546,7 +554,9 @@ export function ProductDetail({
       </div>
     ) : null;
 
-  const dutyKind = productDutyKind(product.descriptionKo);
+  const dutyKind =
+    CAPACITY_DUTY[product.id]?.[selected?.size ?? ""] ??
+    productDutyKind(product.descriptionKo);
   const dutyNote =
     dutyKind === "in" || dutyKind === "out" ? (
       <p className={`product-duty-note product-duty-note--${dutyKind}`}>
