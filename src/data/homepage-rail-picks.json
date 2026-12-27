@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-26T14:35:36Z",
+  "generatedAt": "2026-12-27T10:13:27Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-kenzo-13977892550",
-        "bo-polo-ralph-lauren-13977865922",
-        "bo-polo-ralph-lauren-13977865921",
-        "bo-polo-ralph-lauren-13977865920"
+        "bo-kenzo-13979303028",
+        "bo-primark-13979291171",
+        "pr-132411_1zcf_f0031_s_ooo",
+        "pr-134738_1zcf_f0031_s_ooo"
       ],
       "brands": [
         "겐조",
-        "폴로-랄프로렌",
-        "폴로-랄프로렌",
-        "폴로-랄프로렌"
+        "프라이마크",
+        "prada",
+        "prada"
       ]
     },
     "watches": {
@@ -32,10 +32,38 @@
     },
     "bags": {
       "productIds": [
-        "mb-xl-delilah",
-        "mb-woven-tote",
-        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
-        "mb-tree-tote-raffia"
+        "di-2llca669mas-h118",
+        "di-1mddu159qch-h643",
+        "di-1btsh299jau-h65e",
+        "di-1llsh335otu-h574"
+      ],
+      "brands": [
+        "dior",
+        "dior",
+        "dior",
+        "dior"
+      ]
+    },
+    "shoes": {
+      "productIds": [
+        "ps-black-count-wingcap-brogues",
+        "ps-black-lex-trainers",
+        "ps-men-s-black-miyata-trainers-with-tonal-sole",
+        "ps-black-rye-trainers"
+      ],
+      "brands": [
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith"
+      ]
+    },
+    "accessories": {
+      "productIds": [
+        "mb-zipped-trinket-pouch",
+        "mb-zipped-flat-pouch",
+        "mb-zipped-credit-card-slip",
+        "mb-xs-leather-dog-collar"
       ],
       "brands": [
         "mulberry",
@@ -44,40 +72,12 @@
         "mulberry"
       ]
     },
-    "shoes": {
-      "productIds": [
-        "ax-x000010504",
-        "ax-x000010502",
-        "ps-tonal-black-chip-trainers",
-        "ps-black-sports-stripe-slides"
-      ],
-      "brands": [
-        "arcteryx",
-        "arcteryx",
-        "paul-smith",
-        "paul-smith"
-      ]
-    },
-    "accessories": {
-      "productIds": [
-        "vw-sale-15010060-w01m0-primavera-cherubs",
-        "vw-sale-15010060-w01n4-white-blue",
-        "vw-sale-15010066-w01nl-forest-shadow",
-        "vw-sale-1501006c-w01r4-absence-of-models"
-      ],
-      "brands": [
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood",
-        "vivienne-westwood"
-      ]
-    },
     "sports": {
       "productIds": [
-        "gg-norma",
-        "gg-mabel",
-        "gg-lex",
-        "gg-marty-tour"
+        "gg-shane-women",
+        "gg-sanford-men",
+        "gg-denver-men",
+        "gg-norma"
       ],
       "brands": [
         "galvin-green",
@@ -88,15 +88,17 @@
     }
   },
   "brands": {
-    "arcteryx": [
-      "shoes",
-      "shoes"
-    ],
     "christopher-ward": [
       "watches",
       "watches",
       "watches",
       "watches"
+    ],
+    "dior": [
+      "bags",
+      "bags",
+      "bags",
+      "bags"
     ],
     "galvin-green": [
       "sports",
@@ -105,27 +107,25 @@
       "sports"
     ],
     "mulberry": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
-    ],
-    "paul-smith": [
-      "shoes",
-      "shoes"
-    ],
-    "vivienne-westwood": [
       "accessories",
       "accessories",
       "accessories",
       "accessories"
     ],
+    "paul-smith": [
+      "shoes",
+      "shoes",
+      "shoes",
+      "shoes"
+    ],
+    "prada": [
+      "luxury",
+      "luxury"
+    ],
     "겐조": [
       "luxury"
     ],
-    "폴로-랄프로렌": [
-      "luxury",
-      "luxury",
+    "프라이마크": [
       "luxury"
     ]
   },
