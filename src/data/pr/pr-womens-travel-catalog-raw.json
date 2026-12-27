@@ -1,33 +1,33 @@
 {
-  "scrapedAt": "2026-10-09T13:03:39.771717+00:00",
+  "scrapedAt": "2026-12-27T06:40:03.607041+00:00",
   "source": "https://www.prada.com/gb/en/womens/travel/c/10094EU",
   "collections": {
     "pr-women-travel": {
       "label": "Women's travel",
       "categoryCode": "10094EU",
-      "count": 24,
+      "count": 29,
       "url": "https://www.prada.com/gb/en/womens/travel/c/10094EU"
     },
     "pr-women-travel-bags": {
       "label": "Travel bags",
       "categoryCode": "10099EU",
-      "count": 9,
+      "count": 13,
       "url": "https://www.prada.com/gb/en/womens/travel/travel-bags/c/10099EU"
     },
     "pr-women-luggage-carry-on": {
       "label": "Luggage and carry-on",
       "categoryCode": "10097EU",
-      "count": 4,
+      "count": 6,
       "url": "https://www.prada.com/gb/en/womens/travel/luggage-and-carry-on/c/10097EU"
     },
     "pr-women-travel-accessories": {
       "label": "Travel accessories",
       "categoryCode": "11064EU",
-      "count": 11,
+      "count": 10,
       "url": "https://www.prada.com/gb/en/womens/travel/travel-accessories/c/11064EU"
     }
   },
-  "count": 24,
+  "count": 29,
   "products": [
     {
       "id": "1NS021_R067_F0040",
@@ -221,7 +221,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS021/R067F0040/1NS021_R067_F0040_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS021/R067F0040/1NS021_R067_F0040_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.330879+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.607315+00:00",
       "localImages": [
         "/products/pr-pdp/1NS021_R067_F0040/1.jpg",
         "/products/pr-pdp/1NS021_R067_F0040/2.jpg",
@@ -231,119 +231,6 @@
       ],
       "localImage": "/products/pr-pdp/1NS021_R067_F0040/1.jpg",
       "localHover": "/products/pr-pdp/1NS021_R067_F0040/2.jpg"
-    },
-    {
-      "id": "1NS175_R067_F0134",
-      "productCode": "1NS175_R067_F0134",
-      "sku": "1NS175_R067_F0134",
-      "parentProduct": "1NS175_R067",
-      "officialNameEn": "Mini Re-Nylon pouch",
-      "title": "Mini Re-Nylon pouch",
-      "color": "Brandy",
-      "colorCode": "F0134",
-      "colorHex": "#66411C",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Brandy",
-            "raw": "BRANDY"
-          },
-          "Code": "F0134",
-          "Hexadecimal": "#66411C",
-          "UrlReconstructed": {
-            "en_GB": "/p/mini-re-nylon-pouch/1NS175_R067_F0134"
-          }
-        },
-        {
-          "Label": {
-            "en_GB": "Black",
-            "raw": "NERO"
-          },
-          "Code": "F0002",
-          "Hexadecimal": "#000000",
-          "UrlReconstructed": {
-            "en_GB": "/p/mini-re-nylon-pouch/1NS175_R067_F0002"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/mini-re-nylon-pouch/1NS175_R067_F0134",
-      "gbpPrice": 440.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLR.jpg",
-      "collections": [
-        "pr-women-travel",
-        "pr-women-travel-accessories",
-        "prada",
-        "prada-bags"
-      ],
-      "leaf": "pr-women-travel-accessories",
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {
-        "height": "7 cm",
-        "width": "15 cm",
-        "length": "6 cm"
-      },
-      "material": "Fabric",
-      "kind": "womens-travel",
-      "algolia": {
-        "categories": [
-          "10047EU",
-          "10079EU",
-          "10094EU",
-          "10098EU",
-          "10525EU",
-          "10705EU",
-          "11064EU"
-        ],
-        "categoriesEnriched": [
-          "10047EU|false|false",
-          "10079EU|false|false",
-          "10525EU|false|false",
-          "10705EU|false|false",
-          "10094EU|false|false",
-          "10098EU|false|false",
-          "11064EU|false|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Womens"
-          },
-          "level_2": {
-            "en_GB": "Accessories"
-          },
-          "level_3": {
-            "en_GB": "Pouches"
-          }
-        }
-      },
-      "description": "Characterized by a sleek line and emphasized by the iconic enameled metal triangle logo, this pouch is made of Prada's innovative Re-Nylon fabric produced from recycled plastic materials collected in the ocean. The accessory has an internal pocket with zipper closure. For sustainable care to preserve the product's characteristics and reduce microfiber shedding, we recommend not washing the item too often. Let the product air out after every use and have it dry cleaned at a specialized ecological dry cleaners.",
-      "details": [
-        "Zipper closure",
-        "Enameled metal triangle logo",
-        "Removable leather wristlet",
-        "Re-Nylon lining with zipper pocket"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLR.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLB.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLDA.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS175/R067F0134/1NS175_R067_F0134_SLO.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:03:37.330583+00:00",
-      "localImages": [
-        "/products/pr-pdp/1NS175_R067_F0134/1.jpg",
-        "/products/pr-pdp/1NS175_R067_F0134/2.jpg",
-        "/products/pr-pdp/1NS175_R067_F0134/3.jpg",
-        "/products/pr-pdp/1NS175_R067_F0134/4.jpg",
-        "/products/pr-pdp/1NS175_R067_F0134/5.jpg",
-        "/products/pr-pdp/1NS175_R067_F0134/6.jpg"
-      ],
-      "localImage": "/products/pr-pdp/1NS175_R067_F0134/1.jpg",
-      "localHover": "/products/pr-pdp/1NS175_R067_F0134/2.jpg"
     },
     {
       "id": "1NS369_R067_F0002",
@@ -376,6 +263,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -479,7 +377,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0002",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0002/1NS369_R067_F0002_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0002/1NS369_R067_F0002_SLR.jpg",
       "collections": [
@@ -517,13 +415,13 @@
           "10047EU|false|false",
           "10548EU|false|false",
           "10718EU|false|false",
-          "10525EU|false|false",
-          "10079EU|false|false",
-          "10571EU|false|false",
           "10094EU|false|false",
           "10108EU|true|false",
-          "10810EU|false|false",
+          "10079EU|false|false",
+          "10525EU|false|false",
+          "10571EU|false|false",
           "10705EU|false|false",
+          "10810EU|false|false",
           "10098EU|false|false",
           "11064EU|false|false"
         ],
@@ -555,7 +453,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0002/1NS369_R067_F0002_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0002/1NS369_R067_F0002_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.331264+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.607520+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0002/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0002/2.jpg",
@@ -609,6 +507,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -701,7 +610,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0040",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0040/1NS369_R067_F0040_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0040/1NS369_R067_F0040_SLR.jpg",
       "collections": [
@@ -734,7 +643,7 @@
           "11064EU"
         ],
         "categoriesEnriched": [
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10047EU|false|false",
           "10079EU|false|false",
           "10525EU|false|false",
@@ -773,7 +682,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0040/1NS369_R067_F0040_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0040/1NS369_R067_F0040_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.331540+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.607751+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0040/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0040/2.jpg",
@@ -827,6 +736,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -919,7 +839,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0048",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0048/1NS369_R067_F0048_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0048/1NS369_R067_F0048_SLR.jpg",
       "collections": [
@@ -951,11 +871,11 @@
           "11064EU"
         ],
         "categoriesEnriched": [
-          "10079EU|false|false",
           "10047EU|false|false",
-          "10525EU|false|false",
           "10111EU|true|false",
-          "10108EU|false|true",
+          "10108EU|true|false",
+          "10079EU|false|false",
+          "10525EU|false|false",
           "10705EU|false|true",
           "10094EU|false|false",
           "10098EU|false|false",
@@ -988,7 +908,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0048/1NS369_R067_F0048_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0048/1NS369_R067_F0048_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.331724+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.607837+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0048/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0048/2.jpg",
@@ -1041,6 +961,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -1133,7 +1064,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0BR5",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0BR5/1NS369_R067_F0BR5_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0BR5/1NS369_R067_F0BR5_SLR.jpg",
       "collections": [
@@ -1199,7 +1130,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0BR5/1NS369_R067_F0BR5_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0BR5/1NS369_R067_F0BR5_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.332117+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.607923+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0BR5/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0BR5/2.jpg",
@@ -1253,6 +1184,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -1345,7 +1287,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0DFH",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0DFH/1NS369_R067_F0DFH_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0DFH/1NS369_R067_F0DFH_SLR.jpg",
       "collections": [
@@ -1377,11 +1319,11 @@
           "11064EU"
         ],
         "categoriesEnriched": [
-          "10079EU|false|false",
           "10047EU|false|false",
-          "10525EU|false|false",
           "10111EU|false|true",
           "10108EU|true|false",
+          "10079EU|false|false",
+          "10525EU|false|false",
           "10705EU|false|false",
           "10094EU|false|false",
           "10098EU|false|false",
@@ -1415,7 +1357,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0DFH/1NS369_R067_F0DFH_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0DFH/1NS369_R067_F0DFH_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.332330+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608132+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0DFH/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0DFH/2.jpg",
@@ -1469,6 +1411,17 @@
           "Hexadecimal": "#E5D5BD",
           "UrlReconstructed": {
             "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0F24"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO 1"
+          },
+          "Code": "F0632",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/re-nylon-pouch/1NS369_R067_F0632"
           }
         },
         {
@@ -1561,7 +1514,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-pouch/1NS369_R067_F0GCM",
-      "gbpPrice": 590.0,
+      "gbpPrice": 610.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0GCM/1NS369_R067_F0GCM_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0GCM/1NS369_R067_F0GCM_SLR.jpg",
       "collections": [
@@ -1594,11 +1547,11 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
-          "10705EU|false|false",
-          "10810EU|false|false",
+          "10108EU|true|false",
           "10079EU|false|false",
           "10525EU|false|false",
-          "10108EU|false|false",
+          "10705EU|false|false",
+          "10810EU|false|false",
           "10094EU|false|false",
           "10098EU|false|false",
           "11064EU|false|false"
@@ -1630,7 +1583,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0GCM/1NS369_R067_F0GCM_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1NS/1NS369/R067F0GCM/1NS369_R067_F0GCM_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.332565+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608210+00:00",
       "localImages": [
         "/products/pr-pdp/1NS369_R067_F0GCM/1.jpg",
         "/products/pr-pdp/1NS369_R067_F0GCM/2.jpg",
@@ -1703,12 +1656,12 @@
           "10129EU|false|false",
           "10387EU|false|false",
           "10530EU|false|false",
-          "10527EU|false|false",
-          "10175EU|false|false",
           "10094EU|false|false",
-          "10179EU|false|false",
           "10098EU|false|false",
+          "10175EU|false|false",
           "10177EU|false|false",
+          "10179EU|false|false",
+          "10527EU|false|false",
           "11064EU|false|false"
         ],
         "breadcrumbs": {
@@ -1738,7 +1691,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA055/2DMIF0002/2NA055_2DMI_F0002_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA055/2DMIF0002/2NA055_2DMI_F0002_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.332950+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608288+00:00",
       "localImages": [
         "/products/pr-pdp/2NA055_2DMI_F0002/1.jpg",
         "/products/pr-pdp/2NA055_2DMI_F0002/2.jpg",
@@ -1800,6 +1753,7 @@
           "10129EU",
           "10175EU",
           "10177EU",
+          "10179EU",
           "10387EU",
           "10388EU",
           "10527EU",
@@ -1810,12 +1764,13 @@
           "10129EU|false|false",
           "10387EU|false|false",
           "10388EU|false|false",
-          "10527EU|false|false",
-          "10175EU|false|false",
           "10094EU|false|false",
           "10098EU|false|false",
+          "10175EU|false|false",
           "10177EU|false|false",
-          "11064EU|false|false"
+          "10527EU|false|false",
+          "11064EU|false|false",
+          "10179EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -1844,7 +1799,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA057/2DMIF0002/2NA057_2DMI_F0002_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA057/2DMIF0002/2NA057_2DMI_F0002_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.333135+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608459+00:00",
       "localImages": [
         "/products/pr-pdp/2NA057_2DMI_F0002/1.jpg",
         "/products/pr-pdp/2NA057_2DMI_F0002/2.jpg",
@@ -1916,11 +1871,11 @@
           "10129EU|false|false",
           "10387EU|false|false",
           "10530EU|false|false",
-          "10527EU|false|false",
-          "10175EU|false|false",
           "10094EU|false|false",
           "10098EU|false|false",
+          "10175EU|false|false",
           "10177EU|false|false",
+          "10527EU|false|false",
           "11064EU|false|false"
         ],
         "breadcrumbs": {
@@ -1950,7 +1905,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA059/2DMIF0002/2NA059_2DMI_F0002_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2NA/2NA059/2DMIF0002/2NA059_2DMI_F0002_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.333312+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608533+00:00",
       "localImages": [
         "/products/pr-pdp/2NA059_2DMI_F0002/1.jpg",
         "/products/pr-pdp/2NA059_2DMI_F0002/2.jpg",
@@ -1985,7 +1940,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-and-saffiano-leather-duffel-bag/2VC007_2DMH_F0002_V_XOO",
-      "gbpPrice": 2550.0,
+      "gbpPrice": 2600.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC007/2DMHF0002/2VC007_2DMH_F0002_V_XOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC007/2DMHF0002/2VC007_2DMH_F0002_V_XOO_SLR.jpg",
       "collections": [
@@ -2020,12 +1975,12 @@
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
+          "10094EU|false|false",
           "10099EU|false|false",
-          "10527EU|false|true",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10094EU|false|false"
+          "10525EU|false|false",
+          "10527EU|false|true"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -2057,7 +2012,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC007/2DMHF0002/2VC007_2DMH_F0002_V_XOO_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC007/2DMHF0002/2VC007_2DMH_F0002_V_XOO_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:39.501109+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608613+00:00",
       "localImages": [
         "/products/pr-pdp/2VC007_2DMH_F0002_V_XOO/1.jpg",
         "/products/pr-pdp/2VC007_2DMH_F0002_V_XOO/2.jpg",
@@ -2092,7 +2047,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/re-nylon-and-saffiano-leather-duffle-bag/2VC013_2DMH_F0002_V_XOO",
-      "gbpPrice": 2800.0,
+      "gbpPrice": 2900.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC013/2DMHF0002/2VC013_2DMH_F0002_V_XOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC013/2DMHF0002/2VC013_2DMH_F0002_V_XOO_MDL.jpg",
       "collections": [
@@ -2128,13 +2083,13 @@
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
+          "10094EU|false|false",
           "10099EU|false|false",
-          "10527EU|false|false",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10094EU|false|false",
-          "10179EU|false|false"
+          "10179EU|false|false",
+          "10525EU|false|false",
+          "10527EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -2169,7 +2124,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC013/2DMHF0002/2VC013_2DMH_F0002_V_XOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC013/2DMHF0002/2VC013_2DMH_F0002_V_XOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.334114+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608819+00:00",
       "localImages": [
         "/products/pr-pdp/2VC013_2DMH_F0002_V_XOO/1.jpg",
         "/products/pr-pdp/2VC013_2DMH_F0002_V_XOO/2.jpg",
@@ -2184,12 +2139,12 @@
       "localHover": "/products/pr-pdp/2VC013_2DMH_F0002_V_XOO/7.jpg"
     },
     {
-      "id": "2VC015_2DMG_F0002_V_MON",
-      "productCode": "2VC015_2DMG_F0002_V_MON",
-      "sku": "2VC015_2DMG_F0002_V_MON",
-      "parentProduct": "2VC015_2DMG_V_MON",
-      "officialNameEn": "Re-Nylon and Saffiano leather duffle bag",
-      "title": "Re-Nylon and Saffiano leather duffle bag",
+      "id": "2VC014_2DMH_F0002_V_XOO",
+      "productCode": "2VC014_2DMH_F0002_V_XOO",
+      "sku": "2VC014_2DMH_F0002_V_XOO",
+      "parentProduct": "2VC014_2DMH_V_XOO",
+      "officialNameEn": "Re-Nylon and Saffiano leather duffel bag",
+      "title": "Re-Nylon and Saffiano leather duffel bag",
       "color": "Black",
       "colorCode": "F0002",
       "colorHex": "#000000",
@@ -2202,14 +2157,14 @@
           "Code": "F0002",
           "Hexadecimal": "#000000",
           "UrlReconstructed": {
-            "en_GB": "/p/re-nylon-and-saffiano-leather-duffle-bag/2VC015_2DMG_F0002_V_MON"
+            "en_GB": "/p/re-nylon-and-saffiano-leather-duffel-bag/2VC014_2DMH_F0002_V_XOO"
           }
         }
       ],
-      "url": "https://www.prada.com/gb/en/p/re-nylon-and-saffiano-leather-duffle-bag/2VC015_2DMG_F0002_V_MON",
-      "gbpPrice": 1980.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_MDL.jpg",
+      "url": "https://www.prada.com/gb/en/p/re-nylon-and-saffiano-leather-duffel-bag/2VC014_2DMH_F0002_V_XOO",
+      "gbpPrice": 2450.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_MDL.jpg",
       "collections": [
         "pr-women-travel",
         "pr-women-travel-bags",
@@ -2221,10 +2176,10 @@
       "availability": "Green",
       "dimensions": {
         "height": "27 cm",
-        "width": "50 cm",
-        "length": "27 cm"
+        "width": "45 cm",
+        "length": "23 cm"
       },
-      "material": "Fabric",
+      "material": "Fabric/Leather",
       "kind": "womens-travel",
       "algolia": {
         "categories": [
@@ -2234,20 +2189,24 @@
           "10129EU",
           "10175EU",
           "10178EU",
+          "10179EU",
           "10525EU",
           "10527EU",
-          "10542EU"
+          "10542EU",
+          "10811EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
+          "10094EU|false|false",
           "10099EU|false|false",
-          "10527EU|false|false",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10094EU|false|false"
+          "10179EU|false|false",
+          "10525EU|false|false",
+          "10527EU|false|false",
+          "10811EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -2261,40 +2220,682 @@
           }
         }
       },
-      "description": "The new collection Prada combines traditional materials and technologically innovative recycled fibers, creating hybrid designs that blend old and new, luxury and simplicity, like this large duffle bag in a solid color made of Re-Nylon Gabardine fabric and Saffiano leather. Re-Nylon, a functional fabric and vehicle of experimentation, is a regenerated nylon yarn produced from recycled and purified plastic trash collected in the ocean, fishing nets, and textile fiber waste. It is combined in this bag with Prada's iconic Saffiano leather: calf leather of the highest quality defined by a crosshatch texture and wax finish.---The bag, with the metal triangle logo, has a detachable adjustable shoulder strap. For sustainable care to preserve the product's characteristics and reduce microfiber shedding, we recommend not washing the item too often. Let the product air out after every use and have it dry cleaned at a specialized ecological dry cleaners.",
+      "description": "This Re-Nylon duffel bag with fine Saffiano leather trim expresses contemporary elegance. Provided with a convenient detachable shoulder strap, the bag is decorated with the iconic metal triangle logo. For sustainable care to preserve the product's characteristics and reduce microfiber shedding, we recommend not washing the item too often. Let the product air out after every use and have it dry cleaned at a specialized ecological dry cleaners.",
       "details": [
-        "With straps and side-release buckles",
-        "Woven nylon tape handles",
-        "Detachable adjustable woven nylon tape shoulder strap",
-        "Enameled metal triangle logo on the front",
-        "Zipper closure",
-        "Two external zipper pockets",
-        "Small pocket on the back",
-        "Two internal zipper pockets",
-        "Re-Nylon ling"
+        "Leather handles",
+        "Detachable, adjustable woven nylon tape and leather shoulder strap",
+        "Enameled metal triangle logo on front",
+        "Zipper closure with lock",
+        "Removable leather name tag and keychain",
+        "Two inner zipper pockets",
+        "Re-Nylon logo-print lining"
       ],
       "materialsCare": [],
       "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLR.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLB.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_SLO.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_MDL.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC015/2DMGF0002/2VC015_2DMG_F0002_V_MON_MDLA.jpg"
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_SLO.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_MDL.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC014/2DMHF0002/2VC014_2DMH_F0002_V_XOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.334328+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.608918+00:00",
       "localImages": [
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/1.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/2.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/3.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/4.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/5.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/6.jpg",
-        "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/7.jpg"
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/1.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/2.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/3.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/4.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/5.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/6.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/7.jpg",
+        "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/8.jpg"
       ],
-      "localImage": "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/1.jpg",
-      "localHover": "/products/pr-pdp/2VC015_2DMG_F0002_V_MON/6.jpg"
+      "localImage": "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VC014_2DMH_F0002_V_XOO/7.jpg"
+    },
+    {
+      "id": "2VC018_9Z2_F0002_V_OOO",
+      "productCode": "2VC018_9Z2_F0002_V_OOO",
+      "sku": "2VC018_9Z2_F0002_V_OOO",
+      "parentProduct": "2VC018_9Z2_V_OOO",
+      "officialNameEn": "Saffiano Leather Travel Bag",
+      "title": "Saffiano Leather Travel Bag",
+      "color": "Black",
+      "colorCode": "F0002",
+      "colorHex": "#000000",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO"
+          },
+          "Code": "F0002",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0002_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "White",
+            "raw": "BIANCO N"
+          },
+          "Code": "F0PG7",
+          "Hexadecimal": "#FFFFFF",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0PG7_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Caramel",
+            "raw": "CARAMEL X N"
+          },
+          "Code": "F03OF",
+          "Hexadecimal": "#CE9860",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03OF_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Coffee",
+            "raw": "CAFFE' N"
+          },
+          "Code": "F03X0",
+          "Hexadecimal": "#51342D",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03X0_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Loden",
+            "raw": "LODEN N"
+          },
+          "Code": "F03QJ",
+          "Hexadecimal": "#36432C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03QJ_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Bamboo/Cork beige",
+            "raw": "FUMO N"
+          },
+          "Code": "F03SG",
+          "Hexadecimal": "#999A95",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03SG_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Burgundy",
+            "raw": "BORDEAUX N"
+          },
+          "Code": "F0LV7",
+          "Hexadecimal": "#71182C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0LV7_V_OOO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-travel-bag/2VC018_9Z2_F0002_V_OOO",
+      "gbpPrice": 3400.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_MDL.jpg",
+      "collections": [
+        "pr-women-travel",
+        "pr-women-travel-bags",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-travel-bags",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "27.5 cm",
+        "width": "50 cm",
+        "length": "25 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU",
+          "10099EU",
+          "10129EU",
+          "10175EU",
+          "10178EU"
+        ],
+        "categoriesEnriched": [
+          "10047EU|false|false",
+          "10129EU|false|false",
+          "10094EU|false|false",
+          "10099EU|false|false",
+          "10175EU|false|false",
+          "10178EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Mens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          },
+          "level_3": {
+            "en_GB": "Travel bags"
+          }
+        }
+      },
+      "description": "This elegant duffle bag in Saffiano leather with all-around zipper and nylon shoulder strap has rigorous design. The leather name tag and metal lock engraved with the lettering logo decorate this accessory.",
+      "details": [
+        "Leather handles",
+        "Detachable adjustable woven nylon shoulder strap",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure",
+        "Removable leather name tag",
+        "Interior with two zipped pockets",
+        "Prada logo nylon lining",
+        "Small metal feet"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_SLO.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_MDL.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0002/2VC018_9Z2_F0002_V_OOO_MDLA.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:53.609012+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/1.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/2.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/3.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/4.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/5.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/6.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/7.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VC018_9Z2_F0002_V_OOO/6.jpg"
+    },
+    {
+      "id": "2VC018_9Z2_F03SG_V_OOO",
+      "productCode": "2VC018_9Z2_F03SG_V_OOO",
+      "sku": "2VC018_9Z2_F03SG_V_OOO",
+      "parentProduct": "2VC018_9Z2_V_OOO",
+      "officialNameEn": "Saffiano Leather Travel Bag",
+      "title": "Saffiano Leather Travel Bag",
+      "color": "Bamboo/Cork beige",
+      "colorCode": "F03SG",
+      "colorHex": "#999A95",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Bamboo/Cork beige",
+            "raw": "FUMO N"
+          },
+          "Code": "F03SG",
+          "Hexadecimal": "#999A95",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03SG_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO"
+          },
+          "Code": "F0002",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0002_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "White",
+            "raw": "BIANCO N"
+          },
+          "Code": "F0PG7",
+          "Hexadecimal": "#FFFFFF",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0PG7_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Caramel",
+            "raw": "CARAMEL X N"
+          },
+          "Code": "F03OF",
+          "Hexadecimal": "#CE9860",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03OF_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Coffee",
+            "raw": "CAFFE' N"
+          },
+          "Code": "F03X0",
+          "Hexadecimal": "#51342D",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03X0_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Loden",
+            "raw": "LODEN N"
+          },
+          "Code": "F03QJ",
+          "Hexadecimal": "#36432C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03QJ_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Burgundy",
+            "raw": "BORDEAUX N"
+          },
+          "Code": "F0LV7",
+          "Hexadecimal": "#71182C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0LV7_V_OOO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-travel-bag/2VC018_9Z2_F03SG_V_OOO",
+      "gbpPrice": 3400.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLR.jpg",
+      "collections": [
+        "pr-women-travel",
+        "pr-women-travel-bags",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-travel-bags",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "27.5 cm",
+        "width": "50 cm",
+        "length": "25 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU",
+          "10129EU",
+          "10175EU",
+          "10178EU",
+          "10182EU"
+        ],
+        "categoriesEnriched": [
+          "10047EU|false|false",
+          "10129EU|false|false",
+          "10094EU|false|false",
+          "10175EU|false|false",
+          "10178EU|false|false",
+          "10182EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Mens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          },
+          "level_3": {
+            "en_GB": "Travel bags"
+          }
+        }
+      },
+      "description": "This elegant duffle bag in Saffiano leather with all-around zipper and nylon shoulder strap has rigorous design. The leather name tag and metal lock engraved with the lettering logo decorate this accessory.",
+      "details": [
+        "Leather handles",
+        "Detachable adjustable woven nylon shoulder strap",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure",
+        "Removable leather name tag",
+        "Interior with two zipped pockets",
+        "Prada logo nylon lining",
+        "Small metal feet"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F03SG/2VC018_9Z2_F03SG_V_OOO_SLO.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:54.219831+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/1.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/2.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/3.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/4.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/5.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/6.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VC018_9Z2_F03SG_V_OOO/2.jpg"
+    },
+    {
+      "id": "2VC018_9Z2_F0LV7_V_OOO",
+      "productCode": "2VC018_9Z2_F0LV7_V_OOO",
+      "sku": "2VC018_9Z2_F0LV7_V_OOO",
+      "parentProduct": "2VC018_9Z2_V_OOO",
+      "officialNameEn": "Saffiano Leather Travel Bag",
+      "title": "Saffiano Leather Travel Bag",
+      "color": "Burgundy",
+      "colorCode": "F0LV7",
+      "colorHex": "#71182C",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Burgundy",
+            "raw": "BORDEAUX N"
+          },
+          "Code": "F0LV7",
+          "Hexadecimal": "#71182C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0LV7_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO"
+          },
+          "Code": "F0002",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0002_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "White",
+            "raw": "BIANCO N"
+          },
+          "Code": "F0PG7",
+          "Hexadecimal": "#FFFFFF",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F0PG7_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Caramel",
+            "raw": "CARAMEL X N"
+          },
+          "Code": "F03OF",
+          "Hexadecimal": "#CE9860",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03OF_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Coffee",
+            "raw": "CAFFE' N"
+          },
+          "Code": "F03X0",
+          "Hexadecimal": "#51342D",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03X0_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Loden",
+            "raw": "LODEN N"
+          },
+          "Code": "F03QJ",
+          "Hexadecimal": "#36432C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03QJ_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Bamboo/Cork beige",
+            "raw": "FUMO N"
+          },
+          "Code": "F03SG",
+          "Hexadecimal": "#999A95",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC018_9Z2_F03SG_V_OOO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-travel-bag/2VC018_9Z2_F0LV7_V_OOO",
+      "gbpPrice": 3400.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLR.jpg",
+      "collections": [
+        "pr-women-travel",
+        "pr-women-travel-bags",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-travel-bags",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "27.5 cm",
+        "width": "50 cm",
+        "length": "25 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU"
+        ],
+        "categoriesEnriched": [
+          "10094EU|false|false",
+          "10047EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Womens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          }
+        }
+      },
+      "description": "This elegant duffle bag in Saffiano leather with all-around zipper and nylon shoulder strap has rigorous design. The leather name tag and metal lock engraved with the lettering logo decorate this accessory.",
+      "details": [
+        "Leather handles",
+        "Detachable adjustable woven nylon shoulder strap",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure",
+        "Removable leather name tag",
+        "Interior with two zipped pockets",
+        "Prada logo nylon lining",
+        "Small metal feet"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC018/9Z2F0LV7/2VC018_9Z2_F0LV7_V_OOO_SLO.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:55.355331+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/1.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/2.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/3.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/4.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/5.jpg",
+        "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/6.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VC018_9Z2_F0LV7_V_OOO/2.jpg"
+    },
+    {
+      "id": "2VC034_9Z2_F0002_V_OOO",
+      "productCode": "2VC034_9Z2_F0002_V_OOO",
+      "sku": "2VC034_9Z2_F0002_V_OOO",
+      "parentProduct": "2VC034_9Z2_V_OOO",
+      "officialNameEn": "Saffiano leather travel bag",
+      "title": "Saffiano leather travel bag",
+      "color": "Black",
+      "colorCode": "F0002",
+      "colorHex": "#000000",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Black",
+            "raw": "NERO"
+          },
+          "Code": "F0002",
+          "Hexadecimal": "#000000",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC034_9Z2_F0002_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Bright Blue",
+            "raw": "BLUETTE 2"
+          },
+          "Code": "F0PKZ",
+          "Hexadecimal": "#0E4573",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC034_9Z2_F0PKZ_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Bright Blue",
+            "raw": "BLUETTE N"
+          },
+          "Code": "F0KJ6",
+          "Hexadecimal": "#0E4573",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC034_9Z2_F0KJ6_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Amber",
+            "raw": "AMBRA N"
+          },
+          "Code": "F04GT",
+          "Hexadecimal": "#FF922E",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-travel-bag/2VC034_9Z2_F04GT_V_OOO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-travel-bag/2VC034_9Z2_F0002_V_OOO",
+      "gbpPrice": 3200.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_MDL.jpg",
+      "collections": [
+        "pr-women-travel",
+        "pr-women-travel-bags",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-travel-bags",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "24.5 cm",
+        "width": "45 cm",
+        "length": "23 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU",
+          "10099EU",
+          "10129EU",
+          "10175EU",
+          "10178EU"
+        ],
+        "categoriesEnriched": [
+          "10047EU|false|false",
+          "10129EU|false|false",
+          "10094EU|false|false",
+          "10099EU|false|false",
+          "10175EU|false|false",
+          "10178EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Mens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          },
+          "level_3": {
+            "en_GB": "Travel bags"
+          }
+        }
+      },
+      "description": "The elegant design of this travel bag is emphasized by the cross-hatch texture and waxed finish of iconic Saffiano leather. The accessory with sleek lines and a practical detachable shoulder strap is decorated with the distinctive signature touch of the enameled metal triangle logo.",
+      "details": [
+        "Leather handles",
+        "Detachable adjustable woven nylon tape shoulder strap",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure",
+        "Removable leather name tag",
+        "Interior with two zipper pockets",
+        "Logo-print nylon lining",
+        "Metal purse feet"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_SLO.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_MDL.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F0002/2VC034_9Z2_F0002_V_OOO_MDLA.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:54.010277+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/1.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/2.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/3.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/4.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/5.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/6.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/7.jpg",
+        "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/8.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VC034_9Z2_F0002_V_OOO/7.jpg"
     },
     {
       "id": "2VC034_9Z2_F04GT_V_OOO",
@@ -2353,7 +2954,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/saffiano-leather-travel-bag/2VC034_9Z2_F04GT_V_OOO",
-      "gbpPrice": 3150.0,
+      "gbpPrice": 3200.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F04GT/2VC034_9Z2_F04GT_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F04GT/2VC034_9Z2_F04GT_V_OOO_MDL.jpg",
       "collections": [
@@ -2412,7 +3013,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F04GT/2VC034_9Z2_F04GT_V_OOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC034/9Z2F04GT/2VC034_9Z2_F04GT_V_OOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.334820+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.609602+00:00",
       "localImages": [
         "/products/pr-pdp/2VC034_9Z2_F04GT_V_OOO/1.jpg",
         "/products/pr-pdp/2VC034_9Z2_F04GT_V_OOO/2.jpg",
@@ -2450,7 +3051,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/leather-duffel-bag/2VC055_2HIK_F0002_V_OOO",
-      "gbpPrice": 3850.0,
+      "gbpPrice": 3950.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC055/2HIKF0002/2VC055_2HIK_F0002_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC055/2HIKF0002/2VC055_2HIK_F0002_V_OOO_MDL.jpg",
       "collections": [
@@ -2476,7 +3077,6 @@
           "10175EU",
           "10178EU",
           "10182EU",
-          "10301EU",
           "10882EU",
           "11042EU",
           "11045EU"
@@ -2487,7 +3087,6 @@
           "10094EU|false|false",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10301EU|false|false",
           "10882EU|true|false",
           "11042EU|false|false",
           "11045EU|false|false"
@@ -2526,7 +3125,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC055/2HIKF0002/2VC055_2HIK_F0002_V_OOO_MDLA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC055/2HIKF0002/2VC055_2HIK_F0002_V_OOO_MDLB.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.335093+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.609728+00:00",
       "localImages": [
         "/products/pr-pdp/2VC055_2HIK_F0002_V_OOO/1.jpg",
         "/products/pr-pdp/2VC055_2HIK_F0002_V_OOO/2.jpg",
@@ -2634,7 +3233,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC057/2DW3F0002/2VC057_2DW3_F0002_V_OOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC057/2DW3F0002/2VC057_2DW3_F0002_V_OOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.335357+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.609833+00:00",
       "localImages": [
         "/products/pr-pdp/2VC057_2DW3_F0002_V_OOO/1.jpg",
         "/products/pr-pdp/2VC057_2DW3_F0002_V_OOO/2.jpg",
@@ -2672,7 +3271,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/nappa-leather-duffel-bag/2VC058_2C75_F0003_V_OOO",
-      "gbpPrice": 3950.0,
+      "gbpPrice": 4050.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC058/2C75F0003/2VC058_2C75_F0003_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC058/2C75F0003/2VC058_2C75_F0003_V_OOO_SLR.jpg",
       "collections": [
@@ -2742,7 +3341,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC058/2C75F0003/2VC058_2C75_F0003_V_OOO_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC058/2C75F0003/2VC058_2C75_F0003_V_OOO_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.336183+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.609918+00:00",
       "localImages": [
         "/products/pr-pdp/2VC058_2C75_F0003_V_OOO/1.jpg",
         "/products/pr-pdp/2VC058_2C75_F0003_V_OOO/2.jpg",
@@ -2826,13 +3425,13 @@
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
+          "10094EU|false|false",
           "10099EU|false|false",
-          "10527EU|false|false",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10094EU|false|false",
           "10179EU|false|false",
+          "10525EU|false|false",
+          "10527EU|false|false",
           "10811EU|false|false"
         ],
         "breadcrumbs": {
@@ -2866,7 +3465,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC796/2DMHF0002/2VC796_2DMH_F0002_V_OOO_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VC/2VC796/2DMHF0002/2VC796_2DMH_F0002_V_OOO_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.335721+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.609997+00:00",
       "localImages": [
         "/products/pr-pdp/2VC796_2DMH_F0002_V_OOO/1.jpg",
         "/products/pr-pdp/2VC796_2DMH_F0002_V_OOO/2.jpg",
@@ -2937,12 +3536,12 @@
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
-          "10097EU|false|false",
-          "10527EU|false|false",
-          "10175EU|false|false",
           "10094EU|false|false",
-          "10176EU|false|false"
+          "10097EU|false|false",
+          "10175EU|false|false",
+          "10176EU|false|false",
+          "10525EU|false|false",
+          "10527EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -2981,7 +3580,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/2DMHF0002/2VQ005_2DMH_F0002_V_OOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/2DMHF0002/2VQ005_2DMH_F0002_V_OOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.335977+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.610094+00:00",
       "localImages": [
         "/products/pr-pdp/2VQ005_2DMH_F0002_V_OOO/1.jpg",
         "/products/pr-pdp/2VQ005_2DMH_F0002_V_OOO/2.jpg",
@@ -3041,7 +3640,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/saffiano-leather-trolley/2VQ005_9Z2_F03SG_V_OOO",
-      "gbpPrice": 3950.0,
+      "gbpPrice": 4050.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03SG/2VQ005_9Z2_F03SG_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03SG/2VQ005_9Z2_F03SG_V_OOO_MDL.jpg",
       "collections": [
@@ -3106,7 +3705,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03SG/2VQ005_9Z2_F03SG_V_OOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03SG/2VQ005_9Z2_F03SG_V_OOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.337028+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.610202+00:00",
       "localImages": [
         "/products/pr-pdp/2VQ005_9Z2_F03SG_V_OOO/1.jpg",
         "/products/pr-pdp/2VQ005_9Z2_F03SG_V_OOO/2.jpg",
@@ -3119,6 +3718,237 @@
       ],
       "localImage": "/products/pr-pdp/2VQ005_9Z2_F03SG_V_OOO/1.jpg",
       "localHover": "/products/pr-pdp/2VQ005_9Z2_F03SG_V_OOO/7.jpg"
+    },
+    {
+      "id": "2VQ005_9Z2_F03X0_V_OOO",
+      "productCode": "2VQ005_9Z2_F03X0_V_OOO",
+      "sku": "2VQ005_9Z2_F03X0_V_OOO",
+      "parentProduct": "2VQ005_9Z2_V_OOO",
+      "officialNameEn": "Saffiano leather trolley",
+      "title": "Saffiano leather trolley",
+      "color": "Coffee",
+      "colorCode": "F03X0",
+      "colorHex": "#51342D",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Coffee",
+            "raw": "CAFFE' N"
+          },
+          "Code": "F03X0",
+          "Hexadecimal": "#51342D",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-trolley/2VQ005_9Z2_F03X0_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Bamboo/Cork beige",
+            "raw": "FUMO N"
+          },
+          "Code": "F03SG",
+          "Hexadecimal": "#999A95",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-trolley/2VQ005_9Z2_F03SG_V_OOO"
+          }
+        },
+        {
+          "Label": {
+            "en_GB": "Burgundy",
+            "raw": "BORDEAUX N"
+          },
+          "Code": "F0LV7",
+          "Hexadecimal": "#71182C",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-trolley/2VQ005_9Z2_F0LV7_V_OOO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-trolley/2VQ005_9Z2_F03X0_V_OOO",
+      "gbpPrice": 4050.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLR.jpg",
+      "collections": [
+        "pr-women-luggage-carry-on",
+        "pr-women-travel",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-luggage-carry-on",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "56 cm",
+        "width": "36 cm",
+        "length": "22 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU",
+          "10097EU",
+          "10129EU",
+          "10175EU",
+          "10176EU"
+        ],
+        "categoriesEnriched": [
+          "10047EU|false|false",
+          "10129EU|false|false",
+          "10094EU|false|false",
+          "10097EU|false|false",
+          "10175EU|false|false",
+          "10176EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Mens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          },
+          "level_3": {
+            "en_GB": "Luggage and carry on"
+          }
+        }
+      },
+      "description": "This trolley with an elegant, functional design is made of Saffiano leather, an iconic Prada material that enhances the design with its unmistakable crosshatch pattern with waxed finish.",
+      "details": [
+        "Leather handles",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure with TSA combination lock",
+        "Removable leather name tag",
+        "Telescopic handle on the back",
+        "Internal zipper compartment and compartment with elasticized straps",
+        "Logo-print Re-Nylon lining",
+        "Capacity: 33.5 L",
+        "Four wheels"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F03X0/2VQ005_9Z2_F03X0_V_OOO_SLO.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:53.610284+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/1.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/2.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/3.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/4.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/5.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/6.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/1.jpg",
+      "localHover": "/products/pr-pdp/2VQ005_9Z2_F03X0_V_OOO/2.jpg"
+    },
+    {
+      "id": "2VQ005_9Z2_F04GT_V_OCO",
+      "productCode": "2VQ005_9Z2_F04GT_V_OCO",
+      "sku": "2VQ005_9Z2_F04GT_V_OCO",
+      "parentProduct": "2VQ005_9Z2_V_OCO",
+      "officialNameEn": "Saffiano leather trolley",
+      "title": "Saffiano leather trolley",
+      "color": "Amber",
+      "colorCode": "F04GT",
+      "colorHex": "#FF922E",
+      "otherColors": [
+        {
+          "Label": {
+            "en_GB": "Amber",
+            "raw": "AMBRA N"
+          },
+          "Code": "F04GT",
+          "Hexadecimal": "#FF922E",
+          "UrlReconstructed": {
+            "en_GB": "/p/saffiano-leather-trolley/2VQ005_9Z2_F04GT_V_OCO"
+          }
+        }
+      ],
+      "url": "https://www.prada.com/gb/en/p/saffiano-leather-trolley/2VQ005_9Z2_F04GT_V_OCO",
+      "gbpPrice": 4050.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLF.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_MDL.jpg",
+      "collections": [
+        "pr-women-luggage-carry-on",
+        "pr-women-travel",
+        "prada",
+        "prada-bags"
+      ],
+      "leaf": "pr-women-luggage-carry-on",
+      "inStock": true,
+      "availability": "Green",
+      "dimensions": {
+        "height": "56 cm",
+        "width": "36 cm",
+        "length": "22 cm"
+      },
+      "material": "Leather",
+      "kind": "womens-travel",
+      "algolia": {
+        "categories": [
+          "10047EU",
+          "10094EU",
+          "10097EU"
+        ],
+        "categoriesEnriched": [
+          "10094EU|false|false",
+          "10047EU|false|false",
+          "10097EU|false|false"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Womens"
+          },
+          "level_2": {
+            "en_GB": "Travel"
+          },
+          "level_3": {
+            "en_GB": "Luggage and carry on"
+          }
+        }
+      },
+      "description": "This trolley with an elegant, functional design is made of Saffiano leather, an iconic Prada material that enhances the design with its unmistakable crosshatch pattern with waxed finish.",
+      "details": [
+        "Leather handles",
+        "Enameled metal triangle logo on the front",
+        "Zipper closure with TSA combination lock",
+        "Removable leather name tag",
+        "Telescopic handle",
+        "Internal zipper compartment and compartment with elasticized straps",
+        "Logo-print Re-Nylon lining",
+        "Four wheels",
+        "Cabin size",
+        "Weight: 4.1 kg"
+      ],
+      "materialsCare": [],
+      "images": [
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLF.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLR.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLB.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLD.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLDA.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_SLO.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_MDL.jpg",
+        "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F04GT/2VQ005_9Z2_F04GT_V_OCO_MDLA.jpg"
+      ],
+      "scrapedAt": "2026-12-27T06:39:53.921620+00:00",
+      "localImages": [
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/1.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/2.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/3.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/4.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/5.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/6.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/7.jpg",
+        "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/8.jpg"
+      ],
+      "localImage": "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/1.jpg",
+      "localHover": "/products/pr-pdp/2VQ005_9Z2_F04GT_V_OCO/7.jpg"
     },
     {
       "id": "2VQ005_9Z2_F0LV7_V_OOO",
@@ -3166,7 +3996,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/saffiano-leather-trolley/2VQ005_9Z2_F0LV7_V_OOO",
-      "gbpPrice": 3950.0,
+      "gbpPrice": 4050.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F0LV7/2VQ005_9Z2_F0LV7_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F0LV7/2VQ005_9Z2_F0LV7_V_OOO_MDL.jpg",
       "collections": [
@@ -3231,7 +4061,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F0LV7/2VQ005_9Z2_F0LV7_V_OOO_MDL.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ005/9Z2F0LV7/2VQ005_9Z2_F0LV7_V_OOO_MDLA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.336403+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.610841+00:00",
       "localImages": [
         "/products/pr-pdp/2VQ005_9Z2_F0LV7_V_OOO/1.jpg",
         "/products/pr-pdp/2VQ005_9Z2_F0LV7_V_OOO/2.jpg",
@@ -3269,7 +4099,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/polycarbonate-trolley/2VQ006_2C0N_F0002_V_OCO",
-      "gbpPrice": 2650.0,
+      "gbpPrice": 2700.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ006/2C0NF0002/2VQ006_2C0N_F0002_V_OCO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ006/2C0NF0002/2VQ006_2C0N_F0002_V_OCO_SLR.jpg",
       "collections": [
@@ -3340,7 +4170,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ006/2C0NF0002/2VQ006_2C0N_F0002_V_OCO_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VQ/2VQ006/2C0NF0002/2VQ006_2C0N_F0002_V_OCO_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.336585+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.611244+00:00",
       "localImages": [
         "/products/pr-pdp/2VQ006_2C0N_F0002_V_OCO/1.jpg",
         "/products/pr-pdp/2VQ006_2C0N_F0002_V_OCO/2.jpg",
@@ -3376,7 +4206,7 @@
         }
       ],
       "url": "https://www.prada.com/gb/en/p/small-re-nylon-and-saffiano-leather-suitcase/2VV41B_2DMH_F0002_V_OOO",
-      "gbpPrice": 4050.0,
+      "gbpPrice": 4150.0,
       "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2VV/2VV41B/2DMHF0002/2VV41B_2DMH_F0002_V_OOO_SLF.jpg",
       "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2VV/2VV41B/2DMHF0002/2VV41B_2DMH_F0002_V_OOO_SLR.jpg",
       "collections": [
@@ -3411,12 +4241,12 @@
           "10047EU|false|false",
           "10129EU|false|false",
           "10542EU|false|false",
-          "10525EU|false|false",
+          "10094EU|false|false",
           "10099EU|false|false",
-          "10527EU|false|false",
           "10175EU|false|false",
           "10178EU|false|false",
-          "10094EU|false|false"
+          "10525EU|false|false",
+          "10527EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -3449,7 +4279,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2VV/2VV41B/2DMHF0002/2VV41B_2DMH_F0002_V_OOO_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2VV/2VV41B/2DMHF0002/2VV41B_2DMH_F0002_V_OOO_SLO.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:03:37.337898+00:00",
+      "scrapedAt": "2026-12-27T06:39:53.612676+00:00",
       "localImages": [
         "/products/pr-pdp/2VV41B_2DMH_F0002_V_OOO/1.jpg",
         "/products/pr-pdp/2VV41B_2DMH_F0002_V_OOO/2.jpg",

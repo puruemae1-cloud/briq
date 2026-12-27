@@ -1,33 +1,33 @@
 {
-  "scrapedAt": "2026-10-09T13:04:43.660016+00:00",
+  "scrapedAt": "2026-12-27T06:42:28.840341+00:00",
   "source": "https://www.prada.com/gb/en/perfumes-and-beauty/fragrances/c/10566EU",
   "collections": {
     "pr-fragrances": {
       "label": "Fragrances",
       "categoryCode": "10566EU",
-      "count": 74,
+      "count": 65,
       "url": "https://www.prada.com/gb/en/perfumes-and-beauty/fragrances/c/10566EU"
     },
     "pr-fragrances-women": {
       "label": "Women's fragrances",
       "categoryCode": "10573EU",
       "url": "https://www.prada.com/gb/en/perfumes-and-beauty/fragrances/womens-fragrances/c/10573EU",
-      "count": 41
+      "count": 39
     },
     "pr-fragrances-men": {
       "label": "Men's fragrances",
       "categoryCode": "10574EU",
       "url": "https://www.prada.com/gb/en/perfumes-and-beauty/fragrances/mens-fragrances/c/10574EU",
-      "count": 47
+      "count": 38
     },
     "pr-fragrances-exclusive": {
       "label": "Exclusive collections",
       "categoryCode": "10707EU",
       "url": "https://www.prada.com/gb/en/perfumes-and-beauty/fragrances/exclusive-collections/c/10707EU",
-      "count": 28
+      "count": 26
     }
   },
-  "count": 74,
+  "count": 65,
   "products": [
     {
       "id": "1A1041_2HCQ_F0Z99_P_ML100",
@@ -85,7 +85,6 @@
           "10129EU",
           "10159EU",
           "10179EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -96,11 +95,10 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
           "10179EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
@@ -132,7 +130,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1041/2HCQF0Z99/1A1041_2HCQ_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1041/2HCQF0Z99/1A1041_2HCQ_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.534590+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.738544+00:00",
       "localImages": [
         "/products/pr-pdp/1A1041_2HCQ_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1041_2HCQ_F0Z99_P_ML100/2.jpg",
@@ -198,7 +196,6 @@
           "10159EU",
           "10179EU",
           "10182EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -210,12 +207,11 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
           "10179EU|false|false",
           "10182EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -248,7 +244,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1042/2HCPF0Z99/1A1042_2HCP_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1042/2HCPF0Z99/1A1042_2HCP_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.535246+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.738732+00:00",
       "localImages": [
         "/products/pr-pdp/1A1042_2HCP_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1042_2HCP_F0Z99_P_ML100/2.jpg",
@@ -313,7 +309,6 @@
           "10129EU",
           "10159EU",
           "10182EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -325,11 +320,10 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|true",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
           "10182EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -362,7 +356,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1043/2HCJF0Z99/1A1043_2HCJ_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1043/2HCJF0Z99/1A1043_2HCJ_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.535033+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.738926+00:00",
       "localImages": [
         "/products/pr-pdp/1A1043_2HCJ_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1043_2HCJ_F0Z99_P_ML100/2.jpg",
@@ -420,7 +414,6 @@
           "10108EU",
           "10129EU",
           "10159EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -431,10 +424,9 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -466,7 +458,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1044/2HCIF0Z99/1A1044_2HCI_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1044/2HCIF0Z99/1A1044_2HCI_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.535574+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739025+00:00",
       "localImages": [
         "/products/pr-pdp/1A1044_2HCI_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1044_2HCI_F0Z99_P_ML100/2.jpg",
@@ -525,7 +517,6 @@
           "10129EU",
           "10159EU",
           "10179EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -536,11 +527,10 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10179EU|false|true",
-          "10520EU|false|false",
+          "10179EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|false|true",
@@ -572,7 +562,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1046/2HCNF0Z99/1A1046_2HCN_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1046/2HCNF0Z99/1A1046_2HCN_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.535811+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739090+00:00",
       "localImages": [
         "/products/pr-pdp/1A1046_2HCN_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1046_2HCN_F0Z99_P_ML100/2.jpg",
@@ -637,7 +627,6 @@
           "10159EU",
           "10179EU",
           "10351EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -650,9 +639,8 @@
           "10081EU|false|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10179EU|false|true",
+          "10179EU|true|false",
           "10351EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -685,7 +673,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1048/2HCMF0Z99/1A1048_2HCM_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1048/2HCMF0Z99/1A1048_2HCM_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.535991+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739469+00:00",
       "localImages": [
         "/products/pr-pdp/1A1048_2HCM_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1048_2HCM_F0Z99_P_ML100/2.jpg",
@@ -730,15 +718,9 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-exclusive",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
@@ -750,7 +732,6 @@
           "10129EU",
           "10159EU",
           "10179EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -761,11 +742,10 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
           "10179EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
@@ -797,7 +777,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1050/2HDXF0Z99/1A1050_2HDX_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1050/2HDXF0Z99/1A1050_2HDX_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.536311+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739318+00:00",
       "localImages": [
         "/products/pr-pdp/1A1050_2HDX_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1050_2HDX_F0Z99_P_ML100/2.jpg",
@@ -861,7 +841,6 @@
           "10129EU",
           "10159EU",
           "10179EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -874,8 +853,7 @@
           "10081EU|false|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10179EU|false|true",
-          "10520EU|false|false",
+          "10179EU|true|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -907,7 +885,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1051/2HDWF0Z99/1A1051_2HDW_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1051/2HDWF0Z99/1A1051_2HDW_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.536457+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739403+00:00",
       "localImages": [
         "/products/pr-pdp/1A1051_2HDW_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1051_2HDW_F0Z99_P_ML100/2.jpg",
@@ -972,7 +950,6 @@
           "10159EU",
           "10179EU",
           "10351EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -987,7 +964,6 @@
           "10159EU|false|false",
           "10179EU|true|false",
           "10351EU|true|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -1019,7 +995,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1052/2HEAF0Z99/1A1052_2HEA_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1052/2HEAF0Z99/1A1052_2HEA_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.536647+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739934+00:00",
       "localImages": [
         "/products/pr-pdp/1A1052_2HEA_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1052_2HEA_F0Z99_P_ML100/2.jpg",
@@ -1086,7 +1062,6 @@
           "10179EU",
           "10182EU",
           "10388EU",
-          "10520EU",
           "10530EU",
           "10562EU",
           "10566EU",
@@ -1101,10 +1076,9 @@
           "10108EU|false|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10179EU|false|true",
+          "10179EU|true|false",
           "10182EU|true|false",
           "10388EU|false|false",
-          "10520EU|false|false",
           "10530EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -1137,7 +1111,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1053/2HEDF0Z99/1A1053_2HED_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1053/2HEDF0Z99/1A1053_2HED_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.537074+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739682+00:00",
       "localImages": [
         "/products/pr-pdp/1A1053_2HED_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1053_2HED_F0Z99_P_ML100/2.jpg",
@@ -1202,7 +1176,6 @@
           "10129EU",
           "10159EU",
           "10182EU",
-          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU",
@@ -1212,11 +1185,10 @@
         "categoriesEnriched": [
           "10047EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
           "10159EU|false|false",
           "10182EU|false|false",
-          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false",
@@ -1247,7 +1219,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1054/2HEEF0Z99/1A1054_2HEE_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1054/2HEEF0Z99/1A1054_2HEE_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.537240+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739746+00:00",
       "localImages": [
         "/products/pr-pdp/1A1054_2HEE_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1054_2HEE_F0Z99_P_ML100/2.jpg",
@@ -1317,6 +1289,11 @@
           "10707EU"
         ],
         "categoriesEnriched": [
+          "10047EU|false|false",
+          "10081EU|false|false",
+          "10129EU|false|false",
+          "10159EU|false|false",
+          "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false",
           "10574EU|false|false",
@@ -1346,7 +1323,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1055/B007F0Z99/1A1055_B007_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1055/B007F0Z99/1A1055_B007_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.537448+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.739807+00:00",
       "localImages": [
         "/products/pr-pdp/1A1055_B007_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1055_B007_F0Z99_P_ML100/2.jpg",
@@ -1404,27 +1381,41 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10129EU",
+          "10156EU",
+          "10159EU",
+          "10179EU",
+          "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10129EU|false|false",
+          "10156EU|false|false",
+          "10159EU|false|false",
+          "10179EU|false|false",
+          "10182EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10707EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
-            "en_GB": "Womens"
+            "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
-            "en_GB": "Exclusive collections"
+            "en_GB": "Fragrances"
           }
         }
       },
@@ -1441,7 +1432,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1318/B00CF0Z99/1A1318_B00C_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1318/B00CF0Z99/1A1318_B00C_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.537751+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740123+00:00",
       "localImages": [
         "/products/pr-pdp/1A1318_B00C_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1318_B00C_F0Z99_P_ML100/2.jpg",
@@ -1502,9 +1493,11 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10351EU",
@@ -1516,9 +1509,11 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10108EU|false|false",
           "10129EU|false|false",
+          "10156EU|false|false",
           "10159EU|false|false",
           "10179EU|false|false",
           "10351EU|false|false",
@@ -1533,7 +1528,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -1552,7 +1547,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1319/2HCEF0Z99/1A1319_2HCE_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1319/2HCEF0Z99/1A1319_2HCE_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.537925+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740005+00:00",
       "localImages": [
         "/products/pr-pdp/1A1319_2HCE_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1319_2HCE_F0Z99_P_ML100/2.jpg",
@@ -1611,9 +1606,12 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
@@ -1625,14 +1623,17 @@
           "10159EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
-          "10081EU|false|false"
+          "10081EU|false|false",
+          "10079EU|false|false",
+          "10156EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -1652,7 +1653,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1320/B00DF0Z99/1A1320_B00D_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1320/B00DF0Z99/1A1320_B00D_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.539044+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740528+00:00",
       "localImages": [
         "/products/pr-pdp/1A1320_B00D_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1320_B00D_F0Z99_P_ML100/2.jpg",
@@ -1711,18 +1712,24 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10129EU|false|false",
+          "10156EU|false|false",
           "10159EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10707EU|false|false"
@@ -1732,7 +1739,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -1752,7 +1759,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1321/B00EF0Z99/1A1321_B00E_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1321/B00EF0Z99/1A1321_B00E_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.538752+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740619+00:00",
       "localImages": [
         "/products/pr-pdp/1A1321_B00E_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1321_B00E_F0Z99_P_ML100/2.jpg",
@@ -1806,7 +1813,13 @@
       "kind": "fragrances",
       "algolia": {
         "categories": [
+          "10047EU",
+          "10079EU",
+          "10081EU",
           "10108EU",
+          "10129EU",
+          "10156EU",
+          "10159EU",
           "10179EU",
           "10351EU",
           "10562EU",
@@ -1816,7 +1829,13 @@
           "10707EU"
         ],
         "categoriesEnriched": [
+          "10047EU|false|false",
+          "10079EU|false|false",
+          "10081EU|false|false",
           "10108EU|true|false",
+          "10129EU|false|false",
+          "10156EU|false|false",
+          "10159EU|false|false",
           "10179EU|false|false",
           "10351EU|false|false",
           "10562EU|false|false",
@@ -1827,10 +1846,10 @@
         ],
         "breadcrumbs": {
           "level_1": {
-            "en_GB": "Perfumes and Beauty"
+            "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -1850,7 +1869,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1322/2HDAF0Z99/1A1322_2HDA_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1322/2HDAF0Z99/1A1322_2HDA_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.539226+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740694+00:00",
       "localImages": [
         "/products/pr-pdp/1A1322_2HDA_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1322_2HDA_F0Z99_P_ML100/2.jpg",
@@ -1859,117 +1878,6 @@
       ],
       "localImage": "/products/pr-pdp/1A1322_2HDA_F0Z99_P_ML100/1.jpg",
       "localHover": "/products/pr-pdp/1A1322_2HDA_F0Z99_P_ML100/2.jpg"
-    },
-    {
-      "id": "1A1323_2HDK_F0Z99_P_ML100",
-      "productCode": "1A1323_2HDK_F0Z99_P_ML100",
-      "sku": "1A1323_2HDK_F0Z99_P_ML100",
-      "parentProduct": "1A1323_2HDK_P_ML100",
-      "officialNameEn": "Olfactories - Un Chant d'Amour EDP 100 ml",
-      "title": "Olfactories - Un Chant d'Amour EDP 100 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/olfactories-un-chant-damour-edp-100-ml/1A1323_2HDK_F0Z99_P_ML100"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/olfactories-un-chant-damour-edp-100-ml/1A1323_2HDK_F0Z99_P_ML100",
-      "gbpPrice": 280.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-exclusive",
-        "pr-fragrances-men",
-        "pr-fragrances-women",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-exclusive",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10047EU",
-          "10081EU",
-          "10108EU",
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10351EU",
-          "10562EU",
-          "10566EU",
-          "10573EU",
-          "10574EU",
-          "10707EU"
-        ],
-        "categoriesEnriched": [
-          "10047EU|false|false",
-          "10081EU|false|false",
-          "10108EU|false|false",
-          "10129EU|false|false",
-          "10159EU|false|false",
-          "10179EU|false|false",
-          "10351EU|false|false",
-          "10562EU|false|false",
-          "10566EU|true|false",
-          "10573EU|false|false",
-          "10574EU|false|false",
-          "10707EU|false|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Women's fragrances"
-          }
-        }
-      },
-      "description": "Un Chant d'Amour is the fragrance of the human essence, seductive, intimate and carnal. Neroli combines with a touch of seducing orange blossom and powdery and sensual Musks.",
-      "details": [
-        "Notes: Neroli, Orange Blossom, Musk",
-        "100 ml"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLDA.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1323/2HDKF0Z99/1A1323_2HDK_F0Z99_P_ML100_SLP.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.539386+00:00",
-      "localImages": [
-        "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/1.jpg",
-        "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/2.jpg",
-        "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/3.jpg",
-        "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/4.jpg"
-      ],
-      "localImage": "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/1.jpg",
-      "localHover": "/products/pr-pdp/1A1323_2HDK_F0Z99_P_ML100/2.jpg"
     },
     {
       "id": "1A1324_2HDC_F0Z99_P_ML100",
@@ -2007,23 +1915,19 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-exclusive",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10129EU",
+          "10156EU",
           "10159EU",
           "10351EU",
           "10562EU",
@@ -2034,9 +1938,11 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10129EU|false|false",
-          "10159EU|false|false",
+          "10156EU|false|false",
+          "10159EU|true|false",
           "10351EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -2049,7 +1955,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2069,7 +1975,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1324/2HDCF0Z99/1A1324_2HDC_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1324/2HDCF0Z99/1A1324_2HDC_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544031+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740771+00:00",
       "localImages": [
         "/products/pr-pdp/1A1324_2HDC_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1324_2HDC_F0Z99_P_ML100/2.jpg",
@@ -2130,8 +2036,10 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10129EU",
+          "10156EU",
           "10159EU",
           "10351EU",
           "10562EU",
@@ -2142,9 +2050,11 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10129EU|false|false",
-          "10159EU|false|false",
+          "10156EU|false|false",
+          "10159EU|true|false",
           "10351EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -2157,7 +2067,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2177,7 +2087,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1325/2HDHF0Z99/1A1325_2HDH_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1325/2HDHF0Z99/1A1325_2HDH_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.539609+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740841+00:00",
       "localImages": [
         "/products/pr-pdp/1A1325_2HDH_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1325_2HDH_F0Z99_P_ML100/2.jpg",
@@ -2223,24 +2133,20 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-exclusive",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10562EU",
@@ -2251,10 +2157,12 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
-          "10159EU|false|false",
+          "10156EU|false|false",
+          "10159EU|true|false",
           "10179EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -2267,7 +2175,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2285,7 +2193,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1326/2HCDF0Z99/1A1326_2HCD_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1326/2HCDF0Z99/1A1326_2HCD_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.539763+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740915+00:00",
       "localImages": [
         "/products/pr-pdp/1A1326_2HCD_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1326_2HCD_F0Z99_P_ML100/2.jpg",
@@ -2346,9 +2254,11 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10562EU",
@@ -2359,10 +2269,12 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10129EU|false|false",
-          "10159EU|false|false",
+          "10156EU|false|false",
+          "10159EU|true|false",
           "10179EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
@@ -2375,7 +2287,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2393,7 +2305,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1327/2HDIF0Z99/1A1327_2HDI_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1327/2HDIF0Z99/1A1327_2HDI_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.539932+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.740983+00:00",
       "localImages": [
         "/products/pr-pdp/1A1327_2HDI_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1327_2HDI_F0Z99_P_ML100/2.jpg",
@@ -2452,18 +2364,30 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10179EU",
+          "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10108EU|false|false",
           "10129EU|false|false",
+          "10156EU|false|false",
           "10159EU|false|false",
+          "10179EU|false|false",
+          "10182EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10707EU|false|false"
@@ -2473,7 +2397,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -2493,7 +2417,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1329/B00FF0Z99/1A1329_B00F_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1329/B00FF0Z99/1A1329_B00F_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540080+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741057+00:00",
       "localImages": [
         "/products/pr-pdp/1A1329_B00F_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1329_B00F_F0Z99_P_ML100/2.jpg",
@@ -2552,18 +2476,26 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10108EU|false|false",
           "10129EU|false|false",
+          "10156EU|false|false",
           "10159EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10707EU|false|false"
@@ -2573,7 +2505,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -2593,7 +2525,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1335/B00GF0Z99/1A1335_B00G_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1335/B00GF0Z99/1A1335_B00G_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540228+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741141+00:00",
       "localImages": [
         "/products/pr-pdp/1A1335_B00G_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1335_B00G_F0Z99_P_ML100/2.jpg",
@@ -2652,9 +2584,15 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10179EU",
+          "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
@@ -2666,14 +2604,20 @@
           "10159EU|false|false",
           "10562EU|false|false",
           "10566EU|true|false",
-          "10081EU|false|false"
+          "10081EU|false|false",
+          "10108EU|false|false",
+          "10079EU|false|false",
+          "10156EU|false|false",
+          "10520EU|false|false",
+          "10179EU|false|false",
+          "10182EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -2693,7 +2637,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1336/B00HF0Z99/1A1336_B00H_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1336/B00HF0Z99/1A1336_B00H_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540367+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741219+00:00",
       "localImages": [
         "/products/pr-pdp/1A1336_B00H_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1336_B00H_F0Z99_P_ML100/2.jpg",
@@ -2752,18 +2696,30 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10108EU",
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10179EU",
+          "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10707EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10108EU|false|false",
           "10129EU|false|false",
+          "10156EU|false|false",
           "10159EU|false|false",
+          "10179EU|false|false",
+          "10182EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10707EU|false|false"
@@ -2773,7 +2729,7 @@
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -2793,7 +2749,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1337/B00IF0Z99/1A1337_B00I_F0Z99_P_ML100_SLDA.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1337/B00IF0Z99/1A1337_B00I_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540505+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741288+00:00",
       "localImages": [
         "/products/pr-pdp/1A1337_B00I_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/1A1337_B00I_F0Z99_P_ML100/2.jpg",
@@ -2852,6 +2808,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
@@ -2862,8 +2819,9 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false",
+          "10108EU|true|false",
           "10351EU|false|true",
           "10386EU|false|false",
           "10562EU|false|false",
@@ -2875,7 +2833,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2894,7 +2852,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML030_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540627+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741357+00:00",
       "localImages": [
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML030/2.jpg",
@@ -2952,6 +2910,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
@@ -2962,6 +2921,7 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10108EU|true|false",
           "10351EU|false|true",
@@ -2975,7 +2935,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -2994,7 +2954,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540746+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741420+00:00",
       "localImages": [
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML050/2.jpg",
@@ -3052,6 +3012,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
@@ -3062,8 +3023,9 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|true",
+          "10108EU|true|false",
           "10351EU|false|true",
           "10386EU|false|false",
           "10562EU|false|false",
@@ -3075,7 +3037,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3094,7 +3056,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.540879+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741485+00:00",
       "localImages": [
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML090/1.jpg",
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_P_ML090/2.jpg",
@@ -3152,6 +3114,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10562EU",
           "10566EU",
@@ -3159,6 +3122,7 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
@@ -3169,7 +3133,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3189,7 +3153,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_R_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_R_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541003+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741546+00:00",
       "localImages": [
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_R_ML100/1.jpg",
         "/products/pr-pdp/1A1351_2HDZ_F0Z99_R_ML100/2.jpg",
@@ -3247,28 +3211,32 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10108EU|true|false",
+          "10081EU|false|false",
+          "10351EU|false|true",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10108EU|false|false",
-          "10351EU|false|true",
-          "10566EU|true|false"
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3287,7 +3255,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML030_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541122+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741610+00:00",
       "localImages": [
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML030/2.jpg",
@@ -3345,28 +3313,32 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10108EU|false|false",
+          "10081EU|false|false",
+          "10351EU|false|true",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10108EU|false|true",
-          "10351EU|false|true",
-          "10566EU|true|false"
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3385,7 +3357,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541240+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741669+00:00",
       "localImages": [
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML050/2.jpg",
@@ -3443,28 +3415,32 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10351EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10108EU|false|false",
+          "10081EU|false|false",
+          "10351EU|false|true",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10108EU|true|false",
-          "10351EU|false|true",
-          "10566EU|true|false"
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3483,7 +3459,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML090_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_P_ML090_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541360+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741737+00:00",
       "localImages": [
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML090/1.jpg",
         "/products/pr-pdp/1A1352_2HEC_F0Z99_P_ML090/2.jpg",
@@ -3526,39 +3502,35 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-women",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10081EU|false|false",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10566EU|true|false"
+          "10079EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3577,7 +3549,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_R_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1352/2HECF0Z99/1A1352_2HEC_F0Z99_R_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541481+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741796+00:00",
       "localImages": [
         "/products/pr-pdp/1A1352_2HEC_F0Z99_R_ML100/1.jpg",
         "/products/pr-pdp/1A1352_2HEC_F0Z99_R_ML100/2.jpg",
@@ -3620,39 +3592,35 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-women",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10081EU|false|false",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10566EU|true|false"
+          "10079EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3671,7 +3639,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML030_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541601+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741861+00:00",
       "localImages": [
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML030/2.jpg",
@@ -3729,24 +3697,26 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
+          "10081EU|false|false",
           "10562EU|false|false",
           "10573EU|false|false",
-          "10081EU|false|false",
-          "10566EU|true|false"
+          "10079EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3765,7 +3735,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML050_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541719+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741919+00:00",
       "localImages": [
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML050/2.jpg",
@@ -3823,6 +3793,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10562EU",
           "10566EU",
@@ -3830,19 +3801,20 @@
           "10718EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10047EU|false|false",
-          "10562EU|false|false",
           "10718EU|false|false",
-          "10573EU|false|false",
           "10081EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10573EU|false|false",
+          "10079EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3861,7 +3833,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML090_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1353/2HEGF0Z99/1A1353_2HEG_F0Z99_P_ML090_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541838+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.741982+00:00",
       "localImages": [
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML090/1.jpg",
         "/products/pr-pdp/1A1353_2HEG_F0Z99_P_ML090/2.jpg",
@@ -3919,7 +3891,9 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10520EU",
           "10562EU",
           "10565EU",
           "10566EU",
@@ -3927,18 +3901,20 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10566EU|true|false",
+          "10565EU|false|true",
           "10081EU|false|false",
           "10562EU|false|false",
-          "10566EU|true|false",
           "10573EU|false|false",
-          "10565EU|false|true"
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Beauty"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -3955,7 +3931,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1354/2H0OF0Z99/1A1354_2H0O_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1354/2H0OF0Z99/1A1354_2H0O_F0Z99_P_ML030_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.541969+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742039+00:00",
       "localImages": [
         "/products/pr-pdp/1A1354_2H0O_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1354_2H0O_F0Z99_P_ML030/2.jpg",
@@ -4013,26 +3989,30 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
-          "10562EU|false|false",
           "10566EU|true|false",
-          "10573EU|false|false",
+          "10108EU|true|false",
           "10081EU|false|false",
-          "10108EU|false|false"
+          "10562EU|false|false",
+          "10573EU|false|false",
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4051,7 +4031,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML030_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542085+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742103+00:00",
       "localImages": [
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML030/2.jpg",
@@ -4109,26 +4089,30 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
-          "10562EU|false|false",
           "10566EU|true|false",
-          "10573EU|false|false",
+          "10108EU|false|false",
           "10081EU|false|false",
-          "10108EU|true|false"
+          "10562EU|false|false",
+          "10573EU|false|false",
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4147,7 +4131,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542197+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742179+00:00",
       "localImages": [
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML050/2.jpg",
@@ -4205,26 +4189,30 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
-          "10562EU|false|false",
           "10566EU|true|false",
-          "10573EU|false|false",
+          "10108EU|false|false",
           "10081EU|false|false",
-          "10108EU|false|false"
+          "10562EU|false|false",
+          "10573EU|false|false",
+          "10079EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4243,7 +4231,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML090_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_P_ML090_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542313+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742245+00:00",
       "localImages": [
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML090/1.jpg",
         "/products/pr-pdp/1A1355_2H0P_F0Z99_P_ML090/2.jpg",
@@ -4301,6 +4289,7 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
           "10108EU",
           "10562EU",
@@ -4309,18 +4298,19 @@
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10566EU|true|false",
+          "10108EU|true|false",
           "10081EU|false|false",
           "10562EU|false|false",
-          "10566EU|true|false",
           "10573EU|false|false",
-          "10108EU|true|false"
+          "10079EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Gifts"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4339,7 +4329,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_R_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1355/2H0PF0Z99/1A1355_2H0P_F0Z99_R_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542430+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742305+00:00",
       "localImages": [
         "/products/pr-pdp/1A1355_2H0P_F0Z99_R_ML100/1.jpg",
         "/products/pr-pdp/1A1355_2H0P_F0Z99_R_ML100/2.jpg",
@@ -4397,14 +4387,18 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false"
@@ -4414,7 +4408,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4433,7 +4427,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML030_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML030_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542545+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742370+00:00",
       "localImages": [
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML030/1.jpg",
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML030/2.jpg",
@@ -4491,14 +4485,18 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false"
@@ -4508,7 +4506,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4527,7 +4525,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML050_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542657+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742429+00:00",
       "localImages": [
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML050/2.jpg",
@@ -4585,14 +4583,18 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
           "10081EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
           "10081EU|false|false",
+          "10520EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false"
@@ -4602,7 +4604,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4621,7 +4623,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML090_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_P_ML090_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542770+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742497+00:00",
       "localImages": [
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML090/1.jpg",
         "/products/pr-pdp/1A1356_B00A_F0Z99_P_ML090/2.jpg",
@@ -4679,12 +4681,16 @@
       "algolia": {
         "categories": [
           "10047EU",
+          "10079EU",
+          "10081EU",
           "10562EU",
           "10566EU",
           "10573EU"
         ],
         "categoriesEnriched": [
           "10047EU|false|false",
+          "10079EU|false|false",
+          "10081EU|false|false",
           "10562EU|false|false",
           "10566EU|false|false",
           "10573EU|false|false"
@@ -4694,7 +4700,7 @@
             "en_GB": "Womens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Women's fragrances"
@@ -4713,7 +4719,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_R_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1356/B00AF0Z99/1A1356_B00A_F0Z99_R_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.542909+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742555+00:00",
       "localImages": [
         "/products/pr-pdp/1A1356_B00A_F0Z99_R_ML100/1.jpg",
         "/products/pr-pdp/1A1356_B00A_F0Z99_R_ML100/2.jpg",
@@ -4721,108 +4727,6 @@
       ],
       "localImage": "/products/pr-pdp/1A1356_B00A_F0Z99_R_ML100/1.jpg",
       "localHover": "/products/pr-pdp/1A1356_B00A_F0Z99_R_ML100/2.jpg"
-    },
-    {
-      "id": "1AH053_2HDX_F0Z99_P_GR165",
-      "productCode": "1AH053_2HDX_F0Z99_P_GR165",
-      "sku": "1AH053_2HDX_F0Z99_P_GR165",
-      "parentProduct": "1AH053_2HDX_P_GR165",
-      "officialNameEn": "Infusion de Vanille Candle",
-      "title": "Infusion de Vanille Candle",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/infusion-de-vanille-candle/1AH053_2HDX_F0Z99_P_GR165"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/infusion-de-vanille-candle/1AH053_2HDX_F0Z99_P_GR165",
-      "gbpPrice": 57.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH053/2HDXF0Z99/1AH053_2HDX_F0Z99_P_GR165_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH053/2HDXF0Z99/1AH053_2HDX_F0Z99_P_GR165_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-exclusive",
-        "pr-fragrances-men",
-        "pr-fragrances-women",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-exclusive",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10047EU",
-          "10081EU",
-          "10129EU",
-          "10159EU",
-          "10562EU",
-          "10566EU",
-          "10573EU",
-          "10574EU",
-          "10707EU"
-        ],
-        "categoriesEnriched": [
-          "10707EU|true|false",
-          "10047EU|false|false",
-          "10081EU|false|false",
-          "10129EU|false|false",
-          "10159EU|false|false",
-          "10562EU|false|false",
-          "10566EU|true|false",
-          "10573EU|true|false",
-          "10574EU|false|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Fragrances"
-          },
-          "level_3": {
-            "en_GB": "Women's fragrances"
-          }
-        }
-      },
-      "description": "Mysterious and addictive, infusion de vanille candle blends a smoky vanilla infusion with contrasting top notes of luminous bergamot and sparkling neroli and a base of woody angelica seeds. ---Infusion de Vanille candle encapsulates all the Prada codes within an elegant Prada green opaline glass signed by a Saffiano embossed label in the shape of the historical logo. This luxurious object brings home the sophisticated spirit of Prada.",
-      "details": [
-        "Weight: 165 gr"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH053/2HDXF0Z99/1AH053_2HDX_F0Z99_P_GR165_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH053/2HDXF0Z99/1AH053_2HDX_F0Z99_P_GR165_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH053/2HDXF0Z99/1AH053_2HDX_F0Z99_P_GR165_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.543035+00:00",
-      "localImages": [
-        "/products/pr-pdp/1AH053_2HDX_F0Z99_P_GR165/1.jpg",
-        "/products/pr-pdp/1AH053_2HDX_F0Z99_P_GR165/2.jpg",
-        "/products/pr-pdp/1AH053_2HDX_F0Z99_P_GR165/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/1AH053_2HDX_F0Z99_P_GR165/1.jpg",
-      "localHover": "/products/pr-pdp/1AH053_2HDX_F0Z99_P_GR165/2.jpg"
     },
     {
       "id": "1AH055_2HDY_F0Z99",
@@ -4887,12 +4791,12 @@
         "categoriesEnriched": [
           "10707EU|true|false",
           "10047EU|false|false",
-          "10081EU|false|false",
           "10129EU|false|false",
-          "10159EU|false|false",
-          "10562EU|false|false",
+          "10159EU|true|false",
           "10566EU|true|false",
           "10573EU|true|false",
+          "10081EU|false|false",
+          "10562EU|false|false",
           "10574EU|false|false"
         ],
         "breadcrumbs": {
@@ -4917,7 +4821,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH055/2HDYF0Z99/1AH055_2HDY_F0Z99_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/1/1AH/1AH055/2HDYF0Z99/1AH055_2HDY_F0Z99_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543149+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742617+00:00",
       "localImages": [
         "/products/pr-pdp/1AH055_2HDY_F0Z99/1.jpg",
         "/products/pr-pdp/1AH055_2HDY_F0Z99/2.jpg",
@@ -4975,6 +4879,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10187EU",
           "10292EU",
@@ -4983,13 +4888,14 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
           "10187EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5014,7 +4920,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1151/2HC8F0Z99/2A1151_2HC8_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1151/2HC8F0Z99/2A1151_2HC8_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543267+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742675+00:00",
       "localImages": [
         "/products/pr-pdp/2A1151_2HC8_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1151_2HC8_F0Z99_P_ML050/2.jpg",
@@ -5057,21 +4963,16 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10187EU",
           "10292EU",
@@ -5081,14 +4982,15 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10530EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
           "10187EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5112,7 +5014,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1151/2HC8F0Z99/2A1151_2HC8_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1151/2HC8F0Z99/2A1151_2HC8_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543384+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742739+00:00",
       "localImages": [
         "/products/pr-pdp/2A1151_2HC8_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1151_2HC8_F0Z99_P_ML100/2.jpg",
@@ -5164,6 +5066,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10187EU",
           "10292EU",
@@ -5172,13 +5075,14 @@
           "10574EU"
         ],
         "categoriesEnriched": [
-          "10187EU|false|false",
           "10129EU|false|false",
+          "10566EU|true|false",
           "10159EU|false|false",
+          "10187EU|false|false",
           "10292EU|false|false",
           "10562EU|false|false",
-          "10566EU|true|false",
-          "10574EU|false|false"
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5203,7 +5107,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1152/2HC9F0Z99/2A1152_2HC9_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1152/2HC9F0Z99/2A1152_2HC9_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543500+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742798+00:00",
       "localImages": [
         "/products/pr-pdp/2A1152_2HC9_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1152_2HC9_F0Z99_P_ML050/2.jpg",
@@ -5255,6 +5159,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10187EU",
           "10292EU",
@@ -5263,13 +5168,14 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
           "10187EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5294,7 +5200,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1152/2HC9F0Z99/2A1152_2HC9_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1152/2HC9F0Z99/2A1152_2HC9_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543616+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742863+00:00",
       "localImages": [
         "/products/pr-pdp/2A1152_2HC9_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1152_2HC9_F0Z99_P_ML100/2.jpg",
@@ -5352,6 +5258,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10187EU",
           "10292EU",
@@ -5360,13 +5267,14 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
           "10187EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5390,7 +5298,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1154/2HC6F0Z99/2A1154_2HC6_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1154/2HC6F0Z99/2A1154_2HC6_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543731+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742921+00:00",
       "localImages": [
         "/products/pr-pdp/2A1154_2HC6_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1154_2HC6_F0Z99_P_ML050/2.jpg",
@@ -5448,6 +5356,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10292EU",
@@ -5457,14 +5366,15 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10530EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false",
-          "10179EU|false|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10179EU|true|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5488,7 +5398,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1154/2HC6F0Z99/2A1154_2HC6_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1154/2HC6F0Z99/2A1154_2HC6_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.543848+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.742990+00:00",
       "localImages": [
         "/products/pr-pdp/2A1154_2HC6_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1154_2HC6_F0Z99_P_ML100/2.jpg",
@@ -5546,6 +5456,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10187EU",
@@ -5555,14 +5466,15 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10187EU|false|false",
-          "10574EU|false|false",
           "10179EU|false|false",
+          "10187EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5586,7 +5498,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1155/2HC5F0Z99/2A1155_2HC5_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1155/2HC5F0Z99/2A1155_2HC5_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544167+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743054+00:00",
       "localImages": [
         "/products/pr-pdp/2A1155_2HC5_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1155_2HC5_F0Z99_P_ML050/2.jpg",
@@ -5644,6 +5556,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10187EU",
@@ -5654,15 +5567,16 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10530EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10187EU|false|false",
-          "10574EU|false|false",
           "10179EU|false|false",
+          "10187EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5686,7 +5600,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1155/2HC5F0Z99/2A1155_2HC5_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1155/2HC5F0Z99/2A1155_2HC5_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.546441+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743125+00:00",
       "localImages": [
         "/products/pr-pdp/2A1155_2HC5_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1155_2HC5_F0Z99_P_ML100/2.jpg",
@@ -5729,21 +5643,16 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10187EU",
@@ -5755,16 +5664,17 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
           "10530EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10187EU|false|false",
-          "10574EU|false|false",
           "10179EU|false|false",
+          "10187EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5790,7 +5700,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1156/2D00F0Z99/2A1156_2D00_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1156/2D00F0Z99/2A1156_2D00_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544301+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743194+00:00",
       "localImages": [
         "/products/pr-pdp/2A1156_2D00_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1156_2D00_F0Z99_P_ML050/2.jpg",
@@ -5848,6 +5758,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10187EU",
@@ -5859,16 +5770,17 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
           "10530EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10187EU|false|false",
-          "10574EU|false|false",
           "10179EU|false|false",
+          "10187EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -5894,7 +5806,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1156/2D00F0Z99/2A1156_2D00_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1156/2D00F0Z99/2A1156_2D00_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544422+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743254+00:00",
       "localImages": [
         "/products/pr-pdp/2A1156_2D00_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1156_2D00_F0Z99_P_ML100/2.jpg",
@@ -5952,6 +5864,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10292EU",
           "10388EU",
@@ -5960,20 +5873,21 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10574EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -5992,7 +5906,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1157/2HEBF0Z99/2A1157_2HEB_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1157/2HEBF0Z99/2A1157_2HEB_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544541+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743321+00:00",
       "localImages": [
         "/products/pr-pdp/2A1157_2HEB_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1157_2HEB_F0Z99_P_ML050/2.jpg",
@@ -6050,6 +5964,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10292EU",
@@ -6059,14 +5974,15 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
-          "10562EU|false|false",
           "10159EU|false|false",
-          "10574EU|false|false",
           "10179EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -6092,7 +6008,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1157/2HEBF0Z99/2A1157_2HEB_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1157/2HEBF0Z99/2A1157_2HEB_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544659+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743379+00:00",
       "localImages": [
         "/products/pr-pdp/2A1157_2HEB_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1157_2HEB_F0Z99_P_ML100/2.jpg",
@@ -6150,6 +6066,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10292EU",
@@ -6160,15 +6077,16 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
           "10565EU|true|false",
+          "10159EU|false|false",
           "10179EU|false|false",
           "10292EU|false|false",
-          "10566EU|true|false"
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -6192,7 +6110,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1158/2HEFF0Z99/2A1158_2HEF_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1158/2HEFF0Z99/2A1158_2HEF_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544777+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743445+00:00",
       "localImages": [
         "/products/pr-pdp/2A1158_2HEF_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1158_2HEF_F0Z99_P_ML050/2.jpg",
@@ -6235,15 +6153,9 @@
         "prada-accessories"
       ],
       "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
+      "sizes": [],
+      "inStock": false,
+      "availability": "Red",
       "dimensions": {},
       "material": "Fragrances",
       "kind": "fragrances",
@@ -6262,17 +6174,17 @@
           "10574EU"
         ],
         "categoriesEnriched": [
+          "10566EU|true|false",
           "10129EU|false|false",
           "10388EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
           "10565EU|true|false",
-          "10179EU|false|false",
-          "10292EU|false|false",
-          "10566EU|true|false",
           "10156EU|false|false",
-          "10187EU|false|false"
+          "10159EU|false|false",
+          "10179EU|false|false",
+          "10187EU|false|false",
+          "10292EU|false|false",
+          "10562EU|false|false",
+          "10574EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -6296,7 +6208,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1158/2HEFF0Z99/2A1158_2HEF_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1158/2HEFF0Z99/2A1158_2HEF_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.544909+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743505+00:00",
       "localImages": [
         "/products/pr-pdp/2A1158_2HEF_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1158_2HEF_F0Z99_P_ML100/2.jpg",
@@ -6354,6 +6266,7 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10562EU",
           "10566EU",
@@ -6362,16 +6275,17 @@
         "categoriesEnriched": [
           "10566EU|true|false",
           "10129EU|false|false",
-          "10159EU|false|false",
+          "10159EU|true|false",
           "10562EU|false|false",
-          "10574EU|false|false"
+          "10574EU|false|false",
+          "10156EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -6390,7 +6304,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1159/B008F0Z99/2A1159_B008_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1159/B008F0Z99/2A1159_B008_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.545036+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743569+00:00",
       "localImages": [
         "/products/pr-pdp/2A1159_B008_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1159_B008_F0Z99_P_ML100/2.jpg",
@@ -6398,652 +6312,6 @@
       ],
       "localImage": "/products/pr-pdp/2A1159_B008_F0Z99_P_ML100/1.jpg",
       "localHover": "/products/pr-pdp/2A1159_B008_F0Z99_P_ML100/2.jpg"
-    },
-    {
-      "id": "2A1251_2HC0_F0Z99_P_ML100",
-      "productCode": "2A1251_2HC0_F0Z99_P_ML100",
-      "sku": "2A1251_2HC0_F0Z99_P_ML100",
-      "parentProduct": "2A1251_2HC0_P_ML100",
-      "officialNameEn": "L'Homme Prada Edt 100 ml",
-      "title": "L'Homme Prada Edt 100 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-edt-100-ml/2A1251_2HC0_F0Z99_P_ML100"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-edt-100-ml/2A1251_2HC0_F0Z99_P_ML100",
-      "gbpPrice": 96.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML100_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML100_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
-          "10179EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "A parfum of doubles, of layers, of male and female with a unique result: L'Homme Prada, a mix of classic ingredients mixed in a contemporary accent. Neroli, geranium and Patchuli are mixed with Amber and Iris, a sensual fragrance with a sophisticated allure.",
-      "details": [
-        "Notes: Neroli, Violet, Geranium, Iris, Pepper, Amber, Cedar Wood, Patchouli",
-        "100 ml"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML100_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML100_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML100_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545154+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML100/1.jpg",
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML100/2.jpg",
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML100/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML100/1.jpg",
-      "localHover": "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML100/2.jpg"
-    },
-    {
-      "id": "2A1251_2HC0_F0Z99_P_ML150",
-      "productCode": "2A1251_2HC0_F0Z99_P_ML150",
-      "sku": "2A1251_2HC0_F0Z99_P_ML150",
-      "parentProduct": "2A1251_2HC0_P_ML150",
-      "officialNameEn": "L'Homme Prada Edt 150 ml",
-      "title": "L'Homme Prada Edt 150 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-edt-150-ml/2A1251_2HC0_F0Z99_P_ML150"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-edt-150-ml/2A1251_2HC0_F0Z99_P_ML150",
-      "gbpPrice": 112.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML150_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML150_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [],
-      "inStock": false,
-      "availability": "Red",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|true|false",
-          "10574EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Fragrances"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "L'Homme Prada is a fragrance of juxtapositions and layers. It is constructed around the association of the iris and amber, two most emblematic ingredients of maison, united together in this Prada fragrance. The classic codes of the male Fougère, reinterpreted in a modern way, are all presents: neroli, geranium and patchouli.",
-      "details": [
-        "Notes: Neroli, Violet, Geranium, Iris, Pepper, Amber, Cedar Wood, Patchouli",
-        "150 ml"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML150_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML150_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1251/2HC0F0Z99/2A1251_2HC0_F0Z99_P_ML150_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545273+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML150/1.jpg",
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML150/2.jpg",
-        "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML150/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML150/1.jpg",
-      "localHover": "/products/pr-pdp/2A1251_2HC0_F0Z99_P_ML150/2.jpg"
-    },
-    {
-      "id": "2A1252_2HC1_F0Z99_P_ML100",
-      "productCode": "2A1252_2HC1_F0Z99_P_ML100",
-      "sku": "2A1252_2HC1_F0Z99_P_ML100",
-      "parentProduct": "2A1252_2HC1_P_ML100",
-      "officialNameEn": "L'Homme Prada Intense EDP 100 ml",
-      "title": "L'Homme Prada Intense EDP 100 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-intense-edp-100-ml/2A1252_2HC1_F0Z99_P_ML100"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-intense-edp-100-ml/2A1252_2HC1_F0Z99_P_ML100",
-      "gbpPrice": 120.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1252/2HC1F0Z99/2A1252_2HC1_F0Z99_P_ML100_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1252/2HC1F0Z99/2A1252_2HC1_F0Z99_P_ML100_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
-          "10179EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "L'Homme Prada Intense expresses the multiplicity of male identity: at the heart of the fragrance, amber, patchouli, iris and tonka beans create combinations of notes that accentuate the endless facets of the Prada man.",
-      "details": [
-        "Notes: Amber, Patchouli, Sandal wood, Roasted Tonka beans",
-        "100 ml"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1252/2HC1F0Z99/2A1252_2HC1_F0Z99_P_ML100_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1252/2HC1F0Z99/2A1252_2HC1_F0Z99_P_ML100_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1252/2HC1F0Z99/2A1252_2HC1_F0Z99_P_ML100_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545388+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1252_2HC1_F0Z99_P_ML100/1.jpg",
-        "/products/pr-pdp/2A1252_2HC1_F0Z99_P_ML100/2.jpg",
-        "/products/pr-pdp/2A1252_2HC1_F0Z99_P_ML100/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1252_2HC1_F0Z99_P_ML100/1.jpg",
-      "localHover": "/products/pr-pdp/2A1252_2HC1_F0Z99_P_ML100/2.jpg"
-    },
-    {
-      "id": "2A1253_2HC2_F0Z99_P_ML050",
-      "productCode": "2A1253_2HC2_F0Z99_P_ML050",
-      "sku": "2A1253_2HC2_F0Z99_P_ML050",
-      "parentProduct": "2A1253_2HC2_P_ML050",
-      "officialNameEn": "L'Homme Prada L'Eau Edt 50 ml",
-      "title": "L'Homme Prada L'Eau Edt 50 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-leau-edt-50-ml/2A1253_2HC2_F0Z99_P_ML050"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-leau-edt-50-ml/2A1253_2HC2_F0Z99_P_ML050",
-      "gbpPrice": 70.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML050_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML050_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
-          "10179EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "Amber and Iris blend with Red Ginger and Neroli. Fresh green notes create an irresistible, sensuous contrast on a sandalwood base. A floral note, made even more persistent, accentuates the sensation of freshness, while the presence of sandalwood attenuates cedar wood and chypre scents. This new interpretation of freshness comes in a silver-tone metal bottle with pale blue Saffiano leather bearing the original Prada logo.",
-      "details": [
-        "Notes: amber, iris, ginger, neroli, sandalwood, cedar wood."
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML050_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML050_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML050_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545505+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML050/1.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML050/2.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML050/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML050/1.jpg",
-      "localHover": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML050/2.jpg"
-    },
-    {
-      "id": "2A1253_2HC2_F0Z99_P_ML100",
-      "productCode": "2A1253_2HC2_F0Z99_P_ML100",
-      "sku": "2A1253_2HC2_F0Z99_P_ML100",
-      "parentProduct": "2A1253_2HC2_P_ML100",
-      "officialNameEn": "L'Homme Prada L'Eau Edt 100 ml",
-      "title": "L'Homme Prada L'Eau Edt 100 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-leau-edt-100-ml/2A1253_2HC2_F0Z99_P_ML100"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-leau-edt-100-ml/2A1253_2HC2_F0Z99_P_ML100",
-      "gbpPrice": 96.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML100_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML100_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
-          "10179EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "Amber and Iris blend with Red Ginger and Neroli. Fresh green notes create an irresistible, sensuous contrast on a sandalwood base. A floral note, made even more persistent, accentuates the sensation of freshness, while the presence of sandalwood attenuates cedar wood and chypre scents. This new interpretation of freshness comes in a silver-tone metal bottle with pale blue Saffiano leather bearing the original Prada logo.",
-      "details": [
-        "Notes: amber, iris, ginger, neroli, sandalwood, cedar wood."
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML100_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML100_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML100_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545622+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML100/1.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML100/2.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML100/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML100/1.jpg",
-      "localHover": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML100/2.jpg"
-    },
-    {
-      "id": "2A1253_2HC2_F0Z99_P_ML150",
-      "productCode": "2A1253_2HC2_F0Z99_P_ML150",
-      "sku": "2A1253_2HC2_F0Z99_P_ML150",
-      "parentProduct": "2A1253_2HC2_P_ML150",
-      "officialNameEn": "L'Homme Prada L'Eau Edt 150 ml",
-      "title": "L'Homme Prada L'Eau Edt 150 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-leau-edt-150-ml/2A1253_2HC2_F0Z99_P_ML150"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-leau-edt-150-ml/2A1253_2HC2_F0Z99_P_ML150",
-      "gbpPrice": 112.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML150_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML150_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [],
-      "inStock": false,
-      "availability": "Red",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|true|false",
-          "10574EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Fragrances"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "Amber and Iris blend with Red Ginger and Neroli. Fresh green notes create an irresistible, sensuous contrast on a sandalwood base. A floral note, made even more persistent, accentuates the sensation of freshness, while the presence of sandalwood attenuates cedar wood and chypre scents. This new interpretation of freshness comes in a silver-tone metal bottle with pale blue Saffiano leather bearing the original Prada logo.",
-      "details": [
-        "Notes: amber, iris, ginger, neroli, sandalwood, cedar wood."
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML150_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML150_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1253/2HC2F0Z99/2A1253_2HC2_F0Z99_P_ML150_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545737+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML150/1.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML150/2.jpg",
-        "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML150/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML150/1.jpg",
-      "localHover": "/products/pr-pdp/2A1253_2HC2_F0Z99_P_ML150/2.jpg"
-    },
-    {
-      "id": "2A1266_2HC0_F0Z99_P_ML050",
-      "productCode": "2A1266_2HC0_F0Z99_P_ML050",
-      "sku": "2A1266_2HC0_F0Z99_P_ML050",
-      "parentProduct": "2A1266_2HC0_P_ML050",
-      "officialNameEn": "L'Homme Prada Edt 50 ml",
-      "title": "L'Homme Prada Edt 50 ml",
-      "color": "Neutral",
-      "colorCode": "F0Z99",
-      "colorHex": "#D8C7B0",
-      "otherColors": [
-        {
-          "Label": {
-            "en_GB": "Neutral",
-            "raw": "NEUTRI"
-          },
-          "Code": "F0Z99",
-          "Hexadecimal": "#D8C7B0",
-          "UrlReconstructed": {
-            "en_GB": "/p/lhomme-prada-edt-50-ml/2A1266_2HC0_F0Z99_P_ML050"
-          }
-        }
-      ],
-      "url": "https://www.prada.com/gb/en/p/lhomme-prada-edt-50-ml/2A1266_2HC0_F0Z99_P_ML050",
-      "gbpPrice": 70.0,
-      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1266/2HC0F0Z99/2A1266_2HC0_F0Z99_P_ML050_SLF.jpg",
-      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1266/2HC0F0Z99/2A1266_2HC0_F0Z99_P_ML050_SLD.jpg",
-      "collections": [
-        "pr-fragrances",
-        "pr-fragrances-men",
-        "prada",
-        "prada-accessories"
-      ],
-      "leaf": "pr-fragrances-men",
-      "sizes": [
-        {
-          "size": "TU",
-          "code": "1501",
-          "inStock": true
-        }
-      ],
-      "inStock": true,
-      "availability": "Green",
-      "dimensions": {},
-      "material": "Fragrances",
-      "kind": "fragrances",
-      "algolia": {
-        "categories": [
-          "10129EU",
-          "10159EU",
-          "10179EU",
-          "10562EU",
-          "10566EU",
-          "10574EU"
-        ],
-        "categoriesEnriched": [
-          "10129EU|false|false",
-          "10562EU|false|false",
-          "10159EU|false|false",
-          "10574EU|false|false",
-          "10179EU|false|false",
-          "10566EU|true|false"
-        ],
-        "breadcrumbs": {
-          "level_1": {
-            "en_GB": "Mens"
-          },
-          "level_2": {
-            "en_GB": "Gifts"
-          },
-          "level_3": {
-            "en_GB": "Fragrances"
-          }
-        }
-      },
-      "description": "A parfum of doubles, of layers, of male and female with a unique result: L'Homme Prada, a mix of classic ingredients mixed in a contemporary accent. Neroli, geranium and Patchuli are mixed with Amber and Iris, a sensual fragrance with a sophisticated allure.",
-      "details": [
-        "Notes: Neroli, Violet, Geranium, Iris, Pepper, Amber, Cedar Wood, Patchouli",
-        "50 ml"
-      ],
-      "materialsCare": [],
-      "images": [
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1266/2HC0F0Z99/2A1266_2HC0_F0Z99_P_ML050_SLF.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1266/2HC0F0Z99/2A1266_2HC0_F0Z99_P_ML050_SLD.jpg",
-        "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1266/2HC0F0Z99/2A1266_2HC0_F0Z99_P_ML050_SLDA.jpg"
-      ],
-      "scrapedAt": "2026-10-09T13:04:43.545869+00:00",
-      "localImages": [
-        "/products/pr-pdp/2A1266_2HC0_F0Z99_P_ML050/1.jpg",
-        "/products/pr-pdp/2A1266_2HC0_F0Z99_P_ML050/2.jpg",
-        "/products/pr-pdp/2A1266_2HC0_F0Z99_P_ML050/3.jpg"
-      ],
-      "localImage": "/products/pr-pdp/2A1266_2HC0_F0Z99_P_ML050/1.jpg",
-      "localHover": "/products/pr-pdp/2A1266_2HC0_F0Z99_P_ML050/2.jpg"
     },
     {
       "id": "2A1451_2H0Q_F0Z99_P_ML050",
@@ -7094,21 +6362,25 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10574EU"
         ],
         "categoriesEnriched": [
-          "10574EU|false|false",
           "10129EU|false|false",
           "10159EU|false|false",
-          "10562EU|false|false",
           "10566EU|true|false",
           "10179EU|false|false",
-          "10182EU|false|false"
+          "10182EU|false|false",
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -7134,7 +6406,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1451/2H0QF0Z99/2A1451_2H0Q_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1451/2H0QF0Z99/2A1451_2H0Q_F0Z99_P_ML050_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.545986+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743627+00:00",
       "localImages": [
         "/products/pr-pdp/2A1451_2H0Q_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1451_2H0Q_F0Z99_P_ML050/2.jpg",
@@ -7192,9 +6464,11 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
           "10179EU",
           "10182EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10574EU"
@@ -7202,11 +6476,13 @@
         "categoriesEnriched": [
           "10129EU|false|false",
           "10159EU|false|false",
-          "10562EU|false|false",
           "10566EU|true|false",
-          "10574EU|false|false",
           "10179EU|false|false",
-          "10182EU|false|false"
+          "10182EU|false|false",
+          "10562EU|false|false",
+          "10574EU|false|false",
+          "10156EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
@@ -7232,7 +6508,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1451/2H0QF0Z99/2A1451_2H0Q_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1451/2H0QF0Z99/2A1451_2H0Q_F0Z99_P_ML100_SLDA.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.546100+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743690+00:00",
       "localImages": [
         "/products/pr-pdp/2A1451_2H0Q_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1451_2H0Q_F0Z99_P_ML100/2.jpg",
@@ -7290,7 +6566,9 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10574EU"
@@ -7300,14 +6578,16 @@
           "10129EU|false|false",
           "10159EU|false|false",
           "10562EU|false|false",
-          "10566EU|true|false"
+          "10566EU|true|false",
+          "10156EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -7326,7 +6606,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1452/B00BF0Z99/2A1452_B00B_F0Z99_P_ML050_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1452/B00BF0Z99/2A1452_B00B_F0Z99_P_ML050_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.546212+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743748+00:00",
       "localImages": [
         "/products/pr-pdp/2A1452_B00B_F0Z99_P_ML050/1.jpg",
         "/products/pr-pdp/2A1452_B00B_F0Z99_P_ML050/2.jpg",
@@ -7384,7 +6664,9 @@
       "algolia": {
         "categories": [
           "10129EU",
+          "10156EU",
           "10159EU",
+          "10520EU",
           "10562EU",
           "10566EU",
           "10574EU"
@@ -7394,14 +6676,16 @@
           "10129EU|false|false",
           "10159EU|false|false",
           "10562EU|false|false",
-          "10566EU|true|false"
+          "10566EU|true|false",
+          "10156EU|false|false",
+          "10520EU|false|false"
         ],
         "breadcrumbs": {
           "level_1": {
             "en_GB": "Mens"
           },
           "level_2": {
-            "en_GB": "Fragrances"
+            "en_GB": "Accessories"
           },
           "level_3": {
             "en_GB": "Fragrances"
@@ -7420,7 +6704,7 @@
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1452/B00BF0Z99/2A1452_B00B_F0Z99_P_ML100_SLD.jpg",
         "https://www.prada.com/content/dam/pradabkg_products/2/2A1/2A1452/B00BF0Z99/2A1452_B00B_F0Z99_P_ML100_SLP.jpg"
       ],
-      "scrapedAt": "2026-10-09T13:04:43.546324+00:00",
+      "scrapedAt": "2026-12-27T06:42:28.743813+00:00",
       "localImages": [
         "/products/pr-pdp/2A1452_B00B_F0Z99_P_ML100/1.jpg",
         "/products/pr-pdp/2A1452_B00B_F0Z99_P_ML100/2.jpg",
