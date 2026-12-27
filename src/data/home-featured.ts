@@ -17,6 +17,11 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-primark-13979291171",
+    featuredAt: "2026-12-27T08:50:57Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-polo-ralph-lauren-13978566203",
     featuredAt: "2026-12-26T22:07:58Z",
     note: "Bicester blog product",
