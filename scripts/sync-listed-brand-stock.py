@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -157,8 +158,8 @@ def moncler_url_for(product: dict, urls: dict[str, str]) -> str | None:
             if key.startswith(code):
                 return url
     # Season prefixes change. A unique name slug is safer than selling the row out.
-    slug = moncler_name_slug(product)
-    hits = [url for url in urls.values() if slug and slug in url.lower()]
+    key = moncler_match_key(product)
+    hits = [url for url in urls.values() if key and key in moncler_compact(url)]
     colour = ""
     variants = product.get("variants") or []
     if variants:
@@ -181,6 +182,31 @@ def moncler_name_slug(product: dict) -> str:
     return re.sub(r"-[0-9a-z]{4,}$", "", body)
 
 
+def moncler_compact(text: str) -> str:
+    """Fold accents and punctuation so 'La Cordée 100 ml' matches 'la-cordee-100ml'."""
+    text = (text or "").replace("&", " and ")
+    norm = unicodedata.normalize("NFKD", text)
+    norm = "".join(ch for ch in norm if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]", "", norm.lower())
+
+
+def moncler_match_key(product: dict) -> str:
+    name = moncler_compact(str(product.get("name") or ""))
+    if len(name) >= 8:
+        return name
+    slug = moncler_name_slug(product)
+    slug = re.sub(r"^(w|m)-", "", slug)
+    return moncler_compact(slug)
+
+
+def moncler_pdp_matches(product: dict, final_url: str) -> bool:
+    path = urlparse(final_url).path.lower()
+    if not path.endswith(".html"):
+        return False
+    key = moncler_match_key(product)
+    return bool(key) and key in moncler_compact(path)
+
+
 def parse_schema_offer(html: str) -> tuple[float | None, bool | None]:
     gbp = None
     stock = None
@@ -195,17 +221,18 @@ def parse_schema_offer(html: str) -> tuple[float | None, bool | None]:
 
 
 def fetch_moncler(session: cffi_requests.Session, product: dict, url: str) -> dict:
-    r = session.get(url, timeout=35, headers={"Accept-Language": "en-GB,en;q=0.9"})
+    try:
+        r = session.get(url, timeout=35, headers={"Accept-Language": "en-GB,en;q=0.9"})
+    except Exception as exc:
+        # A redirect loop is an unresolved match, not proof the row is gone.
+        raise RuntimeError("moncler unresolved") from exc
     if r.status_code == 404:
         raise RuntimeError("http 404")
     if r.status_code != 200:
         raise RuntimeError(f"http {r.status_code}")
     final = r.url or url
-    slug = moncler_name_slug(product)
-    if not urlparse(final).path.lower().endswith(".html"):
-        raise RuntimeError("moncler unresolved")
-    if slug and slug not in final.lower():
-        # Old codes can redirect, but only onto this product's PDP.
+    if not moncler_pdp_matches(product, final):
+        # Homepage or a different product is not proof this row is gone.
         raise RuntimeError("moncler unresolved")
     return fetch_html_offer(session, final)
 
@@ -327,16 +354,27 @@ def fetch_lv(product: dict) -> dict:
     url = product.get("sourceUrl") or ""
     if not url:
         raise RuntimeError("no-url")
+    html = ""
+    status = 0
+    # GitHub's Linux WebKit otherwise lands on a short shell with no GBP price.
+    ua = (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+    )
     with sync_playwright() as p:
         browser = p.webkit.launch(headless=True)
         try:
-            page = browser.new_page(locale="en-GB")
+            page = browser.new_page(
+                locale="en-GB",
+                timezone_id="Europe/London",
+                user_agent=ua,
+            )
             resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
             status = resp.status if resp else 0
             try:
-                page.wait_for_selector("text=£", timeout=15000)
+                page.wait_for_selector("text=£", timeout=30000)
             except Exception:
-                page.wait_for_timeout(4000)
+                page.wait_for_timeout(5000)
             html = page.content()
         finally:
             browser.close()
@@ -350,7 +388,7 @@ def fetch_lv(product: dict) -> dict:
     if stock is None:
         stock = "Out of stock" not in html and gbp is not None
     if gbp is None:
-        raise RuntimeError(f"lv http {status}")
+        raise RuntimeError(f"lv http {status} len={len(html)} pound={int('£' in html)}")
     return {"inStock": bool(stock), "gbp": float(gbp), "variants": []}
 
 

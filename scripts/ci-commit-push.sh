@@ -30,6 +30,16 @@ for path in "$@"; do
 done
 
 git add -A "$@"
+# GitHub rejects blobs of 100 MB or more (Paul Smith raw scrape crossed that).
+# Leave the built catalogue staged so the stock refresh can still land.
+while IFS= read -r path; do
+  [[ -n "$path" && -f "$path" ]] || continue
+  size=$(wc -c < "$path" | tr -d ' ')
+  if (( size >= 90000000 )); then
+    echo "Not committing $path ($size bytes); GitHub rejects files of 100 MB or more."
+    git reset -q -- "$path"
+  fi
+done < <(git diff --cached --name-only)
 if git diff --staged --quiet; then
   echo "No catalog changes."
   exit 0
@@ -54,6 +64,9 @@ pull_rebase() {
   # (during a rebase "theirs" is the commit being replayed).
   if ! git pull --rebase --autostash -X theirs origin main; then
     git rebase --abort || true
+    # A rejected push (oversized blob, race) can leave unmerged paths, and the
+    # next pull then fails immediately. Keep the sync commit and retry clean.
+    git reset --hard HEAD
     echo "Rebase onto origin/main failed." >&2
     return 1
   fi

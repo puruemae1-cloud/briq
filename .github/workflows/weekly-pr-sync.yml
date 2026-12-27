@@ -80,16 +80,10 @@ jobs:
 
       - name: Push PDP images to product-images tag
         run: |
-          # Push only PDP folders missing from the tag so a full republish
-          # cannot fill the runner disk after a successful scrape.
-          python3 scripts/verify-product-images.py --brand pr --remote --skip-local --all-images \
-            --write-missing-dirs /tmp/pr-push.txt >/dev/null || true
-          if [ -s /tmp/pr-push.txt ]; then
-            echo "publishing $(wc -l < /tmp/pr-push.txt) pr-pdp folder(s)"
-            python3 scripts/push-product-images-tag.py --dirs pr-pdp --only-file /tmp/pr-push.txt
-          else
-            echo "every catalogue photo is already on the tag"
-          fi
+          # One 5k-file tag push returned HTTP 500 and dropped the catalogue.
+          # Chunked publish keeps each product-images update small enough to land.
+          chmod +x scripts/ci-publish-pdp-cdn.sh
+          scripts/ci-publish-pdp-cdn.sh pr-pdp --brand pr --chunk 2 --max-waves 1000
 
       - name: Verify catalogue images are on the product-images tag
         run: python3 scripts/verify-product-images.py --brand pr --remote --skip-local --all-images

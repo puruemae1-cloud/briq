@@ -13,10 +13,11 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 REPO = "puruemae1-cloud/briq"
 API = f"https://api.github.com/repos/{REPO}/actions/workflows"
@@ -48,13 +49,38 @@ FRIDAY = [
 ALL = FRIDAY
 
 
+def _token() -> str:
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    if token:
+        return token
+    # Unauthenticated GitHub calls 403 and, off Friday, used to look like a clear freeze.
+    try:
+        env = os.environ.copy()
+        env["GIT_TERMINAL_PROMPT"] = "0"
+        filled = subprocess.run(
+            ["git", "credential", "fill"],
+            input="protocol=https\nhost=github.com\n\n",
+            text=True,
+            capture_output=True,
+            timeout=8,
+            check=False,
+            env=env,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+    for line in filled.stdout.splitlines():
+        if line.startswith("password="):
+            return line.split("=", 1)[1]
+    return ""
+
+
 def _headers() -> dict[str, str]:
     h = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "briq-weekly-sync-status",
         "X-GitHub-Api-Version": "2022-11-28",
     }
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = _token()
     if token:
         h["Authorization"] = f"Bearer {token}"
     return h
@@ -110,7 +136,8 @@ def main() -> int:
         return 0
     now = datetime.now(timezone.utc)
     today = now.strftime("%Y-%m-%d")
-    created_from = f"{today}T00:00:00Z"
+    # A sync started before midnight can still be running the next UTC day.
+    created_from = (now - timedelta(days=1)).strftime("%Y-%m-%dT00:00:00Z")
     weekday = now.weekday()  # Mon=0 … Fri=4
 
     if weekday == 4:
@@ -138,8 +165,13 @@ def main() -> int:
                 "동기화가 모두 끝난 뒤에 이어서 배포하겠습니다."
             )
             return 2
-        print(f"weekly-sync-status: API unavailable ({e}); no required jobs today — allowing deploy.")
-        return 0
+        print(
+            "주간 동기화 상태를 확인하지 못했습니다. "
+            "확인될 때까지 새 업데이트를 배포하지 않습니다.\n"
+            f"원인: {e}",
+            file=sys.stderr,
+        )
+        return 2
 
     active_rows: list[str] = []
     waiting_rows: list[str] = []
@@ -148,13 +180,15 @@ def main() -> int:
     for file, label, when in ALL:
         runs = by_file.get(file) or []
         live = _active(runs)
-        ok = _succeeded_today(runs)
-        finished = _completed_today(runs)
+        today_runs = [r for r in runs if str(r.get("created_at") or "").startswith(today)]
+        finished = _completed_today(today_runs)
         must = file in required_files
+        # A later failed rerun must not be hidden by an earlier success today.
+        latest_ok = bool(finished and finished.get("conclusion") == "success")
         if live:
             status = live[0].get("status")
             active_rows.append(f"- {label} ({when}) — {status}")
-        elif ok:
+        elif latest_ok:
             done_rows.append(f"- {label} — success")
         elif must and finished and finished.get("conclusion") != "success":
             # Cancelled/failed weekly jobs auto-requeue; keep freeze until success.
