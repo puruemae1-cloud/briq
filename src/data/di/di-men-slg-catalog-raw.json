@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-09T22:29:55.757946+00:00",
+  "scrapedAt": "2026-12-26T23:31:26.481984+00:00",
   "stage": "3",
   "hub": "https://www.dior.com/en_gb/fashion/mens-fashion/small-leather-goods/all-small-leather-goods",
   "leaves": [
@@ -686,7 +686,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H00G"
+        "label_int": "Grey",
+        "code": "H00G",
+        "label": "Grey"
       },
       "details": {
         "paragraphs": [
@@ -737,7 +739,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H00G"
+        "label_int": "Grey",
+        "code": "H00G",
+        "label": "Grey"
       },
       "details": {
         "paragraphs": [
@@ -943,7 +947,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H626"
+        "label_int": "Multicolor",
+        "code": "H626",
+        "label": "Multicolor"
       },
       "details": {
         "paragraphs": [
@@ -2602,7 +2608,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H45E"
+        "label_int": "Brown Oblique",
+        "code": "H45E",
+        "label": "Brown Oblique"
       },
       "details": {
         "paragraphs": [
@@ -3139,7 +3147,8 @@
         "dior-accessories",
         "di-men-slg",
         "di-men-card-holders",
-        "di-men-accessories"
+        "di-men-accessories",
+        "di-men-slg-all"
       ],
       "color": {
         "label_int": "Black",
@@ -4644,7 +4653,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H626"
+        "label_int": "Multicolor",
+        "code": "H626",
+        "label": "Multicolor"
       },
       "details": {
         "paragraphs": [
@@ -4744,7 +4755,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H00G"
+        "label_int": "Grey",
+        "code": "H00G",
+        "label": "Grey"
       },
       "details": {
         "paragraphs": [
@@ -4795,7 +4808,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H00G"
+        "label_int": "Grey",
+        "code": "H00G",
+        "label": "Grey"
       },
       "details": {
         "paragraphs": [
@@ -7708,7 +7723,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H522"
+        "label_int": "Blue",
+        "code": "H522",
+        "label": "Blue"
       },
       "details": {
         "paragraphs": [
@@ -7739,7 +7756,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679SLEH522_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679SLEH522_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679SLEH522_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1438_1438887-pvix55qxmu-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1438_1438884-0td8vo7wkl-whr.jpg"
       ]
     },
     {
@@ -8172,7 +8189,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H00G"
+        "label_int": "Grey",
+        "code": "H00G",
+        "label": "Grey"
       },
       "details": {
         "paragraphs": [
@@ -8202,8 +8221,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679MACH00G_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679MACH00G_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCA679MACH00G_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/2ESCA679MACH00G_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1363_1363326-yuol3gapmq-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/2ESCA679MACH00G_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -8225,7 +8243,9 @@
         "di-men-accessories"
       ],
       "color": {
-        "code": "H228"
+        "label_int": "Yellow",
+        "code": "H228",
+        "label": "Yellow"
       },
       "details": {
         "paragraphs": [
@@ -9697,15 +9717,16 @@
       "subtitle": "Navy Blue Grained Calfskin",
       "gbpPrice": 690,
       "url": "https://www.dior.com/en_gb/fashion/products/2LLCA681MAK_H541",
-      "leafId": "di-men-slg-all",
-      "leafLabel": "All Small Leather Goods",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-pouches",
+      "leafLabel": "Pouches & Wearable Wallets",
+      "leafLabelKo": "파우치 & 웨어러블 월렛",
       "collections": [
         "dior",
         "dior-accessories",
         "di-men-slg",
         "di-men-slg-all",
-        "di-men-accessories"
+        "di-men-accessories",
+        "di-men-pouches"
       ],
       "color": {
         "label_int": "Blue",
@@ -10173,15 +10194,16 @@
       "subtitle": "Black Cannage Calfskin",
       "gbpPrice": 1250,
       "url": "https://www.dior.com/en_gb/fashion/products/2ESCA676DOQ_H00N",
-      "leafId": "di-men-slg-all",
-      "leafLabel": "All Small Leather Goods",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-pouches",
+      "leafLabel": "Pouches & Wearable Wallets",
+      "leafLabelKo": "파우치 & 웨어러블 월렛",
       "collections": [
         "dior",
         "dior-accessories",
         "di-men-slg",
         "di-men-slg-all",
-        "di-men-accessories"
+        "di-men-accessories",
+        "di-men-pouches"
       ],
       "color": {
         "label_int": "Black",
@@ -10462,8 +10484,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2ESKH679GUVH052_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESKH679GUVH052_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESKH679GUVH052_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_145_E42?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1399_1399347-gfr3pde2lp-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_145_E42?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -11033,7 +11054,8 @@
         "/products/di-pdp/2llca669mas-h00n/3.jpg",
         "/products/di-pdp/2llca669mas-h00n/4.jpg",
         "/products/di-pdp/2llca669mas-h00n/5.jpg",
-        "/products/di-pdp/2llca669mas-h00n/6.jpg"
+        "/products/di-pdp/2llca669mas-h00n/6.jpg",
+        "/products/di-pdp/2llca669mas-h00n/7.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH00N_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -11041,7 +11063,8 @@
         "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH00N_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH00N_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E21-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E21-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1462_1462407-5230mu7xhk-whr.jpg"
       ]
     },
     {
@@ -11785,13 +11808,17 @@
         "/products/di-pdp/2esch206mlp-h953/1.jpg",
         "/products/di-pdp/2esch206mlp-h953/2.jpg",
         "/products/di-pdp/2esch206mlp-h953/3.jpg",
-        "/products/di-pdp/2esch206mlp-h953/4.jpg"
+        "/products/di-pdp/2esch206mlp-h953/4.jpg",
+        "/products/di-pdp/2esch206mlp-h953/5.jpg",
+        "/products/di-pdp/2esch206mlp-h953/6.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH953_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -11960,7 +11987,9 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H699"
+        "label_int": "Green",
+        "code": "H699",
+        "label": "Green"
       },
       "details": {
         "paragraphs": [
@@ -12007,7 +12036,9 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H699"
+        "label_int": "Green",
+        "code": "H699",
+        "label": "Green"
       },
       "details": {
         "paragraphs": [
@@ -12206,7 +12237,9 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H699"
+        "label_int": "Green",
+        "code": "H699",
+        "label": "Green"
       },
       "details": {
         "paragraphs": [
@@ -12359,7 +12392,9 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H699"
+        "label_int": "Green",
+        "code": "H699",
+        "label": "Green"
       },
       "details": {
         "paragraphs": [
@@ -12543,7 +12578,8 @@
         "/products/di-pdp/2btca649jat-h930/9.jpg",
         "/products/di-pdp/2btca649jat-h930/10.jpg",
         "/products/di-pdp/2btca649jat-h930/11.jpg",
-        "/products/di-pdp/2btca649jat-h930/12.jpg"
+        "/products/di-pdp/2btca649jat-h930/12.jpg",
+        "/products/di-pdp/2btca649jat-h930/13.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -12557,7 +12593,8 @@
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_434_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -12567,15 +12604,17 @@
       "subtitle": "Black, White and Red Book Cover Embossed Calfskin",
       "gbpPrice": 380,
       "url": "https://www.dior.com/en_gb/fashion/products/2BTCH203GUH_H930",
-      "leafId": "di-men-slg-all",
-      "leafLabel": "All Small Leather Goods",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-tech-accessories",
+      "leafLabel": "Tech Accessories",
+      "leafLabelKo": "테크 액세서리",
       "collections": [
         "dior",
         "dior-accessories",
         "di-men-accessories",
         "di-men-slg",
-        "di-men-slg-all"
+        "di-men-slg-all",
+        "di-men-card-holders",
+        "di-men-tech-accessories"
       ],
       "color": {
         "label_int": "Black",
@@ -12608,7 +12647,7 @@
       "id": "2ESKH758AAY_H733",
       "sku": "2ESKH758AAY_H733_TU",
       "title": "Jardin d'Atelier Dior Pine Cone Bag Charm",
-      "subtitle": "Gold-Finish Brass with Green and Brown Lambskin",
+      "subtitle": "Silver-Finish Brass with Green and Brown Lambskin",
       "gbpPrice": 720,
       "url": "https://www.dior.com/en_gb/fashion/products/2ESKH758AAY_H733",
       "leafId": "di-men-slg-all",
@@ -12622,14 +12661,16 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H733"
+        "label_int": "Brown",
+        "code": "H733",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
           "The Jardin d'Atelier Dior bag charm showcases a playful bucolic spirit, staying true to Jonathan Anderson's creative vision. The design features a pine cone with each of its brown scales embroidered and sewn by hand. Completed by a green leather cord for easy attachment and adorned with a bow, the accessory will add a whimsical touch to any bag."
         ],
         "bullets": [
-          "Gold-Finish Brass with Green and Brown Lambskin"
+          "Silver-Finish Brass with Green and Brown Lambskin"
         ],
         "specs": []
       },
@@ -12646,8 +12687,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2ESKH758AAYH733_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESKH758AAYH733_E01-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESKH758AAYH733_E09-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_429_E42?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1552_1552797-44t4ifj5iu-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_429_E42?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -12668,7 +12708,9 @@
         "di-men-slg-all"
       ],
       "color": {
-        "code": "H742"
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
@@ -13160,6 +13202,1700 @@
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JAAH20E_E07-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JAAH20E_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://media.christiandior.com/pm_11872_1238_1238466-mnjdwhwo96-whr.jpg"
+      ]
+    },
+    {
+      "id": "2DUCH216YUN_H56E",
+      "sku": "2DUCH216YUN_H56E_TU",
+      "title": "Dior Double-Up Card Holder",
+      "subtitle": "Blue Grained Calfskin with Beige and Black Dior Oblique Jacquard",
+      "gbpPrice": 310,
+      "url": "https://www.dior.com/en_gb/fashion/products/2DUCH216YUN_H56E",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H56E",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Double-Up Card Holder. Blue Grained Calfskin with Beige and Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Blue Grained Calfskin with Beige and Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2duch216yun-h56e/1.jpg",
+        "/products/di-pdp/2duch216yun-h56e/2.jpg",
+        "/products/di-pdp/2duch216yun-h56e/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH56E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH56E_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH56E_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2DUCH216YUN_H921",
+      "sku": "2DUCH216YUN_H921_TU",
+      "title": "Dior Double-Up Card Holder",
+      "subtitle": "Black Grained Calfskin and Black Dior Oblique Jacquard",
+      "gbpPrice": 310,
+      "url": "https://www.dior.com/en_gb/fashion/products/2DUCH216YUN_H921",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H921",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Double-Up Card Holder. Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2duch216yun-h921/1.jpg",
+        "/products/di-pdp/2duch216yun-h921/2.jpg",
+        "/products/di-pdp/2duch216yun-h921/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH921_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH921_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUCH216YUNH921_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH216NCK_H563",
+      "sku": "2ESCH216NCK_H563_TU",
+      "title": "Card Holder",
+      "subtitle": "Blue Grained Calfskin with Multicolor Nutcracker Print",
+      "gbpPrice": 350,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH216NCK_H563",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H563",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Card Holder. Blue Grained Calfskin with Multicolor Nutcracker Print"
+        ],
+        "bullets": [
+          "Blue Grained Calfskin with Multicolor Nutcracker Print"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch216nck-h563/1.jpg",
+        "/products/di-pdp/2esch216nck-h563/2.jpg",
+        "/products/di-pdp/2esch216nck-h563/3.jpg",
+        "/products/di-pdp/2esch216nck-h563/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH216NCKH563_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH216NCKH563_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH216NCKH563_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH216NCKH563_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH207NCK_H563",
+      "sku": "2ESCH207NCK_H563_TU",
+      "title": "Bifold Card Holder",
+      "subtitle": "Blue Grained Calfskin with Multicolor Nutcracker Print",
+      "gbpPrice": 370,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH207NCK_H563",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H563",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Card Holder. Blue Grained Calfskin with Multicolor Nutcracker Print"
+        ],
+        "bullets": [
+          "Blue Grained Calfskin with Multicolor Nutcracker Print"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch207nck-h563/1.jpg",
+        "/products/di-pdp/2esch207nck-h563/2.jpg",
+        "/products/di-pdp/2esch207nck-h563/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207NCKH563_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207NCKH563_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207NCKH563_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH207MLP_H566",
+      "sku": "2ESCH207MLP_H566_TU",
+      "title": "Bifold Card Holder",
+      "subtitle": "Navy Blue and Green Dior Gravity Placé Grained Leather",
+      "gbpPrice": 410,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH207MLP_H566",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H566",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Card Holder. Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "bullets": [
+          "Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch207mlp-h566/1.jpg",
+        "/products/di-pdp/2esch207mlp-h566/2.jpg",
+        "/products/di-pdp/2esch207mlp-h566/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MLPH566_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MLPH566_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MLPH566_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH206MLP_H566",
+      "sku": "2ESCH206MLP_H566_TU",
+      "title": "Card Holder",
+      "subtitle": "Navy Blue and Green Dior Gravity Placé Grained Leather",
+      "gbpPrice": 380,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH206MLP_H566",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H566",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Card Holder. Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "bullets": [
+          "Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch206mlp-h566/1.jpg",
+        "/products/di-pdp/2esch206mlp-h566/2.jpg",
+        "/products/di-pdp/2esch206mlp-h566/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH566_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH566_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLPH566_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCH205MAH_H865",
+      "sku": "2LLCH205MAH_H865_TU",
+      "title": "Dior Archie Card Holder",
+      "subtitle": "Gris Flanelle Grained Calfskin",
+      "gbpPrice": 330,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCH205MAH_H865",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H865",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Card Holder. Gris Flanelle Grained Calfskin"
+        ],
+        "bullets": [
+          "Gris Flanelle Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llch205mah-h865/1.jpg",
+        "/products/di-pdp/2llch205mah-h865/2.jpg",
+        "/products/di-pdp/2llch205mah-h865/3.jpg",
+        "/products/di-pdp/2llch205mah-h865/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH205MAHH865_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH205MAHH865_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH205MAHH865_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH205MAHH865_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCH204MAR_H00N",
+      "sku": "2LLCH204MAR_H00N_TU",
+      "title": "Dior Archie Bifold Card Holder",
+      "subtitle": "Black Grained Calfskin",
+      "gbpPrice": 370,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCH204MAR_H00N",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Bifold Card Holder. Black Grained Calfskin"
+        ],
+        "bullets": [
+          "Black Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llch204mar-h00n/1.jpg",
+        "/products/di-pdp/2llch204mar-h00n/2.jpg",
+        "/products/di-pdp/2llch204mar-h00n/3.jpg",
+        "/products/di-pdp/2llch204mar-h00n/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MARH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MARH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MARH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MARH00N_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCH204MTR_H14E",
+      "sku": "2LLCH204MTR_H14E_TU",
+      "title": "Dior Archie Bifold Card Holder",
+      "subtitle": "Navy Blue and Bleu Denim Grained Calfskin",
+      "gbpPrice": 370,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCH204MTR_H14E",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Yellow",
+        "code": "H14E",
+        "label": "Yellow"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Bifold Card Holder. Navy Blue and Bleu Denim Grained Calfskin"
+        ],
+        "bullets": [
+          "Navy Blue and Bleu Denim Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llch204mtr-h14e/1.jpg",
+        "/products/di-pdp/2llch204mtr-h14e/2.jpg",
+        "/products/di-pdp/2llch204mtr-h14e/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MTRH14E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MTRH14E_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MTRH14E_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCH204MAH_H865",
+      "sku": "2LLCH204MAH_H865_TU",
+      "title": "Dior Archie Bifold Card Holder",
+      "subtitle": "Gris Flanelle Grained Calfskin",
+      "gbpPrice": 390,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCH204MAH_H865",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H865",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Bifold Card Holder. Gris Flanelle Grained Calfskin"
+        ],
+        "bullets": [
+          "Gris Flanelle Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llch204mah-h865/1.jpg",
+        "/products/di-pdp/2llch204mah-h865/2.jpg",
+        "/products/di-pdp/2llch204mah-h865/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MAHH865_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MAHH865_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCH204MAHH865_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH206MLM_H619",
+      "sku": "2ESCH206MLM_H619_TU",
+      "title": "Card Holder",
+      "subtitle": "Khaki Dior Gravity Grained Leather",
+      "gbpPrice": 350,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH206MLM_H619",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H619",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Card Holder. Khaki Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Khaki Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch206mlm-h619/1.jpg",
+        "/products/di-pdp/2esch206mlm-h619/2.jpg",
+        "/products/di-pdp/2esch206mlm-h619/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH619_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH619_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH619_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH206MLM_H118",
+      "sku": "2ESCH206MLM_H118_TU",
+      "title": "Card Holder",
+      "subtitle": "Beige Dior Gravity Grained Leather",
+      "gbpPrice": 350,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH206MLM_H118",
+      "leafId": "di-men-card-holders",
+      "leafLabel": "Card Holders",
+      "leafLabelKo": "카드 홀더",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-card-holders",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Beige",
+        "code": "H118",
+        "label": "Beige"
+      },
+      "details": {
+        "paragraphs": [
+          "Card Holder. Beige Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Beige Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch206mlm-h118/1.jpg",
+        "/products/di-pdp/2esch206mlm-h118/2.jpg",
+        "/products/di-pdp/2esch206mlm-h118/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH118_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH118_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MLMH118_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESBH096MLP_H566",
+      "sku": "2ESBH096MLP_H566_TU",
+      "title": "Bifold Wallet",
+      "subtitle": "Navy Blue and Green Dior Gravity Placé Grained Leather",
+      "gbpPrice": 540,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESBH096MLP_H566",
+      "leafId": "di-men-compact-wallets",
+      "leafLabel": "Compact Wallets",
+      "leafLabelKo": "컴팩트 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-compact-wallets",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H566",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Wallet. Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "bullets": [
+          "Navy Blue and Green Dior Gravity Placé Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esbh096mlp-h566/1.jpg",
+        "/products/di-pdp/2esbh096mlp-h566/2.jpg",
+        "/products/di-pdp/2esbh096mlp-h566/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLPH566_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLPH566_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLPH566_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLBH095MTR_H14E",
+      "sku": "2LLBH095MTR_H14E_TU",
+      "title": "Dior Archie Bifold Wallet",
+      "subtitle": "Navy Blue and Bleu Denim Grained Calfskin",
+      "gbpPrice": 480,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLBH095MTR_H14E",
+      "leafId": "di-men-compact-wallets",
+      "leafLabel": "Compact Wallets",
+      "leafLabelKo": "컴팩트 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-compact-wallets",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Yellow",
+        "code": "H14E",
+        "label": "Yellow"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Bifold Wallet. Navy Blue and Bleu Denim Grained Calfskin"
+        ],
+        "bullets": [
+          "Navy Blue and Bleu Denim Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llbh095mtr-h14e/1.jpg",
+        "/products/di-pdp/2llbh095mtr-h14e/2.jpg",
+        "/products/di-pdp/2llbh095mtr-h14e/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MTRH14E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MTRH14E_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MTRH14E_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLBH095MAH_H865",
+      "sku": "2LLBH095MAH_H865_TU",
+      "title": "Dior Archie Bifold Wallet",
+      "subtitle": "Gris Flanelle Grained Calfskin",
+      "gbpPrice": 510,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLBH095MAH_H865",
+      "leafId": "di-men-compact-wallets",
+      "leafLabel": "Compact Wallets",
+      "leafLabelKo": "컴팩트 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-compact-wallets",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H865",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Bifold Wallet. Gris Flanelle Grained Calfskin"
+        ],
+        "bullets": [
+          "Gris Flanelle Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llbh095mah-h865/1.jpg",
+        "/products/di-pdp/2llbh095mah-h865/2.jpg",
+        "/products/di-pdp/2llbh095mah-h865/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MAHH865_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MAHH865_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLBH095MAHH865_SBG_E07-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESBH096MLM_H619",
+      "sku": "2ESBH096MLM_H619_TU",
+      "title": "Bifold Wallet",
+      "subtitle": "Khaki Dior Gravity Grained Leather",
+      "gbpPrice": 480,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESBH096MLM_H619",
+      "leafId": "di-men-compact-wallets",
+      "leafLabel": "Compact Wallets",
+      "leafLabelKo": "컴팩트 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-compact-wallets",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H619",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Wallet. Khaki Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Khaki Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esbh096mlm-h619/1.jpg",
+        "/products/di-pdp/2esbh096mlm-h619/2.jpg",
+        "/products/di-pdp/2esbh096mlm-h619/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLMH619_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLMH619_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MLMH619_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCA664OTU_H574",
+      "sku": "2LLCA664OTU_H574_TU",
+      "title": "Dior Normandie A5 Triangle Pouch",
+      "subtitle": "Astro Blue Suede Calfskin",
+      "gbpPrice": 2050,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCA664OTU_H574",
+      "leafId": "di-men-pouches",
+      "leafLabel": "Pouches & Wearable Wallets",
+      "leafLabelKo": "파우치 & 웨어러블 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-pouches",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H574",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Normandie A5 Triangle Pouch. Astro Blue Suede Calfskin"
+        ],
+        "bullets": [
+          "Astro Blue Suede Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llca664otu-h574/1.jpg",
+        "/products/di-pdp/2llca664otu-h574/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA664OTUH574_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA664OTUH574_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2BTCA629JAP_H593",
+      "sku": "2BTCA629JAP_H593_TU",
+      "title": "A5 Triangle Pouch",
+      "subtitle": "Navy Blue Velvet with Ecru and Silver-Tone Book Cover Embroidery",
+      "gbpPrice": 1350,
+      "url": "https://www.dior.com/en_gb/fashion/products/2BTCA629JAP_H593",
+      "leafId": "di-men-pouches",
+      "leafLabel": "Pouches & Wearable Wallets",
+      "leafLabelKo": "파우치 & 웨어러블 월렛",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-pouches"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H593",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "A5 Triangle Pouch. Navy Blue Velvet with Ecru and Silver-Tone Book Cover Embroidery"
+        ],
+        "bullets": [
+          "Navy Blue Velvet with Ecru and Silver-Tone Book Cover Embroidery"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2btca629jap-h593/1.jpg",
+        "/products/di-pdp/2btca629jap-h593/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2BTCA629JAPH593_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2BTCA629JAPH593_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2DUBH099YUN_H921",
+      "sku": "2DUBH099YUN_H921_TU",
+      "title": "Dior Double-Up Flap Wallet",
+      "subtitle": "Black Grained Calfskin and Black Dior Oblique Jacquard",
+      "gbpPrice": 500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2DUBH099YUN_H921",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H921",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Double-Up Flap Wallet. Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2dubh099yun-h921/1.jpg",
+        "/products/di-pdp/2dubh099yun-h921/2.jpg",
+        "/products/di-pdp/2dubh099yun-h921/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2DUBH099YUNH921_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUBH099YUNH921_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2DUBH099YUNH921_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ADCA662DOP_H869",
+      "sku": "2ADCA662DOP_H869_TU",
+      "title": "Mini Saddle Heritage Messenger Bag with Flap",
+      "subtitle": "Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin",
+      "gbpPrice": 1650,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ADCA662DOP_H869",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H869",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Saddle Heritage Messenger Bag with Flap. Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2adca662dop-h869/1.jpg",
+        "/products/di-pdp/2adca662dop-h869/2.jpg",
+        "/products/di-pdp/2adca662dop-h869/3.jpg",
+        "/products/di-pdp/2adca662dop-h869/4.jpg",
+        "/products/di-pdp/2adca662dop-h869/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_E01-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_389_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH751AAJ_H365",
+      "sku": "2ESKH751AAJ_H365_TU",
+      "title": "Noël à Montaigne Nutcracker Bag Charm",
+      "subtitle": "Multicolor Brass",
+      "gbpPrice": 860,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH751AAJ_H365",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Multicolor",
+        "code": "H365",
+        "label": "Multicolor"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Nutcracker Bag Charm. Multicolor Brass"
+        ],
+        "bullets": [
+          "Multicolor Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh751aaj-h365/1.jpg",
+        "/products/di-pdp/2eskh751aaj-h365/2.jpg",
+        "/products/di-pdp/2eskh751aaj-h365/3.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1623_1623516-tpubiohonr-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH751AAJH365_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH751AAJH365_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH754AAX_H063",
+      "sku": "2ESKH754AAX_H063_TU",
+      "title": "Noël à Montaigne Snowman Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with White and Red Lambskin",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH754AAX_H063",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H063",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Snowman Bag Charm. Antique Silver-Finish Brass with White and Red Lambskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with White and Red Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh754aax-h063/1.jpg",
+        "/products/di-pdp/2eskh754aax-h063/2.jpg",
+        "/products/di-pdp/2eskh754aax-h063/3.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1552_1552812-ov4t6wpaw0-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH754AAXH063_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH754AAXH063_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH753AAV_H610",
+      "sku": "2ESKH753AAV_H610_TU",
+      "title": "Noël à Montaigne Christmas Tree Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with Green Calfskin and Technical Fabric",
+      "gbpPrice": 540,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH753AAV_H610",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H610",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Christmas Tree Bag Charm. Antique Silver-Finish Brass with Green Calfskin and Technical Fabric"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with Green Calfskin and Technical Fabric"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh753aav-h610/1.jpg",
+        "/products/di-pdp/2eskh753aav-h610/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH753AAVH610_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH753AAVH610_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH765ABD_H002",
+      "sku": "2ESKH765ABD_H002_TU",
+      "title": "Noël à Montaigne Dior Bobby Bag Charm",
+      "subtitle": "White Felt and Antique Silver-Finish Brass",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH765ABD_H002",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H002",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Dior Bobby Bag Charm. White Felt and Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "White Felt and Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh765abd-h002/1.jpg",
+        "/products/di-pdp/2eskh765abd-h002/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH765ABDH002_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH765ABDH002_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH752AAH_H700",
+      "sku": "2ESKH752AAH_H700_TU",
+      "title": "Noël à Montaigne Gingerbread Man Bag Charm",
+      "subtitle": "Brown Smooth Lambskin",
+      "gbpPrice": 500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH752AAH_H700",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H700",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Gingerbread Man Bag Charm. Brown Smooth Lambskin"
+        ],
+        "bullets": [
+          "Brown Smooth Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh752aah-h700/1.jpg",
+        "/products/di-pdp/2eskh752aah-h700/2.jpg",
+        "/products/di-pdp/2eskh752aah-h700/3.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1623_1623528-jwt4ur9xfi-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH752AAHH700_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH752AAHH700_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH763ABB_H300",
+      "sku": "2ESKH763ABB_H300_TU",
+      "title": "Dior Créatures Couture Squirrel Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass and Orange Calfskin",
+      "gbpPrice": 860,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH763ABB_H300",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H300",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Squirrel Bag Charm. Antique Silver-Finish Brass and Orange Calfskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass and Orange Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh763abb-h300/1.jpg",
+        "/products/di-pdp/2eskh763abb-h300/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH763ABBH300_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH763ABBH300_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH760AAZ_H742",
+      "sku": "2ESKH760AAZ_H742_TU",
+      "title": "Dior Créatures Couture The Gruffalo Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH760AAZ_H742",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture The Gruffalo Bag Charm. Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh760aaz-h742/1.jpg",
+        "/products/di-pdp/2eskh760aaz-h742/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH760AAZH742_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH760AAZH742_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH761ABA_H742",
+      "sku": "2ESKH761ABA_H742_TU",
+      "title": "Dior Créatures Couture The Gruffalo Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass and Brown Grained Calfskin",
+      "gbpPrice": 450,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH761ABA_H742",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture The Gruffalo Bag Charm. Antique Silver-Finish Brass and Brown Grained Calfskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass and Brown Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh761aba-h742/1.jpg",
+        "/products/di-pdp/2eskh761aba-h742/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH761ABAH742_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH761ABAH742_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH762AAF_H00U",
+      "sku": "2ESKH762AAF_H00U_TU",
+      "title": "Dior Créatures Couture Owl Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass, Brown Lambskin and Orange Thread",
+      "gbpPrice": 720,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH762AAF_H00U",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Silver",
+        "code": "H00U",
+        "label": "Silver"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Owl Bag Charm. Antique Silver-Finish Brass, Brown Lambskin and Orange Thread"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass, Brown Lambskin and Orange Thread"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh762aaf-h00u/1.jpg",
+        "/products/di-pdp/2eskh762aaf-h00u/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH762AAFH00U_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH762AAFH00U_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH207MGM_H00N",
+      "sku": "2ESCH207MGM_H00N_TU",
+      "title": "Bifold Card Holder",
+      "subtitle": "Black Dior Gravity Grained Leather",
+      "gbpPrice": 370,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH207MGM_H00N",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Card Holder. Black Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Black Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch207mgm-h00n/1.jpg",
+        "/products/di-pdp/2esch207mgm-h00n/2.jpg",
+        "/products/di-pdp/2esch207mgm-h00n/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MGMH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MGMH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH207MGMH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESBC347MGM_H00N",
+      "sku": "2ESBC347MGM_H00N_TU",
+      "title": "Wallet with Coin Pocket",
+      "subtitle": "Black Dior Gravity Grained Leather",
+      "gbpPrice": 510,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESBC347MGM_H00N",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Wallet with Coin Pocket. Black Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Black Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esbc347mgm-h00n/1.jpg",
+        "/products/di-pdp/2esbc347mgm-h00n/2.jpg",
+        "/products/di-pdp/2esbc347mgm-h00n/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESBC347MGMH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBC347MGMH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBC347MGMH00N_SBG_E06-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESBH096MGM_H00N",
+      "sku": "2ESBH096MGM_H00N_TU",
+      "title": "Bifold Wallet",
+      "subtitle": "Black Dior Gravity Grained Leather",
+      "gbpPrice": 480,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESBH096MGM_H00N",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Bifold Wallet. Black Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Black Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esbh096mgm-h00n/1.jpg",
+        "/products/di-pdp/2esbh096mgm-h00n/2.jpg",
+        "/products/di-pdp/2esbh096mgm-h00n/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MGMH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MGMH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESBH096MGMH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESCH206MGM_H00N",
+      "sku": "2ESCH206MGM_H00N_TU",
+      "title": "Card Holder",
+      "subtitle": "Black Dior Gravity Grained Leather",
+      "gbpPrice": 350,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESCH206MGM_H00N",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Card Holder. Black Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Black Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2esch206mgm-h00n/1.jpg",
+        "/products/di-pdp/2esch206mgm-h00n/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MGMH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESCH206MGMH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2UTCA686TPT_H820",
+      "sku": "2UTCA686TPT_H820_TU",
+      "title": "Mini Dior Cargo Messenger Bag with Flap",
+      "subtitle": "Deep Gray Dior Oblique Utility Jacquard",
+      "gbpPrice": 1500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2UTCA686TPT_H820",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H820",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Dior Cargo Messenger Bag with Flap. Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2utca686tpt-h820/1.jpg",
+        "/products/di-pdp/2utca686tpt-h820/2.jpg",
+        "/products/di-pdp/2utca686tpt-h820/3.jpg",
+        "/products/di-pdp/2utca686tpt-h820/4.jpg",
+        "/products/di-pdp/2utca686tpt-h820/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_419_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2UTCA686TPT_H640",
+      "sku": "2UTCA686TPT_H640_TU",
+      "title": "Mini Dior Cargo Messenger Bag with Flap",
+      "subtitle": "Khaki Dior Oblique Utility Jacquard",
+      "gbpPrice": 1500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2UTCA686TPT_H640",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H640",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Dior Cargo Messenger Bag with Flap. Khaki Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Khaki Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2utca686tpt-h640/1.jpg",
+        "/products/di-pdp/2utca686tpt-h640/2.jpg",
+        "/products/di-pdp/2utca686tpt-h640/3.jpg",
+        "/products/di-pdp/2utca686tpt-h640/4.jpg",
+        "/products/di-pdp/2utca686tpt-h640/5.jpg",
+        "/products/di-pdp/2utca686tpt-h640/6.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1615_1615218-sweffj6roh-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH719AAJ_H570",
+      "sku": "2ESKH719AAJ_H570_TU",
+      "title": "Whale Bag Charm",
+      "subtitle": "Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH719AAJ_H570",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H570",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Whale Bag Charm. Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh719aaj-h570/1.jpg",
+        "/products/di-pdp/2eskh719aaj-h570/2.jpg",
+        "/products/di-pdp/2eskh719aaj-h570/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH717AAH_H050",
+      "sku": "2ESKH717AAH_H050_TU",
+      "title": "Hummingbird Bag Charm",
+      "subtitle": "Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass",
+      "gbpPrice": 720,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH717AAH_H050",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H050",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Hummingbird Bag Charm. Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh717aah-h050/1.jpg",
+        "/products/di-pdp/2eskh717aah-h050/2.jpg",
+        "/products/di-pdp/2eskh717aah-h050/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH718AAI_H125",
+      "sku": "2ESKH718AAI_H125_TU",
+      "title": "Dior Créatures Couture Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH718AAI_H125",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Orange",
+        "code": "H125",
+        "label": "Orange"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Bag Charm. Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh718aai-h125/1.jpg",
+        "/products/di-pdp/2eskh718aai-h125/2.jpg",
+        "/products/di-pdp/2eskh718aai-h125/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH620GUA_H00N",
+      "sku": "2ESKH620GUA_H00N_TU",
+      "title": "Hermit Crab Bag Charm",
+      "subtitle": "Black Smooth Calfskin and Antique Silver-Finish Brass",
+      "gbpPrice": 540,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH620GUA_H00N",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Hermit Crab Bag Charm. Black Smooth Calfskin and Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "Black Smooth Calfskin and Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh620gua-h00n/1.jpg",
+        "/products/di-pdp/2eskh620gua-h00n/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH620GUAH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH620GUAH00N_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2BCKH604GTR_H607",
+      "sku": "2BCKH604GTR_H607_TU",
+      "title": "Lily of the Valley Bag Charm",
+      "subtitle": "Bright Green Smooth Calfskin and Antique Silver-Finish Brass",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/2BCKH604GTR_H607",
+      "leafId": "di-men-slg-all",
+      "leafLabel": "All Small Leather Goods",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-accessories",
+        "di-men-accessories",
+        "di-men-slg",
+        "di-men-slg-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H607",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Lily of the Valley Bag Charm. Bright Green Smooth Calfskin and Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "Bright Green Smooth Calfskin and Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2bckh604gtr-h607/1.jpg",
+        "/products/di-pdp/2bckh604gtr-h607/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2BCKH604GTRH607_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2BCKH604GTRH607_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     }
   ]
