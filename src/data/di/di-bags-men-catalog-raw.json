@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-09T23:29:27.981078+00:00",
+  "scrapedAt": "2026-12-27T04:07:36.999693+00:00",
   "stage": "3",
   "hub": "https://www.dior.com/en_gb/fashion/mens-fashion/bags/all-bags",
   "leaves": [
@@ -76,18 +76,21 @@
       "subtitle": "Yellow Cannage Wool-Blend Knit",
       "gbpPrice": 3900,
       "url": "https://www.dior.com/en_gb/fashion/products/1MAPO494WAA_H234",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-crossbody-shoulder-bags",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H234"
+        "label_int": "Yellow",
+        "code": "H234",
+        "label": "Yellow"
       },
       "details": {
         "paragraphs": [
@@ -121,8 +124,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1MAPO494WAAH234_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1MAPO494WAAH234_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_007_E19-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_007_E20-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462038-4sfjs8nn1m-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_007_E20-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -143,7 +145,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H612"
+        "label_int": "Green",
+        "code": "H612",
+        "label": "Green"
       },
       "details": {
         "paragraphs": [
@@ -200,7 +204,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H370"
+        "label_int": "Purple",
+        "code": "H370",
+        "label": "Purple"
       },
       "details": {
         "paragraphs": [
@@ -337,7 +343,9 @@
         "/products/di-pdp/1mapo498ocm-h704/10.jpg",
         "/products/di-pdp/1mapo498ocm-h704/11.jpg",
         "/products/di-pdp/1mapo498ocm-h704/12.jpg",
-        "/products/di-pdp/1mapo498ocm-h704/13.jpg"
+        "/products/di-pdp/1mapo498ocm-h704/13.jpg",
+        "/products/di-pdp/1mapo498ocm-h704/14.jpg",
+        "/products/di-pdp/1mapo498ocm-h704/15.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1MAPO498OCMH704_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -352,7 +360,9 @@
         "https://assets.christiandior.com/is/image/diorprod/1MAPO498OCMH704_E13?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_072_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_072_E22-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462356-6vlrwqevht-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1462_1462356-6vlrwqevht-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1MAPO498OCMH704_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MAPO498OCMH704_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -481,8 +491,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627YUSH03E_E09-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627YUSH03E_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_2_LOOK_105_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_2_LOOK_105_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1274_1274964-68c89labq8-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_2_LOOK_105_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -492,9 +501,9 @@
       "subtitle": "Black Dior Oblique Jacquard",
       "gbpPrice": 1800,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBBO103YUS_H03E",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-crossbody-shoulder-bags",
+      "leafLabel": "Cross-body & Shoulder Bags",
+      "leafLabelKo": "크로스바디 & 숄더백",
       "collections": [
         "dior",
         "dior-bags",
@@ -543,8 +552,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBBO103YUSH03E_E09-5?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBO103YUSH03E_E10-5?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_289_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_289_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462833-pnnaxy6uad-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_289_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -592,7 +600,8 @@
         "/products/di-pdp/1icpo378idc-h56e/11.jpg",
         "/products/di-pdp/1icpo378idc-h56e/12.jpg",
         "/products/di-pdp/1icpo378idc-h56e/13.jpg",
-        "/products/di-pdp/1icpo378idc-h56e/14.jpg"
+        "/products/di-pdp/1icpo378idc-h56e/14.jpg",
+        "/products/di-pdp/1icpo378idc-h56e/15.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ICPO378IDCH56E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -851,15 +860,16 @@
       "subtitle": "Black Grained Calfskin",
       "gbpPrice": 3200,
       "url": "https://www.dior.com/en_gb/fashion/products/1LLPO497MAS_H00N",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-crossbody-shoulder-bags",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
       ],
       "color": {
         "label_int": "Black",
@@ -890,8 +900,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH00N_SBG_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH00N_E03-3?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH00N_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH00N_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1359_1359069-0xxld6grlr-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH00N_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -1077,15 +1086,16 @@
       "subtitle": "Black Grained Calfskin",
       "gbpPrice": 2100,
       "url": "https://www.dior.com/en_gb/fashion/products/2LLCA669MAS_H00N",
-      "leafId": "di-men-small-bags",
-      "leafLabel": "Small Bags",
-      "leafLabelKo": "스몰백",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-crossbody-shoulder-bags",
-        "di-men-small-bags"
+        "di-men-small-bags",
+        "di-men-bags-all"
       ],
       "color": {
         "label_int": "Black",
@@ -1116,8 +1126,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH00N_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH00N_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E21-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462407-5230mu7xhk-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_081_E21-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -1248,17 +1257,20 @@
       "subtitle": "Blue Dior Oblique Denim Jacquard and Brown Smooth Calfskin",
       "gbpPrice": 2600,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBPO458DWS_H16E",
-      "leafId": "di-men-crossbody-shoulder-bags",
-      "leafLabel": "Cross-body & Shoulder Bags",
-      "leafLabelKo": "크로스바디 & 숄더백",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-crossbody-shoulder-bags"
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
       ],
       "color": {
-        "code": "H16E"
+        "label_int": "Blue",
+        "code": "H16E",
+        "label": "Blue"
       },
       "details": {
         "paragraphs": [
@@ -1483,15 +1495,16 @@
       "subtitle": "Black Grained Calfskin",
       "gbpPrice": 3200,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBME214MAL_H00N",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-crossbody-shoulder-bags",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
       ],
       "color": {
         "label_int": "Black",
@@ -1733,15 +1746,16 @@
       "subtitle": "Black, Light Blue, Green and Yellow Dior Oblique Sun Stripes Jacquard",
       "gbpPrice": 3000,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBME214TSL_H951",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-crossbody-shoulder-bags",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
       ],
       "color": {
         "label_int": "Multicolor",
@@ -1974,8 +1988,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBME214SLDH522_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBME214SLDH522_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_051_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_051_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1438_1438983-p5ke37c4ol-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_051_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -2294,8 +2307,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBME227MLLH00N_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBME227MLLH00N_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBME227MLLH00N_E11-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_005_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1359_1359024-6ugjxdp55i-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_005_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -2631,7 +2643,8 @@
         "/products/di-pdp/1dbpo468yub-h24e/9.jpg",
         "/products/di-pdp/1dbpo468yub-h24e/10.jpg",
         "/products/di-pdp/1dbpo468yub-h24e/11.jpg",
-        "/products/di-pdp/1dbpo468yub-h24e/12.jpg"
+        "/products/di-pdp/1dbpo468yub-h24e/12.jpg",
+        "/products/di-pdp/1dbpo468yub-h24e/13.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1DBPO468YUBH24E_SBG_E01-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -2816,7 +2829,8 @@
         "/products/di-pdp/1adpo478ykv-h27e/9.jpg",
         "/products/di-pdp/1adpo478ykv-h27e/10.jpg",
         "/products/di-pdp/1adpo478ykv-h27e/11.jpg",
-        "/products/di-pdp/1adpo478ykv-h27e/12.jpg"
+        "/products/di-pdp/1adpo478ykv-h27e/12.jpg",
+        "/products/di-pdp/1adpo478ykv-h27e/13.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH27E_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -2830,7 +2844,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH27E_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH27E_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1336_1336536-sdv16f3ret-whr.jpg"
       ]
     },
     {
@@ -2889,8 +2904,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH03E_E07-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH03E_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADPO478YKVH03E_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_059_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1336_1336542-h2x65v4sjx-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_059_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -3139,7 +3153,8 @@
         "https://assets.christiandior.com/is/image/diorprod/2ADCA662YKVH03E_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ADCA662YKVH03E_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_058_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1336_1336542-h2x65v4sjx-whr.jpg"
       ]
     },
     {
@@ -3184,7 +3199,8 @@
         "/products/di-pdp/2adca662mll-h00n/7.jpg",
         "/products/di-pdp/2adca662mll-h00n/8.jpg",
         "/products/di-pdp/2adca662mll-h00n/9.jpg",
-        "/products/di-pdp/2adca662mll-h00n/10.jpg"
+        "/products/di-pdp/2adca662mll-h00n/10.jpg",
+        "/products/di-pdp/2adca662mll-h00n/11.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2ADCA662MLLH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -3815,14 +3831,18 @@
         "/products/di-pdp/1llme225mau-h00n/2.jpg",
         "/products/di-pdp/1llme225mau-h00n/3.jpg",
         "/products/di-pdp/1llme225mau-h00n/4.jpg",
-        "/products/di-pdp/1llme225mau-h00n/5.jpg"
+        "/products/di-pdp/1llme225mau-h00n/5.jpg",
+        "/products/di-pdp/1llme225mau-h00n/6.jpg",
+        "/products/di-pdp/1llme225mau-h00n/7.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1LLME225MAUH00N_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1LLME225MAUH00N_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_110_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_110_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1393_1393983-gbrjudal35-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1393_1393983-gbrjudal35-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1LLME225MAUH00N_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLME225MAUH00N_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -4795,9 +4815,9 @@
       "subtitle": "Beige and Black Dior Oblique Jacquard",
       "gbpPrice": 1950,
       "url": "https://www.dior.com/en_gb/fashion/products/1ADPO276YKY_H27E",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-crossbody-shoulder-bags",
+      "leafLabel": "Cross-body & Shoulder Bags",
+      "leafLabelKo": "크로스바디 & 숄더백",
       "collections": [
         "dior",
         "dior-bags",
@@ -5760,7 +5780,8 @@
         "/products/di-pdp/1icba233idc-h56e/12.jpg",
         "/products/di-pdp/1icba233idc-h56e/13.jpg",
         "/products/di-pdp/1icba233idc-h56e/14.jpg",
-        "/products/di-pdp/1icba233idc-h56e/15.jpg"
+        "/products/di-pdp/1icba233idc-h56e/15.jpg",
+        "/products/di-pdp/1icba233idc-h56e/16.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ICBA233IDCH56E_SBG_E01-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -5777,7 +5798,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1ICBA233IDCH56E_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_478_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_478_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_478_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_478_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1522_1522764-xwvgq7klqi-whr.jpg"
       ]
     },
     {
@@ -5890,8 +5912,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADBA261YKVH636_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADBA261YKVH636_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_226_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_226_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462701-pie88e85h3-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_226_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -6070,9 +6091,9 @@
       "subtitle": "Black Dior Oblique Jacquard",
       "gbpPrice": 2450,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBBA270YUS_H03E",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
@@ -6129,9 +6150,9 @@
       "subtitle": "Beige and Black Dior Oblique Jacquard",
       "gbpPrice": 2450,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBBA270YUS_H27E",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
@@ -6182,7 +6203,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBBA270YUSH27E_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA270YUSH27E_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_222_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_222_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_222_E20-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1462_1462692-fc6ncww7c0-whr.jpg"
       ]
     },
     {
@@ -6322,7 +6344,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H16E"
+        "label_int": "Blue",
+        "code": "H16E",
+        "label": "Blue"
       },
       "details": {
         "paragraphs": [
@@ -6520,8 +6544,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBBA265MLLH00N_E06-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA265MLLH00N_E08-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA265MLLH00N_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_019_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1359_1359129-5hipeytcn5-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_019_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -6695,7 +6718,8 @@
         "/products/di-pdp/1dbba267yus-h03e/7.jpg",
         "/products/di-pdp/1dbba267yus-h03e/8.jpg",
         "/products/di-pdp/1dbba267yus-h03e/9.jpg",
-        "/products/di-pdp/1dbba267yus-h03e/10.jpg"
+        "/products/di-pdp/1dbba267yus-h03e/10.jpg",
+        "/products/di-pdp/1dbba267yus-h03e/11.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH03E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -6707,7 +6731,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH03E_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH03E_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_038_E21-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_038_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_038_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1399_1399425-oa4klgy0g3-whr.jpg"
       ]
     },
     {
@@ -6762,8 +6787,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH27E_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH27E_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DBBA267YUSH27E_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_038_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1399_1399422-66hoaguhs8-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_038_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -7175,9 +7199,9 @@
       "subtitle": "Black Dior Oblique Jacquard and Black Grained Calfskin",
       "gbpPrice": 2600,
       "url": "https://www.dior.com/en_gb/fashion/products/1ADBA200YKS_H03E",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-backpacks",
+      "leafLabel": "Backpacks",
+      "leafLabelKo": "백팩",
       "collections": [
         "dior",
         "dior-bags",
@@ -7212,7 +7236,9 @@
         "/products/di-pdp/1adba200yks-h03e/10.jpg",
         "/products/di-pdp/1adba200yks-h03e/11.jpg",
         "/products/di-pdp/1adba200yks-h03e/12.jpg",
-        "/products/di-pdp/1adba200yks-h03e/13.jpg"
+        "/products/di-pdp/1adba200yks-h03e/13.jpg",
+        "/products/di-pdp/1adba200yks-h03e/14.jpg",
+        "/products/di-pdp/1adba200yks-h03e/15.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ADBA200YKSH03E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -7227,7 +7253,9 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADBA200YKSH03E_E09-3?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_264_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_264_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_264_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_264_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA200YKSH03E_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA200YKSH03E_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -7417,14 +7445,15 @@
       "subtitle": "Khaki Dior Gravity Grained Leather",
       "gbpPrice": 1850,
       "url": "https://www.dior.com/en_gb/fashion/products/2DBCA653MLL_H619",
-      "leafId": "di-men-small-bags",
-      "leafLabel": "Small Bags",
-      "leafLabelKo": "스몰백",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-small-bags"
+        "di-men-small-bags",
+        "di-men-bags-all"
       ],
       "color": {
         "label_int": "Green",
@@ -7507,7 +7536,8 @@
         "/products/di-pdp/2dbca627dws-h16e/8.jpg",
         "/products/di-pdp/2dbca627dws-h16e/9.jpg",
         "/products/di-pdp/2dbca627dws-h16e/10.jpg",
-        "/products/di-pdp/2dbca627dws-h16e/11.jpg"
+        "/products/di-pdp/2dbca627dws-h16e/11.jpg",
+        "/products/di-pdp/2dbca627dws-h16e/12.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627DWSH16E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -7520,7 +7550,8 @@
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627DWSH16E_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627DWSH16E_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2DBCA627DWSH16E_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_038_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_038_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1484_1484148-uw2snm589c-whr.jpg"
       ]
     },
     {
@@ -7758,8 +7789,7 @@
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JABH511_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JABH511_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JABH511_E07-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JABH511_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1275_1275066-dheukvlfls-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JABH511_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -8039,7 +8069,10 @@
         "/products/di-pdp/1mddu164npc-h00n/5.jpg",
         "/products/di-pdp/1mddu164npc-h00n/6.jpg",
         "/products/di-pdp/1mddu164npc-h00n/7.jpg",
-        "/products/di-pdp/1mddu164npc-h00n/8.jpg"
+        "/products/di-pdp/1mddu164npc-h00n/8.jpg",
+        "/products/di-pdp/1mddu164npc-h00n/9.jpg",
+        "/products/di-pdp/1mddu164npc-h00n/10.jpg",
+        "/products/di-pdp/1mddu164npc-h00n/11.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -8049,7 +8082,10 @@
         "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_061_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1462_1462296-62c59qx37t-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1462_1462296-62c59qx37t-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU164NPCH00N_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -8072,7 +8108,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H173"
+        "label_int": "Beige",
+        "code": "H173",
+        "label": "Beige"
       },
       "details": {
         "paragraphs": [
@@ -8168,7 +8206,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1LLSH335WAIH632_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1LLSH335WAIH632_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_225_E19-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_225_E20-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_225_E20-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://media.christiandior.com/pm_11872_1462_1462698-3aqw9bgdvo-whr.jpg"
       ]
     },
     {
@@ -8178,9 +8217,9 @@
       "subtitle": "Gris Flanelle Grained Calfskin",
       "gbpPrice": 5400,
       "url": "https://www.dior.com/en_gb/fashion/products/1LLSH335MAL_H805",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
@@ -8250,7 +8289,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H02M"
+        "label_int": "Brown",
+        "code": "H02M",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
@@ -8309,7 +8350,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H576"
+        "label_int": "Blue",
+        "code": "H576",
+        "label": "Blue"
       },
       "details": {
         "paragraphs": [
@@ -8365,7 +8408,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H00N"
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -8701,9 +8746,9 @@
       "subtitle": "Blue Spongy Dior Oblique Fabric",
       "gbpPrice": 2600,
       "url": "https://www.dior.com/en_gb/fashion/products/1DPSH310SPN_H524",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-tote-bags",
+      "leafLabel": "Tote Bags",
+      "leafLabelKo": "토트백",
       "collections": [
         "dior",
         "dior-bags",
@@ -8745,8 +8790,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1DPSH310SPNH524_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1DPSH310SPNH524_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_089_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_089_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1438_1438872-g4aurhlq71-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_089_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -8977,8 +9021,7 @@
         "https://assets.christiandior.com/is/image/diorprod/1BTSH295JALH052_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1BTSH295JALH052_E09-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_055_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_055_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1399_1399251-00ddvs7gmh-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_3_LOOK_055_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -10186,7 +10229,9 @@
         "di-men-travel-bags"
       ],
       "color": {
-        "code": "H228"
+        "label_int": "Yellow",
+        "code": "H228",
+        "label": "Yellow"
       },
       "details": {
         "paragraphs": [
@@ -11539,7 +11584,9 @@
         "/products/di-pdp/1esbr180llg-h00n/11.jpg",
         "/products/di-pdp/1esbr180llg-h00n/12.jpg",
         "/products/di-pdp/1esbr180llg-h00n/13.jpg",
-        "/products/di-pdp/1esbr180llg-h00n/14.jpg"
+        "/products/di-pdp/1esbr180llg-h00n/14.jpg",
+        "/products/di-pdp/1esbr180llg-h00n/15.jpg",
+        "/products/di-pdp/1esbr180llg-h00n/16.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ESBR180LLGH00N_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -11555,7 +11602,9 @@
         "https://assets.christiandior.com/is/image/diorprod/1ESBR180LLGH00N_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ESBR180LLGH00N_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_121_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_121_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_121_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ESBR180LLGH00N_SBG_E01-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ESBR180LLGH00N_E01-6?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -11572,10 +11621,13 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-crossbody-shoulder-bags"
       ],
       "color": {
-        "code": "H703"
+        "label_int": "Brown",
+        "code": "H703",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
@@ -11593,7 +11645,9 @@
         "/products/di-pdp/1boho087tww-h703/4.jpg",
         "/products/di-pdp/1boho087tww-h703/5.jpg",
         "/products/di-pdp/1boho087tww-h703/6.jpg",
-        "/products/di-pdp/1boho087tww-h703/7.jpg"
+        "/products/di-pdp/1boho087tww-h703/7.jpg",
+        "/products/di-pdp/1boho087tww-h703/8.jpg",
+        "/products/di-pdp/1boho087tww-h703/9.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1BOHO087TWWH703_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -11602,7 +11656,9 @@
         "https://assets.christiandior.com/is/image/diorprod/1BOHO087TWWH703_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_012_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_012_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_012_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_4_LOOK_012_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TWWH703_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TWWH703_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -11619,7 +11675,8 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-crossbody-shoulder-bags"
       ],
       "color": {
         "label_int": "Beige",
@@ -12542,7 +12599,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H290"
+        "label_int": "Black",
+        "code": "H290",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -12797,12 +12856,18 @@
       "images": [
         "/products/di-pdp/1mddu159bmc-h762/1.jpg",
         "/products/di-pdp/1mddu159bmc-h762/2.jpg",
-        "/products/di-pdp/1mddu159bmc-h762/3.jpg"
+        "/products/di-pdp/1mddu159bmc-h762/3.jpg",
+        "/products/di-pdp/1mddu159bmc-h762/4.jpg",
+        "/products/di-pdp/1mddu159bmc-h762/5.jpg",
+        "/products/di-pdp/1mddu159bmc-h762/6.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_095_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_095_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1553_1553100-yxn7cihqs9-whr.jpg"
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159BMCH762_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159BMCH762_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159BMCH762_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159BMCH762_SBG_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -12823,7 +12888,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H00N"
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -12877,7 +12944,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H00N"
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -12920,9 +12989,9 @@
       "subtitle": "Black Dior Oblique Jacquard",
       "gbpPrice": 1950,
       "url": "https://www.dior.com/en_gb/fashion/products/1ADPO521YKV_H03E",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
@@ -12956,7 +13025,8 @@
         "/products/di-pdp/1adpo521ykv-h03e/8.jpg",
         "/products/di-pdp/1adpo521ykv-h03e/9.jpg",
         "/products/di-pdp/1adpo521ykv-h03e/10.jpg",
-        "/products/di-pdp/1adpo521ykv-h03e/11.jpg"
+        "/products/di-pdp/1adpo521ykv-h03e/11.jpg",
+        "/products/di-pdp/1adpo521ykv-h03e/12.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521YKVH03E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -12969,7 +13039,8 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521YKVH03E_E12?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_325_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_325_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_325_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_325_E22?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADPO521YKVH03E_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -12979,9 +13050,9 @@
       "subtitle": "Black Dior Gravity Grained Leather",
       "gbpPrice": 2900,
       "url": "https://www.dior.com/en_gb/fashion/products/1DBBA270MLL_H00N",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
@@ -13048,7 +13119,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H00N"
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -13098,7 +13171,9 @@
         "di-men-bags-all"
       ],
       "color": {
-        "code": "H953"
+        "label_int": "Blue",
+        "code": "H953",
+        "label": "Blue"
       },
       "details": {
         "paragraphs": [
@@ -13113,13 +13188,21 @@
         "/products/di-pdp/1dbba266mln-h953/1.jpg",
         "/products/di-pdp/1dbba266mln-h953/2.jpg",
         "/products/di-pdp/1dbba266mln-h953/3.jpg",
-        "/products/di-pdp/1dbba266mln-h953/4.jpg"
+        "/products/di-pdp/1dbba266mln-h953/4.jpg",
+        "/products/di-pdp/1dbba266mln-h953/5.jpg",
+        "/products/di-pdp/1dbba266mln-h953/6.jpg",
+        "/products/di-pdp/1dbba266mln-h953/7.jpg",
+        "/products/di-pdp/1dbba266mln-h953/8.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_456_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_456_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_456_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1552_1552848-9m2u7fisl0-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1552_1552848-9m2u7fisl0-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1DBBA266MLNH953_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBBA266MLNH953_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBBA266MLNH953_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBBA266MLNH953_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -13227,7 +13310,8 @@
         "/products/di-pdp/1btsh299jat-h930/9.jpg",
         "/products/di-pdp/1btsh299jat-h930/10.jpg",
         "/products/di-pdp/1btsh299jat-h930/11.jpg",
-        "/products/di-pdp/1btsh299jat-h930/12.jpg"
+        "/products/di-pdp/1btsh299jat-h930/12.jpg",
+        "/products/di-pdp/1btsh299jat-h930/13.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1BTSH299JATH930_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -13251,15 +13335,16 @@
       "subtitle": "Natural Suede Calfskin and Ecru Sheepskin Shearling",
       "gbpPrice": 6900,
       "url": "https://www.dior.com/en_gb/fashion/products/1LLSH335LME_H25E",
-      "leafId": "di-men-bags-all",
-      "leafLabel": "All Bags",
-      "leafLabelKo": "전체",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-tote-bags",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
       ],
       "color": {
         "label_int": "Beige",
@@ -13286,7 +13371,8 @@
         "/products/di-pdp/1llsh335lme-h25e/8.jpg",
         "/products/di-pdp/1llsh335lme-h25e/9.jpg",
         "/products/di-pdp/1llsh335lme-h25e/10.jpg",
-        "/products/di-pdp/1llsh335lme-h25e/11.jpg"
+        "/products/di-pdp/1llsh335lme-h25e/11.jpg",
+        "/products/di-pdp/1llsh335lme-h25e/12.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1LLSH335LMEH25E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -13299,14 +13385,15 @@
         "https://assets.christiandior.com/is/image/diorprod/1LLSH335LMEH25E_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_010_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_010_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_010_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_010_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_010_E19-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
       "id": "1DRTR002YWZ_H570",
       "sku": "1DRTR002YWZ_H570_TU",
       "title": "DIOR AND RIMOWA Carry-On Suitcase",
-      "subtitle": "Gradient Blue Dior Oblique Aluminum",
+      "subtitle": "Blue Gradient Dior Oblique Aluminum",
       "gbpPrice": 3300,
       "url": "https://www.dior.com/en_gb/fashion/products/1DRTR002YWZ_H570",
       "leafId": "di-men-bags-all",
@@ -13329,7 +13416,7 @@
           "The DIOR AND RIMOWA carry-on suitcase is an essential companion for the frequent traveler. The very durable ultralightweight aluminum case is printed with a vintage effect created by a process of aluminum anodizing. The retractable handle and its four wheels ensure effortless travel. The style is fastened by two TSA-approved locks and can be carried vertically or horizontally. The Dior Oblique motif instantly stands out and lends an iconic finishing touch."
         ],
         "bullets": [
-          "Gradient Blue Dior Oblique Aluminum"
+          "Blue Gradient Dior Oblique Aluminum"
         ],
         "specs": []
       },
@@ -13416,7 +13503,9 @@
         "di-men-travel-bags"
       ],
       "color": {
-        "code": "H45E"
+        "label_int": "Brown Oblique",
+        "code": "H45E",
+        "label": "Brown Oblique"
       },
       "details": {
         "paragraphs": [
@@ -14881,14 +14970,15 @@
       "subtitle": "Navy Blue Matte Grained Calfskin",
       "gbpPrice": 2800,
       "url": "https://www.dior.com/en_gb/fashion/products/1ICBR184IDC_H56E",
-      "leafId": "di-men-briefcases",
-      "leafLabel": "Briefcases",
-      "leafLabelKo": "브리프케이스",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-briefcases"
+        "di-men-briefcases",
+        "di-men-bags-all"
       ],
       "color": {
         "label_int": "Blue",
@@ -14943,7 +15033,8 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-crossbody-shoulder-bags"
       ],
       "color": {
         "label_int": "Black",
@@ -14968,7 +15059,9 @@
         "/products/di-pdp/1adpo521mll-h00n/6.jpg",
         "/products/di-pdp/1adpo521mll-h00n/7.jpg",
         "/products/di-pdp/1adpo521mll-h00n/8.jpg",
-        "/products/di-pdp/1adpo521mll-h00n/9.jpg"
+        "/products/di-pdp/1adpo521mll-h00n/9.jpg",
+        "/products/di-pdp/1adpo521mll-h00n/10.jpg",
+        "/products/di-pdp/1adpo521mll-h00n/11.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521MLLH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -14979,7 +15072,9 @@
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521MLLH00N_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521MLLH00N_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/1ADPO521MLLH00N_E12?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1552_1552869-myngiqnwec-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1552_1552869-myngiqnwec-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_463_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADPO521MLLH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -14996,7 +15091,8 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-crossbody-shoulder-bags"
       ],
       "color": {
         "label_int": "Blue",
@@ -15016,13 +15112,21 @@
         "/products/di-pdp/1dbpo488mln-h953/1.jpg",
         "/products/di-pdp/1dbpo488mln-h953/2.jpg",
         "/products/di-pdp/1dbpo488mln-h953/3.jpg",
-        "/products/di-pdp/1dbpo488mln-h953/4.jpg"
+        "/products/di-pdp/1dbpo488mln-h953/4.jpg",
+        "/products/di-pdp/1dbpo488mln-h953/5.jpg",
+        "/products/di-pdp/1dbpo488mln-h953/6.jpg",
+        "/products/di-pdp/1dbpo488mln-h953/7.jpg",
+        "/products/di-pdp/1dbpo488mln-h953/8.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_398_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_398_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_398_E21?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://media.christiandior.com/pm_11872_1552_1552767-0sbb4mrk0b-whr.jpg"
+        "https://media.christiandior.com/pm_11872_1552_1552767-0sbb4mrk0b-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO488MLNH953_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO488MLNH953_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO488MLNH953_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO488MLNH953_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -15039,7 +15143,8 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-tote-bags"
       ],
       "color": {
         "label_int": "Blue",
@@ -15099,7 +15204,9 @@
         "dior-bags",
         "di-bags-mens",
         "di-men-bags-all",
-        "di-men-accessorize-bag"
+        "di-men-accessorize-bag",
+        "di-men-small-bags",
+        "di-men-tote-bags"
       ],
       "color": {
         "label_int": "Blue",
@@ -15143,15 +15250,17 @@
       "subtitle": "Black, White and Red Book Cover Embroidery (20.5 x 16 x 7 cm)",
       "gbpPrice": 2050,
       "url": "https://www.dior.com/en_gb/fashion/products/2BTCA649JAT_H930",
-      "leafId": "di-men-accessorize-bag",
-      "leafLabel": "Accessorize Your Bag",
-      "leafLabelKo": "백 액세서리",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
       "collections": [
         "dior",
         "dior-bags",
         "di-bags-mens",
         "di-men-bags-all",
-        "di-men-accessorize-bag"
+        "di-men-accessorize-bag",
+        "di-men-small-bags",
+        "di-men-tote-bags"
       ],
       "color": {
         "label_int": "Black",
@@ -15179,7 +15288,8 @@
         "/products/di-pdp/2btca649jat-h930/9.jpg",
         "/products/di-pdp/2btca649jat-h930/10.jpg",
         "/products/di-pdp/2btca649jat-h930/11.jpg",
-        "/products/di-pdp/2btca649jat-h930/12.jpg"
+        "/products/di-pdp/2btca649jat-h930/12.jpg",
+        "/products/di-pdp/2btca649jat-h930/13.jpg"
       ],
       "remoteImages": [
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
@@ -15193,7 +15303,8 @@
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
-        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+        "https://assets.christiandior.com/is/image/diorprod/2BTCA649JATH930_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_434_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     },
     {
@@ -15210,10 +15321,13 @@
         "dior",
         "dior-bags",
         "di-bags-mens",
-        "di-men-bags-all"
+        "di-men-bags-all",
+        "di-men-briefcases"
       ],
       "color": {
-        "code": "H00N"
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
       },
       "details": {
         "paragraphs": [
@@ -15313,7 +15427,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H108"
+        "label_int": "Brown",
+        "code": "H108",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
@@ -15343,7 +15459,7 @@
       "id": "2ESKH758AAY_H733",
       "sku": "2ESKH758AAY_H733_TU",
       "title": "Jardin d'Atelier Dior Pine Cone Bag Charm",
-      "subtitle": "Gold-Finish Brass with Green and Brown Lambskin",
+      "subtitle": "Silver-Finish Brass with Green and Brown Lambskin",
       "gbpPrice": 720,
       "url": "https://www.dior.com/en_gb/fashion/products/2ESKH758AAY_H733",
       "leafId": "di-men-accessorize-bag",
@@ -15356,14 +15472,16 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H733"
+        "label_int": "Brown",
+        "code": "H733",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
           "The Jardin d'Atelier Dior bag charm showcases a playful bucolic spirit, staying true to Jonathan Anderson's creative vision. The design features a pine cone with each of its brown scales embroidered and sewn by hand. Completed by a green leather cord for easy attachment and adorned with a bow, the accessory will add a whimsical touch to any bag."
         ],
         "bullets": [
-          "Gold-Finish Brass with Green and Brown Lambskin"
+          "Silver-Finish Brass with Green and Brown Lambskin"
         ],
         "specs": []
       },
@@ -15399,7 +15517,9 @@
         "di-men-accessorize-bag"
       ],
       "color": {
-        "code": "H742"
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
       },
       "details": {
         "paragraphs": [
@@ -15611,6 +15731,1789 @@
         "https://assets.christiandior.com/is/image/diorprod/2ESKH624GUAH00N_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/2ESKH624GUAH00N_E08-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
         "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_2_LOOK_013_E42?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1ADPO478DOP_H869",
+      "sku": "1ADPO478DOP_H869_TU",
+      "title": "Saddle Heritage Messenger Bag with Flap",
+      "subtitle": "Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed",
+      "gbpPrice": 2100,
+      "url": "https://www.dior.com/en_gb/fashion/products/1ADPO478DOP_H869",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H869",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Saddle Heritage Messenger Bag with Flap. Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed"
+        ],
+        "bullets": [
+          "Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1adpo478dop-h869/1.jpg",
+        "/products/di-pdp/1adpo478dop-h869/2.jpg",
+        "/products/di-pdp/1adpo478dop-h869/3.jpg",
+        "/products/di-pdp/1adpo478dop-h869/4.jpg",
+        "/products/di-pdp/1adpo478dop-h869/5.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1627_1627338-6v5mquf1kq-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1ADPO478DOPH869_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADPO478DOPH869_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_407_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADPO478DOPH869_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DUME237YUN_H56E",
+      "sku": "1DUME237YUN_H56E_TU",
+      "title": "Small Dior Double-Up Messenger Bag with Flap",
+      "subtitle": "Blue Grained Calfskin and Beige and Black Dior Oblique Jacquard",
+      "gbpPrice": 2500,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DUME237YUN_H56E",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H56E",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Small Dior Double-Up Messenger Bag with Flap. Blue Grained Calfskin and Beige and Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Blue Grained Calfskin and Beige and Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dume237yun-h56e/1.jpg",
+        "/products/di-pdp/1dume237yun-h56e/2.jpg",
+        "/products/di-pdp/1dume237yun-h56e/3.jpg",
+        "/products/di-pdp/1dume237yun-h56e/4.jpg",
+        "/products/di-pdp/1dume237yun-h56e/5.jpg",
+        "/products/di-pdp/1dume237yun-h56e/6.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1627_1627329-ovbek0ppyg-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH56E_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH56E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_390_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH56E_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH56E_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DUME237YUN_H00N",
+      "sku": "1DUME237YUN_H00N_TU",
+      "title": "Small Dior Double-Up Messenger Bag with Flap",
+      "subtitle": "Black Grained Calfskin and Black Dior Oblique Jacquard",
+      "gbpPrice": 2500,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DUME237YUN_H00N",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Small Dior Double-Up Messenger Bag with Flap. Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Black Grained Calfskin and Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dume237yun-h00n/1.jpg",
+        "/products/di-pdp/1dume237yun-h00n/2.jpg",
+        "/products/di-pdp/1dume237yun-h00n/3.jpg",
+        "/products/di-pdp/1dume237yun-h00n/4.jpg",
+        "/products/di-pdp/1dume237yun-h00n/5.jpg",
+        "/products/di-pdp/1dume237yun-h00n/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_130_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME237YUNH00N_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DUME239TOQ_H747",
+      "sku": "1DUME239TOQ_H747_TU",
+      "title": "Large Dior Double-Up Messenger Bag with Flap",
+      "subtitle": "Warm Taupe Grained Calfskin and Warm Taupe Cannage Calfskin",
+      "gbpPrice": 3300,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DUME239TOQ_H747",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H747",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Large Dior Double-Up Messenger Bag with Flap. Warm Taupe Grained Calfskin and Warm Taupe Cannage Calfskin"
+        ],
+        "bullets": [
+          "Warm Taupe Grained Calfskin and Warm Taupe Cannage Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dume239toq-h747/1.jpg",
+        "/products/di-pdp/1dume239toq-h747/2.jpg",
+        "/products/di-pdp/1dume239toq-h747/3.jpg",
+        "/products/di-pdp/1dume239toq-h747/4.jpg",
+        "/products/di-pdp/1dume239toq-h747/5.jpg",
+        "/products/di-pdp/1dume239toq-h747/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TOQH747_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TOQH747_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_088_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TOQH747_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TOQH747_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DUME239TOR_H121",
+      "sku": "1DUME239TOR_H121_TU",
+      "title": "Large Dior Double-Up Messenger Bag with Flap",
+      "subtitle": "Tan Cannage Suede Calfskin and Warm Taupe Grained Calfskin",
+      "gbpPrice": 3300,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DUME239TOR_H121",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Beige",
+        "code": "H121",
+        "label": "Beige"
+      },
+      "details": {
+        "paragraphs": [
+          "Large Dior Double-Up Messenger Bag with Flap. Tan Cannage Suede Calfskin and Warm Taupe Grained Calfskin"
+        ],
+        "bullets": [
+          "Tan Cannage Suede Calfskin and Warm Taupe Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dume239tor-h121/1.jpg",
+        "/products/di-pdp/1dume239tor-h121/2.jpg",
+        "/products/di-pdp/1dume239tor-h121/3.jpg",
+        "/products/di-pdp/1dume239tor-h121/4.jpg",
+        "/products/di-pdp/1dume239tor-h121/5.jpg",
+        "/products/di-pdp/1dume239tor-h121/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TORH121_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TORH121_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_089_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TORH121_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DUME239TORH121_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1UTPO540TPT_H820",
+      "sku": "1UTPO540TPT_H820_TU",
+      "title": "Large Dior Cargo Bag with Strap",
+      "subtitle": "Deep Gray Dior Oblique Utility Jacquard",
+      "gbpPrice": 2350,
+      "url": "https://www.dior.com/en_gb/fashion/products/1UTPO540TPT_H820",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H820",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Large Dior Cargo Bag with Strap. Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1utpo540tpt-h820/1.jpg",
+        "/products/di-pdp/1utpo540tpt-h820/2.jpg",
+        "/products/di-pdp/1utpo540tpt-h820/3.jpg",
+        "/products/di-pdp/1utpo540tpt-h820/4.jpg",
+        "/products/di-pdp/1utpo540tpt-h820/5.jpg",
+        "/products/di-pdp/1utpo540tpt-h820/6.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1610_1610511-ntp5aa826v-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1UTPO540TPTH820_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTPO540TPTH820_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_073_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTPO540TPTH820_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTPO540TPTH820_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1UTDU166TPT_H820",
+      "sku": "1UTDU166TPT_H820_TU",
+      "title": "Dior Cargo Weekender Bag",
+      "subtitle": "Deep Gray Dior Oblique Utility Jacquard",
+      "gbpPrice": 2900,
+      "url": "https://www.dior.com/en_gb/fashion/products/1UTDU166TPT_H820",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-travel-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H820",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Cargo Weekender Bag. Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1utdu166tpt-h820/1.jpg",
+        "/products/di-pdp/1utdu166tpt-h820/2.jpg",
+        "/products/di-pdp/1utdu166tpt-h820/3.jpg",
+        "/products/di-pdp/1utdu166tpt-h820/4.jpg",
+        "/products/di-pdp/1utdu166tpt-h820/5.jpg",
+        "/products/di-pdp/1utdu166tpt-h820/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1UTDU166TPTH820_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTDU166TPTH820_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_067_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTDU166TPTH820_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTDU166TPTH820_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1BOHO087TOQ_H00N",
+      "sku": "1BOHO087TOQ_H00N_TU",
+      "title": "Dior Bolt Zipped Bag with Strap",
+      "subtitle": "Black Flat Cannage Calfskin",
+      "gbpPrice": 4500,
+      "url": "https://www.dior.com/en_gb/fashion/products/1BOHO087TOQ_H00N",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Bolt Zipped Bag with Strap. Black Flat Cannage Calfskin"
+        ],
+        "bullets": [
+          "Black Flat Cannage Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1boho087toq-h00n/1.jpg",
+        "/products/di-pdp/1boho087toq-h00n/2.jpg",
+        "/products/di-pdp/1boho087toq-h00n/3.jpg",
+        "/products/di-pdp/1boho087toq-h00n/4.jpg",
+        "/products/di-pdp/1boho087toq-h00n/5.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1484_1484118-rq4v4bwyhg-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TOQH00N_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TOQH00N_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TOQH00N_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BOHO087TOQH00N_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DBPO519MLL_H00N",
+      "sku": "1DBPO519MLL_H00N_TU",
+      "title": "Dior Jett Bag with Strap",
+      "subtitle": "Black Dior Gravity Grained Leather",
+      "gbpPrice": 2450,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DBPO519MLL_H00N",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H00N",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Jett Bag with Strap. Black Dior Gravity Grained Leather"
+        ],
+        "bullets": [
+          "Black Dior Gravity Grained Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dbpo519mll-h00n/1.jpg",
+        "/products/di-pdp/1dbpo519mll-h00n/2.jpg",
+        "/products/di-pdp/1dbpo519mll-h00n/3.jpg",
+        "/products/di-pdp/1dbpo519mll-h00n/4.jpg",
+        "/products/di-pdp/1dbpo519mll-h00n/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519MLLH00N_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519MLLH00N_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_458_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519MLLH00N_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519MLLH00N_SBG_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1DBPO519YUS_H03E",
+      "sku": "1DBPO519YUS_H03E_TU",
+      "title": "Dior Jett Bag with Strap",
+      "subtitle": "Black Dior Oblique Jacquard",
+      "gbpPrice": 2100,
+      "url": "https://www.dior.com/en_gb/fashion/products/1DBPO519YUS_H03E",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-travel-bags",
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "H03E",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Jett Bag with Strap. Black Dior Oblique Jacquard"
+        ],
+        "bullets": [
+          "Black Dior Oblique Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1dbpo519yus-h03e/1.jpg",
+        "/products/di-pdp/1dbpo519yus-h03e/2.jpg",
+        "/products/di-pdp/1dbpo519yus-h03e/3.jpg",
+        "/products/di-pdp/1dbpo519yus-h03e/4.jpg",
+        "/products/di-pdp/1dbpo519yus-h03e/5.jpg",
+        "/products/di-pdp/1dbpo519yus-h03e/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519YUSH03E_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519YUSH03E_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_312_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519YUSH03E_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1DBPO519YUSH03E_SBG_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1LLPO497OTM_H56E",
+      "sku": "1LLPO497OTM_H56E_TU",
+      "title": "Dior Archie Zipped Bag with Strap",
+      "subtitle": "Vert Cyprès Suede Calfskin and Navy Blue Grained Calfskin",
+      "gbpPrice": 3200,
+      "url": "https://www.dior.com/en_gb/fashion/products/1LLPO497OTM_H56E",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H56E",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Zipped Bag with Strap. Vert Cyprès Suede Calfskin and Navy Blue Grained Calfskin"
+        ],
+        "bullets": [
+          "Vert Cyprès Suede Calfskin and Navy Blue Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1llpo497otm-h56e/1.jpg",
+        "/products/di-pdp/1llpo497otm-h56e/2.jpg",
+        "/products/di-pdp/1llpo497otm-h56e/3.jpg",
+        "/products/di-pdp/1llpo497otm-h56e/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497OTMH56E_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497OTMH56E_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_304_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497OTMH56E_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1LLPO497MAS_H08G",
+      "sku": "1LLPO497MAS_H08G_TU",
+      "title": "Dior Archie Zipped Bag with Strap",
+      "subtitle": "Gris Flanelle Grained Calfskin",
+      "gbpPrice": 3200,
+      "url": "https://www.dior.com/en_gb/fashion/products/1LLPO497MAS_H08G",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-crossbody-shoulder-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H08G",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Archie Zipped Bag with Strap. Gris Flanelle Grained Calfskin"
+        ],
+        "bullets": [
+          "Gris Flanelle Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1llpo497mas-h08g/1.jpg",
+        "/products/di-pdp/1llpo497mas-h08g/2.jpg",
+        "/products/di-pdp/1llpo497mas-h08g/3.jpg",
+        "/products/di-pdp/1llpo497mas-h08g/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH08G_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH08G_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_054_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLPO497MASH08G_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1ADBA261DOP_H869",
+      "sku": "1ADBA261DOP_H869_TU",
+      "title": "Saddle Heritage Backpack with Flap",
+      "subtitle": "Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed",
+      "gbpPrice": 2700,
+      "url": "https://www.dior.com/en_gb/fashion/products/1ADBA261DOP_H869",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-backpacks",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H869",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Saddle Heritage Backpack with Flap. Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed"
+        ],
+        "bullets": [
+          "Black Grained Calfskin and Deep Gray Dior Oblique Donegal Tweed"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1adba261dop-h869/1.jpg",
+        "/products/di-pdp/1adba261dop-h869/2.jpg",
+        "/products/di-pdp/1adba261dop-h869/3.jpg",
+        "/products/di-pdp/1adba261dop-h869/4.jpg",
+        "/products/di-pdp/1adba261dop-h869/5.jpg",
+        "/products/di-pdp/1adba261dop-h869/6.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1627_1627245-avrphg29ex-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA261DOPH869_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA261DOPH869_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_127_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA261DOPH869_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1ADBA261DOPH869_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1UTBA277TPT_H820",
+      "sku": "1UTBA277TPT_H820_TU",
+      "title": "Dior Cargo Backpack with Flap",
+      "subtitle": "Deep Gray Dior Oblique Utility Jacquard",
+      "gbpPrice": 2600,
+      "url": "https://www.dior.com/en_gb/fashion/products/1UTBA277TPT_H820",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-backpacks",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H820",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Cargo Backpack with Flap. Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1utba277tpt-h820/1.jpg",
+        "/products/di-pdp/1utba277tpt-h820/2.jpg",
+        "/products/di-pdp/1utba277tpt-h820/3.jpg",
+        "/products/di-pdp/1utba277tpt-h820/4.jpg",
+        "/products/di-pdp/1utba277tpt-h820/5.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1610_1610835-e6ix09eng4-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH820_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH820_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_076_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH820_SBG_E06-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1UTBA277TPT_H640",
+      "sku": "1UTBA277TPT_H640_TU",
+      "title": "Dior Cargo Backpack with Flap",
+      "subtitle": "Khaki Dior Oblique Utility Jacquard",
+      "gbpPrice": 2600,
+      "url": "https://www.dior.com/en_gb/fashion/products/1UTBA277TPT_H640",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-backpacks",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H640",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Cargo Backpack with Flap. Khaki Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Khaki Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1utba277tpt-h640/1.jpg",
+        "/products/di-pdp/1utba277tpt-h640/2.jpg",
+        "/products/di-pdp/1utba277tpt-h640/3.jpg",
+        "/products/di-pdp/1utba277tpt-h640/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH640_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH640_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH640_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1UTBA277TPTH640_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1HTBA205LLD_H620",
+      "sku": "1HTBA205LLD_H620_TU",
+      "title": "Dior Hit the Road Backpack with Flap",
+      "subtitle": "Deep Green Dior Gravity Leather",
+      "gbpPrice": 3800,
+      "url": "https://www.dior.com/en_gb/fashion/products/1HTBA205LLD_H620",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-backpacks",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H620",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Hit the Road Backpack with Flap. Deep Green Dior Gravity Leather"
+        ],
+        "bullets": [
+          "Deep Green Dior Gravity Leather"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1htba205lld-h620/1.jpg",
+        "/products/di-pdp/1htba205lld-h620/2.jpg",
+        "/products/di-pdp/1htba205lld-h620/3.jpg",
+        "/products/di-pdp/1htba205lld-h620/4.jpg",
+        "/products/di-pdp/1htba205lld-h620/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1HTBA205LLDH620_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1HTBA205LLDH620_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_26_2_LOOK_122_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1HTBA205LLDH620_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1HTBA205LLDH620_SBG_E08-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ADCA662DOP_H869",
+      "sku": "2ADCA662DOP_H869_TU",
+      "title": "Mini Saddle Heritage Messenger Bag with Flap",
+      "subtitle": "Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin",
+      "gbpPrice": 1650,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ADCA662DOP_H869",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-small-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H869",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Saddle Heritage Messenger Bag with Flap. Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Donegal Tweed and Black Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2adca662dop-h869/1.jpg",
+        "/products/di-pdp/2adca662dop-h869/2.jpg",
+        "/products/di-pdp/2adca662dop-h869/3.jpg",
+        "/products/di-pdp/2adca662dop-h869/4.jpg",
+        "/products/di-pdp/2adca662dop-h869/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_E01-2?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_389_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ADCA662DOPH869_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2UTCA686TPT_H640",
+      "sku": "2UTCA686TPT_H640_TU",
+      "title": "Mini Dior Cargo Messenger Bag with Flap",
+      "subtitle": "Khaki Dior Oblique Utility Jacquard",
+      "gbpPrice": 1500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2UTCA686TPT_H640",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-small-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H640",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Dior Cargo Messenger Bag with Flap. Khaki Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Khaki Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2utca686tpt-h640/1.jpg",
+        "/products/di-pdp/2utca686tpt-h640/2.jpg",
+        "/products/di-pdp/2utca686tpt-h640/3.jpg",
+        "/products/di-pdp/2utca686tpt-h640/4.jpg",
+        "/products/di-pdp/2utca686tpt-h640/5.jpg",
+        "/products/di-pdp/2utca686tpt-h640/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH640_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2UTCA686TPT_H820",
+      "sku": "2UTCA686TPT_H820_TU",
+      "title": "Mini Dior Cargo Messenger Bag with Flap",
+      "subtitle": "Deep Gray Dior Oblique Utility Jacquard",
+      "gbpPrice": 1500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2UTCA686TPT_H820",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-small-bags",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Grey",
+        "code": "H820",
+        "label": "Grey"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Dior Cargo Messenger Bag with Flap. Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "bullets": [
+          "Deep Gray Dior Oblique Utility Jacquard"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2utca686tpt-h820/1.jpg",
+        "/products/di-pdp/2utca686tpt-h820/2.jpg",
+        "/products/di-pdp/2utca686tpt-h820/3.jpg",
+        "/products/di-pdp/2utca686tpt-h820/4.jpg",
+        "/products/di-pdp/2utca686tpt-h820/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_419_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2UTCA686TPTH820_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2LLCA669MAS_H118",
+      "sku": "2LLCA669MAS_H118_TU",
+      "title": "Mini Dior Archie Zipped Bag with Strap",
+      "subtitle": "Beige Grained Calfskin",
+      "gbpPrice": 2100,
+      "url": "https://www.dior.com/en_gb/fashion/products/2LLCA669MAS_H118",
+      "leafId": "di-men-small-bags",
+      "leafLabel": "Small Bags",
+      "leafLabelKo": "스몰백",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-small-bags"
+      ],
+      "color": {
+        "label_int": "Beige",
+        "code": "H118",
+        "label": "Beige"
+      },
+      "details": {
+        "paragraphs": [
+          "Mini Dior Archie Zipped Bag with Strap. Beige Grained Calfskin"
+        ],
+        "bullets": [
+          "Beige Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2llca669mas-h118/1.jpg",
+        "/products/di-pdp/2llca669mas-h118/2.jpg",
+        "/products/di-pdp/2llca669mas-h118/3.jpg",
+        "/products/di-pdp/2llca669mas-h118/4.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH118_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH118_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH118_SBG_E07?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2LLCA669MASH118_SBG_E08?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1MDDU159QCH_H643",
+      "sku": "1MDDU159QCH_H643_TU",
+      "title": "Large Dior Granville Bag",
+      "subtitle": "Vert Cyprès Cannage Suede Goatskin",
+      "gbpPrice": 5400,
+      "url": "https://www.dior.com/en_gb/fashion/products/1MDDU159QCH_H643",
+      "leafId": "di-men-bags-all",
+      "leafLabel": "All Bags",
+      "leafLabelKo": "전체",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-bags-all"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H643",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Large Dior Granville Bag. Vert Cyprès Cannage Suede Goatskin"
+        ],
+        "bullets": [
+          "Vert Cyprès Cannage Suede Goatskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1mddu159qch-h643/1.jpg",
+        "/products/di-pdp/1mddu159qch-h643/2.jpg",
+        "/products/di-pdp/1mddu159qch-h643/3.jpg",
+        "/products/di-pdp/1mddu159qch-h643/4.jpg",
+        "/products/di-pdp/1mddu159qch-h643/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159QCHH643_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159QCHH643_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_032_E20?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159QCHH643_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1MDDU159QCHH643_SBG_E11?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1BTSH299JAU_H65E",
+      "sku": "1BTSH299JAU_H65E_TU",
+      "title": "Medium Dior Book Tote with Strap",
+      "subtitle": "Multicolor Book Cover Embroidery (36 x 31.5 x 14 cm)",
+      "gbpPrice": 3300,
+      "url": "https://www.dior.com/en_gb/fashion/products/1BTSH299JAU_H65E",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H65E",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Medium Dior Book Tote with Strap. Multicolor Book Cover Embroidery (36 x 31.5 x 14 cm)"
+        ],
+        "bullets": [
+          "Multicolor Book Cover Embroidery (36 x 31.5 x 14 cm)"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1btsh299jau-h65e/1.jpg",
+        "/products/di-pdp/1btsh299jau-h65e/2.jpg",
+        "/products/di-pdp/1btsh299jau-h65e/3.jpg",
+        "/products/di-pdp/1btsh299jau-h65e/4.jpg",
+        "/products/di-pdp/1btsh299jau-h65e/5.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1BTSH299JAUH65E_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BTSH299JAUH65E_E01-5?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_2_LOOK_399_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BTSH299JAUH65E_SBG_E07-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1BTSH299JAUH65E_SBG_E03-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "1LLSH335OTU_H574",
+      "sku": "1LLSH335OTU_H574_TU",
+      "title": "Medium Dior Normandie Tote Bag",
+      "subtitle": "Astro Blue Suede Calfskin",
+      "gbpPrice": 5400,
+      "url": "https://www.dior.com/en_gb/fashion/products/1LLSH335OTU_H574",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-bags-all",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H574",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Medium Dior Normandie Tote Bag. Astro Blue Suede Calfskin"
+        ],
+        "bullets": [
+          "Astro Blue Suede Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/1llsh335otu-h574/1.jpg",
+        "/products/di-pdp/1llsh335otu-h574/2.jpg",
+        "/products/di-pdp/1llsh335otu-h574/3.jpg",
+        "/products/di-pdp/1llsh335otu-h574/4.jpg",
+        "/products/di-pdp/1llsh335otu-h574/5.jpg",
+        "/products/di-pdp/1llsh335otu-h574/6.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/1LLSH335OTUH574_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLSH335OTUH574_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_27_1_LOOK_043_E19?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLSH335OTUH574_SBG_E03?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/1LLSH335OTUH574_SBG_E06?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH752AAH_H700",
+      "sku": "2ESKH752AAH_H700_TU",
+      "title": "Noël à Montaigne Gingerbread Man Bag Charm",
+      "subtitle": "Brown Smooth Lambskin",
+      "gbpPrice": 500,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH752AAH_H700",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H700",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Gingerbread Man Bag Charm. Brown Smooth Lambskin"
+        ],
+        "bullets": [
+          "Brown Smooth Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh752aah-h700/1.jpg",
+        "/products/di-pdp/2eskh752aah-h700/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH752AAHH700_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH752AAHH700_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH753AAV_H610",
+      "sku": "2ESKH753AAV_H610_TU",
+      "title": "Noël à Montaigne Christmas Tree Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with Green Calfskin and Technical Fabric",
+      "gbpPrice": 540,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH753AAV_H610",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Green",
+        "code": "H610",
+        "label": "Green"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Christmas Tree Bag Charm. Antique Silver-Finish Brass with Green Calfskin and Technical Fabric"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with Green Calfskin and Technical Fabric"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh753aav-h610/1.jpg",
+        "/products/di-pdp/2eskh753aav-h610/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH753AAVH610_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH753AAVH610_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH754AAX_H063",
+      "sku": "2ESKH754AAX_H063_TU",
+      "title": "Noël à Montaigne Snowman Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with White and Red Lambskin",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH754AAX_H063",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H063",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Snowman Bag Charm. Antique Silver-Finish Brass with White and Red Lambskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with White and Red Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh754aax-h063/1.jpg",
+        "/products/di-pdp/2eskh754aax-h063/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH754AAXH063_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH754AAXH063_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2374WOMLQ_D01X",
+      "sku": "V2374WOMLQ_D01X_TU",
+      "title": "Noël à Montaigne Harlequin Bag Charm",
+      "subtitle": "Gold-Finish Metal and Multicolor Lacquer",
+      "gbpPrice": 800,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2374WOMLQ_D01X",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Multicolor",
+        "code": "D01X",
+        "label": "Multicolor"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Harlequin Bag Charm. Gold-Finish Metal and Multicolor Lacquer"
+        ],
+        "bullets": [
+          "Gold-Finish Metal and Multicolor Lacquer"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2374womlq-d01x/1.jpg",
+        "/products/di-pdp/v2374womlq-d01x/2.jpg",
+        "/products/di-pdp/v2374womlq-d01x/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2374WOMLQD01X_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2374WOMLQD01X_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_F_27_1_LOOK_439_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH751AAJ_H365",
+      "sku": "2ESKH751AAJ_H365_TU",
+      "title": "Noël à Montaigne Nutcracker Bag Charm",
+      "subtitle": "Multicolor Brass",
+      "gbpPrice": 860,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH751AAJ_H365",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Multicolor",
+        "code": "H365",
+        "label": "Multicolor"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Nutcracker Bag Charm. Multicolor Brass"
+        ],
+        "bullets": [
+          "Multicolor Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh751aaj-h365/1.jpg",
+        "/products/di-pdp/2eskh751aaj-h365/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH751AAJH365_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH751AAJH365_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH765ABD_H002",
+      "sku": "2ESKH765ABD_H002_TU",
+      "title": "Noël à Montaigne Dior Bobby Bag Charm",
+      "subtitle": "White Felt and Antique Silver-Finish Brass",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH765ABD_H002",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H002",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Dior Bobby Bag Charm. White Felt and Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "White Felt and Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh765abd-h002/1.jpg",
+        "/products/di-pdp/2eskh765abd-h002/2.jpg",
+        "/products/di-pdp/2eskh765abd-h002/3.jpg"
+      ],
+      "remoteImages": [
+        "https://media.christiandior.com/pm_11872_1623_1623513-6afhdbuqtu-whr.jpg",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH765ABDH002_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH765ABDH002_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2219WOMRS_D41G",
+      "sku": "V2219WOMRS_D41G_TU",
+      "title": "DiorAlps Dior Swing Bag Charm",
+      "subtitle": "Silver-Finish Metal and Crystals",
+      "gbpPrice": 630,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2219WOMRS_D41G",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Silver",
+        "code": "D41G",
+        "label": "Silver"
+      },
+      "details": {
+        "paragraphs": [
+          "DiorAlps Dior Swing Bag Charm. Silver-Finish Metal and Crystals"
+        ],
+        "bullets": [
+          "Silver-Finish Metal and Crystals"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2219womrs-d41g/1.jpg",
+        "/products/di-pdp/v2219womrs-d41g/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2219WOMRSD41G_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2219WOMRSD41G_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2217WOMLM_D01X",
+      "sku": "V2217WOMLM_D01X_TU",
+      "title": "DiorAlps Dior Créatures Couture Bag Charm",
+      "subtitle": "Gold-Finish Metal, Black Lambskin and Shearling-Effect Fabric",
+      "gbpPrice": 720,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2217WOMLM_D01X",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Multicolor",
+        "code": "D01X",
+        "label": "Multicolor"
+      },
+      "details": {
+        "paragraphs": [
+          "DiorAlps Dior Créatures Couture Bag Charm. Gold-Finish Metal, Black Lambskin and Shearling-Effect Fabric"
+        ],
+        "bullets": [
+          "Gold-Finish Metal, Black Lambskin and Shearling-Effect Fabric"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2217womlm-d01x/1.jpg",
+        "/products/di-pdp/v2217womlm-d01x/2.jpg",
+        "/products/di-pdp/v2217womlm-d01x/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2217WOMLMD01X_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2217WOMLMD01X_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_F_26_4_LOOK_126_E10?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH717AAH_H050",
+      "sku": "2ESKH717AAH_H050_TU",
+      "title": "Hummingbird Bag Charm",
+      "subtitle": "Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass",
+      "gbpPrice": 720,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH717AAH_H050",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "White",
+        "code": "H050",
+        "label": "White"
+      },
+      "details": {
+        "paragraphs": [
+          "Hummingbird Bag Charm. Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass"
+        ],
+        "bullets": [
+          "Light Blue and Deep Blue Lambskin with Antique Silver-Finish Brass"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh717aah-h050/1.jpg",
+        "/products/di-pdp/2eskh717aah-h050/2.jpg",
+        "/products/di-pdp/2eskh717aah-h050/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_SBG_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_E01-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH717AAHH050_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH761ABA_H742",
+      "sku": "2ESKH761ABA_H742_TU",
+      "title": "Dior Créatures Couture The Gruffalo Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass and Brown Grained Calfskin",
+      "gbpPrice": 450,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH761ABA_H742",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture The Gruffalo Bag Charm. Antique Silver-Finish Brass and Brown Grained Calfskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass and Brown Grained Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh761aba-h742/1.jpg",
+        "/products/di-pdp/2eskh761aba-h742/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH761ABAH742_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH761ABAH742_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH760AAZ_H742",
+      "sku": "2ESKH760AAZ_H742_TU",
+      "title": "Dior Créatures Couture The Gruffalo Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH760AAZ_H742",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H742",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture The Gruffalo Bag Charm. Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass, Calfskin and Brown Faux Shearling"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh760aaz-h742/1.jpg",
+        "/products/di-pdp/2eskh760aaz-h742/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH760AAZH742_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH760AAZH742_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH762AAF_H00U",
+      "sku": "2ESKH762AAF_H00U_TU",
+      "title": "Dior Créatures Couture Owl Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass, Brown Lambskin and Orange Thread",
+      "gbpPrice": 720,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH762AAF_H00U",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Silver",
+        "code": "H00U",
+        "label": "Silver"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Owl Bag Charm. Antique Silver-Finish Brass, Brown Lambskin and Orange Thread"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass, Brown Lambskin and Orange Thread"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh762aaf-h00u/1.jpg",
+        "/products/di-pdp/2eskh762aaf-h00u/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH762AAFH00U_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH762AAFH00U_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2364WOMLQ_D013",
+      "sku": "V2364WOMLQ_D013_TU",
+      "title": "Dior Sunset Boulevard Key and Steering Wheel Bag Charm",
+      "subtitle": "Silver-Finish Metal and Red Lacquer",
+      "gbpPrice": 590,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2364WOMLQ_D013",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Red",
+        "code": "D013",
+        "label": "Red"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Sunset Boulevard Key and Steering Wheel Bag Charm. Silver-Finish Metal and Red Lacquer"
+        ],
+        "bullets": [
+          "Silver-Finish Metal and Red Lacquer"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2364womlq-d013/1.jpg",
+        "/products/di-pdp/v2364womlq-d013/2.jpg",
+        "/products/di-pdp/v2364womlq-d013/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2364WOMLQD013_SBG_E01-3?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2364WOMLQD013_E01-4?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_F_27_1_LOOK_300_E05?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2489WOMCY_D001",
+      "sku": "V2489WOMCY_D001_TU",
+      "title": "Dior Sunset Boulevard Key and License Plate Bag Charm",
+      "subtitle": "Silver-Finish Metal, Black Lacquer and Crystals",
+      "gbpPrice": 620,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2489WOMCY_D001",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Black",
+        "code": "D001",
+        "label": "Black"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Sunset Boulevard Key and License Plate Bag Charm. Silver-Finish Metal, Black Lacquer and Crystals"
+        ],
+        "bullets": [
+          "Silver-Finish Metal, Black Lacquer and Crystals"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2489womcy-d001/1.jpg",
+        "/products/di-pdp/v2489womcy-d001/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2489WOMCYD001_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2489WOMCYD001_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "V2358WOMFT_D301",
+      "sku": "V2358WOMFT_D301_TU",
+      "title": "Noël à Montaigne Rabbit Bag Charm",
+      "subtitle": "Gold-Finish Metal, Gold-Tone Satin and White Felt",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/V2358WOMFT_D301",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Multicolor",
+        "code": "D301",
+        "label": "Multicolor"
+      },
+      "details": {
+        "paragraphs": [
+          "Noël à Montaigne Rabbit Bag Charm. Gold-Finish Metal, Gold-Tone Satin and White Felt"
+        ],
+        "bullets": [
+          "Gold-Finish Metal, Gold-Tone Satin and White Felt"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/v2358womft-d301/1.jpg",
+        "/products/di-pdp/v2358womft-d301/2.jpg",
+        "/products/di-pdp/v2358womft-d301/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/V2358WOMFTD301_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/V2358WOMFTD301_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_F_27_1_LOOK_210_E10-1?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH763ABB_H300",
+      "sku": "2ESKH763ABB_H300_TU",
+      "title": "Dior Créatures Couture Squirrel Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass and Orange Calfskin",
+      "gbpPrice": 860,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH763ABB_H300",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Brown",
+        "code": "H300",
+        "label": "Brown"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Squirrel Bag Charm. Antique Silver-Finish Brass and Orange Calfskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass and Orange Calfskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh763abb-h300/1.jpg",
+        "/products/di-pdp/2eskh763abb-h300/2.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH763ABBH300_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH763ABBH300_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH719AAJ_H570",
+      "sku": "2ESKH719AAJ_H570_TU",
+      "title": "Whale Bag Charm",
+      "subtitle": "Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin",
+      "gbpPrice": 680,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH719AAJ_H570",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Blue",
+        "code": "H570",
+        "label": "Blue"
+      },
+      "details": {
+        "paragraphs": [
+          "Whale Bag Charm. Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin"
+        ],
+        "bullets": [
+          "Antique Silver-Finish and Navy Blue Brass with Deep Blue Lambskin"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh719aaj-h570/1.jpg",
+        "/products/di-pdp/2eskh719aaj-h570/2.jpg",
+        "/products/di-pdp/2eskh719aaj-h570/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH719AAJH570_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
+      ]
+    },
+    {
+      "id": "2ESKH718AAI_H125",
+      "sku": "2ESKH718AAI_H125_TU",
+      "title": "Dior Créatures Couture Bag Charm",
+      "subtitle": "Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric",
+      "gbpPrice": 820,
+      "url": "https://www.dior.com/en_gb/fashion/products/2ESKH718AAI_H125",
+      "leafId": "di-men-accessorize-bag",
+      "leafLabel": "Accessorize Your Bag",
+      "leafLabelKo": "백 액세서리",
+      "collections": [
+        "dior",
+        "dior-bags",
+        "di-bags-mens",
+        "di-men-accessorize-bag"
+      ],
+      "color": {
+        "label_int": "Orange",
+        "code": "H125",
+        "label": "Orange"
+      },
+      "details": {
+        "paragraphs": [
+          "Dior Créatures Couture Bag Charm. Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric"
+        ],
+        "bullets": [
+          "Antique Silver-Finish Brass with Orange Lambskin and Technical Fabric"
+        ],
+        "specs": []
+      },
+      "images": [
+        "/products/di-pdp/2eskh718aai-h125/1.jpg",
+        "/products/di-pdp/2eskh718aai-h125/2.jpg",
+        "/products/di-pdp/2eskh718aai-h125/3.jpg"
+      ],
+      "remoteImages": [
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_SBG_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_E01?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90",
+        "https://assets.christiandior.com/is/image/diorprod/2ESKH718AAIH125_SBG_E09?$r2x3_default$&wid=1334&hei=2000&bfc=on&qlt=90"
       ]
     }
   ]
