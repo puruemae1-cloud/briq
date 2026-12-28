@@ -1,7 +1,7 @@
 {
-  "scrapedAt": "2026-12-27T06:37:18.504659+00:00",
+  "scrapedAt": "2026-12-28T07:00:47.159528+00:00",
   "source": "https://www.prada.com/gb/en/mens/shoes/c/10149EU",
-  "count": 159,
+  "count": 160,
   "products": [
     {
       "id": "2DB201_055_F0002_F_C000",
@@ -255,11 +255,6 @@
         {
           "size": "12",
           "code": "0315",
-          "inStock": true
-        },
-        {
-          "size": "13",
-          "code": "0317",
           "inStock": true
         }
       ],
@@ -4284,11 +4279,6 @@
           "size": "11,5",
           "code": "0314",
           "inStock": false
-        },
-        {
-          "size": "12",
-          "code": "0315",
-          "inStock": true
         }
       ],
       "inStock": true,
@@ -10467,11 +10457,6 @@
       "leaf": "pr-men-boots",
       "sizes": [
         {
-          "size": "6",
-          "code": "0303",
-          "inStock": true
-        },
-        {
           "size": "6,5",
           "code": "0304",
           "inStock": true
@@ -10988,7 +10973,7 @@
         {
           "size": "8,5",
           "code": "0308",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "9",
@@ -11003,7 +10988,7 @@
         {
           "size": "10",
           "code": "0311",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "10,5",
@@ -13006,6 +12991,11 @@
           "inStock": false
         },
         {
+          "size": "10,5",
+          "code": "0312",
+          "inStock": true
+        },
+        {
           "size": "12",
           "code": "0315",
           "inStock": true
@@ -13069,11 +13059,6 @@
         {
           "size": "7,5",
           "code": "0306",
-          "inStock": true
-        },
-        {
-          "size": "8",
-          "code": "0307",
           "inStock": true
         }
       ],
@@ -13145,11 +13130,6 @@
         {
           "size": "8,5",
           "code": "0308",
-          "inStock": true
-        },
-        {
-          "size": "9",
-          "code": "0309",
           "inStock": true
         },
         {
@@ -13453,6 +13433,60 @@
       }
     },
     {
+      "id": "4E3400_ASZ_F04B4_F_G000",
+      "productCode": "4E3400_ASZ_F04B4_F_G000",
+      "sku": "4E3400_ASZ_F04B4_F_G000",
+      "officialNameEn": "Patent leather and technical fabric Prada America's Cup sneakers",
+      "title": "Patent leather and technical fabric Prada America's Cup sneakers",
+      "color": "Loden Green/Silver",
+      "url": "https://www.prada.com/gb/en/p/patent-leather-and-technical-fabric-prada-americas-cup-sneakers/4E3400_ASZ_F04B4_F_G000",
+      "gbpPrice": 780.0,
+      "plpImage": "https://www.prada.com/content/dam/pradabkg_products/4/4E3/4E3400/ASZF04B4/4E3400_ASZ_F04B4_F_G000_SLS.jpg",
+      "plpHoverUrl": "https://www.prada.com/content/dam/pradabkg_products/4/4E3/4E3400/ASZF04B4/4E3400_ASZ_F04B4_F_G000_SLR.jpg",
+      "collections": [
+        "pr-men-americas-cup",
+        "pr-men-shoes",
+        "pr-men-sneakers",
+        "prada",
+        "prada-shoes"
+      ],
+      "leaf": "pr-men-americas-cup",
+      "sizes": [
+        {
+          "size": "7",
+          "code": "0305",
+          "inStock": true
+        }
+      ],
+      "inStock": true,
+      "availability": "Green",
+      "material": "Fabric/Leather",
+      "kind": "mens-shoes",
+      "algolia": {
+        "categories": [
+          "10129EU",
+          "10149EU",
+          "10155EU",
+          "10179EU",
+          "10182EU",
+          "10187EU",
+          "10190EU",
+          "10297EU"
+        ],
+        "breadcrumbs": {
+          "level_1": {
+            "en_GB": "Mens"
+          },
+          "level_2": {
+            "en_GB": "Prada Linea Rossa"
+          },
+          "level_3": {
+            "en_GB": "America's Cup"
+          }
+        }
+      }
+    },
+    {
       "id": "4E3400_ASZ_F0F5C_F_G000",
       "productCode": "4E3400_ASZ_F0F5C_F_G000",
       "sku": "4E3400_ASZ_F0F5C_F_G000",
@@ -13575,16 +13609,6 @@
       ],
       "leaf": "pr-men-americas-cup",
       "sizes": [
-        {
-          "size": "5",
-          "code": "0301",
-          "inStock": true
-        },
-        {
-          "size": "5,5",
-          "code": "0302",
-          "inStock": false
-        },
         {
           "size": "6",
           "code": "0303",
@@ -13756,7 +13780,7 @@
         {
           "size": "10,5",
           "code": "0312",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "11",
@@ -14011,11 +14035,6 @@
         {
           "size": "6",
           "code": "0303",
-          "inStock": true
-        },
-        {
-          "size": "6,5",
-          "code": "0304",
           "inStock": true
         },
         {
