@@ -16,9 +16,22 @@ from PIL import Image
 
 MIN_SIDE = 280
 
+# Blog photos that must stay off Briq product pages.
+EXCLUDED_BLOG_PHOTOS = (
+    # Polo Ralph Lauren 13978566204: styling shot shows a hood the jacket does not have.
+    "MDAxNzk4MzE3NjkxOTI2.",
+)
+
 
 def displayed_photo_url(part: str) -> str | None:
     """URL the post displays for one se-image component."""
+    url = _displayed_photo_url(part)
+    if url and any(key in url for key in EXCLUDED_BLOG_PHOTOS):
+        return None
+    return url
+
+
+def _displayed_photo_url(part: str) -> str | None:
     lazy = re.search(r'data-lazy-src="(https://[^"]+)"', part)
     if lazy:
         url = lazy.group(1)
