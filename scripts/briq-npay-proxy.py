@@ -39,7 +39,8 @@ _scan_error = ""
 
 def load_env() -> dict[str, str]:
     env: dict[str, str] = {}
-    for line in (ROOT / "sandbox.env").read_text().splitlines():
+    env_file = ROOT / "production.env" if (ROOT / "production.env").exists() else ROOT / "sandbox.env"
+    for line in env_file.read_text().splitlines():
         if "=" in line and not line.startswith("#"):
             key, value = line.split("=", 1)
             env[key.strip()] = value.strip()
