@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:13:27Z",
+  "generatedAt": "2026-12-28T07:06:45Z",
   "limit": 4,
   "rails": {
     "luxury": {
@@ -32,16 +32,16 @@
     },
     "bags": {
       "productIds": [
-        "di-2llca669mas-h118",
-        "di-1mddu159qch-h643",
-        "di-1btsh299jau-h65e",
-        "di-1llsh335otu-h574"
+        "mb-xl-delilah",
+        "mb-woven-tote",
+        "mb-we-re-sorry-we-were-unable-to-complete-that-requ",
+        "mb-tree-tote-raffia"
       ],
       "brands": [
-        "dior",
-        "dior",
-        "dior",
-        "dior"
+        "mulberry",
+        "mulberry",
+        "mulberry",
+        "mulberry"
       ]
     },
     "shoes": {
@@ -60,16 +60,16 @@
     },
     "accessories": {
       "productIds": [
-        "mb-zipped-trinket-pouch",
-        "mb-zipped-flat-pouch",
-        "mb-zipped-credit-card-slip",
-        "mb-xs-leather-dog-collar"
+        "di-4965rvvar-h00n",
+        "di-4965plmet-h02k",
+        "di-4965ormet-h00k",
+        "di-4965rumet-h07k"
       ],
       "brands": [
-        "mulberry",
-        "mulberry",
-        "mulberry",
-        "mulberry"
+        "dior",
+        "dior",
+        "dior",
+        "dior"
       ]
     },
     "sports": {
@@ -95,10 +95,10 @@
       "watches"
     ],
     "dior": [
-      "bags",
-      "bags",
-      "bags",
-      "bags"
+      "accessories",
+      "accessories",
+      "accessories",
+      "accessories"
     ],
     "galvin-green": [
       "sports",
@@ -107,10 +107,10 @@
       "sports"
     ],
     "mulberry": [
-      "accessories",
-      "accessories",
-      "accessories",
-      "accessories"
+      "bags",
+      "bags",
+      "bags",
+      "bags"
     ],
     "paul-smith": [
       "shoes",
