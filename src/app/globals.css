@@ -5425,7 +5425,7 @@ body:has(.pdp-dock) .back-to-top {
 
 /* —— Product reviews & Q&A —— */
 .product-engage {
-  margin: 0.25rem 1.25rem 5.5rem;
+  margin: 0.25rem 1.25rem 1.25rem;
   padding: 1.85rem 1.25rem 1.75rem;
   border-top: 1px solid var(--line);
   background:
@@ -5434,7 +5434,7 @@ body:has(.pdp-dock) .back-to-top {
 
 @media (min-width: 900px) {
   .product-engage {
-    margin: 0.15rem 2rem 6rem;
+    margin: 0.15rem 2rem 1.5rem;
     padding: 2.4rem 2rem 2.1rem;
   }
 }
@@ -7836,16 +7836,25 @@ body:has(.pdp-dock) .back-to-top {
 }
 
 .review-reward--compact {
-  margin: 0.85rem 0 0;
+  margin: 0.55rem 0 0;
   max-width: 28rem;
-  color: rgba(11, 18, 16, 0.68);
-  font-size: 0.8rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(3, 199, 90, 0.35);
+  background: rgba(3, 199, 90, 0.08);
+  color: #0b3d24;
+  font-size: 0.92rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
   line-height: 1.45;
 }
 
+.npay-order-button--pdp .npay-order-button__mount {
+  min-height: 3.4rem;
+}
+
 .product-reviews {
-  margin: 2.5rem 0 1rem;
-  padding: 0 1.25rem;
+  margin: 0.25rem 0 5.5rem;
+  padding: 0 1.25rem 1.5rem;
 }
 
 .product-reviews h2 {
@@ -7930,7 +7939,8 @@ body:has(.pdp-dock) .back-to-top {
 
 @media (min-width: 900px) {
   .product-reviews {
-    padding: 0 2rem;
+    margin-bottom: 6rem;
+    padding: 0 2rem 1.75rem;
   }
 }
 

@@ -785,8 +785,6 @@ export function ProductDetail({
         <ProductStorySections sections={product.storySections} />
       ) : null}
 
-      <ProductReviews productId={product.id} />
-
       <ProductTechSpecs specs={product.techSpecs} features={product.featuresKo} />
 
       {sizeChartImages.length ? (
@@ -810,6 +808,8 @@ export function ProductDetail({
         productName={product.nameKo}
         initialItems={initialInquiries}
       />
+
+      <ProductReviews productId={product.id} />
 
       <div className="pdp-dock" aria-label="구매 옵션">
         <input

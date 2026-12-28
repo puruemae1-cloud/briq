@@ -25,7 +25,9 @@ function useProductSocial(productId: string): Social {
   useEffect(() => {
     if (!productId) return;
     let cancelled = false;
-    fetch(`/api/naverpay/social?productId=${encodeURIComponent(productId)}`)
+    fetch(`/api/naverpay/social?productId=${encodeURIComponent(productId)}`, {
+      cache: "no-store",
+    })
       .then((res) => (res.ok ? res.json() : EMPTY))
       .then((data: Social) => {
         if (!cancelled) {
@@ -50,14 +52,15 @@ export function ReviewRewardNote({ compact = false }: { compact?: boolean }) {
   if (compact) {
     return (
       <p className="review-reward review-reward--compact">
-        구매평 작성 시 텍스트 2,000원 · 사진·동영상 5,000원 네이버페이 포인트
+        리뷰 작성 시 텍스트 2,000원 · 사진·동영상 5,000원 네이버페이 포인트
       </p>
     );
   }
   return (
     <div className="review-reward">
-      <p>구매확정 후 네이버페이 주문 내역에서 구매평을 남겨 주세요.</p>
+      <p>구매확정 후 네이버페이 주문 내역에서 리뷰를 남겨 주세요.</p>
       <p>텍스트 리뷰 2,000원, 사진 또는 동영상 리뷰 5,000원의 네이버페이 포인트를 드립니다.</p>
+      <p>네이버페이에 등록된 리뷰는 이 칸에 바로 표시됩니다.</p>
     </div>
   );
 }
@@ -85,8 +88,8 @@ function formatReviewDate(value: string): string {
 export function ProductReviews({ productId }: { productId: string }) {
   const { reviews } = useProductSocial(productId);
   return (
-    <section className="product-reviews" aria-label="구매평">
-      <h2>구매평</h2>
+    <section className="product-reviews" aria-label="리뷰">
+      <h2>리뷰</h2>
       <ReviewRewardNote />
       {reviews.length ? (
         <ul>
@@ -102,7 +105,7 @@ export function ProductReviews({ productId }: { productId: string }) {
               {review.photos.length ? (
                 <div className="product-reviews__photos">
                   {review.photos.map((src) => (
-                    <img key={src} src={src} alt="구매평 사진" loading="lazy" />
+                    <img key={src} src={src} alt="리뷰 사진" loading="lazy" />
                   ))}
                 </div>
               ) : null}
@@ -110,7 +113,7 @@ export function ProductReviews({ productId }: { productId: string }) {
           ))}
         </ul>
       ) : (
-        <p className="product-reviews__empty">아직 등록된 구매평이 없습니다.</p>
+        <p className="product-reviews__empty">아직 등록된 리뷰가 없습니다.</p>
       )}
     </section>
   );
