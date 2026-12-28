@@ -8,7 +8,7 @@ import { ProductEngagement } from "@/components/ProductEngagement";
 import { ProductGallery } from "@/components/ProductGallery";
 import { ProductImage } from "@/components/ProductImage";
 import { ProductPurchaseNotice } from "@/components/ProductPurchaseNotice";
-import { ProductReviews } from "@/components/ProductSocial";
+import { ProductReviews, ReviewRewardNote } from "@/components/ProductSocial";
 import { ProductStorySections } from "@/components/ProductStorySections";
 import { ProductTechSpecs } from "@/components/ProductTechSpecs";
 import { SizeChartControl } from "@/components/SizeChartControl";
@@ -748,6 +748,7 @@ export function ProductDetail({
               />
             </div>
           )}
+          <ReviewRewardNote compact />
         </div>
       </article>
 

@@ -46,6 +46,22 @@ function useProductSocial(productId: string): Social {
   return social;
 }
 
+export function ReviewRewardNote({ compact = false }: { compact?: boolean }) {
+  if (compact) {
+    return (
+      <p className="review-reward review-reward--compact">
+        구매평 작성 시 텍스트 2,000원 · 사진·동영상 5,000원 네이버페이 포인트
+      </p>
+    );
+  }
+  return (
+    <div className="review-reward">
+      <p>구매확정 후 네이버페이 주문 내역에서 구매평을 남겨 주세요.</p>
+      <p>텍스트 리뷰 2,000원, 사진 또는 동영상 리뷰 5,000원의 네이버페이 포인트를 드립니다.</p>
+    </div>
+  );
+}
+
 export function PurchaseCountBadge({ productId }: { productId: string }) {
   const { buyerCount } = useProductSocial(productId);
   if (buyerCount < 1) return null;
@@ -68,33 +84,34 @@ function formatReviewDate(value: string): string {
 
 export function ProductReviews({ productId }: { productId: string }) {
   const { reviews } = useProductSocial(productId);
-  if (!reviews.length) return null;
   return (
     <section className="product-reviews" aria-label="구매평">
       <h2>구매평</h2>
-      <p className="product-reviews__guide">
-        구매평은 네이버페이 주문 내역에서 작성할 수 있습니다.
-      </p>
-      <ul>
-        {reviews.map((review) => (
-          <li key={review.id || `${review.createdAt}-${review.writer}`}>
-            <p className="product-reviews__meta">
-              <span>{review.writer}</span>
-              {review.score > 0 ? <span>별점 {review.score}</span> : null}
-              {review.createdAt ? <span>{formatReviewDate(review.createdAt)}</span> : null}
-            </p>
-            {review.option ? <p className="product-reviews__option">{review.option}</p> : null}
-            {review.content ? <p className="product-reviews__body">{review.content}</p> : null}
-            {review.photos.length ? (
-              <div className="product-reviews__photos">
-                {review.photos.map((src) => (
-                  <img key={src} src={src} alt="구매평 사진" loading="lazy" />
-                ))}
-              </div>
-            ) : null}
-          </li>
-        ))}
-      </ul>
+      <ReviewRewardNote />
+      {reviews.length ? (
+        <ul>
+          {reviews.map((review) => (
+            <li key={review.id || `${review.createdAt}-${review.writer}`}>
+              <p className="product-reviews__meta">
+                <span>{review.writer}</span>
+                {review.score > 0 ? <span>별점 {review.score}</span> : null}
+                {review.createdAt ? <span>{formatReviewDate(review.createdAt)}</span> : null}
+              </p>
+              {review.option ? <p className="product-reviews__option">{review.option}</p> : null}
+              {review.content ? <p className="product-reviews__body">{review.content}</p> : null}
+              {review.photos.length ? (
+                <div className="product-reviews__photos">
+                  {review.photos.map((src) => (
+                    <img key={src} src={src} alt="구매평 사진" loading="lazy" />
+                  ))}
+                </div>
+              ) : null}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="product-reviews__empty">아직 등록된 구매평이 없습니다.</p>
+      )}
     </section>
   );
 }

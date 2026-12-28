@@ -7820,6 +7820,29 @@ body:has(.pdp-dock) .back-to-top {
   color: var(--accent);
 }
 
+.review-reward {
+  margin: 0 0 1rem;
+  color: rgba(11, 18, 16, 0.72);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.review-reward p {
+  margin: 0;
+}
+
+.review-reward p + p {
+  margin-top: 0.2rem;
+}
+
+.review-reward--compact {
+  margin: 0.85rem 0 0;
+  max-width: 28rem;
+  color: rgba(11, 18, 16, 0.68);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
 .product-reviews {
   margin: 2.5rem 0 1rem;
   padding: 0 1.25rem;
@@ -7830,9 +7853,9 @@ body:has(.pdp-dock) .back-to-top {
   font-size: 1.15rem;
 }
 
-.product-reviews__guide {
-  margin: 0 0 1rem;
-  color: rgba(11, 18, 16, 0.68);
+.product-reviews__empty {
+  margin: 0;
+  color: rgba(11, 18, 16, 0.55);
   font-size: 0.88rem;
 }
 
