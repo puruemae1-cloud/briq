@@ -1,10 +1,6 @@
 name: Biweekly CW stock sync
 
 on:
-  schedule:
-    # Friday 02:00 UTC (03:00 UK / BST) — after banner refresh
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 2 * * 5"
   workflow_dispatch:
 
 permissions:

@@ -2,9 +2,9 @@ name: Catalog image guard
 
 # Every catalogue photo must exist on the product-images tag (the CDN source).
 # Production builds already hide products whose photos are missing
-# (scripts/build-catalog-dist.mjs), so customers never see broken images; this
-# guard brings those products back by re-running the brand sync, which
-# re-downloads the photos and republishes them to the tag.
+# (scripts/build-catalog-dist.mjs), so customers never see broken images.
+# Brand stock/price syncs are manual-only, so this guard reports missing
+# photos and does not start those syncs.
 
 on:
   schedule:
@@ -14,7 +14,6 @@ on:
 
 permissions:
   contents: read
-  actions: write
 
 concurrency:
   group: catalog-image-guard
@@ -40,32 +39,10 @@ jobs:
           python3 scripts/audit-catalog-images.py --write missing.txt
           echo "rc=$?" >> "$GITHUB_OUTPUT"
 
-      - name: Re-run brand syncs for missing photos
+      - name: Report missing photos without starting brand syncs
         if: steps.audit.outputs.rc != '0'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          # Multi-hour syncs that should not be re-run for a stray story image.
-          NO_REDISPATCH: di
         run: |
-          since=$(date -u -d '-20 hours' +%Y-%m-%dT%H:%M:%SZ)
-          for brand in $(cut -d/ -f1 missing.txt | sed -E 's/-(pdp|editorial)$//' | sort -u); do
-            if [[ " $NO_REDISPATCH " == *" $brand "* ]]; then
-              echo "::warning::$brand has missing photos; left to its weekly sync"
-              continue
-            fi
-            wf="weekly-${brand}-sync.yml"
-            if [ ! -f ".github/workflows/$wf" ]; then
-              echo "::warning::no sync workflow for $brand"
-              continue
-            fi
-            busy=$(gh run list --workflow "$wf" -L 10 --json createdAt,event,status \
-              --jq "[.[] | select(.status != \"completed\" or (.event == \"workflow_dispatch\" and .createdAt >= \"$since\"))] | length")
-            if [ "$busy" != "0" ]; then
-              echo "$brand: sync running or re-run in the last 20h — not dispatching again"
-              continue
-            fi
-            echo "dispatching $wf ($(grep -c "^$brand-\|^$brand/" missing.txt) missing file(s))"
-            gh workflow run "$wf" --ref main
-          done
+          echo "Missing catalogue photos (brand stock/price syncs are manual-only):"
+          cat missing.txt
           # Failed run = GitHub email; the photos are hidden on the site meanwhile.
           exit 1

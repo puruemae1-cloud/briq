@@ -1,10 +1,6 @@
 name: Biweekly GC stock sync
 
 on:
-  schedule:
-    # Friday 10:00 UTC (11:00 UK / BST) — Gucci after apparel rails
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 10 * * 5"
   workflow_dispatch:
 
 permissions:

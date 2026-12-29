@@ -1,9 +1,6 @@
 name: Biweekly Mulberry sync
 
 on:
-  schedule:
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "30 14 * * 5"
   workflow_dispatch:
 
 jobs:

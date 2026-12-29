@@ -1,9 +1,6 @@
 name: Biweekly Flannels stock sync
 
 on:
-  schedule:
-    # Friday 15:30 UTC — after the maison syncs. Odd ISO weeks only.
-    - cron: "30 15 * * 5"
   workflow_dispatch:
 
 permissions:

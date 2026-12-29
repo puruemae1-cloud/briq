@@ -1,10 +1,6 @@
 name: Biweekly Paul Smith stock sync
 
 on:
-  schedule:
-    # Friday 08:00 UTC (09:00 UK / BST) — after Belstaff
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 8 * * 5"
   workflow_dispatch:
 
 permissions:

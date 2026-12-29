@@ -1,10 +1,6 @@
 name: Biweekly Bottega Veneta sync
 
 on:
-  schedule:
-    # Friday 13:30 UTC (14:30 UK / BST) — between Dior (12:00) and AllSaints (14:00)
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "30 13 * * 5"
   workflow_dispatch:
     inputs:
       resume:
