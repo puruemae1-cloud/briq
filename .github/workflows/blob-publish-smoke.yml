@@ -1,0 +1,64 @@
+name: Blob publish smoke
+
+# PR-only check: confirm GitHub Actions can upload to Vercel Blob with
+# BLOB_READ_WRITE_TOKEN. Does not push main, rewrite tags, or change the shop.
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/blob-publish-smoke.yml"
+      - "scripts/product_blob_store.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.ref == 'cursor/repo-size-phase1-6e78'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Upload a tiny smoke object and fetch it back
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${BLOB_READ_WRITE_TOKEN:-}" ]; then
+            echo "BLOB_READ_WRITE_TOKEN is empty in this job"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import os, sys, urllib.request
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from product_blob_store import _put_blob
+
+          # Minimal JPEG (1x1). Path is outside product folders so the shop never reads it.
+          jpeg = bytes.fromhex(
+              "ffd8ffe000104a46494600010100000100010000"
+              "ffdb004300080606070605080707070909080a0c"
+              "140d0c0b0b0c1912130f141d1a1f1e1d1a1c1c20"
+              "242e2720222c231c1c2837292c30313434341f27"
+              "393d38323c2e333432ffdb0043010909090c0b0c"
+              "180d0d1832211c21323232323232323232323232"
+              "3232323232323232323232323232323232323232"
+              "323232323232323232323232323232ffc0001108"
+              "0001000103011100021101031101ffc400140001"
+              "00000000000000000000000000000008ffc40014"
+              "10010000000000000000000000000000ffda000c"
+              "03010002110311003f00bf8000ffd9"
+          )
+          url = _put_blob("briq-smoke/pr21-blob-check.jpg", jpeg, "image/jpeg")
+          print("uploaded", url)
+          req = urllib.request.Request(url, method="GET")
+          with urllib.request.urlopen(req, timeout=60) as resp:
+              body = resp.read()
+              ctype = resp.headers.get("Content-Type", "")
+              print("fetch", resp.status, ctype, "bytes", len(body))
+              if resp.status != 200 or len(body) < 20:
+                  raise SystemExit("blob URL did not return the uploaded bytes")
+          PY
