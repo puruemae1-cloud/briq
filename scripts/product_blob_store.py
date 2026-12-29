@@ -16,6 +16,7 @@ import mimetypes
 import os
 import subprocess
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -78,30 +79,41 @@ class PrivateBlobStoreError(RuntimeError):
     """The configured store rejects public product-image URLs."""
 
 
+def _store_id(token: str) -> str:
+    parts = token.split("_")
+    return parts[3] if len(parts) > 3 else ""
+
+
 def _put_blob(pathname: str, body: bytes, content_type: str, *, access: str = "public") -> str:
     token = blob_token()
     if not token:
         raise RuntimeError("BLOB_READ_WRITE_TOKEN is not set")
+    # Match @vercel/blob put(): https://vercel.com/api/blob/?pathname=...
+    query = urllib.parse.urlencode({"pathname": pathname.lstrip("/")})
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "x-api-version": "13",
+        "x-content-type": content_type,
+        "x-add-random-suffix": "0",
+        "x-allow-overwrite": "1",
+        "x-cache-control-max-age": "31536000",
+        "x-vercel-blob-access": access,
+    }
+    store_id = _store_id(token)
+    if store_id:
+        headers["x-vercel-blob-store-id"] = store_id
     req = urllib.request.Request(
-        f"https://blob.vercel-storage.com/{pathname.lstrip('/')}",
+        f"https://vercel.com/api/blob/?{query}",
         data=body,
         method="PUT",
-        headers={
-            "Authorization": f"Bearer {token}",
-            "x-api-version": "7",
-            "x-content-type": content_type,
-            "x-add-random-suffix": "0",
-            "x-allow-overwrite": "1",
-            "x-cache-control-max-age": "31536000",
-            "x-access": access,
-        },
+        headers=headers,
     )
     try:
         with urllib.request.urlopen(req, timeout=120) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", errors="replace")[:400]
-        if e.code == 400 and "private store" in detail.lower():
+        if access == "public" and e.code == 400 and "private store" in detail.lower():
             raise PrivateBlobStoreError(
                 "BLOB_READ_WRITE_TOKEN points at a private Blob store. "
                 "Product photos need a public store so browsers can load them. "
