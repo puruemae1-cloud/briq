@@ -1,9 +1,6 @@
 name: Biweekly Saint Laurent sync
 
 on:
-  schedule:
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 14 * * 5"
   workflow_dispatch:
 
 permissions:

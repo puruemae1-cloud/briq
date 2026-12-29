@@ -1,10 +1,6 @@
 name: Biweekly listed-brand stock sync
 
 on:
-  schedule:
-    # Friday 15:00 UTC. Brands sold on Briq that previously had no weekly job.
-    # Bicester (`bo`) is blog-sourced and is not included.
-    - cron: "0 15 * * 5"
   workflow_dispatch:
 
 permissions:

@@ -1,10 +1,6 @@
 name: Biweekly Dior sync
 
 on:
-  schedule:
-    # Friday 12:00 UTC (13:00 UK / BST) — after Chanel
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 12 * * 5"
   workflow_dispatch:
     inputs:
       resume:

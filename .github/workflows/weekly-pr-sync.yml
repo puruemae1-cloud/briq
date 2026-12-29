@@ -1,10 +1,6 @@
 name: Biweekly Prada stock sync
 
 on:
-  schedule:
-    # Friday 06:00 UTC (07:00 UK / BST) — after Arc'teryx
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "0 6 * * 5"
   workflow_dispatch:
 
 permissions:

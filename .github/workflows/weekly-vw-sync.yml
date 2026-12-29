@@ -1,9 +1,6 @@
 name: Biweekly Vivienne Westwood sync
 
 on:
-  schedule:
-    # Odd ISO weeks only (gate job) — even weeks exit before any catalogue commit.
-    - cron: "30 13 * * 5"
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,74 @@
+name: Manual all-brand stock sync
+
+# Starts every brand stock/price sync once. Each brand workflow keeps its own
+# concurrency group and the same catalogue logic, including the Naver-blog
+# (Bicester) exclusion. This job only dispatches; it does not wait for the
+# multi-hour brand runs. Concurrent catalogue pushes are retried by
+# scripts/ci-commit-push.sh, same as the old staggered Friday batch.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: manual-all-brand-stock-sync
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Dispatch brand stock syncs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Same set as the former biweekly Friday batch. Bicester (`bo`) is
+          # blog-sourced and has no stock-sync workflow.
+          workflows=(
+            weekly-cw-sync.yml
+            weekly-gg-sync.yml
+            weekly-bb-sync.yml
+            weekly-ax-sync.yml
+            weekly-pr-sync.yml
+            weekly-bs-sync.yml
+            weekly-ps-sync.yml
+            weekly-lu-sync.yml
+            weekly-gc-sync.yml
+            weekly-ch-sync.yml
+            weekly-di-sync.yml
+            weekly-ce-sync.yml
+            weekly-bv-sync.yml
+            weekly-vw-sync.yml
+            weekly-al-sync.yml
+            weekly-ys-sync.yml
+            weekly-mb-sync.yml
+            weekly-listed-sync.yml
+            weekly-fl-sync.yml
+          )
+          failed=0
+          dispatched=0
+          skipped=0
+          for wf in "${workflows[@]}"; do
+            busy=$(gh run list --workflow "$wf" --limit 20 --json status \
+              --jq '[.[] | select(.status != "completed")] | length')
+            if [ "$busy" != "0" ]; then
+              echo "$wf already queued or running — skip"
+              skipped=$((skipped + 1))
+              continue
+            fi
+            echo "dispatching $wf"
+            if gh workflow run "$wf" --ref main; then
+              dispatched=$((dispatched + 1))
+            else
+              echo "::error::failed to dispatch $wf"
+              failed=1
+            fi
+            sleep 2
+          done
+          echo "dispatched=$dispatched skipped=$skipped"
+          exit "$failed"
