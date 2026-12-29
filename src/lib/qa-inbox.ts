@@ -15,6 +15,17 @@ const DATA_DIR = process.env.VERCEL
   : path.join(process.cwd(), "data");
 const DATA_FILE = path.join(DATA_DIR, "qa.json");
 
+/**
+ * Anonymous private inquiries whose author can no longer be identified.
+ * The shop owner chose to show these two publicly.
+ */
+const PUBLISHED_ORPHAN_IDS = new Set(["qa-1798526394681", "qa-1797345943736"]);
+
+function publishOrphan(item: QaItem): QaItem {
+  if (!PUBLISHED_ORPHAN_IDS.has(item.id) || item.authorEmail || item.authorPhone) return item;
+  return { ...item, visibility: "public" };
+}
+
 function memoryItems(): QaItem[] {
   if (!g.__briqQaInbox) g.__briqQaInbox = [];
   return g.__briqQaInbox;
@@ -110,7 +121,7 @@ async function writeDurable(items: QaItem[]) {
 
 export async function listQa(opts?: { fresh?: boolean }): Promise<QaItem[]> {
   const stored = await readDurable(Boolean(opts?.fresh));
-  const merged = mergeById(memoryItems(), stored);
+  const merged = mergeById(memoryItems(), stored).map(publishOrphan);
   g.__briqQaInbox = merged;
   return merged;
 }
