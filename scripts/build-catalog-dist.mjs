@@ -73,7 +73,14 @@ function tagImagePaths() {
       console.warn("[catalog-dist] WARN could not list product-images tag — image guard skipped");
       return null;
     }
-    return new Set(listed.stdout.split("\n").filter(Boolean).map((p) => p.slice("public".length)));
+    const onTag = new Set(listed.stdout.split("\n").filter(Boolean).map((p) => p.slice("public".length)));
+    try {
+      const blob = JSON.parse(fs.readFileSync(path.join(DATA, "product-blob-manifest.json"), "utf8"));
+      for (const web of Object.keys(blob.urls || {})) onTag.add(web);
+    } catch {
+      // Empty / missing blob manifest — tag-only CDN is the current live path.
+    }
+    return onTag;
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }

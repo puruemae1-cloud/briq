@@ -662,6 +662,43 @@ def main() -> int:
             )
             return 1
 
+    # New/changed product photos go to Vercel Blob when the token is present so
+    # the git tag (already ~99 GB) stops growing. Existing tag URLs keep working.
+    # Banners stay on the tag. Without the token, fall back to the tag publish.
+    scripts_dir = str(ROOT / "scripts")
+    if scripts_dir not in sys.path:
+        sys.path.insert(0, scripts_dir)
+    from product_blob_store import blob_enabled, upload_tree  # noqa: E402
+
+    product_roots = [(n, s) for n, s in src_roots if n != "banners"]
+    banner_roots = [(n, s) for n, s in src_roots if n == "banners"]
+    if blob_enabled() and product_roots:
+        print(
+            "BLOB_READ_WRITE_TOKEN set — publishing new/changed PDP photos to "
+            "Vercel Blob (product-images tag left unchanged).",
+            flush=True,
+        )
+        uploaded = 0
+        for name, src in product_roots:
+            n = upload_tree(src, only=only_ids or None)
+            print(f"blob publish {name}: {n} new/changed file(s)", flush=True)
+            uploaded += n
+        if banner_roots:
+            src_roots = banner_roots
+        else:
+            if uploaded:
+                print(f"Blob publish complete ({uploaded} file(s)).", flush=True)
+            else:
+                print("No new/changed PDP photos to upload.", flush=True)
+            return 0
+    elif product_roots:
+        print(
+            "WARN: BLOB_READ_WRITE_TOKEN is not set — publishing PDP photos to "
+            "the product-images git tag. Add the secret to GitHub Actions to "
+            "stop repository growth.",
+            flush=True,
+        )
+
     # SKU-batched pushes: avoid worktree checkout (hangs on huge tag tip).
     banner_only = {n for n, _ in src_roots} == {"banners"}
     if only_ids and not banner_only:

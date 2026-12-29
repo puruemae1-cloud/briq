@@ -75,7 +75,19 @@ def main() -> int:
 
     refs = referenced_images()
     on_tag = tag_files()
-    missing = sorted(p for p in refs if p not in on_tag)
+    blob_paths: set[str] = set()
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from product_blob_store import published_web_paths
+
+        blob_paths = {
+            p[len("/products/") :]
+            for p in published_web_paths()
+            if p.startswith("/products/")
+        }
+    except Exception as e:
+        print(f"WARN: blob manifest unreadable ({e})", file=sys.stderr)
+    missing = sorted(p for p in refs if p not in on_tag and p not in blob_paths)
 
     by_dir: dict[str, list[str]] = defaultdict(list)
     for p in missing:

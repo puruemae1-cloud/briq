@@ -20,6 +20,8 @@ concurrency:
 jobs:
   gate:
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
@@ -44,6 +46,8 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     # GitHub-hosted runners hard-cap at 6h regardless of a higher value.
     # Stay under that and rely on resumable phases + requeue.
     timeout-minutes: 350
@@ -153,6 +157,8 @@ jobs:
     needs: sync
     if: always() && needs.sync.result == 'cancelled'
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     timeout-minutes: 10
     steps:
       - name: Re-dispatch after runner timeout only

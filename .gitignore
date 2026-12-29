@@ -91,3 +91,6 @@ pr-mens-rtw-stages.log
 /public/products/fm-pdp/
 /public/products/of-pdp/
 src/data/bv/bv-pdp-cache.json
+
+# Oversized scrape dumps — shop reads *-catalog.json; CI unpacks the .gz.
+src/data/ps/ps-catalog-raw.json

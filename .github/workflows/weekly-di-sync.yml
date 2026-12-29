@@ -25,6 +25,8 @@ concurrency:
 jobs:
   gate:
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
@@ -52,6 +54,7 @@ jobs:
     # GitHub-hosted runners stop at 360 minutes regardless of a higher value.
     timeout-minutes: 360
     env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
       # run-di-*.sh default to the macOS cache path when this is unset.
       PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/ms-playwright
     steps:

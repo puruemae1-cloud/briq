@@ -30,6 +30,9 @@ SECTIONS = [
 def main() -> None:
     mens.OUT_DIR.mkdir(parents=True, exist_ok=True)
     existing: dict[str, dict] = {}
+    if not mens.RAW_PATH.exists():
+        from catalog_raw_pack import unpack
+        unpack(mens.RAW_PATH)
     if mens.RAW_PATH.exists():
         existing = json.loads(mens.RAW_PATH.read_text())
         print(f"loaded existing raw={len(existing)}")
