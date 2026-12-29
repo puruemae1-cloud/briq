@@ -64,10 +64,10 @@ async function writeFileItems(items: QaItem[]) {
   }
 }
 
-async function readBlobItems(): Promise<QaItem[]> {
-  // Cache blob reads — useCache:false made every PDP SSR wait on Blob (~0.6s)
-  // and blocked edge caching (Naver download-time).
-  const result = await get(BLOB_PATH, { access: "private", useCache: true });
+async function readBlobItems(fresh: boolean): Promise<QaItem[]> {
+  // Visitors get cached reads. Writes and author/staff reads skip the cache so
+  // a stale copy cannot hide a new reply or overwrite a newer inquiry.
+  const result = await get(BLOB_PATH, { access: "private", useCache: !fresh });
   if (!result || result.statusCode !== 200 || !result.stream) return [];
   return parseItems(await new Response(result.stream).text());
 }
@@ -95,8 +95,8 @@ function mergeById(a: QaItem[], b: QaItem[]): QaItem[] {
   );
 }
 
-async function readDurable(): Promise<QaItem[]> {
-  if (blobEnabled()) return readBlobItems();
+async function readDurable(fresh: boolean): Promise<QaItem[]> {
+  if (blobEnabled()) return readBlobItems(fresh);
   return readFileItems();
 }
 
@@ -108,39 +108,28 @@ async function writeDurable(items: QaItem[]) {
   await writeFileItems(items);
 }
 
-export async function listQa(): Promise<QaItem[]> {
-  const stored = await readDurable();
+export async function listQa(opts?: { fresh?: boolean }): Promise<QaItem[]> {
+  const stored = await readDurable(Boolean(opts?.fresh));
   const merged = mergeById(memoryItems(), stored);
   g.__briqQaInbox = merged;
   return merged;
 }
 
 export async function addQa(item: QaItem): Promise<QaItem[]> {
-  const current = await listQa();
+  const current = await listQa({ fresh: true });
   const next = mergeById(current, [item]);
   g.__briqQaInbox = next;
   await writeDurable(next);
   return next;
 }
 
-export async function saveQaItem(updated: QaItem): Promise<QaItem | null> {
-  const current = await listQa();
-  const idx = current.findIndex((item) => item.id === updated.id);
-  if (idx < 0) return null;
-  const next = [...current];
-  next[idx] = updated;
-  g.__briqQaInbox = next;
-  await writeDurable(next);
-  return updated;
-}
-
 export async function answerQa(
   id: string,
   answer: string,
   answeredBy: string,
-  options?: { onlyIfEmpty?: boolean },
+  options?: { onlyIfEmpty?: boolean; mailTokenHash?: string },
 ): Promise<QaItem | null> {
-  const current = await listQa();
+  const current = await listQa({ fresh: true });
   const idx = current.findIndex((item) => item.id === id);
   if (idx < 0) return null;
   if (options?.onlyIfEmpty && current[idx].answer?.trim()) return null;
@@ -151,6 +140,10 @@ export async function answerQa(
     answeredAt: now,
     answeredBy,
   };
+  // Add the mail-link key alongside viewerTokenHash; the author's browser keeps its key.
+  if (options?.mailTokenHash && updated.authorEmail) {
+    updated.mailTokenHashes = [...(updated.mailTokenHashes ?? []), options.mailTokenHash];
+  }
   const next = [...current];
   next[idx] = updated;
   g.__briqQaInbox = next;

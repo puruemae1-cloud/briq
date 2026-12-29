@@ -16,10 +16,24 @@ function readTokens(): TokenMap {
   }
 }
 
+function splitTokens(value: unknown): string[] {
+  return typeof value === "string" ? value.split("|").filter(Boolean) : [];
+}
+
+/** Keep earlier keys for the same inquiry, so an old mail link cannot replace a valid one. */
 export function rememberQaViewer(id: string, token: string) {
   if (typeof window === "undefined" || !id || !token) return;
-  const next = { ...readTokens(), [id]: token };
-  window.localStorage.setItem(TOKEN_KEY, JSON.stringify(next));
+  const saved = readTokens();
+  const [first, ...rest] = splitTokens(saved[id]);
+  if (first === token) return;
+  const tokens = first
+    ? [first, ...[...rest.filter((t) => t !== token), token].slice(-4)]
+    : [token];
+  try {
+    window.localStorage.setItem(TOKEN_KEY, JSON.stringify({ ...saved, [id]: tokens.join("|") }));
+  } catch {
+    /* storage blocked */
+  }
 }
 
 export function rememberQaEmail(email: string) {
@@ -38,8 +52,8 @@ export function qaViewerHeaders(email?: string): HeadersInit {
   const headers: Record<string, string> = {};
   const tokens = readTokens();
   const packed = Object.entries(tokens)
-    .filter(([id, token]) => id && token)
-    .map(([id, token]) => `${id}:${token}`)
+    .filter(([id]) => id)
+    .flatMap(([id, value]) => splitTokens(value).map((token) => `${id}:${token}`))
     .join(",");
   if (packed) headers["x-briq-qa-viewer"] = packed;
   const viewerEmail = (email || savedQaEmail()).trim().toLowerCase();

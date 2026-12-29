@@ -2,7 +2,7 @@
 
 import { create } from "zustand";
 import { ADMIN_PASSWORD, hashPassword } from "@/lib/auth-store";
-import { qaViewerHeaders, rememberQaViewer } from "@/lib/qa-viewer-client";
+import { qaViewerHeaders } from "@/lib/qa-viewer-client";
 
 export type QaVisibility = "public" | "private";
 
@@ -19,8 +19,10 @@ export type QaItem = {
   answer?: string;
   answeredAt?: string;
   answeredBy?: string;
-  /** Server-only. Never send this to the browser. */
+  /** Server-only. Key issued to the browser that wrote the inquiry. Never replace it. */
   viewerTokenHash?: string;
+  /** Server-only. Extra keys sent in reply-email links. */
+  mailTokenHashes?: string[];
 };
 
 type QaState = {
@@ -98,14 +100,8 @@ export async function refreshQa(
   const data = (await res.json()) as {
     ok?: boolean;
     items?: QaItem[];
-    viewerTokens?: Record<string, string>;
   };
   if (!data.ok || !Array.isArray(data.items)) return;
-  if (data.viewerTokens) {
-    for (const [id, token] of Object.entries(data.viewerTokens)) {
-      rememberQaViewer(id, token);
-    }
-  }
   if (productId) {
     const rest = useQaStore
       .getState()
