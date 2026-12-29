@@ -12,6 +12,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -110,6 +111,9 @@ def package_batch(batch: Path, out: Path) -> list[dict]:
             "poster": f"{i:02d}/poster.jpg",
             "reel": f"{i:02d}/reel.mp4",
             "sourceSlug": src.name,
+            # apply_locked_endcard.py checks every packaged reel against this source.
+            "sourceReel": str(mp4s[0].resolve()),
+            "sourceSha256": hashlib.sha256(mp4s[0].read_bytes()).hexdigest(),
         }
         manifest.append(row)
         print(f"OK {i:02d} poster=product-still {topic.get('search')} ← {src.name}")
