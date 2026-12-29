@@ -7821,21 +7821,6 @@ body:has(.pdp-dock) .back-to-top {
 }
 
 .review-reward {
-  margin: 0 0 1rem;
-  color: rgba(11, 18, 16, 0.72);
-  font-size: 0.88rem;
-  line-height: 1.55;
-}
-
-.review-reward p {
-  margin: 0;
-}
-
-.review-reward p + p {
-  margin-top: 0.2rem;
-}
-
-.review-reward--compact {
   margin: 0.55rem 0 0;
   max-width: 28rem;
   padding: 0.7rem 0.85rem;
@@ -7852,64 +7837,41 @@ body:has(.pdp-dock) .back-to-top {
   min-height: 3.4rem;
 }
 
+/* Review section reuses the inquiry (.product-engage) layout. */
 .product-reviews {
-  margin: 0.25rem 0 5.5rem;
-  padding: 0 1.25rem 1.5rem;
+  margin-bottom: 5.5rem;
 }
 
-.product-reviews h2 {
-  margin: 0 0 0.4rem;
-  font-size: 1.15rem;
+.product-reviews .product-engage__lead {
+  white-space: normal;
 }
 
-.product-reviews__empty {
-  margin: 0;
-  color: rgba(11, 18, 16, 0.55);
-  font-size: 0.88rem;
+.product-reviews__reward {
+  word-break: keep-all;
 }
 
-.product-reviews ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.product-reviews__tiers {
   display: grid;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
-.product-reviews li {
-  padding-top: 1rem;
-  border-top: 1px solid rgba(11, 18, 16, 0.08);
+@media (min-width: 700px) {
+  .product-reviews__tiers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.product-reviews__meta,
-.product-reviews__option {
-  margin: 0 0 0.35rem;
-  color: rgba(11, 18, 16, 0.62);
-  font-size: 0.8rem;
-}
-
-.product-reviews__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.product-reviews__body {
+.product-reviews__tier {
   margin: 0;
-  line-height: 1.55;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
 }
 
-.product-reviews__photos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-top: 0.65rem;
-}
-
-.product-reviews__photos img {
-  width: 4.5rem;
-  height: 4.5rem;
-  object-fit: cover;
+.product-reviews__tier strong {
+  font-weight: 700;
+  color: var(--accent);
 }
 
 @keyframes live-viewers-pulse {
@@ -7940,7 +7902,6 @@ body:has(.pdp-dock) .back-to-top {
 @media (min-width: 900px) {
   .product-reviews {
     margin-bottom: 6rem;
-    padding: 0 2rem 1.75rem;
   }
 }
 

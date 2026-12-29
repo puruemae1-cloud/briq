@@ -748,7 +748,7 @@ export function ProductDetail({
               />
             </div>
           )}
-          <ReviewRewardNote compact />
+          <ReviewRewardNote />
         </div>
       </article>
 
