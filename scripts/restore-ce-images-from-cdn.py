@@ -78,6 +78,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--fetch-tag", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument(
+        "--drop-missing",
+        action="store_true",
+        help="Leave out products that still have no photo (raw rows stay for the next sync)",
+    )
     args = ap.parse_args()
 
     tag = product_images_on_tag(fetch=args.fetch_tag)
@@ -118,6 +123,19 @@ def main() -> int:
         f"restored={restored} still_missing={still_missing} "
         f"placeholder_left={placeholder}/{len(products)} tag_files={len(tag)}"
     )
+    if args.drop_missing and placeholder:
+        if placeholder >= max(20, len(products) * 0.05):
+            print("ERROR: too many products without photos", file=sys.stderr)
+            return 1
+        kept = []
+        for product in products:
+            if "placeholder" in str(product.get("image") or "") or not (product.get("images") or []):
+                print(f"drop without photos: {product.get('id')}")
+                continue
+            kept.append(product)
+        products = kept
+        placeholder = 0
+
     if args.dry_run:
         return 0 if restored or placeholder < max(20, len(products) * 0.05) else 1
 

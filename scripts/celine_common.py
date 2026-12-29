@@ -8,6 +8,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from catalog_quality_guard import has_ui_noise, is_rejected_name, strip_ui_noise
+
 ROOT = Path(__file__).resolve().parents[1]
 IMG_ROOT = ROOT / "public" / "products" / "ce-pdp"
 UA = (
@@ -353,8 +355,10 @@ def fetch_sfcc_availability(pid: str) -> dict | None:
         or selectable_sizes
         or re.search(r"\bin stock\b|\bavailable\b", msgs, re.I)
     )
+    name = normalize_title(str(prod.get("productName") or ""))
     if explicit_oos and not selectable_sizes:
         return {
+            "productName": name,
             "availability": False,
             "availabilityConfidence": "sfcc_oos",
             "sizes": all_sizes or selectable_sizes,
@@ -363,6 +367,7 @@ def fetch_sfcc_availability(pid: str) -> dict | None:
         }
     if explicit_in:
         return {
+            "productName": name,
             "availability": True,
             "availabilityConfidence": "sfcc",
             "sizes": all_sizes or selectable_sizes,
@@ -370,6 +375,7 @@ def fetch_sfcc_availability(pid: str) -> dict | None:
             "messages": msgs,
         }
     return {
+        "productName": name,
         "availability": None,
         "availabilityConfidence": "sfcc_unknown",
         "sizes": all_sizes or selectable_sizes,
@@ -389,6 +395,9 @@ def apply_sfcc_availability(row: dict) -> dict:
     info = fetch_sfcc_availability(pid)
     if not info:
         return row
+    # A blocked PDP has no heading of its own; use the official product name.
+    if info.get("productName") and (row.get("scrapeBlocked") or is_dirty_title(row.get("title"))):
+        row["title"] = info["productName"]
     if info.get("availability") is not None:
         row["availability"] = info["availability"]
         row["availabilityConfidence"] = info.get("availabilityConfidence") or "sfcc"
@@ -404,9 +413,28 @@ def apply_sfcc_availability(row: dict) -> dict:
 def is_blocked_pdp_title(title: str | None) -> bool:
     """True when Akamai/WAF HTML was scraped instead of a real PDP."""
     t = (title or "").strip().lower()
-    return t in {"access denied", "access denied.", "forbidden", "403"} or t.startswith(
-        "access denied"
+    return (
+        t in {"access denied", "access denied.", "forbidden", "403"}
+        or t.startswith("access denied")
+        or is_rejected_name(t)
     )
+
+
+def is_dirty_title(title: str | None) -> bool:
+    """True when the title is missing, an error page, or carries listing-card controls."""
+    t = (title or "").strip()
+    return not t or is_blocked_pdp_title(t) or has_ui_noise(t)
+
+
+def normalize_title(title: str) -> str:
+    """Match the Title Case used by the rest of the Celine catalogue."""
+    t = re.sub(r"\s+", " ", strip_ui_noise(title or "")).strip()
+    if not t or is_blocked_pdp_title(t):
+        return ""
+    words = []
+    for w in t.split(" "):
+        words.append(w if w.upper() in {"ID", "CC", "XL", "XXL"} else w[:1].upper() + w[1:].lower())
+    return " ".join(words)
 
 
 def title_from_plp_card(card: dict) -> str:
@@ -420,6 +448,10 @@ def title_from_plp_card(card: dict) -> str:
         "",
         text,
     ).strip()
+    # Card text also holds carousel controls, a "Customize" badge and "; COLOUR".
+    text = strip_ui_noise(text)
+    text = re.sub(r"(?i)^customi[sz]e\s+", "", text)
+    text = re.split(r"\s;\s", text)[0].strip()
     text = re.sub(r"(?i)^CELINE\s+", "", text).strip()
     if is_blocked_pdp_title(text):
         return ""
@@ -657,13 +689,13 @@ def scrape_leaf_rows(leaf: dict, *, headed: bool = False, limit: int = 0, skip_i
             sku = (pdp.get("sku") or card.get("id") or "").strip()
             title = (pdp.get("title") or "").strip()
             blocked = is_blocked_pdp(pdp, title=title)
-            if blocked:
-                # Prefer PLP / URL name over "Access Denied" so weekly sync
-                # cannot poison the catalogue with WAF HTML.
+            if blocked or has_ui_noise(title):
+                # Prefer the URL slug over "Access Denied" or listing-card text.
+                # apply_sfcc_availability below swaps in the official name.
                 title = (
-                    title_from_plp_card(card)
-                    or title_from_pdp_url(card.get("href") or "")
-                    or title
+                    title_from_pdp_url(card.get("href") or "")
+                    or title_from_plp_card(card)
+                    or strip_ui_noise(title)
                 )
             if is_blocked_pdp_title(title):
                 print(f"skip blocked PDP {card.get('href')}", flush=True)

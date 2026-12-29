@@ -1,0 +1,23 @@
+{
+  "stripFromName": [
+    "\\b(?:previous|prev|next)\\s+(?:images?|photos?|pictures?|slides?)\\b",
+    "(?:이전|다음)\\s*(?:이미지|사진|슬라이드)(?:들)?",
+    "\\b(?:add|remove)\\s+(?:to|from)\\s+(?:my\\s+)?(?:bag|cart|basket|wish\\s?list|favou?rites)\\b",
+    "(?:장바구니|위시리스트|쇼핑백)(?:에|에서)\\s*(?:담기|추가|삭제)",
+    "\\bquick\\s+(?:view|add|shop|buy)\\b",
+    "빠른\\s*보기",
+    "\\bskip\\s+to\\s+(?:main\\s+)?content\\b"
+  ],
+  "rejectName": [
+    "^\\s*access\\s+denied",
+    "^\\s*(?:403\\s+)?forbidden\\s*$",
+    "^\\s*(?:액세스|접근)(?:이)?\\s*거부",
+    "^\\s*just\\s+a\\s+moment",
+    "^\\s*(?:404\\s*[-:|]?\\s*)?page\\s+not\\s+found",
+    "^\\s*페이지를\\s*찾을\\s*수\\s*없",
+    "^\\s*(?:undefined|null|\\[object object\\])\\s*$",
+    "\\bare\\s+you\\s+a\\s+(?:human|robot)\\b",
+    "\\bverify\\s+(?:that\\s+)?you\\s+are\\s+(?:a\\s+)?human\\b"
+  ],
+  "placeholderImage": "/placeholder\\.(?:jpe?g|png|webp|gif|avif|svg)(?:[?#]|$)"
+}
