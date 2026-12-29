@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-28T07:06:45Z",
+  "generatedAt": "2026-12-29T08:25:39Z",
   "limit": 4,
   "rails": {
     "luxury": {
       "productIds": [
-        "bo-kenzo-13979303028",
-        "bo-primark-13979291171",
-        "pr-132411_1zcf_f0031_s_ooo",
-        "pr-134738_1zcf_f0031_s_ooo"
+        "ps-sand-corduroy-bomber-jacket",
+        "ps-the-brierley-navy-space-dye-check-wool-suit",
+        "ps-casual-fit-ecru-lyocell-cotton-shirt",
+        "ps-standard-fit-118oz-crosshatch-stretch-blue-rinse-jeans-blue"
       ],
       "brands": [
-        "겐조",
-        "프라이마크",
-        "prada",
-        "prada"
+        "paul-smith",
+        "paul-smith",
+        "paul-smith",
+        "paul-smith"
       ]
     },
     "watches": {
@@ -46,16 +46,16 @@
     },
     "shoes": {
       "productIds": [
-        "ps-black-count-wingcap-brogues",
-        "ps-black-lex-trainers",
-        "ps-men-s-black-miyata-trainers-with-tonal-sole",
-        "ps-black-rye-trainers"
+        "pr-4e3400_asz_f04b4_f_g000",
+        "pr-1d051o_008_f0008_f_010",
+        "pr-1d222n_3zkp_f0379_f_zb25",
+        "pr-1d270n_3zkp_f0379_f_zb25"
       ],
       "brands": [
-        "paul-smith",
-        "paul-smith",
-        "paul-smith",
-        "paul-smith"
+        "prada",
+        "prada",
+        "prada",
+        "prada"
       ]
     },
     "accessories": {
@@ -113,20 +113,16 @@
       "bags"
     ],
     "paul-smith": [
+      "luxury",
+      "luxury",
+      "luxury",
+      "luxury"
+    ],
+    "prada": [
       "shoes",
       "shoes",
       "shoes",
       "shoes"
-    ],
-    "prada": [
-      "luxury",
-      "luxury"
-    ],
-    "겐조": [
-      "luxury"
-    ],
-    "프라이마크": [
-      "luxury"
     ]
   },
   "overlaps": {},
