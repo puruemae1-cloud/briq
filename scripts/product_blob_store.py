@@ -74,7 +74,11 @@ def published_web_paths() -> set[str]:
     return set(blob_urls())
 
 
-def _put_blob(pathname: str, body: bytes, content_type: str) -> str:
+class PrivateBlobStoreError(RuntimeError):
+    """The configured store rejects public product-image URLs."""
+
+
+def _put_blob(pathname: str, body: bytes, content_type: str, *, access: str = "public") -> str:
     token = blob_token()
     if not token:
         raise RuntimeError("BLOB_READ_WRITE_TOKEN is not set")
@@ -89,7 +93,7 @@ def _put_blob(pathname: str, body: bytes, content_type: str) -> str:
             "x-add-random-suffix": "0",
             "x-allow-overwrite": "1",
             "x-cache-control-max-age": "31536000",
-            "x-access": "public",
+            "x-access": access,
         },
     )
     try:
@@ -97,6 +101,12 @@ def _put_blob(pathname: str, body: bytes, content_type: str) -> str:
             payload = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", errors="replace")[:400]
+        if e.code == 400 and "private store" in detail.lower():
+            raise PrivateBlobStoreError(
+                "BLOB_READ_WRITE_TOKEN points at a private Blob store. "
+                "Product photos need a public store so browsers can load them. "
+                f"Detail: {detail}"
+            ) from e
         raise RuntimeError(f"Blob upload failed ({e.code}) for {pathname}: {detail}") from e
     url = str(payload.get("url") or "")
     if not url.startswith("https://"):

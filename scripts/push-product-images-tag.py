@@ -668,7 +668,7 @@ def main() -> int:
     scripts_dir = str(ROOT / "scripts")
     if scripts_dir not in sys.path:
         sys.path.insert(0, scripts_dir)
-    from product_blob_store import blob_enabled, upload_tree  # noqa: E402
+    from product_blob_store import PrivateBlobStoreError, blob_enabled, upload_tree  # noqa: E402
 
     product_roots = [(n, s) for n, s in src_roots if n != "banners"]
     banner_roots = [(n, s) for n, s in src_roots if n == "banners"]
@@ -678,19 +678,28 @@ def main() -> int:
             "Vercel Blob (product-images tag left unchanged).",
             flush=True,
         )
-        uploaded = 0
-        for name, src in product_roots:
-            n = upload_tree(src, only=only_ids or None)
-            print(f"blob publish {name}: {n} new/changed file(s)", flush=True)
-            uploaded += n
-        if banner_roots:
-            src_roots = banner_roots
+        try:
+            uploaded = 0
+            for name, src in product_roots:
+                n = upload_tree(src, only=only_ids or None)
+                print(f"blob publish {name}: {n} new/changed file(s)", flush=True)
+                uploaded += n
+        except PrivateBlobStoreError as e:
+            print(f"WARN: {e}", flush=True)
+            print(
+                "WARN: falling back to the product-images git tag so the shop "
+                "keeps serving photos. Create a public Blob store to stop repo growth.",
+                flush=True,
+            )
         else:
-            if uploaded:
-                print(f"Blob publish complete ({uploaded} file(s)).", flush=True)
+            if banner_roots:
+                src_roots = banner_roots
             else:
-                print("No new/changed PDP photos to upload.", flush=True)
-            return 0
+                if uploaded:
+                    print(f"Blob publish complete ({uploaded} file(s)).", flush=True)
+                else:
+                    print("No new/changed PDP photos to upload.", flush=True)
+                return 0
     elif product_roots:
         print(
             "WARN: BLOB_READ_WRITE_TOKEN is not set — publishing PDP photos to "
