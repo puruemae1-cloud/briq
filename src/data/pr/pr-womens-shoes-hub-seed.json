@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T07:00:44.895758+00:00",
+  "scrapedAt": "2026-12-29T07:46:10.135752+00:00",
   "source": "https://www.prada.com/gb/en/womens/shoes/c/10070EU",
   "count": 176,
   "products": [
@@ -1310,6 +1310,11 @@
           "inStock": false
         },
         {
+          "size": "39",
+          "code": "0511",
+          "inStock": true
+        },
+        {
           "size": "39,5",
           "code": "0512",
           "inStock": true
@@ -2279,11 +2284,11 @@
         {
           "size": "37",
           "code": "0507",
-          "inStock": true
+          "inStock": false
         }
       ],
-      "inStock": true,
-      "availability": "Green",
+      "inStock": false,
+      "availability": "Red",
       "material": "Leather",
       "kind": "womens-shoes",
       "algolia": {
@@ -4358,7 +4363,7 @@
         {
           "size": "38,5",
           "code": "0510",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -8364,11 +8369,6 @@
           "inStock": true
         },
         {
-          "size": "39,5",
-          "code": "0512",
-          "inStock": true
-        },
-        {
           "size": "40,5",
           "code": "0514",
           "inStock": true
@@ -9854,11 +9854,6 @@
         {
           "size": "39,5",
           "code": "0512",
-          "inStock": true
-        },
-        {
-          "size": "40,5",
-          "code": "0514",
           "inStock": true
         }
       ],
@@ -11791,7 +11786,7 @@
         {
           "size": "38,5",
           "code": "0510",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "39",
@@ -11958,11 +11953,6 @@
       ],
       "leaf": "pr-women-pumps-ballerinas",
       "sizes": [
-        {
-          "size": "34,5",
-          "code": "0502",
-          "inStock": true
-        },
         {
           "size": "35",
           "code": "0503",
@@ -12207,6 +12197,11 @@
           "size": "38",
           "code": "0509",
           "inStock": true
+        },
+        {
+          "size": "38,5",
+          "code": "0510",
+          "inStock": true
         }
       ],
       "inStock": true,
@@ -12257,7 +12252,7 @@
         {
           "size": "35",
           "code": "0503",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "36",
@@ -13602,11 +13597,6 @@
         {
           "size": "40",
           "code": "0513",
-          "inStock": true
-        },
-        {
-          "size": "40,5",
-          "code": "0514",
           "inStock": true
         },
         {
@@ -15219,11 +15209,6 @@
           "inStock": true
         },
         {
-          "size": "36,5",
-          "code": "0506",
-          "inStock": false
-        },
-        {
           "size": "37",
           "code": "0507",
           "inStock": true
@@ -15407,7 +15392,7 @@
         {
           "size": "37",
           "code": "0507",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "37,5",
@@ -15432,11 +15417,6 @@
         {
           "size": "40",
           "code": "0513",
-          "inStock": true
-        },
-        {
-          "size": "40,5",
-          "code": "0514",
           "inStock": true
         },
         {

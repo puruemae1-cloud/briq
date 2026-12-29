@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T06:59:56.847812+00:00",
+  "scrapedAt": "2026-12-29T07:40:49.736890+00:00",
   "source": "https://www.prada.com/gb/en/womens/ready-to-wear/c/10048EU",
   "count": 517,
   "products": [
@@ -2142,6 +2142,11 @@
       ],
       "leaf": "pr-women-dresses",
       "sizes": [
+        {
+          "size": "36",
+          "code": "4501",
+          "inStock": true
+        },
         {
           "size": "38",
           "code": "4502",
@@ -5735,7 +5740,7 @@
         {
           "size": "36",
           "code": "4501",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "40",
@@ -19698,7 +19703,7 @@
         {
           "size": "38",
           "code": "3502",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "40",
@@ -23657,9 +23662,15 @@
         "prada-luxury"
       ],
       "leaf": "pr-women-knitwear",
-      "sizes": [],
-      "inStock": false,
-      "availability": "Red",
+      "sizes": [
+        {
+          "size": "42",
+          "code": "3504",
+          "inStock": true
+        }
+      ],
+      "inStock": true,
+      "availability": "Green",
       "material": "Cashmere",
       "kind": "womens-rtw",
       "algolia": {
@@ -27977,11 +27988,6 @@
       "leaf": "pr-women-dresses",
       "sizes": [
         {
-          "size": "36",
-          "code": "3501",
-          "inStock": true
-        },
-        {
           "size": "38",
           "code": "3502",
           "inStock": true
@@ -31866,6 +31872,11 @@
           "size": "42",
           "code": "3504",
           "inStock": true
+        },
+        {
+          "size": "44",
+          "code": "3505",
+          "inStock": true
         }
       ],
       "inStock": true,
@@ -31926,6 +31937,11 @@
         {
           "size": "42",
           "code": "3504",
+          "inStock": true
+        },
+        {
+          "size": "44",
+          "code": "3505",
           "inStock": true
         },
         {

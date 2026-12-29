@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T07:00:47.159528+00:00",
+  "scrapedAt": "2026-12-29T07:46:13.486265+00:00",
   "source": "https://www.prada.com/gb/en/mens/shoes/c/10149EU",
   "count": 160,
   "products": [
@@ -615,6 +615,11 @@
           "inStock": false
         },
         {
+          "size": "10",
+          "code": "0311",
+          "inStock": true
+        },
+        {
           "size": "11",
           "code": "0313",
           "inStock": true
@@ -1190,11 +1195,6 @@
         {
           "size": "7",
           "code": "0305",
-          "inStock": true
-        },
-        {
-          "size": "7,5",
-          "code": "0306",
           "inStock": true
         },
         {
@@ -2414,7 +2414,7 @@
         {
           "size": "12",
           "code": "0315",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "12,5",
@@ -2839,13 +2839,13 @@
           "inStock": true
         },
         {
-          "size": "11",
-          "code": "0313",
-          "inStock": false
+          "size": "10,5",
+          "code": "0312",
+          "inStock": true
         },
         {
-          "size": "12",
-          "code": "0315",
+          "size": "11",
+          "code": "0313",
           "inStock": false
         }
       ],
@@ -4156,11 +4156,6 @@
           "inStock": true
         },
         {
-          "size": "10",
-          "code": "0311",
-          "inStock": true
-        },
-        {
           "size": "10,5",
           "code": "0312",
           "inStock": true
@@ -5023,7 +5018,7 @@
         {
           "size": "8,5",
           "code": "0308",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "9",
@@ -5662,7 +5657,7 @@
         {
           "size": "6,5",
           "code": "0304",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "7",
@@ -5823,11 +5818,6 @@
         {
           "size": "11,5",
           "code": "0314",
-          "inStock": true
-        },
-        {
-          "size": "13",
-          "code": "0317",
           "inStock": true
         }
       ],
@@ -8743,11 +8733,6 @@
           "inStock": true
         },
         {
-          "size": "9",
-          "code": "0309",
-          "inStock": true
-        },
-        {
           "size": "9,5",
           "code": "0310",
           "inStock": true
@@ -9316,6 +9301,11 @@
           "inStock": true
         },
         {
+          "size": "5,5",
+          "code": "0302",
+          "inStock": true
+        },
+        {
           "size": "6",
           "code": "0303",
           "inStock": true
@@ -9563,11 +9553,6 @@
       "leaf": "pr-men-lace-ups",
       "sizes": [
         {
-          "size": "7,5",
-          "code": "0306",
-          "inStock": true
-        },
-        {
           "size": "8",
           "code": "0307",
           "inStock": true
@@ -9580,11 +9565,6 @@
         {
           "size": "9",
           "code": "0309",
-          "inStock": true
-        },
-        {
-          "size": "9,5",
-          "code": "0310",
           "inStock": true
         }
       ],
@@ -10144,11 +10124,6 @@
       "leaf": "pr-men-boots",
       "sizes": [
         {
-          "size": "6",
-          "code": "0303",
-          "inStock": true
-        },
-        {
           "size": "6,5",
           "code": "0304",
           "inStock": true
@@ -10349,11 +10324,6 @@
           "inStock": true
         },
         {
-          "size": "9",
-          "code": "0309",
-          "inStock": true
-        },
-        {
           "size": "10",
           "code": "0311",
           "inStock": true
@@ -10456,11 +10426,6 @@
       ],
       "leaf": "pr-men-boots",
       "sizes": [
-        {
-          "size": "6,5",
-          "code": "0304",
-          "inStock": true
-        },
         {
           "size": "7",
           "code": "0305",
@@ -10998,7 +10963,7 @@
         {
           "size": "11",
           "code": "0313",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "12",
@@ -11755,7 +11720,7 @@
         {
           "size": "10,5",
           "code": "0312",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "11",
@@ -12529,6 +12494,11 @@
       "leaf": "pr-men-sandals",
       "sizes": [
         {
+          "size": "5",
+          "code": "0301",
+          "inStock": true
+        },
+        {
           "size": "6",
           "code": "0303",
           "inStock": true
@@ -12556,7 +12526,7 @@
         {
           "size": "8,5",
           "code": "0308",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "9",
@@ -12566,7 +12536,7 @@
         {
           "size": "9,5",
           "code": "0310",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "10",
@@ -12576,11 +12546,21 @@
         {
           "size": "10,5",
           "code": "0312",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "11",
           "code": "0313",
+          "inStock": true
+        },
+        {
+          "size": "11,5",
+          "code": "0314",
+          "inStock": true
+        },
+        {
+          "size": "12",
+          "code": "0315",
           "inStock": true
         }
       ],
@@ -12892,7 +12872,7 @@
         {
           "size": "6",
           "code": "0303",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "7",
@@ -12979,6 +12959,11 @@
           "size": "7",
           "code": "0305",
           "inStock": false
+        },
+        {
+          "size": "7,5",
+          "code": "0306",
+          "inStock": true
         },
         {
           "size": "8",
@@ -13398,11 +13383,6 @@
           "size": "12",
           "code": "0315",
           "inStock": true
-        },
-        {
-          "size": "13",
-          "code": "0317",
-          "inStock": false
         }
       ],
       "inStock": true,
@@ -13549,7 +13529,7 @@
         {
           "size": "10",
           "code": "0311",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "10,5",
@@ -13610,6 +13590,11 @@
       "leaf": "pr-men-americas-cup",
       "sizes": [
         {
+          "size": "5,5",
+          "code": "0302",
+          "inStock": false
+        },
+        {
           "size": "6",
           "code": "0303",
           "inStock": true
@@ -13632,7 +13617,7 @@
         {
           "size": "8",
           "code": "0307",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "8,5",
@@ -13642,7 +13627,7 @@
         {
           "size": "9",
           "code": "0309",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "9,5",
@@ -13652,7 +13637,7 @@
         {
           "size": "10",
           "code": "0311",
-          "inStock": true
+          "inStock": false
         },
         {
           "size": "10,5",
@@ -13881,11 +13866,6 @@
           "inStock": false
         },
         {
-          "size": "10,5",
-          "code": "0312",
-          "inStock": true
-        },
-        {
           "size": "11",
           "code": "0313",
           "inStock": true
@@ -13961,11 +13941,6 @@
         {
           "size": "8",
           "code": "0307",
-          "inStock": false
-        },
-        {
-          "size": "8,5",
-          "code": "0308",
           "inStock": false
         },
         {
@@ -14076,11 +14051,6 @@
           "size": "11",
           "code": "0313",
           "inStock": true
-        },
-        {
-          "size": "12",
-          "code": "0315",
-          "inStock": false
         },
         {
           "size": "12,5",
@@ -14650,7 +14620,7 @@
         {
           "size": "5,5",
           "code": "0302",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "6",
@@ -14829,8 +14799,58 @@
       "leaf": "pr-men-americas-cup",
       "sizes": [
         {
+          "size": "6",
+          "code": "0303",
+          "inStock": true
+        },
+        {
+          "size": "6,5",
+          "code": "0304",
+          "inStock": true
+        },
+        {
+          "size": "7",
+          "code": "0305",
+          "inStock": true
+        },
+        {
+          "size": "7,5",
+          "code": "0306",
+          "inStock": true
+        },
+        {
+          "size": "8",
+          "code": "0307",
+          "inStock": true
+        },
+        {
+          "size": "8,5",
+          "code": "0308",
+          "inStock": true
+        },
+        {
+          "size": "9",
+          "code": "0309",
+          "inStock": true
+        },
+        {
+          "size": "9,5",
+          "code": "0310",
+          "inStock": true
+        },
+        {
           "size": "10",
           "code": "0311",
+          "inStock": true
+        },
+        {
+          "size": "10,5",
+          "code": "0312",
+          "inStock": true
+        },
+        {
+          "size": "11",
+          "code": "0313",
           "inStock": true
         },
         {

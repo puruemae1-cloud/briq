@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T07:00:36.874327+00:00",
+  "scrapedAt": "2026-12-29T07:45:19.064786+00:00",
   "source": "https://www.prada.com/gb/en/mens/ready-to-wear/c/10130EU",
   "count": 434,
   "products": [
@@ -2742,11 +2742,6 @@
         {
           "size": "L",
           "code": "0904",
-          "inStock": true
-        },
-        {
-          "size": "XL",
-          "code": "0905",
           "inStock": true
         }
       ],
@@ -5990,11 +5985,6 @@
       "leaf": "pr-men-outerwear",
       "sizes": [
         {
-          "size": "XS",
-          "code": "0901",
-          "inStock": true
-        },
-        {
           "size": "S",
           "code": "0902",
           "inStock": true
@@ -6012,16 +6002,6 @@
         {
           "size": "XL",
           "code": "0905",
-          "inStock": true
-        },
-        {
-          "size": "XXL",
-          "code": "0906",
-          "inStock": true
-        },
-        {
-          "size": "XXXL",
-          "code": "0907",
           "inStock": true
         }
       ],
@@ -6098,11 +6078,6 @@
         {
           "size": "XXL",
           "code": "0906",
-          "inStock": true
-        },
-        {
-          "size": "XXXL",
-          "code": "0907",
           "inStock": true
         }
       ],
@@ -6502,11 +6477,6 @@
       "leaf": "pr-men-outerwear",
       "sizes": [
         {
-          "size": "44",
-          "code": "3605",
-          "inStock": true
-        },
-        {
           "size": "46",
           "code": "3606",
           "inStock": true
@@ -6534,11 +6504,6 @@
         {
           "size": "56",
           "code": "3611",
-          "inStock": true
-        },
-        {
-          "size": "58",
-          "code": "3612",
           "inStock": true
         },
         {
@@ -8698,11 +8663,6 @@
       "leaf": "pr-men-outerwear",
       "sizes": [
         {
-          "size": "44",
-          "code": "3205",
-          "inStock": true
-        },
-        {
           "size": "46",
           "code": "3206",
           "inStock": true
@@ -8961,7 +8921,7 @@
         {
           "size": "54",
           "code": "4410",
-          "inStock": false
+          "inStock": true
         }
       ],
       "inStock": true,
@@ -9404,6 +9364,11 @@
           "inStock": false
         },
         {
+          "size": "M",
+          "code": "0903",
+          "inStock": true
+        },
+        {
           "size": "L",
           "code": "0904",
           "inStock": true
@@ -9775,11 +9740,6 @@
           "size": "54",
           "code": "4410",
           "inStock": true
-        },
-        {
-          "size": "56",
-          "code": "4411",
-          "inStock": true
         }
       ],
       "inStock": true,
@@ -9827,11 +9787,6 @@
       ],
       "leaf": "pr-men-trousers-bermudas",
       "sizes": [
-        {
-          "size": "48",
-          "code": "4407",
-          "inStock": true
-        },
         {
           "size": "50",
           "code": "4408",
@@ -10680,7 +10635,7 @@
         {
           "size": "50R",
           "code": "3008",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "52R",
@@ -15253,11 +15208,6 @@
           "size": "M",
           "code": "0903",
           "inStock": true
-        },
-        {
-          "size": "L",
-          "code": "0904",
-          "inStock": false
         }
       ],
       "inStock": true,
@@ -17631,11 +17581,6 @@
           "size": "XXL",
           "code": "0906",
           "inStock": true
-        },
-        {
-          "size": "XXXL",
-          "code": "0907",
-          "inStock": true
         }
       ],
       "inStock": true,
@@ -17901,6 +17846,11 @@
         {
           "size": "S",
           "code": "0902",
+          "inStock": true
+        },
+        {
+          "size": "M",
+          "code": "0903",
           "inStock": true
         },
         {
@@ -18722,7 +18672,7 @@
         {
           "size": "50",
           "code": "3208",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "52",
@@ -19674,7 +19624,7 @@
         {
           "size": "48",
           "code": "3207",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "50",
@@ -22333,7 +22283,7 @@
         {
           "size": "48",
           "code": "3207",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "50",
@@ -22539,7 +22489,7 @@
         {
           "size": "50",
           "code": "3208",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "52",
@@ -24196,11 +24146,6 @@
       "leaf": "pr-men-knitwear",
       "sizes": [
         {
-          "size": "48",
-          "code": "3207",
-          "inStock": true
-        },
-        {
           "size": "50",
           "code": "3208",
           "inStock": true
@@ -25576,6 +25521,11 @@
         {
           "size": "44",
           "code": "3405",
+          "inStock": true
+        },
+        {
+          "size": "50",
+          "code": "3408",
           "inStock": true
         },
         {
@@ -27389,7 +27339,7 @@
         {
           "size": "48",
           "code": "3207",
-          "inStock": false
+          "inStock": true
         },
         {
           "size": "50",
