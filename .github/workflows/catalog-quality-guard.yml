@@ -1,0 +1,33 @@
+name: Catalog quality guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/data/**/*.json"
+      - "scripts/catalog_quality_guard.py"
+      - "scripts/catalog-quality-rules.json"
+      - ".github/workflows/catalog-quality-guard.yml"
+  pull_request:
+    paths:
+      - "src/data/**/*.json"
+      - "scripts/catalog_quality_guard.py"
+      - "scripts/catalog-quality-rules.json"
+      - ".github/workflows/catalog-quality-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-quality-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject page control text in names and placeholder photos
+        run: python3 scripts/catalog_quality_guard.py

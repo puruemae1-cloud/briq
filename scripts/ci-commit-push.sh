@@ -17,6 +17,16 @@ esac
 git config user.name "briq-bot"
 git config user.email "briq-bot@users.noreply.github.com"
 
+# Strip scraped page controls from names and leave out placeholder-only products.
+for path in "$@"; do
+  if [[ "$path" =~ ^src/data/([a-z]{2})/?$ ]]; then
+    catalog="src/data/${BASH_REMATCH[1]}/${BASH_REMATCH[1]}-catalog.json"
+    if [[ -f "$catalog" ]]; then
+      python3 scripts/catalog_quality_guard.py --fix "$catalog"
+    fi
+  fi
+done
+
 # Bags/shoes PLPs read per-brand slices, so option-level stock must be
 # re-extracted whenever a sync rewrites the full brand catalogue.
 for path in "$@"; do
@@ -30,6 +40,11 @@ for path in "$@"; do
 done
 
 git add -A "$@"
+# The site pins photo URLs to this manifest revision, so photos published by
+# this sync 404 unless the bumped revision is committed with the catalogue.
+if [[ -f src/data/product-images-manifest.json ]]; then
+  git add src/data/product-images-manifest.json
+fi
 # GitHub rejects blobs of 100 MB or more (Paul Smith raw scrape crossed that).
 # Leave the built catalogue staged so the stock refresh can still land.
 while IFS= read -r path; do

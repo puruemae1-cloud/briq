@@ -34,11 +34,15 @@ python3 scripts/refresh-ce-stock-sfcc.py || true
 # Fill sparse DETAILS / CARE from SFCC longDescription (empty image-only rows).
 python3 scripts/enrich-ce-pdp-copy-sfcc.py || true
 
+# Backfill photos before the build so they reach this run's catalogue.
+git fetch --no-tags origin "+refs/tags/product-images:refs/tags/product-images"
+python3 scripts/repair-ce-missing-images.py --category-hint all || true
+
 python3 scripts/build-ce-catalog.py
 
 # If the build host has no local ce-pdp tree, re-attach galleries from the
 # product-images tag / raw scrapes so weekly sync cannot ship placeholders.
-python3 scripts/restore-ce-images-from-cdn.py --fetch-tag
+python3 scripts/restore-ce-images-from-cdn.py --fetch-tag --drop-missing
 
 # Align nav leaf IDs + backfill belts/silk/hair/SLG/jewellery from titles when
 # leaf PLP scrapes missed membership (prevents empty shop chips).
@@ -51,9 +55,8 @@ python3 scripts/validate-ce-accessory-leaves.py
 python3 scripts/extract-bags-catalogs.py ce
 python3 scripts/extract-shoes-catalogs.py ce
 
-# Backfill any rows still on placeholder, then publish local PDP folders that
-# are not yet on the product-images CDN tag (prevents broken <img> in shop).
-python3 scripts/repair-ce-missing-images.py --category-hint all || true
+# Publish local PDP folders that are not yet on the product-images CDN tag
+# (prevents broken <img> in shop).
 python3 scripts/list-missing-pdp-on-cdn.py --dirs ce-pdp --fetch --write tmp/ce-missing-on-cdn.txt || true
 if [[ -s tmp/ce-missing-on-cdn.txt ]]; then
   PYTHONUNBUFFERED=1 python3 scripts/push-product-images-tag.py \
@@ -61,7 +64,8 @@ if [[ -s tmp/ce-missing-on-cdn.txt ]]; then
     --only-file tmp/ce-missing-on-cdn.txt
 fi
 # Hard fail when galleries are still mostly placeholders / missing on CDN.
-python3 scripts/verify-catalog-images.py --brand ce --check-cdn
+python3 scripts/verify-catalog-images.py --brand ce --check-cdn --max-placeholder-pct 0
+python3 scripts/catalog_quality_guard.py src/data/ce/ce-catalog.json
 
 # Homepage rails: keep brands exclusive across category sections.
 python3 scripts/refresh-homepage-rail-picks.py --fail || true

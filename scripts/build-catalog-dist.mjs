@@ -122,6 +122,66 @@ function guardImages(rel, products, onTag) {
   return kept;
 }
 
+// Shared with scripts/catalog_quality_guard.py.
+const QUALITY_RULES = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "scripts/catalog-quality-rules.json"), "utf8"),
+);
+const anyOf = (list) => list.map((p) => `(?:${p})`).join("|");
+const UI_NOISE_RE = new RegExp(anyOf(QUALITY_RULES.stripFromName), "gi");
+const REJECT_NAME_RE = new RegExp(anyOf(QUALITY_RULES.rejectName), "i");
+const PLACEHOLDER_RE = new RegExp(QUALITY_RULES.placeholderImage, "i");
+const isPlaceholder = (src) => typeof src === "string" && PLACEHOLDER_RE.test(src);
+
+/**
+ * Strip scraped page controls ("Previous images Next images") from names and
+ * hide products whose name is an error page or whose only photo is a placeholder.
+ */
+function guardQuality(rel, products) {
+  let touched = 0;
+  const kept = products.filter((p) => {
+    const rows = [p, ...(Array.isArray(p.variants) ? p.variants : [])];
+    let changed = false;
+    for (const row of rows) {
+      for (const key of ["name", "nameKo"]) {
+        const value = row[key];
+        if (typeof value !== "string") continue;
+        const cleaned = value.replace(UI_NOISE_RE, " ");
+        if (cleaned !== value) {
+          row[key] = cleaned.replace(/\s+/g, " ").replace(/^[\s;,|-]+|[\s;,|-]+$/g, "");
+          changed = true;
+        }
+      }
+      if (Array.isArray(row.images) && row.images.some(isPlaceholder)) {
+        row.images = row.images.filter((src) => !isPlaceholder(src));
+        changed = true;
+      }
+      if (isPlaceholder(row.hoverImage)) {
+        delete row.hoverImage;
+        changed = true;
+      }
+      if (isPlaceholder(row.image)) {
+        row.image = row.images?.[0] ?? "";
+        changed = true;
+      }
+    }
+    if (changed) {
+      touched++;
+      if (!p.image) return false;
+      for (const v of rows.slice(1)) if (v.image === "") v.image = p.image;
+    }
+    return !REJECT_NAME_RE.test(p.name ?? "") && !REJECT_NAME_RE.test(p.nameKo ?? "");
+  });
+  const hidden = products.length - kept.length;
+  if (hidden > Math.max(20, products.length * 0.3)) {
+    console.error(`[catalog-dist] ${rel}: ${hidden}/${products.length} products have error-page names or placeholder photos`);
+    process.exit(1);
+  }
+  if (hidden || touched) {
+    console.warn(`[catalog-dist] ${rel}: quality guard cleaned ${touched}, hid ${hidden} product(s)`);
+  }
+  return kept;
+}
+
 /**
  * Site-wide Korean wording, applied to every catalogue so re-syncs and
  * machine translations cannot bring old terms back.
@@ -287,6 +347,7 @@ for (const rel of [...rels].sort()) {
     console.error(`[catalog-dist] ${rel} is not a product array`);
     process.exit(1);
   }
+  data = guardQuality(rel, data);
   data = guardBagCategory(rel, data);
   assertMonclerOfficialNav(rel, data);
   normalizeMonclerSunglasses(rel, data);

@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from catalog_image_guard import existing_images, gallery_on_tag, product_images_on_tag  # noqa: E402
 from celine_common import (  # noqa: E402
     SFCC_VARIATION,
     UA,
@@ -73,7 +74,13 @@ def sfcc_image_urls(pid: str) -> list[str]:
 
 def needs_images(row: dict) -> bool:
     imgs = [x for x in (row.get("images") or []) if x and "placeholder" not in x]
-    return len(imgs) == 0
+    if not imgs:
+        return True
+    # Paths recorded by an earlier run whose files never reached the CDN tag.
+    if not product_images_on_tag() or existing_images(imgs):
+        return False
+    folder = slugify(str(row.get("sku") or row.get("id") or "").replace(".", "-"))
+    return not gallery_on_tag("ce-pdp", folder)
 
 
 def main() -> int:
@@ -105,7 +112,7 @@ def main() -> int:
             if not sku:
                 continue
             print(f"fetch {sku}", flush=True)
-            remote = sfcc_image_urls(sku)
+            remote = sfcc_image_urls(sku) or list(row.get("remoteImages") or [])
             if not remote:
                 failed += 1
                 time.sleep(args.sleep)

@@ -21,6 +21,7 @@ from celine_common import (  # noqa: E402
     IMG_ROOT,
     clean_html_text,
     is_blocked_pdp_title,
+    is_dirty_title,
     load_json,
     save_json,
     slugify,
@@ -890,7 +891,7 @@ def heal_raw_row(row: dict) -> dict:
     row = dict(row)
     title = (row.get("title") or "").strip()
     sku = str(row.get("sku") or row.get("id") or "").strip()
-    if is_blocked_pdp_title(title) or not title:
+    if is_dirty_title(title):
         recovered = title_from_pdp_url(row.get("url") or "")
         if recovered:
             row["title"] = recovered
@@ -947,7 +948,7 @@ def build_product(row: dict, cache: dict[str, str], idx: int) -> dict:
     sku = str(row.get("sku") or row.get("id") or "").strip()
     pid = f"ce-{slugify(sku.replace('.', '-'))}"
     title_en = (row.get("title") or sku).strip()
-    if is_blocked_pdp_title(title_en):
+    if is_dirty_title(title_en):
         title_en = title_from_pdp_url(row.get("url") or "") or sku
     title_ko = tr(title_en, cache, allow_remote=True) or clean_title_ko(title_en) or title_en
     # Force another translate pass when nameKo is still English-only.
