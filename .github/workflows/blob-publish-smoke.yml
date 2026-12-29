@@ -1,0 +1,92 @@
+name: Blob publish smoke
+
+# PR-only check: confirm GitHub Actions can authenticate to Vercel Blob.
+# Does not push main, rewrite tags, or change the shop.
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/blob-publish-smoke.yml"
+      - "scripts/product_blob_store.py"
+      - "scripts/push-product-images-tag.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.ref == 'cursor/repo-size-phase1-6e78'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Authenticate to Blob and report whether the store can serve public photos
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${BLOB_READ_WRITE_TOKEN:-}" ]; then
+            echo "BLOB_READ_WRITE_TOKEN is empty in this job"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import sys, urllib.error, urllib.request
+          sys.path.insert(0, "scripts")
+          from product_blob_store import PrivateBlobStoreError, _put_blob, blob_token
+
+          jpeg = bytes.fromhex(
+              "ffd8ffe000104a46494600010100000100010000"
+              "ffdb004300080606070605080707070909080a0c"
+              "140d0c0b0b0c1912130f141d1a1f1e1d1a1c1c20"
+              "242e2720222c231c1c2837292c30313434341f27"
+              "393d38323c2e333432ffdb0043010909090c0b0c"
+              "180d0d1832211c21323232323232323232323232"
+              "3232323232323232323232323232323232323232"
+              "323232323232323232323232323232ffc0001108"
+              "0001000103011100021101031101ffc400140001"
+              "00000000000000000000000000000008ffc40014"
+              "10010000000000000000000000000000ffda000c"
+              "03010002110311003f00bf8000ffd9"
+          )
+          path = "briq-smoke/pr21-blob-check.jpg"
+          try:
+              url = _put_blob(path, jpeg, "image/jpeg", access="public")
+              print("public upload ok", url)
+              with urllib.request.urlopen(url, timeout=60) as resp:
+                  body = resp.read()
+                  print("public fetch", resp.status, "bytes", len(body))
+                  if resp.status != 200 or len(body) < 20:
+                      raise SystemExit("public blob URL did not return the uploaded bytes")
+              print("STORE_ACCESS=public")
+          except PrivateBlobStoreError as e:
+              print("public upload rejected:", e)
+              url = _put_blob(path, jpeg, "image/jpeg", access="private")
+              print("private upload ok", url)
+              # Unsigned browser fetch must fail on a private store.
+              try:
+                  urllib.request.urlopen(url, timeout=60)
+                  raise SystemExit("private blob URL was publicly readable")
+              except urllib.error.HTTPError as err:
+                  print("unsigned fetch", err.code)
+                  if err.code not in {401, 403}:
+                      raise
+              req = urllib.request.Request(
+                  url, headers={"Authorization": f"Bearer {blob_token()}"}
+              )
+              # Private objects are also readable through the Blob API with the token.
+              if "private.blob.vercel-storage.com" not in url:
+                  print("WARN: private upload URL was", url)
+              with urllib.request.urlopen(req, timeout=60) as resp:
+                  body = resp.read()
+                  print("authorized fetch", resp.status, "bytes", len(body))
+                  if resp.status != 200 or len(body) < 20:
+                      raise SystemExit("authorized private fetch failed")
+              print("STORE_ACCESS=private")
+              print(
+                  "Token works, but this store cannot serve shop photos. "
+                  "Image publish will keep using the product-images tag until a public store token is added."
+              )
+          PY

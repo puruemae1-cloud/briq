@@ -22,6 +22,39 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TAG = "product-images"
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+
+
+def blob_sku_dirs(brand: str) -> set[str]:
+    try:
+        from product_blob_store import published_web_paths
+    except Exception:
+        return set()
+    prefix = f"/products/{brand}/"
+    out: set[str] = set()
+    for web in published_web_paths():
+        if web.startswith(prefix):
+            rest = web[len(prefix) :]
+            if rest:
+                out.add(rest.split("/", 1)[0])
+    return out
+
+
+def blob_nested_colour_dirs(brand: str) -> set[str]:
+    try:
+        from product_blob_store import published_web_paths
+    except Exception:
+        return set()
+    prefix = f"/products/{brand}/"
+    out: set[str] = set()
+    for web in published_web_paths():
+        if not web.startswith(prefix):
+            continue
+        parts = web[len(prefix) :].split("/")
+        if len(parts) >= 2:
+            out.add(f"{parts[0]}/{parts[1]}")
+    return out
 
 
 def tag_dirs(brand: str) -> set[str]:
@@ -121,7 +154,7 @@ def main() -> int:
     for brand in args.dirs:
         if args.nested:
             local = local_nested_colour_dirs(brand)
-            on_tag = tag_nested_colour_dirs(brand)
+            on_tag = tag_nested_colour_dirs(brand) | blob_nested_colour_dirs(brand)
             missing_colours = sorted(local - on_tag)
             # Push unit is the product (sku) folder
             missing_skus = sorted({c.split("/", 1)[0] for c in missing_colours})
@@ -135,9 +168,10 @@ def main() -> int:
                 print(f"  … +{len(missing_colours) - 20} more")
             all_missing.extend(missing_skus)
         else:
-            missing = sorted(local_dirs(brand) - tag_dirs(brand))
+            published = tag_dirs(brand) | blob_sku_dirs(brand)
+            missing = sorted(local_dirs(brand) - published)
             print(
-                f"{brand}: local={len(local_dirs(brand))} on_tag={len(tag_dirs(brand))} "
+                f"{brand}: local={len(local_dirs(brand))} on_cdn={len(published)} "
                 f"missing={len(missing)}"
             )
             for name in missing[:20]:

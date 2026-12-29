@@ -37,6 +37,8 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     timeout-minutes: 360
     steps:
       - name: Free runner disk space
@@ -66,10 +68,15 @@ jobs:
       - name: Restore ps-pdp images from product-images tag
         run: python3 scripts/restore-product-images-tag.py --dirs ps-pdp
 
+      - name: Unpack Paul Smith raw catalogue
+        run: python3 scripts/catalog_raw_pack.py unpack src/data/ps/ps-catalog-raw.json
+
       - name: Sync Paul Smith catalogue (stock + new + remove)
         run: python3 scripts/weekly-ps-stock-sync.py
 
       - name: Push PDP images to product-images tag
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
         run: |
           # Only folders with photos missing on the tag: republishing all of
           # ps-pdp through a worktree filled the runner disk.

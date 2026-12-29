@@ -20,6 +20,8 @@ concurrency:
 jobs:
   gate:
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
@@ -44,6 +46,8 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
+    env:
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
     # GitHub-hosted runners stop at 360 minutes regardless of a higher value.
     timeout-minutes: 360
     steps:

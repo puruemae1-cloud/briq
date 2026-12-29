@@ -21,8 +21,14 @@
  */
 
 import type {  Product, ProductVariant  } from "@/data/product-types";
+import blobManifest from "@/data/product-blob-manifest.json";
 import { bannerMediaVersion } from "@/lib/banner-media-version";
 import { productMediaVersion } from "@/lib/product-media-version";
+
+function blobUrlFor(src: string): string {
+  const urls = (blobManifest as { urls?: Record<string, string> }).urls || {};
+  return urls[src] || "";
+}
 
 /**
  * Pin CDN URLs to the published product-images tip (manifest tagRev).
@@ -98,6 +104,8 @@ export function mediaUrl(src: string | undefined | null): string {
   }
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return src;
+  const blob = blobUrlFor(src);
+  if (blob) return blob;
   if (src.startsWith("/products/") || src.startsWith("/banners/")) {
     let url = `${origin}${encodeMediaPath(src)}`;
     if (src.startsWith("/banners/")) {
@@ -121,6 +129,8 @@ export function mediaUrlFallback(src: string | undefined | null): string {
   if (!src.startsWith("/products/") && !src.startsWith("/banners/")) return "";
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return "";
+  const blob = blobUrlFor(src);
+  if (blob) return blob;
   const alt = origin.includes("jsdelivr")
     ? mediaOriginPrimary()
     : mediaOriginFallback();

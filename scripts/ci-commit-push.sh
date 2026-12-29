@@ -39,17 +39,31 @@ for path in "$@"; do
   fi
 done
 
+# Gzip oversized scrape dumps before staging. The shop never reads *-catalog-raw.
+python3 scripts/catalog_raw_pack.py pack-large || true
 git add -A "$@"
 # The site pins photo URLs to this manifest revision, so photos published by
 # this sync 404 unless the bumped revision is committed with the catalogue.
 if [[ -f src/data/product-images-manifest.json ]]; then
   git add src/data/product-images-manifest.json
 fi
-# GitHub rejects blobs of 100 MB or more (Paul Smith raw scrape crossed that).
-# Leave the built catalogue staged so the stock refresh can still land.
+if [[ -f src/data/product-blob-manifest.json ]]; then
+  git add src/data/product-blob-manifest.json
+fi
+# Never commit uncompressed raw dumps that GitHub will reject or that bloat history.
 while IFS= read -r path; do
   [[ -n "$path" && -f "$path" ]] || continue
   size=$(wc -c < "$path" | tr -d ' ')
+  if [[ "$path" == *catalog-raw*.json && "$path" != *.gz ]]; then
+    if (( size >= 40000000 )); then
+      echo "Not committing $path ($size bytes); storing gzip instead."
+      git reset -q -- "$path"
+      gz="${path}.gz"
+      if [[ -f "$gz" ]]; then
+        git add -A "$gz"
+      fi
+    fi
+  fi
   if (( size >= 90000000 )); then
     echo "Not committing $path ($size bytes); GitHub rejects files of 100 MB or more."
     git reset -q -- "$path"

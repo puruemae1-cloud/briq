@@ -403,6 +403,9 @@ def scrape_pdp(uri: str) -> dict | None:
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     existing: dict[str, dict] = {}
+    if not RAW_PATH.exists():
+        from catalog_raw_pack import unpack
+        unpack(RAW_PATH)
     if RAW_PATH.exists():
         try:
             existing = json.loads(RAW_PATH.read_text())
