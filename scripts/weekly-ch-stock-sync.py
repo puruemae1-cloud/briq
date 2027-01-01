@@ -82,6 +82,14 @@ def run_phase(phase: str, env: dict[str, str]) -> None:
     if phase in ("stock-build", "all"):
         run("sync-ch-gb-stock.py", env)
         run("build-ch-catalog.py", env)
+        subprocess.check_call(
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "check-ch-accessory-galleries.py"),
+                "--fail",
+            ],
+            cwd=str(ROOT),
+        )
 
 
 def main() -> int:

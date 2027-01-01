@@ -23,6 +23,7 @@ SOURCES: dict[str, list[Path]] = {
         DATA / "ax/ax-catalog.json",
         DATA / "ax/ax-apparel-catalog.json",
         DATA / "ax/ax-outlet-catalog.json",
+        # Must match ax-gear-catalog.ts — PDP loads the TS catalogue.
         DATA / "ax/ax-gear-catalog.json",
     ],
     "gc": [DATA / "gc/gc-catalog.json"],

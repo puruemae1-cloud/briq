@@ -117,6 +117,9 @@ jobs:
             scripts/build-ax-apparel-catalog.py \
             scripts/build-ax-catalog.py \
             scripts/build-ax-gear-catalog.py \
+            scripts/export-ax-catalog-json.mjs \
+            scripts/extract-bags-catalogs.py \
+            scripts/check-ax-catalog-parity.py \
             scripts/scrape-ax-outdoor-apparel.py \
             scripts/scrape-ax-footwear.py \
             scripts/scrape-ax-gear.py \

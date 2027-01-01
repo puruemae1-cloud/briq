@@ -127,6 +127,16 @@ def main() -> None:
     run("build-ax-gear-catalog.py")
     # Ensure gear size charts survive rebuilds / partial image skips.
     run("patch-ax-gear-size-charts.py")
+    # Bags PLPs read JSON extracted from the gear catalogue the PDP loads.
+    subprocess.check_call(
+        ["node", str(ROOT / "scripts" / "export-ax-catalog-json.mjs"), "axGearCatalogProducts"],
+        cwd=str(ROOT),
+    )
+    run("extract-bags-catalogs.py", ["ax"])
+    subprocess.check_call(
+        [sys.executable, str(ROOT / "scripts" / "check-ax-catalog-parity.py"), "--fail"],
+        cwd=str(ROOT),
+    )
     # Hard-fail on leftover English in all Arc'teryx PDP copy (apparel, footwear, gear).
     print("Checking Korean copy for all Arc'teryx catalogues…", flush=True)
     subprocess.check_call(

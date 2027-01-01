@@ -1,0 +1,33 @@
+name: Chanel accessory gallery guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/data/ch/ch-catalog.json"
+      - "src/data/ch/ch-accessory-gallery-manifest.json"
+      - "scripts/check-ch-accessory-galleries.py"
+      - ".github/workflows/ch-accessory-gallery-guard.yml"
+  pull_request:
+    paths:
+      - "src/data/ch/ch-catalog.json"
+      - "src/data/ch/ch-accessory-gallery-manifest.json"
+      - "scripts/check-ch-accessory-galleries.py"
+      - ".github/workflows/ch-accessory-gallery-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ch-accessory-gallery-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verified Chanel accessory galleries must keep official frames
+        run: python3 scripts/check-ch-accessory-galleries.py --fail
