@@ -48,8 +48,8 @@ git add -A "$@"
 if [[ -f src/data/product-images-manifest.json ]]; then
   git add src/data/product-images-manifest.json
 fi
-if [[ -f src/data/product-blob-manifest.json ]]; then
-  git add src/data/product-blob-manifest.json
+if [[ -f src/data/product-blob-origin.json ]]; then
+  git add src/data/product-blob-origin.json
 fi
 # Never commit uncompressed raw dumps that GitHub will reject or that bloat history.
 while IFS= read -r path; do

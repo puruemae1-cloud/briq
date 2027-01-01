@@ -274,19 +274,22 @@ def main() -> int:
         products = filtered
 
     tag_paths: set[str] | None = None
-    blob_published: set[str] = set()
+    blob_origin = ""
+    blob_has = None
     if args.remote:
         print(f"Listing files on tag {TAG}…", flush=True)
         tag_paths = list_tag_paths()
         print(f"  {len(tag_paths)} paths on tag", flush=True)
         try:
-            from product_blob_store import published_web_paths
+            from product_blob_store import blob_has as _blob_has
+            from product_blob_store import load_origin
 
-            blob_published = published_web_paths()
-            if blob_published:
-                print(f"  {len(blob_published)} paths on Vercel Blob", flush=True)
+            blob_origin = load_origin()
+            blob_has = _blob_has
+            if blob_origin:
+                print(f"  product blob origin {blob_origin}", flush=True)
         except Exception as e:
-            print(f"WARN: blob manifest unreadable ({e})", flush=True)
+            print(f"WARN: product blob origin unreadable ({e})", flush=True)
 
     missing_local: list[tuple[str, str]] = []
     corrupt_local: list[tuple[str, str]] = []
@@ -312,7 +315,8 @@ def main() -> int:
                     corrupt_local.append((pid, web))
             if tag_paths is not None:
                 blob = tag_blob_path(web)
-                if blob not in tag_paths and web.split("?")[0] not in blob_published:
+                clean = web.split("?")[0]
+                if blob not in tag_paths and not (blob_origin and blob_has and blob_has(clean)):
                     missing_remote.append((pid, web))
 
     print(f"Checked {checked} image path(s) across {len(products)} product(s).", flush=True)

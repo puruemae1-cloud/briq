@@ -28,32 +28,29 @@ if str(ROOT / "scripts") not in sys.path:
 
 def blob_sku_dirs(brand: str) -> set[str]:
     try:
-        from product_blob_store import published_web_paths
+        from product_blob_store import blob_has, load_origin
     except Exception:
         return set()
-    prefix = f"/products/{brand}/"
+    if not load_origin():
+        return set()
     out: set[str] = set()
-    for web in published_web_paths():
-        if web.startswith(prefix):
-            rest = web[len(prefix) :]
-            if rest:
-                out.add(rest.split("/", 1)[0])
+    for sku in local_dirs(brand):
+        if blob_has(f"/products/{brand}/{sku}/1.jpg"):
+            out.add(sku)
     return out
 
 
 def blob_nested_colour_dirs(brand: str) -> set[str]:
     try:
-        from product_blob_store import published_web_paths
+        from product_blob_store import blob_has, load_origin
     except Exception:
         return set()
-    prefix = f"/products/{brand}/"
+    if not load_origin():
+        return set()
     out: set[str] = set()
-    for web in published_web_paths():
-        if not web.startswith(prefix):
-            continue
-        parts = web[len(prefix) :].split("/")
-        if len(parts) >= 2:
-            out.add(f"{parts[0]}/{parts[1]}")
+    for colour in local_nested_colour_dirs(brand):
+        if blob_has(f"/products/{brand}/{colour}/1.jpg"):
+            out.add(colour)
     return out
 
 
