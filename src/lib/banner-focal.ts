@@ -10,8 +10,7 @@ type Manifest = {
 
 /** Locked creatives with a preferred object-position (head/product framing). */
 const FOCAL_OVERRIDES: Record<string, string> = {
-  /* Homepage hero — Burberry trench pair; keep both faces in the 3:2 PC crop.
-     Mobile uses the grey-trench 4:5 file; CSS object-position handles that crop. */
+  /* Homepage hero — Burberry trench pair; keep both faces in the 3:2 PC crop. */
   "hero-burberry-trench.jpg": "50% 18%",
   "hero-burberry-trench.webp": "50% 18%",
   /* Burberry RTW — scarf hood; eyes to mouth on 1920 PC */

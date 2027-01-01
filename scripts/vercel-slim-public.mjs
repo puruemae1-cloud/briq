@@ -65,32 +65,10 @@ if (existsSync(PRODUCTS)) {
 }
 
 if (existsSync(BANNERS)) {
-  const KEEP_BANNERS = new Set([
-    "hero-burberry-trench.jpg",
-    "hero-burberry-trench.webp",
-    join("t", "hero-burberry-trench.jpg"),
-    join("t", "hero-burberry-trench.webp"),
-    join("m", "hero-burberry-trench.jpg"),
-    join("m", "hero-burberry-trench.webp"),
-  ]);
-  const walk = (dir, rel = "") => {
-    for (const name of readdirSync(dir)) {
-      const full = join(dir, name);
-      const childRel = rel ? join(rel, name) : name;
-      const st = statSync(full);
-      if (st.isDirectory()) {
-        walk(full, childRel);
-        if (readdirSync(full).length === 0) rmSync(full, { recursive: true, force: true });
-        continue;
-      }
-      if (KEEP_BANNERS.has(childRel)) continue;
-      const mb = st.size / (1024 * 1024);
-      rmSync(full, { force: true });
-      freed += mb;
-    }
-  };
-  walk(BANNERS);
-  console.log("[vercel-slim-public] removed banners except preview homepage heroes");
+  const mb = dirSizeMb(BANNERS);
+  rmSync(BANNERS, { recursive: true, force: true });
+  freed += mb;
+  console.log(`[vercel-slim-public] removed banners (~${mb.toFixed(0)} MB)`);
 }
 
 console.log(`[vercel-slim-public] freed ~${freed.toFixed(0)} MB`);

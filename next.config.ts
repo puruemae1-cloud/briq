@@ -79,10 +79,7 @@ const nextConfig: NextConfig = {
       // Redirect so crawlers hitting https://www.briq.kr/banners/... get 308→CDN
       // instead of 404/400 (Naver "접근 불가한 페이지").
       {
-        // Preview homepage heroes stay on this deploy until they land on the
-        // product-images tag. Every other banner still redirects to the CDN.
-        source:
-          "/banners/:path((?!hero-burberry-trench\\.jpg|hero-burberry-trench\\.webp|m/hero-burberry-trench\\.jpg|m/hero-burberry-trench\\.webp|t/hero-burberry-trench\\.jpg|t/hero-burberry-trench\\.webp).*)",
+        source: "/banners/:path*",
         destination: `${MEDIA_ORIGIN}/banners/:path*`,
         permanent: true,
       },
@@ -107,7 +104,6 @@ const nextConfig: NextConfig = {
   env: {
     // Empty locally so `public/` paths keep working in next dev.
     NEXT_PUBLIC_MEDIA_ORIGIN: process.env.VERCEL ? MEDIA_ORIGIN : "",
-    NEXT_PUBLIC_VERCEL_ENV: process.env.VERCEL_ENV || "",
   },
 };
 

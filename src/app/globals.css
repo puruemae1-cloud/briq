@@ -2365,7 +2365,7 @@ body:has(.nav-drawer-toggle:checked) {
     height: 100%;
     aspect-ratio: unset;
     object-fit: cover;
-    object-position: 42% 18%;
+    object-position: center center;
   }
 
   .hero--fullframe .hero__shade {
@@ -2376,23 +2376,21 @@ body:has(.nav-drawer-toggle:checked) {
     aspect-ratio: unset;
     background:
       linear-gradient(
-        90deg,
-        rgba(11, 18, 16, 0.72) 0%,
-        rgba(11, 18, 16, 0.4) 30%,
-        rgba(11, 18, 16, 0.08) 46%,
-        transparent 58%
+        105deg,
+        rgba(11, 18, 16, 0.78) 0%,
+        rgba(11, 18, 16, 0.38) 42%,
+        rgba(11, 18, 16, 0.12) 68%,
+        transparent 82%
       ),
-      linear-gradient(0deg, rgba(11, 18, 16, 0.55) 0%, rgba(11, 18, 16, 0.18) 28%, transparent 48%);
+      linear-gradient(180deg, rgba(11, 18, 16, 0.22) 0%, transparent 38%);
   }
 
   .hero--fullframe .hero__content {
     position: absolute;
-    left: 1.05rem;
-    right: auto;
-    top: auto;
-    bottom: 6.5%;
-    max-width: min(10.4rem, 40%);
-    padding: 0 0 0.35rem;
+    left: 1.1rem;
+    top: 8%;
+    max-width: min(18rem, 78%);
+    padding: 0 0 0.5rem;
     background: transparent;
     text-align: left;
   }
@@ -2403,20 +2401,6 @@ body:has(.nav-drawer-toggle:checked) {
     margin-bottom: 1.2rem;
     line-height: 1.12;
     white-space: normal;
-  }
-
-  .hero--fullframe .hero__brand {
-    margin-bottom: 0.28rem;
-    font-size: clamp(1.12rem, 5.2vw, 1.55rem);
-  }
-
-  .hero--fullframe .hero__headline {
-    font-size: clamp(0.86rem, 3.5vw, 1.02rem);
-  }
-
-  .hero--fullframe .hero__support {
-    font-size: 0.82rem;
-    line-height: 1.35;
   }
 
   .hero__headline {
@@ -2963,12 +2947,9 @@ body:has(.nav-drawer-toggle:checked) {
   }
 
   .hero--fullframe .hero__content {
-    left: 1.45rem;
-    right: auto;
-    top: auto;
-    bottom: 7%;
-    max-width: min(13.2rem, 38%);
-    text-align: left;
+    left: 1.65rem;
+    top: 44%;
+    max-width: min(22rem, 50%);
   }
 
   .hero__brand {
