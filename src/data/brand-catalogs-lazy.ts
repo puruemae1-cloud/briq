@@ -127,6 +127,7 @@ const SHOES_BRAND_KEYS: BrandCatalogKey[] = [
   "mc",
   "fl",
   "of",
+  "ba",
 ];
 
 /** Wrap a loader so its output carries the extra site discount (cached once per key). */
@@ -409,11 +410,15 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   of: () => {
     return readCatalogJson("of/of-catalog.json");
   },
+  ba: () =>
+    readCatalogJson("ba/ba-catalog.json").filter((p) => p.category === "shoes"),
 };
 
 export function loadBrandShoesCatalog(key: BrandCatalogKey): Product[] {
   const loader = SHOES_LOADERS[key];
   if (!loader) return [];
+  // Barbour UK prices already include the customer formula.
+  if (key === "ba") return cached(shoesCache, key, loader);
   return cached(shoesCache, key, discounted(loader));
 }
 

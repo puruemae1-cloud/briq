@@ -17,7 +17,10 @@
     "^\\s*페이지를\\s*찾을\\s*수\\s*없",
     "^\\s*(?:undefined|null|\\[object object\\])\\s*$",
     "\\bare\\s+you\\s+a\\s+(?:human|robot)\\b",
-    "\\bverify\\s+(?:that\\s+)?you\\s+are\\s+(?:a\\s+)?human\\b"
+    "\\bverify\\s+(?:that\\s+)?you\\s+are\\s+(?:a\\s+)?human\\b",
+    "we['’]?re sorry",
+    "unable to complete that request",
+    "요청을 완료할 수 없"
   ],
   "placeholderImage": "/placeholder\\.(?:jpe?g|png|webp|gif|avif|svg)(?:[?#]|$)"
 }

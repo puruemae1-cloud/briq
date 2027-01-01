@@ -900,6 +900,12 @@ def tags_for(collections: list[str], leaf: str) -> list[str]:
     cols = collections + [leaf]
     if any(c in TIMEPIECEISH for c in cols):
         tags += ["watches", "timepieces", "시계", "타임피스"]
+    elif any(c in WOMEN_SHOESISH for c in cols) or any(c in MEN_SHOESISH for c in cols):
+        tags += ["shoes", "슈즈", "footwear"]
+        if any(c in WOMEN_SHOESISH for c in cols):
+            tags += ["여성"]
+        if any(c in MEN_SHOESISH for c in cols):
+            tags += ["남성", "sneakers"]
     elif any(c in BAGISH for c in cols):
         tags += ["bags", "handbags", "가방", "핸드백"]
     elif any(c in WOMEN_RTWISH for c in cols):
@@ -914,10 +920,6 @@ def tags_for(collections: list[str], leaf: str) -> list[str]:
         tags += ["slg", "small leather goods", "악세서리", "남성", "wallet", "card holder"]
     elif any(c in MEN_ACCISH for c in cols):
         tags += ["accessories", "악세서리", "남성"]
-    elif any(c in WOMEN_SHOESISH for c in cols):
-        tags += ["shoes", "슈즈", "여성", "footwear"]
-    elif any(c in MEN_SHOESISH for c in cols):
-        tags += ["shoes", "슈즈", "남성", "sneakers", "footwear"]
     elif any(c in JEWELRYISH for c in cols):
         tags += ["jewelry", "jewellery", "쥬얼리"]
     else:
@@ -945,10 +947,11 @@ def _category_for(collections: list[str], leaf: str, fallback: str = "accessorie
     cols = collections + [leaf]
     if any(c in TIMEPIECEISH for c in cols):
         return "watches"
-    if any(c in BAGISH for c in cols):
-        return "bags"
+    # Shoes win over bags: men's sneaker PDPs also carry travel-bag crumbs.
     if any(c in SHOESISH for c in cols):
         return "shoes"
+    if any(c in BAGISH for c in cols):
+        return "bags"
     if any(c in RTWISH for c in cols):
         return "luxury"
     return fallback
@@ -980,6 +983,15 @@ def refresh_existing(
     except (TypeError, ValueError):
         gbp_f = 0.0
     price = gbp_to_krw(gbp_f) if gbp_f else 0
+    if not gbp_f:
+        # A blocked PDP must not wipe a known list price down to 0원.
+        try:
+            prev_gbp = float(existing.get("gbpPrice") or 0)
+        except (TypeError, ValueError):
+            prev_gbp = 0.0
+        if prev_gbp > 0:
+            gbp_f = prev_gbp
+            price = int(existing.get("price") or gbp_to_krw(gbp_f))
     p = dict(existing)
     p["images"] = images
     p["image"] = image

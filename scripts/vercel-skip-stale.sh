@@ -28,16 +28,24 @@ case "$MSG" in
     ;;
 esac
 
-json="$(curl -fsS -H "Accept: application/vnd.github+json" -H "User-Agent: briq-vercel-skip-stale" \
-  "https://api.github.com/repos/${REPO}/compare/${HEAD}...main" || true)"
-if [ -z "$json" ]; then
+# GitHub compare payloads for large merges exceed ARG_MAX if passed on argv
+# ("Argument list too long" on the #25 deploy). Keep the body on disk.
+json_file="$(mktemp)"
+trap 'rm -f "$json_file"' EXIT
+if ! curl -fsS -H "Accept: application/vnd.github+json" -H "User-Agent: briq-vercel-skip-stale" \
+  "https://api.github.com/repos/${REPO}/compare/${HEAD}...main" -o "$json_file"; then
+  echo "vercel-skip-stale: compare API failed — building"
+  exit 1
+fi
+if [ ! -s "$json_file" ]; then
   echo "vercel-skip-stale: compare API failed — building"
   exit 1
 fi
 
-python3 - "$json" "$HEAD" <<'PY'
+python3 - "$json_file" "$HEAD" <<'PY'
 import json, sys
-raw, head = sys.argv[1], sys.argv[2]
+raw_path, head = sys.argv[1], sys.argv[2]
+raw = open(raw_path, encoding="utf-8").read()
 try:
     data = json.loads(raw)
 except json.JSONDecodeError:

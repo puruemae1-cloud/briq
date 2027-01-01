@@ -158,6 +158,29 @@ function guardQuality(rel, products) {
           changed = true;
         }
       }
+      if (typeof row.name === "string" && /&(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);/.test(row.name)) {
+        row.name = row.name.replace(/&trade;/gi, "™").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&");
+        changed = true;
+      }
+      if (typeof row.nameKo === "string") {
+        let ko = row.nameKo.replace(/&trade;/gi, "™").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&");
+        const en = String(row.name || p.name || "");
+        if (/\bHoldall\b/i.test(en)) ko = ko.replaceAll("잡동사니", "홀드올");
+        if (/\bholders?\b/i.test(en)) ko = ko.replaceAll("소지자", "홀더");
+        if (/\bExplore\b/.test(en)) ko = ko.replaceAll("둘러보기", "익스플로어").replaceAll("살펴보기", "익스플로어");
+        if (/\bCheck\b/.test(en) && ko.includes("확인")) {
+          ko = ko.replace(/을\s*확인하세요|를\s*확인하세요|확인하세요/g, "").replaceAll("확인", "체크").replace(/\s{2,}/g, " ").trim();
+          if (/^(?:city\s+)?check\b/i.test(en) && !ko.includes("체크")) ko = `체크 ${ko}`.trim();
+        }
+        if (/belstaff|벨스타프/i.test(String(p.brand || "")) && /^watch\s+/i.test(en) && /(보기|시청하기|시계)$/.test(ko)) {
+          ko = ko.replace(/시청하기/g, "Watch").replace(/\s*보기$/, "").replace(/\s*시계$/, "");
+          if (!/watch/i.test(ko)) ko = `Watch ${ko}`.trim();
+        }
+        if (ko !== row.nameKo) {
+          row.nameKo = ko;
+          changed = true;
+        }
+      }
       if (Array.isArray(row.images) && row.images.some(isPlaceholder)) {
         row.images = row.images.filter((src) => !isPlaceholder(src));
         changed = true;
