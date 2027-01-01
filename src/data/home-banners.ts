@@ -118,11 +118,10 @@ export function pickBanner(images: string[]): string {
 
 /**
  * Fixed homepage hero ("London to Your Door").
- * Not rotated weekly — keep a single locked asset under /banners/hero-london-door.jpg
- * (plus /t/ and /m/ variants). Mobile /banners/m/ uses Burberry Winter Wardrobing
- * portrait (asset 9B28806E).
+ * Desktop/tablet: Burberry cashmere trench pair (asset 3273A296), 3:2 crop.
+ * Mobile /banners/m/: Burberry grey wool trench portrait (asset E7726732), 4:5 crop.
  */
-export const heroImage = "/banners/hero-london-door.jpg";
+export const heroImage = "/banners/hero-burberry-trench.jpg";
 
 /** @deprecated Prefer `heroImage` — kept as a one-item list for any callers. */
 export const heroImages = [heroImage];
