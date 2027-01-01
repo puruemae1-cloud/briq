@@ -8,7 +8,7 @@ export const BESTSELLER_BADGE_LIMIT = 30;
 
 const CACHE_MS = 5 * 60 * 1000;
 const BLOB_PATH = "badges/npay-summary.json";
-const SCAN_CONCURRENCY = 16;
+const SCAN_CONCURRENCY = 24;
 const SCAN_DEADLINE_MS = 45_000;
 
 export type ProductBadgeStats = {
@@ -31,6 +31,9 @@ type CountRow = { buyerCount: number; reviewCount: number };
 
 type BlobSnapshot = {
   updatedAt: string;
+  complete: boolean;
+  cursor: number;
+  catalogSize: number;
   products: Record<string, CountRow>;
 };
 
@@ -61,6 +64,13 @@ function emptySnapshot(
     purchaseProducts: 0,
     reviewProducts: 0,
   };
+}
+
+function catalogIds(): string[] {
+  return [
+    ...loadAllBrandCatalogs().map((product) => product.id),
+    ...getYsCatalogProducts().map((product) => product.id),
+  ];
 }
 
 function naverIdIndex(): Map<string, string> {
@@ -188,17 +198,18 @@ async function scanProduct(
   return { ready: Boolean(data.ready), row: parseCountRow(data) };
 }
 
-async function scanCatalog(): Promise<{
-  ready: boolean;
-  products: Record<string, CountRow>;
-}> {
-  const ids = [
-    ...loadAllBrandCatalogs().map((p) => p.id),
-    ...getYsCatalogProducts().map((p) => p.id),
-  ];
-  const products: Record<string, CountRow> = {};
-  let cursor = 0;
-  let ready = false;
+async function scanCatalog(resume?: BlobSnapshot | null): Promise<BlobSnapshot> {
+  const ids = catalogIds();
+  const canResume =
+    Boolean(resume) &&
+    resume?.catalogSize === ids.length &&
+    !resume.complete &&
+    resume.cursor > 0 &&
+    resume.cursor < ids.length;
+  const products: Record<string, CountRow> = canResume
+    ? { ...(resume?.products || {}) }
+    : {};
+  let cursor = canResume ? resume!.cursor : 0;
   const deadline = Date.now() + SCAN_DEADLINE_MS;
 
   async function worker() {
@@ -206,40 +217,48 @@ async function scanCatalog(): Promise<{
       const index = cursor;
       cursor += 1;
       const id = ids[index];
-      const result = await scanProduct(id);
-      if (!result) continue;
-      if (result.ready) ready = true;
-      if (result.row) mergeCounts(products, id, result.row);
+      let result = await scanProduct(id);
+      if (!result) result = await scanProduct(id);
+      if (result?.row) mergeCounts(products, id, result.row);
     }
   }
 
   await Promise.all(
     Array.from({ length: Math.min(SCAN_CONCURRENCY, ids.length) }, () => worker()),
   );
-  return { ready, products };
+
+  return {
+    updatedAt: new Date().toISOString(),
+    complete: cursor >= ids.length,
+    cursor,
+    catalogSize: ids.length,
+    products,
+  };
 }
 
-async function readBlobSnapshot(): Promise<BlobSnapshot | null> {
+async function readBlobSnapshot(fresh = false): Promise<BlobSnapshot | null> {
   if (!blobEnabled()) return null;
   try {
-    const result = await get(BLOB_PATH, { access: "private", useCache: true });
+    const result = await get(BLOB_PATH, { access: "private", useCache: !fresh });
     if (!result || result.statusCode !== 200 || !result.stream) return null;
     const parsed = JSON.parse(await new Response(result.stream).text()) as BlobSnapshot;
     if (!parsed || typeof parsed !== "object" || !parsed.products) return null;
-    return parsed;
+    return {
+      updatedAt: parsed.updatedAt,
+      complete: Boolean(parsed.complete),
+      cursor: Number(parsed.cursor) || 0,
+      catalogSize: Number(parsed.catalogSize) || 0,
+      products: parsed.products,
+    };
   } catch {
     return null;
   }
 }
 
-async function writeBlobSnapshot(products: Record<string, CountRow>) {
+async function writeBlobSnapshot(snapshot: BlobSnapshot) {
   if (!blobEnabled()) return;
   try {
-    const body: BlobSnapshot = {
-      updatedAt: new Date().toISOString(),
-      products,
-    };
-    await put(BLOB_PATH, JSON.stringify(body), {
+    await put(BLOB_PATH, JSON.stringify(snapshot), {
       access: "private",
       addRandomSuffix: false,
       allowOverwrite: true,
@@ -255,7 +274,7 @@ async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
   const { proxyUrl, proxySecret } = proxyConfig();
   if (!proxyUrl || !proxySecret) {
     const cached = await readBlobSnapshot();
-    if (cached) {
+    if (cached?.complete) {
       return rankSnapshot(cached.products, "blob-cache", true);
     }
     return emptySnapshot("unavailable");
@@ -263,31 +282,41 @@ async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
 
   const summary = await readSummary();
   if (summary) {
-    await writeBlobSnapshot(summary.products);
+    await writeBlobSnapshot({
+      updatedAt: new Date().toISOString(),
+      complete: true,
+      cursor: 0,
+      catalogSize: 0,
+      products: summary.products,
+    });
     return rankSnapshot(summary.products, "npay-summary", summary.ready);
   }
 
-  const cached = await readBlobSnapshot();
-  if (cached?.updatedAt && Date.now() - Date.parse(cached.updatedAt) < CACHE_MS) {
+  const cached = await readBlobSnapshot(true);
+  if (
+    cached?.complete &&
+    cached.updatedAt &&
+    Date.now() - Date.parse(cached.updatedAt) < CACHE_MS
+  ) {
     return rankSnapshot(cached.products, "blob-cache", true);
   }
 
-  const scanned = await scanCatalog();
-  if (scanned.ready || Object.keys(scanned.products).length) {
-    await writeBlobSnapshot(scanned.products);
-    return rankSnapshot(scanned.products, "npay-scan", scanned.ready);
+  const scanned = await scanCatalog(cached);
+  await writeBlobSnapshot(scanned);
+  if (!scanned.complete) {
+    return emptySnapshot("npay-scan");
   }
-
-  if (cached) return rankSnapshot(cached.products, "blob-cache", true);
-  return emptySnapshot("unavailable");
+  return rankSnapshot(scanned.products, "npay-scan", true);
 }
 
 export async function getProductBadgeSnapshot(): Promise<ProductBadgeSnapshot> {
-  if (memory && Date.now() - memory.at < CACHE_MS) return memory.snapshot;
+  if (memory?.snapshot.ready && Date.now() - memory.at < CACHE_MS) {
+    return memory.snapshot;
+  }
   if (!inflight) {
     inflight = buildSnapshot()
       .then((snapshot) => {
-        memory = { at: Date.now(), snapshot };
+        if (snapshot.ready) memory = { at: Date.now(), snapshot };
         return snapshot;
       })
       .finally(() => {

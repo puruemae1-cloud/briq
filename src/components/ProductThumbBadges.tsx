@@ -3,11 +3,12 @@
 import { useEffect, useState } from "react";
 
 type BadgePayload = {
+  ready: boolean;
   bestsellers: string[];
   reviews: Record<string, number>;
 };
 
-const EMPTY: BadgePayload = { bestsellers: [], reviews: {} };
+const EMPTY: BadgePayload = { ready: false, bestsellers: [], reviews: {} };
 const REFRESH_MS = 5 * 60 * 1000;
 
 let cache: BadgePayload = EMPTY;
@@ -29,6 +30,7 @@ async function loadBadges(force = false): Promise<BadgePayload> {
         if (!res.ok) return cacheAt ? cache : EMPTY;
         const data = (await res.json()) as Partial<BadgePayload>;
         const next: BadgePayload = {
+          ready: Boolean(data.ready),
           bestsellers: Array.isArray(data.bestsellers) ? data.bestsellers : [],
           reviews:
             data.reviews && typeof data.reviews === "object" ? data.reviews : {},
@@ -54,6 +56,9 @@ function useProductBadges(): BadgePayload {
     const refresh = () => {
       void loadBadges(true).then(setPayload);
     };
+    const poll = window.setInterval(() => {
+      if (!cache.ready) refresh();
+    }, 4000);
     const timer = window.setInterval(refresh, REFRESH_MS);
     const onVisible = () => {
       if (document.visibilityState === "visible") refresh();
@@ -61,6 +66,7 @@ function useProductBadges(): BadgePayload {
     document.addEventListener("visibilitychange", onVisible);
     return () => {
       listeners.delete(setPayload);
+      window.clearInterval(poll);
       window.clearInterval(timer);
       document.removeEventListener("visibilitychange", onVisible);
     };
