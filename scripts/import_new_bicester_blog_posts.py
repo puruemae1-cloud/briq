@@ -31,6 +31,11 @@ from blog_photo_bytes import (
     download_blog_photo,
     save_blog_photo,
 )
+from blog_photo_overrides import (
+    apply_blog_photo_override,
+    filter_blog_photo_urls,
+    locked_gallery_names,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -715,6 +720,8 @@ def main() -> None:
         photos = image_urls(raw)
         sku = str(target.get("storeId") or "") or smartstore_sku(raw)
         brand, slug = brand_of(title)
+        product_id_guess = f"bo-{slug}-{sku or log}"
+        photos = filter_blog_photo_urls(known_skus.get(sku or "") or product_id_guess, photos)
         duty = (
             bool(target["dutyExcluded"])
             if "dutyExcluded" in target
@@ -796,9 +803,14 @@ def main() -> None:
             continue
         folder = PUBLIC / product_id
         paths = []
-        for index, url in enumerate(row["photoUrls"], 1):
+        photo_urls = filter_blog_photo_urls(product_id, row["photoUrls"])
+        locked_names = locked_gallery_names(product_id)
+        for index, url in enumerate(photo_urls, 1):
             data = download_blog_photo(url)
-            dest = folder / f"{index}{blog_photo_suffix(data)}"
+            if locked_names and index <= len(locked_names):
+                dest = folder / locked_names[index - 1]
+            else:
+                dest = folder / f"{index}{blog_photo_suffix(data)}"
             save_blog_photo(data, dest)
             paths.append(f"/products/bo-pdp/{product_id}/{dest.name}")
         thumb_paths = []
@@ -866,6 +878,7 @@ def main() -> None:
             "accent": "#1a1a1a",
             "variants": variants,
         }
+        apply_blog_photo_override(product)
         catalog.append(product)
         seen_new_sku[sku] = product_id
         added.append(

@@ -41,6 +41,11 @@ from blog_photo_bytes import (
     download_blog_photo,
     save_blog_photo,
 )
+from blog_photo_overrides import (
+    apply_blog_photo_overrides,
+    filter_blog_photo_urls,
+    locked_gallery_names,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -128,7 +133,7 @@ def log_no(product: dict) -> str | None:
 
 def main() -> None:
     catalog = json.loads(CAT.read_text())
-    jobs: list[tuple[str, Path, str]] = []
+    jobs: list[tuple[str, Path, str, int]] = []
     plan: dict[str, list[str]] = {}
     pending_urls: dict[str, list[str]] = {}
     for product in catalog:
@@ -141,15 +146,17 @@ def main() -> None:
             print("skip no html", product["id"], number)
             continue
         raw = html_path.read_text(errors="replace")
-        urls = image_urls(raw)
+        urls = filter_blog_photo_urls(product["id"], image_urls(raw))
         if not urls:
             print("skip no images", product["id"])
             continue
         folder = PUBLIC / product["id"]
         pending_urls[product["id"]] = urls
+        locked_names = locked_gallery_names(product["id"])
         for index, url in enumerate(urls, 1):
-            dest = folder / f"{index}.jpg"
-            jobs.append((url, dest, product["id"]))
+            name = locked_names[index - 1] if locked_names and index <= len(locked_names) else f"{index}.jpg"
+            dest = folder / name
+            jobs.append((url, dest, product["id"], index))
         lines = lines_of(raw)
         duty_excluded = "미포함" in (product.get("descriptionKo") or "") or "미포함" in "\n".join(lines)
         description, feats = story(lines, duty_excluded)
@@ -163,11 +170,10 @@ def main() -> None:
     tiny = 0
     saved_names: dict[str, dict[int, str]] = {}
 
-    def run(job: tuple[str, Path, str]) -> tuple[str, int, Path, bool, str]:
-        url, dest = job[0], job[1]
-        index = int(dest.stem)
+    def run(job: tuple[str, Path, str, int]) -> tuple[str, int, Path, bool, str]:
+        url, dest, pid, index = job
         dest, ok, why = save_jpg(url, dest)
-        return job[2], index, dest, ok, why
+        return pid, index, dest, ok, why
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = [pool.submit(run, job) for job in jobs]
@@ -188,8 +194,11 @@ def main() -> None:
     for pid, urls in pending_urls.items():
         names = saved_names.get(pid) or {}
         paths = []
+        locked_names = locked_gallery_names(pid)
         for index in range(1, len(urls) + 1):
             name = names.get(index)
+            if not name and locked_names and index <= len(locked_names):
+                name = locked_names[index - 1]
             if not name:
                 continue
             paths.append(f"/products/bo-pdp/{pid}/{name}")
@@ -230,6 +239,7 @@ def main() -> None:
     print("size charts moved off the thumbnail", sunk)
     print("non-option sizes removed", drop_non_option_sizes(catalog))
     apply_card_thumbs(catalog)
+    print("photo locks", apply_blog_photo_overrides(catalog))
     CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
     sample = next(p for p in catalog if p["id"] == "bo-montblanc-13207507372")
     print("montblanc images", len(sample["images"]))
@@ -458,6 +468,7 @@ if __name__ == "__main__":
     if "--thumbs" in sys.argv:
         catalog = json.loads(CAT.read_text())
         apply_card_thumbs(catalog)
+        apply_blog_photo_overrides(catalog)
         CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
         print("DONE thumbs")
     elif "--sizes-only" in sys.argv:
@@ -468,6 +479,7 @@ if __name__ == "__main__":
     elif "--sink-only" in sys.argv:
         catalog = json.loads(CAT.read_text())
         sunk = sink_size_charts(catalog)
+        apply_blog_photo_overrides(catalog)
         CAT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
         print("DONE sunk", sunk)
     else:

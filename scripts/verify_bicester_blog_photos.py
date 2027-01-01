@@ -22,6 +22,7 @@ from curl_cffi import requests
 from PIL import Image
 
 from blog_photo_bytes import displayed_photo_url, download_blog_photo
+from blog_photo_overrides import filter_blog_photo_urls, locked_gallery_names
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -87,12 +88,12 @@ def main() -> None:
         if not number or "blog.naver.com" not in (product.get("sourceUrl") or ""):
             continue
         try:
-            urls = blog_photo_urls(fetch_post(number))
+            urls = filter_blog_photo_urls(product["id"], blog_photo_urls(fetch_post(number)))
         except Exception as exc:
             print("FAIL post", product["id"], exc.__class__.__name__)
             problems += 1
             continue
-        names = gallery_names(product)
+        names = locked_gallery_names(product["id"]) or gallery_names(product)
         if len(urls) != len(names):
             print("COUNT", product["id"], "blog", len(urls), "catalog", len(names))
             problems += 1

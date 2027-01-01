@@ -1,0 +1,43 @@
+name: Blog photo override guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/data/bo/**"
+      - "scripts/blog_photo_overrides.py"
+      - "scripts/check_blog_photo_overrides.py"
+      - "scripts/fill_bicester_blog_media.py"
+      - "scripts/refresh_bicester_blog_photos.py"
+      - "scripts/import_new_bicester_blog_posts.py"
+      - "scripts/verify_bicester_blog_photos.py"
+      - "scripts/build-catalog-dist.mjs"
+      - ".github/workflows/blog-photo-override-guard.yml"
+  pull_request:
+    paths:
+      - "src/data/bo/**"
+      - "scripts/blog_photo_overrides.py"
+      - "scripts/check_blog_photo_overrides.py"
+      - "scripts/fill_bicester_blog_media.py"
+      - "scripts/refresh_bicester_blog_photos.py"
+      - "scripts/import_new_bicester_blog_posts.py"
+      - "scripts/verify_bicester_blog_photos.py"
+      - "scripts/build-catalog-dist.mjs"
+      - ".github/workflows/blog-photo-override-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-photo-override-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require catalogue photos to honour blog photo locks
+        run: python3 scripts/check_blog_photo_overrides.py

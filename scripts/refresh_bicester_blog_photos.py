@@ -19,6 +19,7 @@ from pathlib import Path
 from curl_cffi import requests
 
 from blog_photo_bytes import displayed_photo_url, download_blog_photo, save_blog_photo
+from blog_photo_overrides import filter_blog_photo_urls, locked_gallery_names
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "src/data/bo/bo-catalog.json"
@@ -93,10 +94,10 @@ def main() -> None:
             missing_html += 1
             print("FAIL post", product["id"], exc.__class__.__name__, flush=True)
             continue
-        urls = blog_photo_urls(raw)
+        urls = filter_blog_photo_urls(product["id"], blog_photo_urls(raw))
         folder = PUBLIC / product["id"]
         # Keep catalog order. Blog order matches the numbered gallery files.
-        names = gallery_names(product)
+        names = locked_gallery_names(product["id"]) or gallery_names(product)
         if len(urls) != len(names):
             print("blog photo count", product["id"], len(urls), len(names), flush=True)
             missing_html += 1
