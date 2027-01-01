@@ -9,7 +9,7 @@ Build with `youtube-drafts/build_multi_brand_shorts_10.py` only. Do not invent a
 
 ## Platforms
 
-- **YouTube Shorts**: `--platform shorts` (default). Closing CTA = site search (`브릭 점 케이알에서 ○○을 검색해 보세요`). Shorts comment/description URLs are non-clickable — do **not** use pinned-link CTA.
+- **YouTube Shorts**: `--platform shorts` (default). Closing CTA = site search (`브릭 점 케이알에서 ○○을 검색해 보세요`). Keep that spoken/on-screen search line. The **description** (and channel comment) must also include a shopping link for every featured SKU: `{상품명} 구매하기 https://www.briq.kr/product/<product-id>` via `youtube-drafts/yt_copy.py`. Product route is `/product/[id]`. Do not invent ids. Instagram captions still strip `https://`.
 - **Instagram**: `--platform instagram`. Same search CTA. Never put `https://` in IG captions. Skip Galvin Green (`gg`).
 
 ## Locked beat order (VO index = card index)
@@ -74,3 +74,10 @@ Feature VO is always inserted after the price line. Brand scripts must **not** r
 - Run `publish_guard.py check` before creating a media container  
 - Host video via public HTTPS URL; record with `publish_guard.py record` after success  
 - Do not republish a product/keyword already on the live @briq.kr feed unless the user deletes it and asks to replace  
+
+## YouTube descriptions
+
+- Every future Short and video description includes one shopping line per featured SKU: `{상품명} 구매하기 https://www.briq.kr/product/<product-id>`.
+- Build and upload through `youtube-drafts/yt_copy.py` (`build_description`, `require_shop_links`). `upload_shorts_batch.py` and `yt_upload.py --shorts --product-id …` refuse a missing catalogue id.
+- Keep the rest of the description. If a live description already has the matching `/product/<id>` URL, leave it. If the URL is missing, add only the shopping line(s).
+- `prepare_youtube_shop_links.py` writes a dry-run plan. Do not overwrite live published descriptions until the owner reviews that plan.  
