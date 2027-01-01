@@ -245,6 +245,32 @@ function withoutDutyLine(description) {
     .trim();
 }
 
+/** Keep locked Bicester galleries even if a blog refresh rewrote the catalogue. */
+function applyBlogPhotoOverrides(rel, products) {
+  if (rel !== "bo/bo-catalog.json") return products;
+  const file = path.join(DATA, "bo/blog-photo-overrides.json");
+  if (!fs.existsSync(file)) return products;
+  const locks = JSON.parse(fs.readFileSync(file, "utf8"));
+  let applied = 0;
+  for (const product of products) {
+    const lock = locks[product.id];
+    if (!lock?.images?.length || !lock.image) continue;
+    const images = [...lock.images];
+    const hover = lock.hoverImage || lock.image;
+    product.images = images;
+    product.image = lock.image;
+    product.hoverImage = hover;
+    for (const variant of product.variants || []) {
+      variant.images = [...images];
+      variant.image = lock.image;
+      variant.hoverImage = hover;
+    }
+    applied += 1;
+  }
+  if (applied) console.log(`[catalog-dist] applied ${applied} blog photo lock(s)`);
+  return products;
+}
+
 /** Non-blog catalogues always ship 포함. Blog products keep the blog post line. */
 function applyDutyIncluded(rel, products) {
   let stamped = 0;
@@ -419,6 +445,7 @@ for (const rel of [...rels].sort()) {
   normalizeMonclerSunglasses(rel, data);
   assertMonclerStoryCaptions(rel, data);
   data = applyDutyIncluded(rel, data);
+  data = applyBlogPhotoOverrides(rel, data);
   if (onTag) data = guardImages(rel, data, onTag);
   const gz = zlib.gzipSync(JSON.stringify(data), { level: 6 });
   const dest = path.join(OUT, `${rel}.gz`);
