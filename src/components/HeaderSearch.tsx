@@ -15,26 +15,19 @@ export function HeaderSearch() {
   const triggerRef = useRef<HTMLButtonElement>(null);
   const [query, setQuery] = useState("");
   const [overlayOpen, setOverlayOpen] = useState(false);
-  const [isDesktop, setIsDesktop] = useState(false);
 
   useEffect(() => {
     const mq = window.matchMedia(DESKTOP_QUERY);
-    const sync = () => setIsDesktop(mq.matches);
+    const sync = () => {
+      if (!mq.matches) setOverlayOpen(false);
+    };
     sync();
     mq.addEventListener("change", sync);
     return () => mq.removeEventListener("change", sync);
   }, []);
 
-  function openOverlay() {
-    setOverlayOpen(true);
-  }
-
   function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (isDesktop) {
-      openOverlay();
-      return;
-    }
     const q = query.trim();
     if (!q) {
       inputRef.current?.focus();
@@ -45,6 +38,18 @@ export function HeaderSearch() {
 
   return (
     <>
+      <button
+        ref={triggerRef}
+        type="button"
+        className="icon-btn header-search-desktop"
+        aria-label="검색 열기"
+        aria-haspopup="dialog"
+        aria-expanded={overlayOpen}
+        onClick={() => setOverlayOpen(true)}
+      >
+        <Search size={20} aria-hidden />
+      </button>
+
       <form
         className="header-search"
         onSubmit={submit}
@@ -55,19 +60,10 @@ export function HeaderSearch() {
           상품명, 브랜드, 키워드 검색
         </label>
         <button
-          ref={triggerRef}
           type="button"
           className="header-search__trigger"
           aria-label="검색 열기"
-          aria-haspopup={isDesktop ? "dialog" : undefined}
-          aria-expanded={isDesktop ? overlayOpen : undefined}
-          onClick={() => {
-            if (isDesktop) {
-              openOverlay();
-              return;
-            }
-            inputRef.current?.focus();
-          }}
+          onClick={() => inputRef.current?.focus()}
         >
           <Search className="header-search__icon" size={18} aria-hidden />
         </button>
@@ -78,18 +74,14 @@ export function HeaderSearch() {
           name="q"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          onClick={() => {
-            if (isDesktop) openOverlay();
-          }}
           className="header-search__input"
           placeholder="검색"
           enterKeyHint="search"
           autoComplete="off"
           autoCorrect="off"
           spellCheck={false}
-          readOnly={isDesktop}
         />
-        {query && !isDesktop ? (
+        {query ? (
           <button
             type="button"
             className="header-search__clear"
@@ -103,16 +95,15 @@ export function HeaderSearch() {
           </button>
         ) : null}
       </form>
-      {isDesktop ? (
-        <SearchOverlay
-          open={overlayOpen}
-          initialQuery={query}
-          onClose={() => {
-            setOverlayOpen(false);
-            triggerRef.current?.focus();
-          }}
-        />
-      ) : null}
+
+      <SearchOverlay
+        open={overlayOpen}
+        initialQuery=""
+        onClose={() => {
+          setOverlayOpen(false);
+          triggerRef.current?.focus();
+        }}
+      />
     </>
   );
 }
