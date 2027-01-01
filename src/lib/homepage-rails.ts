@@ -1,6 +1,7 @@
 import { HOME_FEATURED, HOME_FEATURED_DAYS } from "@/data/home-featured";
 import type { Product } from "@/data/product-types";
 import { isProductInStock } from "@/data/product-utils";
+import { isBicesterBlogProduct } from "@/lib/bicester-blog";
 import { isHomepageSwimwearProduct } from "@/lib/homepage-product-filters";
 import { sortProducts } from "@/lib/product-sort";
 
@@ -344,7 +345,9 @@ export function assignHomepageCategoryRails(
     const pool =
       rail.railId === "watches"
         ? rail.products.filter(isHomepageWatchesRailProduct)
-        : rail.products;
+        : rail.railId === "luxury"
+          ? rail.products.filter((product) => !isBicesterBlogProduct(product))
+          : rail.products;
     // Watches is CW-only — do not let exclusivity empty the rail if CW somehow
     // appeared earlier (it shouldn't; CW is watches-category only).
     const railExclude =

@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { BannerCarousel } from "@/components/BannerCarousel";
 import { BannerImage } from "@/components/BannerImage";
+import { LookBannerCopy } from "@/components/LookBannerCopy";
 import { ShopFastLink } from "@/components/ShopFastLink";
 import { pickBanner, type LookBanner } from "@/data/home-banners";
 import { bannerFocalForSrc } from "@/lib/banner-focal";
@@ -22,17 +23,6 @@ export function LookBannerBlock({ banner }: { banner: LookBanner }) {
     };
   });
 
-  const titleBlock = (
-    <>
-      <p className="look-banner__eyebrow">{banner.eyebrow}</p>
-      <h2 className="look-banner__title">
-        <span className="look-banner__title-en">{banner.title}</span>
-        <span className="look-banner__title-ko">{banner.titleKo}</span>
-      </h2>
-      <p className="look-banner__support">{banner.support}</p>
-    </>
-  );
-
   return (
     <section
       className={`look-banner look-banner--${banner.id} look-banner--${align}${slides ? " look-banner--carousel" : ""}${banner.fullFrame ? " look-banner--fullframe" : ""}`}
@@ -49,12 +39,17 @@ export function LookBannerBlock({ banner }: { banner: LookBanner }) {
       {slides ? (
         <>
           <BannerCarousel slides={slides} />
-          <div className="look-banner__content">
-            {titleBlock}
-            <ShopFastLink href={banner.href} className="look-banner__cta">
-              {banner.cta}
-            </ShopFastLink>
-          </div>
+          <LookBannerCopy
+            eyebrow={banner.eyebrow}
+            title={banner.title}
+            titleKo={banner.titleKo}
+            support={banner.support}
+            cta={
+              <ShopFastLink href={banner.href} className="look-banner__cta">
+                {banner.cta}
+              </ShopFastLink>
+            }
+          />
         </>
       ) : (
         <ShopFastLink
@@ -72,10 +67,13 @@ export function LookBannerBlock({ banner }: { banner: LookBanner }) {
             />
             <div className="look-banner__shade" aria-hidden />
           </div>
-          <div className="look-banner__content">
-            {titleBlock}
-            <span className="look-banner__cta">{banner.cta}</span>
-          </div>
+          <LookBannerCopy
+            eyebrow={banner.eyebrow}
+            title={banner.title}
+            titleKo={banner.titleKo}
+            support={banner.support}
+            cta={<span className="look-banner__cta">{banner.cta}</span>}
+          />
         </ShopFastLink>
       )}
     </section>

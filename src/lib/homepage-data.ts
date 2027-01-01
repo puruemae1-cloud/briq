@@ -6,6 +6,7 @@ import {
   getHomepageCategoryProducts,
   toProductCardProduct,
 } from "@/data/products";
+import { isBicesterBlogProduct } from "@/lib/bicester-blog";
 import { curateCollectionEdit } from "@/lib/collection-edit";
 import {
   assignHomepageCategoryRails,
@@ -274,7 +275,12 @@ export function buildHomepageData(): HomepageData {
     .filter((b) => b.categoryId)
     .map((b) => ({
       railId: b.id,
-      products: getHomepageCategoryProducts(b.categoryId),
+      products:
+        b.id === "luxury"
+          ? getHomepageCategoryProducts(b.categoryId).filter(
+              (product) => !isBicesterBlogProduct(product),
+            )
+          : getHomepageCategoryProducts(b.categoryId),
     }));
   const rails = assignHomepageCategoryRails(categoryRails, 4);
   const curated = curateCollectionEdit(getCollection100());

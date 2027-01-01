@@ -73,7 +73,7 @@ export default async function HomePage() {
             style={heroFocal ? { objectPosition: heroFocal } : undefined}
           />
           <div className="hero__shade" aria-hidden />
-          <div className="hero__content">
+          <div className="hero__content home-banner-lockup">
             {/* Korean H1 for Naver indexing; English line kept as brand atmosphere. */}
             <h1 className="hero__brand">
               Briq{" "}
