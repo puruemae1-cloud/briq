@@ -10,6 +10,9 @@ type Manifest = {
 
 /** Locked creatives with a preferred object-position (head/product framing). */
 const FOCAL_OVERRIDES: Record<string, string> = {
+  /* Homepage hero — Burberry trench pair; keep both faces in the 3:2 PC crop. */
+  "hero-burberry-trench.jpg": "50% 18%",
+  "hero-burberry-trench.webp": "50% 18%",
   /* Burberry RTW — scarf hood; eyes to mouth on 1920 PC */
   "bicester-village-gucci.jpg": "50% 50%",
   "brand-flannels.jpg": "center 42%",
