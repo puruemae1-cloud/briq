@@ -1,0 +1,35 @@
+name: Arc'teryx catalog parity guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/data/ax/**"
+      - "scripts/check-ax-catalog-parity.py"
+      - "scripts/export-ax-catalog-json.mjs"
+      - "scripts/extract-bags-catalogs.py"
+      - ".github/workflows/ax-catalog-parity-guard.yml"
+  pull_request:
+    paths:
+      - "src/data/ax/**"
+      - "scripts/check-ax-catalog-parity.py"
+      - "scripts/export-ax-catalog-json.mjs"
+      - "scripts/extract-bags-catalogs.py"
+      - ".github/workflows/ax-catalog-parity-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ax-catalog-parity-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bags listings must open the same Arc'teryx PDP catalogue
+        run: python3 scripts/check-ax-catalog-parity.py --fail

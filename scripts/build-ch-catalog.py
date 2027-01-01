@@ -907,6 +907,15 @@ def reorder_locals_shoe_front(row: dict) -> list[str]:
     )
 
 
+def keep_gallery_path(path: str) -> bool:
+    """Keep a local PDP file, or a verified Chanel CDN URL when the file is absent."""
+    src = str(path or "")
+    if src.startswith("https://www.chanel.com/images/"):
+        return True
+    local = ROOT / "public" / src.lstrip("/")
+    return local.is_file() and local.stat().st_size > 2048
+
+
 def reorder_locals_beauty_packshot(row: dict) -> list[str]:
     """Prefer full packshot-default for beauty PLP; push textures / tight crops last.
 
@@ -1176,8 +1185,7 @@ def build_product(row: dict, prev: dict | None, now_iso: str) -> dict | None:
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image: {code}", flush=True)
@@ -1653,8 +1661,7 @@ def build_handbag_product(row: dict, prev: dict | None, now_iso: str) -> dict | 
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image (bag): {code}", flush=True)
@@ -1785,8 +1792,7 @@ def build_slg_product(row: dict, prev: dict | None, now_iso: str) -> dict | None
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image (slg): {code}", flush=True)
@@ -1978,8 +1984,7 @@ def build_shoe_product(row: dict, prev: dict | None, now_iso: str) -> dict | Non
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image (shoe): {code}", flush=True)
@@ -2122,8 +2127,7 @@ def build_jewellery_product(row: dict, prev: dict | None, now_iso: str) -> dict 
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image (jewellery): {code}", flush=True)
@@ -2274,8 +2278,7 @@ def build_high_jewellery_product(row: dict, prev: dict | None, now_iso: str) -> 
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         print(f"skip no local image (high-jewellery): {code}", flush=True)
@@ -2434,15 +2437,13 @@ def build_fine_jewellery_product(row: dict, prev: dict | None, now_iso: str) -> 
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         images = [
             p
             for p in (row.get("localImages") or [])
-            if (ROOT / "public" / str(p).lstrip("/")).is_file()
-            and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
+            if keep_gallery_path(p)
         ]
     if not images:
         print(f"skip no local image (fine-jewellery): {code}", flush=True)
@@ -2611,16 +2612,14 @@ def build_sunglasses_product(row: dict, prev: dict | None, now_iso: str) -> dict
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         # Fall back to listed localImages order
         images = [
             p
             for p in (row.get("localImages") or [])
-            if (ROOT / "public" / str(p).lstrip("/")).is_file()
-            and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
+            if keep_gallery_path(p)
         ]
     if not images:
         print(f"skip no local image (sunglasses): {code}", flush=True)
@@ -2733,12 +2732,7 @@ def build_fragrance_product(row: dict, prev: dict | None, now_iso: str) -> dict 
         parts.append(f"레퍼런스: {ref}")
     description_ko = "\n\n".join(p for p in parts if p)
 
-    images = [
-        p
-        for p in reorder_locals_beauty_packshot(row)
-        if (ROOT / "public" / str(p).lstrip("/")).is_file()
-        and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
-    ]
+    images = [p for p in reorder_locals_beauty_packshot(row) if keep_gallery_path(p)]
     if not images:
         print(f"skip no local image (fragrance): {code}", flush=True)
         return None
@@ -2862,12 +2856,7 @@ def build_makeup_product(row: dict, prev: dict | None, now_iso: str) -> dict | N
         parts.append(f"레퍼런스: {ref}")
     description_ko = "\n\n".join(p for p in parts if p)
 
-    images = [
-        p
-        for p in reorder_locals_beauty_packshot(row)
-        if (ROOT / "public" / str(p).lstrip("/")).is_file()
-        and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
-    ]
+    images = [p for p in reorder_locals_beauty_packshot(row) if keep_gallery_path(p)]
     if not images:
         print(f"skip no local image (makeup): {code}", flush=True)
         return None
@@ -2995,12 +2984,7 @@ def build_skincare_product(row: dict, prev: dict | None, now_iso: str) -> dict |
         parts.append(f"레퍼런스: {ref}")
     description_ko = "\n\n".join(p for p in parts if p)
 
-    images = [
-        p
-        for p in reorder_locals_beauty_packshot(row)
-        if (ROOT / "public" / str(p).lstrip("/")).is_file()
-        and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
-    ]
+    images = [p for p in reorder_locals_beauty_packshot(row) if keep_gallery_path(p)]
     if not images:
         print(f"skip no local image (skincare): {code}", flush=True)
         return None
@@ -3136,15 +3120,13 @@ def build_other_acc_product(row: dict, prev: dict | None, now_iso: str) -> dict 
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         images = [
             p
             for p in (row.get("localImages") or [])
-            if (ROOT / "public" / str(p).lstrip("/")).is_file()
-            and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
+            if keep_gallery_path(p)
         ]
     if not images:
         print(f"skip no local image (other-acc): {code}", flush=True)
@@ -3313,15 +3295,13 @@ def build_watch_product(row: dict, prev: dict | None, now_iso: str) -> dict | No
     images = [
         p
         for p in images
-        if (ROOT / "public" / p.lstrip("/")).is_file()
-        and (ROOT / "public" / p.lstrip("/")).stat().st_size > 2048
+        if keep_gallery_path(p)
     ]
     if not images:
         images = [
             p
             for p in (row.get("localImages") or [])
-            if (ROOT / "public" / str(p).lstrip("/")).is_file()
-            and (ROOT / "public" / str(p).lstrip("/")).stat().st_size > 2048
+            if keep_gallery_path(p)
         ]
     if not images:
         print(f"skip no local image (watches): {code}", flush=True)

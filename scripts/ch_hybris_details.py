@@ -27,6 +27,33 @@ def to_cn_url(url: str) -> str:
     return (url or "").replace("://www.chanel.com/", "://www.chanel.cn/")
 
 
+def chanel_cn_pdp_urls(sku: str, source_url: str = "") -> list[str]:
+    """Official Chanel China PDP URLs that still serve gallery HTML when GB is blocked.
+
+    chanel.cn/gb/ redirects to chanel.com and 403s. The /cn/ locale keeps the
+    same SKU and gallery filenames.
+    """
+    sku = (sku or "").strip()
+    urls: list[str] = []
+    path = (source_url or "").split("chanel.com", 1)[-1]
+    parts = [p for p in path.split("/") if p]
+    kind = parts[1] if len(parts) > 1 and parts[0] in {"gb", "cn"} else ""
+    if sku and kind:
+        urls.append(f"https://www.chanel.cn/cn/{kind}/p/{sku}/")
+        if sku != sku.lower():
+            urls.append(f"https://www.chanel.cn/cn/{kind}/p/{sku.lower()}/")
+    if source_url:
+        cn = to_cn_url(source_url).replace("/gb/", "/cn/")
+        urls.append(cn)
+    out: list[str] = []
+    seen: set[str] = set()
+    for url in urls:
+        if url and url not in seen:
+            seen.add(url)
+            out.append(url)
+    return out
+
+
 def _clean(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "").strip())
 
@@ -233,6 +260,45 @@ def parse_characteristics(html: str) -> list[dict[str, str]]:
     return out
 
 
+def extract_nextdata_gallery(html: str, sku: str) -> list[str]:
+    """Gallery URLs from the PDP NEXT_DATA product whose sku matches exactly."""
+    import json as _json
+
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html or "")
+    if not m or not sku:
+        return []
+    try:
+        data = _json.loads(m.group(1))
+    except _json.JSONDecodeError:
+        return []
+    hits: list[list] = []
+
+    def walk(obj) -> None:
+        if isinstance(obj, dict):
+            ident = str(obj.get("sku") or obj.get("formattedId") or obj.get("id") or "")
+            if ident.lower() == sku.lower() and isinstance(obj.get("images"), list):
+                hits.append(obj["images"])
+            for value in obj.values():
+                walk(value)
+        elif isinstance(obj, list):
+            for value in obj:
+                walk(value)
+
+    walk(data)
+    urls: list[str] = []
+    for images in hits:
+        for item in images:
+            if not isinstance(item, dict):
+                continue
+            src = str(item.get("source") or item.get("url") or "")
+            if src.startswith("//"):
+                src = "https:" + src
+            src = src.replace("https://www.chanel.cn/", "https://www.chanel.com/")
+            if "/images/" in src and src not in urls:
+                urls.append(src)
+    return urls
+
+
 def extract_image_urls(html: str, sku: str, limit: int = 24) -> list[str]:
     """All unique packshot/editorial images for this SKU (CDN filenames)."""
     sku_l = (sku or "").lower()
@@ -281,6 +347,8 @@ def extract_image_urls(html: str, sku: str, limit: int = 24) -> list[str]:
         f = fn.lower()
         if "packshot-default" in f:
             return (0, f)
+        if "packshot-premium" in f:
+            return (1, f)
         if "packshot-artistique-vue1" in f or "packshot-face" in f:
             return (1, f)
         if "packshot-artistique-vue2" in f:

@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from ch_hybris_details import (  # noqa: E402
+    chanel_cn_pdp_urls,
     enrich_from_html,
     extract_image_urls,
     parse_editorial,
@@ -442,6 +443,13 @@ def parse_hybris_makeup(
     color = titles.get("color") or str(ld.get("color") or "").strip()
     desc = parse_editorial(html) or str(ld.get("description") or "").strip()
     images = _hybris_image_urls(html, sku)
+    if len(images) < 2:
+        from ch_hybris_details import extract_nextdata_gallery
+
+        extra = extract_nextdata_gallery(html, sku)
+        for url in extra:
+            if url not in images:
+                images.append(url)
     if not images and ld.get("image"):
         images = [str(ld.get("image")).replace("www.chanel.cn", "www.chanel.com")]
 
@@ -521,6 +529,25 @@ def fetch_pdp_html(client: ChanelClient, url: str) -> tuple[int, str]:
         log(f"  CN weak st={st} len={len(text)}")
     except Exception as e:
         log(f"  CN GET error: {e}")
+    sku_m = re.search(r"/p/([A-Za-z0-9]+)/", url or "")
+    sku = sku_m.group(1) if sku_m else ""
+    for alt in chanel_cn_pdp_urls(sku, url):
+        if alt == cn:
+            continue
+        try:
+            with _rtw._session_lock:
+                r = client.session.get(
+                    alt,
+                    impersonate=client.impersonate,
+                    timeout=20,
+                    headers={**_rtw.HTML_HEADERS, "Referer": "https://www.chanel.cn/cn/makeup/"},
+                )
+                client._req_count += 1
+                st, text = r.status_code, r.text
+            if st == 200 and len(text) > 20000 and sku.lower() in text.lower():
+                return st, text
+        except Exception as e:
+            log(f"  CN alt GET error: {e}")
     return 0, ""
 
 
@@ -674,10 +701,17 @@ def download_images(client: ChanelClient, sku: str, urls: list[str]) -> list[str
     dest = IMG_ROOT / sku.lower()
     dest.mkdir(parents=True, exist_ok=True)
     local: list[str] = []
-    for i, url in enumerate(urls[:4], start=1):
+    seen_hash: set[str] = set()
+    for i, url in enumerate(urls[:8], start=1):
         path = dest / f"{i}.jpg"
         web = f"/products/ch-pdp/{sku.lower()}/{i}.jpg"
         if path.exists() and path.stat().st_size > 2048:
+            import hashlib
+
+            key = hashlib.sha1(path.read_bytes()).hexdigest()
+            if key in seen_hash:
+                continue
+            seen_hash.add(key)
             local.append(web)
             continue
         data = fetch_image_bytes(client, url, HUB)

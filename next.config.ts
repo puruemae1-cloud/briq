@@ -88,6 +88,17 @@ const nextConfig: NextConfig = {
         destination: `${MEDIA_ORIGIN}/products/:path*`,
         permanent: true,
       },
+      // Official GB replaced these Arc'teryx pack SKUs; old shop links 404'd.
+      {
+        source: "/product/axg-x000008984",
+        destination: "/product/axg-x000010348",
+        permanent: true,
+      },
+      {
+        source: "/product/axg-x000009581",
+        destination: "/product/axg-x000010704",
+        permanent: true,
+      },
     ];
   },
   env: {

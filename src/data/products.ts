@@ -101,7 +101,14 @@ function findInList(list: Product[], id: string): Product | undefined {
   );
 }
 
+/** Replaced Arc'teryx style ids that official GB still sells under a new SKU. */
+const AX_PRODUCT_ID_ALIASES: Record<string, string> = {
+  "axg-x000008984": "axg-x000010348",
+  "axg-x000009581": "axg-x000010704",
+};
+
 export function getProduct(id: string) {
+  id = AX_PRODUCT_ID_ALIASES[id] ?? id;
   const key = brandCatalogKeyFromProductId(id);
   if (key === "ys") {
     return findInList(getYsCatalogProducts(), id);
