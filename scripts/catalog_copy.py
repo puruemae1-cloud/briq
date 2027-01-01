@@ -122,6 +122,13 @@ def name_problems(product: dict[str, Any]) -> list[str]:
         problems.append(f"{pid}: raw code name {name!r}")
     if is_error_name(name) or is_error_name(name_ko) or is_error_name(pid):
         problems.append(f"{pid}: error-page text as name")
+    for section in product.get("storySections") or []:
+        if not isinstance(section, dict):
+            continue
+        title = str(section.get("titleKo") or "")
+        if any(token in title for token in ("잡동사니", "소지자", "확인하세요", "둘러보기")):
+            problems.append(f"{pid}: mistranslated story title {title!r}")
+            break
     repaired = repair_name_ko(name, name_ko, brand=brand, product_id=pid)
     if repaired != unescape_text(name_ko) and (
         "잡동사니" in name_ko
@@ -167,6 +174,21 @@ def apply_name_repairs(product: dict[str, Any]) -> bool:
                 changed = True
         if row.get("nameKo") != ko and (row.get("nameKo") or row is product):
             row["nameKo"] = ko
+            changed = True
+    for section in product.get("storySections") or []:
+        if not isinstance(section, dict) or not isinstance(section.get("titleKo"), str):
+            continue
+        title = section["titleKo"]
+        if not any(token in title for token in ("잡동사니", "소지자", "확인하세요", "둘러보기", "살펴보기")):
+            continue
+        repaired = repair_name_ko(
+            str(product.get("name") or ""),
+            title,
+            brand=brand,
+            product_id=pid,
+        )
+        if repaired != title:
+            section["titleKo"] = repaired
             changed = True
     if isinstance(product.get("descriptionKo"), str) and product["descriptionKo"].strip() in {
         pid.split("-", 1)[-1].upper(),
