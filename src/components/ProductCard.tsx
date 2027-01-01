@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ProductCardMedia } from "@/components/ProductCardMedia";
+import { ProductThumbBadges } from "@/components/ProductThumbBadges";
 import { ShareLinkButton } from "@/components/ShareLinkButton";
 import type { Product } from "@/data/product-types";
 import {
@@ -85,6 +86,7 @@ export function ProductCard({ product }: { product: Product }) {
               {badgeText}
             </span>
           ) : null}
+          <ProductThumbBadges productId={product.id} />
         </ProductCardMedia>
         <div className="product-card__body">
           <p className="product-card__brand">{face.brand}</p>
