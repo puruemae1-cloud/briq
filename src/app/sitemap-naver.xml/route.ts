@@ -25,6 +25,12 @@ export async function GET() {
     `${site}/guide/luxury-direct`,
     `${site}/guide/buying-agency`,
     `${site}/guide/luxury-apparel`,
+    `${site}/shop?category=luxury`,
+    `${site}/shop?category=watches`,
+    `${site}/shop?category=bags`,
+    `${site}/shop?category=shoes`,
+    `${site}/shop?category=accessories`,
+    `${site}/shop?category=sports`,
     ...SEO_BRANDS.map((brand) => `${site}/brands/${brand.slug}`),
   ];
   const newest = products

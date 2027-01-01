@@ -15,12 +15,26 @@ import { bannerFocalForSrc } from "@/lib/banner-focal";
 import { BrandChipLink, isBrandChipNavId } from "@/components/BrandChip";
 import { BrandChipRail } from "@/components/BrandChipRail";
 import { getHomepageData } from "@/lib/homepage-feed";
-import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, getSiteUrl } from "@/lib/site";
+import {
+  DEFAULT_DESCRIPTION,
+  DEFAULT_TITLE,
+  SITE_DISPLAY_NAME,
+  getSiteUrl,
+} from "@/lib/site";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
-  alternates: { canonical: getSiteUrl() },
+  title: { absolute: DEFAULT_TITLE },
+  alternates: {
+    canonical: getSiteUrl(),
+    types: {
+      "application/rss+xml": `${getSiteUrl()}/feed.xml`,
+    },
+  },
   openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: SITE_DISPLAY_NAME,
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     url: getSiteUrl(),

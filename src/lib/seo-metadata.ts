@@ -4,11 +4,26 @@ import {
   DEFAULT_DESCRIPTION,
   DEFAULT_TITLE,
   SEO_KEYWORDS,
+  SITE_DISPLAY_NAME,
   SITE_NAME,
   getSiteUrl,
 } from "@/lib/site";
 
+/** Existing Search Advisor token stays until the owner pastes a new one. */
+const NAVER_SITE_VERIFICATION_FALLBACK =
+  "f415445cd59da5434295472fba2c82d8dc9c635a";
+
+function naverSiteVerification(): string | undefined {
+  const value = (
+    process.env.NAVER_SITE_VERIFICATION ||
+    process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION ||
+    NAVER_SITE_VERIFICATION_FALLBACK
+  ).trim();
+  return value || undefined;
+}
+
 const site = getSiteUrl();
+const naverVerification = naverSiteVerification();
 
 /** Prefer absolute CDN URL — relative /banners/* 404s on Vercel (media is on product-images). */
 const OG_IMAGE_PATH = "/banners/rot-luxury-1.jpg";
@@ -47,7 +62,7 @@ export const rootMetadata: Metadata = {
     type: "website",
     locale: "ko_KR",
     url: site,
-    siteName: `${SITE_NAME} 브릭`,
+    siteName: SITE_DISPLAY_NAME,
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],
@@ -73,12 +88,9 @@ export const rootMetadata: Metadata = {
     ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
       ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
       : {}),
-    other: {
-      // Naver Search Advisor ownership for https://www.briq.kr
-      "naver-site-verification":
-        process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION ||
-        "f415445cd59da5434295472fba2c82d8dc9c635a",
-    },
+    other: naverVerification
+      ? { "naver-site-verification": naverVerification }
+      : {},
   },
   icons: {
     icon: [
