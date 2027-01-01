@@ -10,7 +10,12 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { WelcomePopupGate } from "@/components/ArrivalPopups";
 import { KEEP_SCROLL_RESTORE_SCRIPT } from "@/lib/keep-scroll";
 import { rootMetadata } from "@/lib/seo-metadata";
-import { DEFAULT_DESCRIPTION, SITE_NAME, getSiteUrl } from "@/lib/site";
+import {
+  DEFAULT_DESCRIPTION,
+  SITE_DISPLAY_NAME,
+  SITE_NAME_KO,
+  getSiteUrl,
+} from "@/lib/site";
 import "./globals.css";
 
 const display = Fraunces({
@@ -53,11 +58,13 @@ export default async function RootLayout({
 }>) {
   const site = getSiteUrl();
 
+  const brandAlternateNames = ["briq", "Briq", "브릭 쇼핑몰"];
+
   const orgLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: SITE_NAME,
-    alternateName: ["브릭", "Briq 브릭"],
+    name: SITE_NAME_KO,
+    alternateName: brandAlternateNames,
     url: site,
     logo: `${site}/icon-512.png`,
     description: DEFAULT_DESCRIPTION,
@@ -74,7 +81,8 @@ export default async function RootLayout({
   const websiteLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: `${SITE_NAME} 브릭`,
+    name: SITE_NAME_KO,
+    alternateName: brandAlternateNames,
     url: site,
     description: DEFAULT_DESCRIPTION,
     inLanguage: "ko-KR",
@@ -91,7 +99,8 @@ export default async function RootLayout({
   const storeLd = {
     "@context": "https://schema.org",
     "@type": "OnlineStore",
-    name: `${SITE_NAME} 브릭`,
+    name: SITE_DISPLAY_NAME,
+    alternateName: brandAlternateNames,
     url: site,
     description:
       "영국 명품의류·명품직구·명품구매대행 셀렉트숍. 샤넬·구찌·버버리 등.",
@@ -103,6 +112,12 @@ export default async function RootLayout({
   return (
     <html lang="ko">
       <head>
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title={`${SITE_DISPLAY_NAME} 신상품`}
+          href={`${site}/feed.xml`}
+        />
         <script dangerouslySetInnerHTML={{ __html: KEEP_SCROLL_RESTORE_SCRIPT }} />
       </head>
       <body

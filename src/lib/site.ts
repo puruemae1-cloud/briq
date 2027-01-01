@@ -39,13 +39,15 @@ export const SEO_KEYWORDS = [
 
 export const SITE_NAME = "Briq";
 export const SITE_NAME_KO = "브릭";
+/** Homepage / OG site name: Korean discovery first, then the Latin brand. */
+export const SITE_DISPLAY_NAME = "브릭 briq";
 
 export const DEFAULT_TITLE =
-  "Briq 브릭 | 명품의류·명품직구·명품구매대행 영국 셀렉트숍";
+  "브릭 briq | 명품의류·명품직구·명품구매대행 영국 셀렉트숍";
 
 /** Keep ≤80 chars for Naver site description / OG description checks. */
 export const DEFAULT_DESCRIPTION =
-  "Briq(브릭) 영국 명품의류·가방·시계 직구·구매대행. 관부가세·항공 포함 국내배송.";
+  "브릭(briq) 영국 명품의류·가방·시계 직구·구매대행. 관부가세·항공 포함 국내배송.";
 
 /**
  * Absolute document title with a single " | Briq" suffix.
@@ -56,8 +58,9 @@ export function seoTitle(page: string): { absolute: string } {
   const bare = (page || "")
     .replace(/\s*[|·—\-]\s*(명품직구\s*)?Briq(\s*브릭)?\s*$/i, "")
     .replace(/\s*[|·—\-]\s*Briq\s*브릭\s*$/i, "")
+    .replace(/\s*[|·—\-]\s*브릭\s*briq\s*$/i, "")
     .replace(/\s*Briq(\s*브릭)?\s*$/i, "")
-    .replace(/\s*브릭\s*$/i, "")
+    .replace(/\s*브릭(\s*briq)?\s*$/i, "")
     .trim();
   return { absolute: bare ? `${bare} | Briq` : DEFAULT_TITLE };
 }
