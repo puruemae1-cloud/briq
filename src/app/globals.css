@@ -4287,13 +4287,13 @@ html[data-shop-navigating] {
   left: auto;
 }
 
-.product-card__badge--bestseller {
+.product-card__social-badges .product-card__badge--bestseller {
   background: #0b1210;
   color: #f7f4ec;
   letter-spacing: 0.06em;
 }
 
-.product-card__badge--review {
+.product-card__social-badges .product-card__badge--review {
   background: rgba(255, 255, 255, 0.94);
   color: #0b1210;
   letter-spacing: 0.02em;
@@ -4519,6 +4519,17 @@ html[data-shop-navigating] {
   font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.product-card__social-badges .product-card__badge--bestseller {
+  background: #0b1210;
+  color: #f7f4ec;
+}
+
+.product-card__social-badges .product-card__badge--review {
+  background: rgba(255, 255, 255, 0.94);
+  color: #0b1210;
+  text-transform: none;
 }
 
 .product-card__body {
