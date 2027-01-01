@@ -330,12 +330,15 @@ class Handler(BaseHTTPRequestHandler):
             with _lock:
                 self._send(200, {"ok": True, "ready": _ready, "error": _scan_error})
             return
-        if parsed.path != "/product":
+        if parsed.path not in ("/product", "/summary"):
             self._send(404, {"error": "not found"})
             return
         auth = self.headers.get("Authorization") or ""
         if auth != f"Bearer {ENV['PROXY_SECRET']}":
             self._send(401, {"error": "unauthorized"})
+            return
+        if parsed.path == "/summary":
+            self._send(200, self._summary_payload())
             return
         query = urllib.parse.parse_qs(parsed.query)
         product_id = (query.get("productId") or [""])[0].strip()
@@ -364,9 +367,25 @@ class Handler(BaseHTTPRequestHandler):
                 {
                     "ready": _ready,
                     "buyerCount": len(buyers) if PUBLIC_COUNTS else 0,
+                    "reviewCount": len(unique_reviews) if PUBLIC_COUNTS else 0,
                     "reviews": unique_reviews[:20] if PUBLIC_COUNTS else [],
                 },
             )
+
+    def _summary_payload(self) -> dict:
+        with _lock:
+            keys = set(_buyers) | set(_reviews)
+            products = {}
+            if PUBLIC_COUNTS:
+                for key in keys:
+                    buyer_count = len(_buyers.get(key, set()))
+                    review_count = len(_reviews.get(key, []))
+                    if buyer_count or review_count:
+                        products[key] = {
+                            "buyerCount": buyer_count,
+                            "reviewCount": review_count,
+                        }
+            return {"ready": _ready, "products": products}
 
 
 def main() -> None:
