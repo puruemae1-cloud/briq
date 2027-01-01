@@ -117,7 +117,7 @@ function CardSlide({
           aria-hidden={!current}
           /* Current / near-viewport slides must not use lazy — iOS Safari often
              skips decoding opacity:0 lazy imgs until a tap (PDP navigation). */
-          loading={loadingMode}
+          loading={eager || current ? "eager" : "lazy"}
           fetchPriority={current ? "high" : "auto"}
           decoding="async"
           referrerPolicy="no-referrer"
