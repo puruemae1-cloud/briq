@@ -127,7 +127,6 @@ export function mediaUrlFallback(src: string | undefined | null): string {
     return swapCdnHost(src);
   }
   if (!src.startsWith("/products/") && !src.startsWith("/banners/")) return "";
-  if (servePreviewHeroLocally(src)) return "";
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return "";
   const blob = blobUrlFor(src);
