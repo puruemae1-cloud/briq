@@ -82,8 +82,14 @@ export default async function HomePage() {
             <span className="hero__rule" aria-hidden />
             <p className="hero__headline">London to Your Door · British Boutique</p>
             <p className="hero__support">
-              <span className="hero__support-line">영국 현지 기준 명품직구·구매대행,</span>{" "}
-              <span className="hero__support-line">관부가세 포함 국내 직배송.</span>
+              <span className="hero__support-line">
+                영국 현지 기준 명품직구·구매대행
+                <span className="hero__support-punct">,</span>
+              </span>{" "}
+              <span className="hero__support-line">
+                관부가세 포함 국내 직배송
+                <span className="hero__support-punct">.</span>
+              </span>
             </p>
           </div>
         </div>

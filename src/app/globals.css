@@ -2457,6 +2457,10 @@ body:has(.nav-drawer-toggle:checked) {
     display: block;
   }
 
+  .hero--fullframe .hero__support-punct {
+    display: none;
+  }
+
   .hero__brand {
     font-size: clamp(1.2rem, 5.8vw, 1.75rem);
     /* ~4× previous gap so British sits clearly under Your Door */
