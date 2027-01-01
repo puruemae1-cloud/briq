@@ -1819,7 +1819,9 @@ export type SubcategoryId =
   | "fortnum-mason"
   | "office-shoes"
   | "of-women"
-  | "of-men";
+  | "of-men"
+  | "herno"
+  | "hr-women";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -6012,6 +6014,8 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "fl-men": ["fl-men"],
   "hugo-boss": ["hb-men"],
   "hb-men": ["hb-men"],
+  herno: ["hr-women"],
+  "hr-women": ["hr-women"],
   "fortnum-mason": ["fortnum-mason"],
   "office-shoes": ["of-women", "of-men"],
   "of-women": ["of-women"],
@@ -6467,6 +6471,18 @@ export const navCategories: NavCategory[] = [
             id: "hb-men",
             labelKo: "남성용",
             href: "/shop?category=luxury&sub=hb-men",
+          },
+        ],
+      },
+      {
+        id: "herno",
+        labelKo: "에르노",
+        href: "/shop?category=luxury&sub=herno",
+        children: [
+          {
+            id: "hr-women",
+            labelKo: "여성용",
+            href: "/shop?category=luxury&sub=hr-women",
           },
         ],
       },

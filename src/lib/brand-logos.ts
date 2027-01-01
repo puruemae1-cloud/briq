@@ -42,6 +42,7 @@ const FAMILY_DISPLAY: Record<string, string> = {
   barbour: "Barbour",
   "fortnum-mason": "Fortnum & Mason",
   office: "OFFICE",
+  herno: "HERNO",
   hermes: "Hermès",
 };
 

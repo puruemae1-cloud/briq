@@ -107,6 +107,13 @@ _WHITELIST_TOKENS = (
     "Paul Smith",
     "PS Paul Smith",
     "Hugo",
+    "Herno",
+    "HERNO",
+    "Windstopper",
+    "WINDSTOPPER",
+    "Eco Age",
+    "ECO AGE",
+    "Nylon Ultralight",
     "HUGO",
     "BOSS ORANGE",
     "BOSS GREEN",
@@ -355,6 +362,7 @@ CATALOG_PATHS: dict[str, list[Path]] = {
     "hb": [ROOT / "src/data/hb/hb-catalog.json"],
     "fm": [ROOT / "src/data/fm/fm-catalog.json"],
     "of": [ROOT / "src/data/of/of-catalog.json"],
+    "hr": [ROOT / "src/data/hr/hr-catalog.json"],
 }
 
 

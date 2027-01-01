@@ -61,6 +61,7 @@ BRAND_CATALOGS: dict[str, list[Path]] = {
     "hb": [ROOT / "src/data/hb/hb-catalog.json"],
     "fm": [ROOT / "src/data/fm/fm-catalog.json"],
     "of": [ROOT / "src/data/of/of-catalog.json"],
+    "hr": [ROOT / "src/data/hr/hr-catalog.json"],
 }
 
 # Include CW story/editorial assets — they ship on the same product-images tag

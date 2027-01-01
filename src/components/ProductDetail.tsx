@@ -32,6 +32,7 @@ import {
   DUTY_EXCLUDED,
   DUTY_INCLUDED,
   isBlogProduct,
+  keepsCatalogDuty,
   productDutyKind,
   withoutDutyLine,
 } from "@/lib/product-duty";
@@ -542,7 +543,9 @@ export function ProductDetail({
   const dutyKind = blogDetail
     ? (CAPACITY_DUTY[product.id]?.[selected?.size ?? ""] ??
       productDutyKind(product.descriptionKo))
-    : "in";
+    : keepsCatalogDuty(product)
+      ? (productDutyKind(product.descriptionKo) ?? "in")
+      : "in";
   const dutyNote =
     dutyKind === "in" || dutyKind === "out" ? (
       <p className={`product-duty-note product-duty-note--${dutyKind}`}>

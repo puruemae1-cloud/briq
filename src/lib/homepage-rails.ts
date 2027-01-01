@@ -169,6 +169,7 @@ const ID_PREFIX_BRAND: Array<{ prefix: string; brand: string }> = [
   { prefix: "hb-", brand: "hugo-boss" },
   { prefix: "fm-", brand: "fortnum-mason" },
   { prefix: "of-", brand: "office" },
+  { prefix: "hr-", brand: "herno" },
 ];
 
 const BRAND_ALIASES: Array<{ re: RegExp; brand: string }> = [
@@ -193,6 +194,7 @@ const BRAND_ALIASES: Array<{ re: RegExp; brand: string }> = [
   { re: /hugo\s*boss|휴고\s*보스/i, brand: "hugo-boss" },
   { re: /fortnum|포트넘/i, brand: "fortnum-mason" },
   { re: /office\.co\.uk|office-shoes|\boffice\b/i, brand: "office" },
+  { re: /herno|에르노/i, brand: "herno" },
 ];
 
 /** Stable brand key for homepage cross-rail exclusivity. */

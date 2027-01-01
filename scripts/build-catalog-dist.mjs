@@ -276,6 +276,7 @@ function applyDutyIncluded(rel, products) {
   let stamped = 0;
   for (const product of products) {
     if (isBlogProduct(product)) continue;
+    if (String(product?.id || "").toLowerCase().startsWith("hr-")) continue;
     const current = typeof product.descriptionKo === "string" ? product.descriptionKo : "";
     if (current.includes(DUTY_INCLUDED) && !current.includes(DUTY_EXCLUDED)) continue;
     const body = withoutDutyLine(current);

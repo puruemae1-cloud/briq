@@ -46,7 +46,8 @@ export type BrandCatalogKey =
   | "ba"
   | "hb"
   | "fm"
-  | "of";
+  | "of"
+  | "hr";
 
 const ALL_KEYS: BrandCatalogKey[] = [
   "cw",
@@ -82,6 +83,7 @@ const ALL_KEYS: BrandCatalogKey[] = [
   "hb",
   "fm",
   "of",
+  "hr",
 ];
 
 type Loader = () => Product[];
@@ -283,6 +285,9 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
   },
   of: () => {
     return readCatalogJson("of/of-catalog.json");
+  },
+  hr: () => {
+    return readCatalogJson("hr/hr-catalog.json");
   },
 };
 
@@ -521,6 +526,7 @@ export function brandCatalogKeyFromNavId(
   if (x === "hugo-boss" || x.startsWith("hb-") || x.includes("hugo-boss")) return "hb";
   if (x === "fortnum-mason" || x.startsWith("fm-") || x.includes("fortnum")) return "fm";
   if (x === "office" || x === "office-shoes" || x.startsWith("office-") || x.startsWith("of-")) return "of";
+  if (x === "herno" || x.startsWith("herno-") || x.startsWith("hr-")) return "hr";
   return null;
 }
 
@@ -569,6 +575,7 @@ export function brandCatalogKeyFromProductId(
   if (x.startsWith("hb-")) return "hb";
   if (x.startsWith("fm-")) return "fm";
   if (x.startsWith("of-")) return "of";
+  if (x.startsWith("hr-")) return "hr";
   return null;
 }
 

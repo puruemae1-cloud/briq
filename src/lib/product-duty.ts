@@ -38,10 +38,19 @@ function needsDutyIncluded(description?: string): boolean {
   return !description.includes(DUTY_INCLUDED);
 }
 
+/** Herno sale listings keep the store duty split (£300). */
+export function keepsCatalogDuty(product: { id?: string }): boolean {
+  return (product.id ?? "").toLowerCase().startsWith("hr-");
+}
+
 /** Stamp 포함 on every non-blog product. Blog products stay unchanged. */
 export function applyDutyIncluded(products: Product[]): Product[] {
   for (const product of products) {
-    if (isBlogProduct(product) || !needsDutyIncluded(product.descriptionKo)) {
+    if (
+      isBlogProduct(product) ||
+      keepsCatalogDuty(product) ||
+      !needsDutyIncluded(product.descriptionKo)
+    ) {
       continue;
     }
     product.descriptionKo = withDutyIncludedDescription(product.descriptionKo);
