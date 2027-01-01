@@ -1504,7 +1504,15 @@ a.chip[href*="sub=gg-sale"].is-active {
 
 @media (min-width: 1100px) {
   .header-search {
-    width: 7.25rem;
+    /* Grow toward 2× the previous 7.25rem bar. Full double width from 1280px
+       up, where the gap after the last nav item can absorb the extra length. */
+    width: clamp(7.25rem, calc(7.25rem + 7.25rem * (100vw - 1100px) / 180px), 14.5rem);
+  }
+}
+
+@media (min-width: 1280px) {
+  .header-search {
+    width: 14.5rem;
   }
 }
 
