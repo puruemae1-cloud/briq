@@ -91,6 +91,19 @@ function encodeMediaPath(src: string): string {
 }
 
 
+/** Preview-only mobile hero files stay on the Vercel filesystem until published. */
+const PREVIEW_LOCAL_MOBILE_HERO = new Set([
+  "/banners/m/hero-burberry-trench.jpg",
+  "/banners/m/hero-burberry-trench.webp",
+]);
+
+function servePreviewMobileHeroLocally(src: string): boolean {
+  return (
+    process.env.NEXT_PUBLIC_VERCEL_ENV === "preview" &&
+    PREVIEW_LOCAL_MOBILE_HERO.has(src)
+  );
+}
+
 /**
  * On Vercel, heavy `/products/*` and `/banners/*` assets are not shipped in the
  * deploy. Point the browser at the GitHub `product-images` tag so image bytes
@@ -102,6 +115,7 @@ export function mediaUrl(src: string | undefined | null): string {
   if (/^https?:\/\//i.test(src) || src.startsWith("data:") || src.startsWith("blob:")) {
     return src;
   }
+  if (servePreviewMobileHeroLocally(src)) return src;
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return src;
   const blob = blobUrlFor(src);
@@ -127,6 +141,7 @@ export function mediaUrlFallback(src: string | undefined | null): string {
     return swapCdnHost(src);
   }
   if (!src.startsWith("/products/") && !src.startsWith("/banners/")) return "";
+  if (servePreviewMobileHeroLocally(src)) return "";
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return "";
   const blob = blobUrlFor(src);

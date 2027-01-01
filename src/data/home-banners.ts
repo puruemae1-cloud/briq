@@ -119,7 +119,7 @@ export function pickBanner(images: string[]): string {
 /**
  * Fixed homepage hero ("London to Your Door").
  * Desktop/tablet: Burberry cashmere trench pair (asset 3273A296), 3:2 crop.
- * Mobile /banners/m/: current production portrait (hero-london-door), unchanged.
+ * Mobile /banners/m/: Burberry grey wool trench portrait (asset E7726732), full-face 4:5 crop.
  */
 export const heroImage = "/banners/hero-burberry-trench.jpg";
 
