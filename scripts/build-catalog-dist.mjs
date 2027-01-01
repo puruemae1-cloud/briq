@@ -203,6 +203,42 @@ function applyKoTerms(text) {
   return text;
 }
 
+const DUTY_INCLUDED = "관부가세가 포함된 제품입니다.";
+const DUTY_EXCLUDED = "관부가세가 미포함된 제품입니다.";
+
+function isBlogProduct(product) {
+  return /blog\.naver\.com/i.test(product?.sourceUrl ?? "");
+}
+
+function withoutDutyLine(description) {
+  return String(description || "")
+    .split("\n")
+    .filter((line) => {
+      const text = line.trim();
+      return text !== DUTY_INCLUDED && text !== DUTY_EXCLUDED;
+    })
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+/** Non-blog catalogues always ship 포함. Blog products keep the blog post line. */
+function applyDutyIncluded(rel, products) {
+  let stamped = 0;
+  for (const product of products) {
+    if (isBlogProduct(product)) continue;
+    const current = typeof product.descriptionKo === "string" ? product.descriptionKo : "";
+    if (current.includes(DUTY_INCLUDED) && !current.includes(DUTY_EXCLUDED)) continue;
+    const body = withoutDutyLine(current);
+    product.descriptionKo = body ? `${body}\n${DUTY_INCLUDED}` : DUTY_INCLUDED;
+    stamped += 1;
+  }
+  if (stamped) {
+    console.warn(`[catalog-dist] ${rel}: stamped 관부가세 포함 on ${stamped} non-blog product(s)`);
+  }
+  return products;
+}
+
 // Keep in sync with scripts/catalog_category_guard.py.
 const NON_BAG_RE =
   /\b(caps?|baseball|hats?|beanies?|berets?|scarf|scarves|gloves?|mittens?|snoods?|headbands?|bandanas?|balaclavas?|stoles?)\b|모자|비니|버킷\s?햇|베레모|스카프|머플러|장갑/i;
@@ -359,6 +395,7 @@ for (const rel of [...rels].sort()) {
   assertMonclerOfficialNav(rel, data);
   normalizeMonclerSunglasses(rel, data);
   assertMonclerStoryCaptions(rel, data);
+  data = applyDutyIncluded(rel, data);
   if (onTag) data = guardImages(rel, data, onTag);
   const gz = zlib.gzipSync(JSON.stringify(data), { level: 6 });
   const dest = path.join(OUT, `${rel}.gz`);

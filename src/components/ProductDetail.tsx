@@ -28,6 +28,13 @@ import { needsChanelMobilePackshotZoom, needsChanelPcPackshotZoom } from "@/lib/
 import { mediaUrl, resolveProductImage } from "@/lib/product-image";
 import { compareAxSizes } from "@/lib/ax-size-order";
 import { productShoppingFace } from "@/lib/search-snippet";
+import {
+  DUTY_EXCLUDED,
+  DUTY_INCLUDED,
+  isBlogProduct,
+  productDutyKind,
+  withoutDutyLine,
+} from "@/lib/product-duty";
 
 type ColorGroup = {
   key: string;
@@ -136,32 +143,10 @@ function SizePicker({
  * Product detail with optional bracelet resize + multi-image gallery.
  * Add-to-cart / buy-now use Server Actions.
  */
-const DUTY_INCLUDED = "관부가세가 포함된 제품입니다.";
-const DUTY_EXCLUDED = "관부가세가 미포함된 제품입니다.";
-
 /** Capacity options whose duty differs per size, listed small → large. */
 const CAPACITY_DUTY: Record<string, Record<string, "in" | "out">> = {
   "bo-acqua-di-parma-13978566212": { "50ml": "in", "100ml": "out", "180ml": "out" },
 };
-
-function productDutyKind(description?: string): "in" | "out" | null {
-  if (!description) return null;
-  if (description.includes(DUTY_EXCLUDED)) return "out";
-  if (description.includes(DUTY_INCLUDED)) return "in";
-  return null;
-}
-
-function withoutDutyLine(description: string): string {
-  return description
-    .split("\n")
-    .filter((line) => {
-      const text = line.trim();
-      return text !== DUTY_INCLUDED && text !== DUTY_EXCLUDED;
-    })
-    .join("\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim();
-}
 
 export function ProductDetail({
   product,
@@ -465,7 +450,7 @@ export function ProductDetail({
   const officialEnglishName = productOfficialEnglishName(product);
   const sizeChartImages = (product.sizeChartImages ?? []).filter(Boolean);
   const sizeChartSet = new Set(sizeChartImages);
-  const blogDetail = /blog\.naver\.com/i.test(product.sourceUrl ?? "");
+  const blogDetail = isBlogProduct(product);
   const blogPhotos = blogDetail
     ? (product.images ?? []).filter((src) => src && !sizeChartSet.has(src))
     : [];
@@ -554,9 +539,10 @@ export function ProductDetail({
       </div>
     ) : null;
 
-  const dutyKind =
-    CAPACITY_DUTY[product.id]?.[selected?.size ?? ""] ??
-    productDutyKind(product.descriptionKo);
+  const dutyKind = blogDetail
+    ? (CAPACITY_DUTY[product.id]?.[selected?.size ?? ""] ??
+      productDutyKind(product.descriptionKo))
+    : "in";
   const dutyNote =
     dutyKind === "in" || dutyKind === "out" ? (
       <p className={`product-duty-note product-duty-note--${dutyKind}`}>

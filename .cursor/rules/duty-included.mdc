@@ -1,0 +1,7 @@
+# Duty included on non-blog products
+
+Every product except Naver-blog products (`sourceUrl` contains `blog.naver.com`) shows `관부가세가 포함된 제품입니다.` next to the options.
+
+- Stamp 포함 at catalogue load (`applyDutyIncluded`) and in `scripts/build-catalog-dist.mjs`. Do not rewrite the large source catalogues just to add this line.
+- Future non-blog imports and syncs must keep 포함. Run `python3 scripts/check-duty-notes.py --fail`.
+- Blog / Bicester products keep 포함 or 미포함 from the blog post. Do not stamp them with the non-blog default.

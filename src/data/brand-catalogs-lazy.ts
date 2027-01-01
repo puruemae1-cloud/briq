@@ -1,6 +1,7 @@
 import type { Product } from "@/data/product-types";
 import { expandSubcategoryFilter } from "@/data/categories";
 import { dropMissingImages, readCatalogJson } from "@/data/catalog-json";
+import { applyDutyIncluded } from "@/lib/product-duty";
 import { discountProductPrices } from "@/data/product-utils";
 import { isYsShopSub } from "@/data/ys/ys-catalog-lazy";
 
@@ -150,12 +151,12 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
   cw: () => {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const mod = require("./cw/cw-products") as typeof import("./cw/cw-products");
-    return dropMissingImages(mod.cwProducts);
+    return applyDutyIncluded(dropMissingImages(mod.cwProducts));
   },
   gg: () => {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const mod = require("./gg/gg-catalog") as typeof import("./gg/gg-catalog");
-    return dropMissingImages(mod.ggCatalogProducts);
+    return applyDutyIncluded(dropMissingImages(mod.ggCatalogProducts));
   },
   bb: () => {
     return readCatalogJson("bb/bb-catalog.json");
@@ -170,12 +171,14 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     const gear =
       require("./ax/ax-gear-catalog") as typeof import("./ax/ax-gear-catalog");
     /* eslint-enable @typescript-eslint/no-require-imports */
-    return dropMissingImages([
-      ...shoes.axCatalogProducts,
-      ...apparel.axApparelCatalogProducts,
-      ...outlet.axOutletCatalogProducts,
-      ...gear.axGearCatalogProducts,
-    ]);
+    return applyDutyIncluded(
+      dropMissingImages([
+        ...shoes.axCatalogProducts,
+        ...apparel.axApparelCatalogProducts,
+        ...outlet.axOutletCatalogProducts,
+        ...gear.axGearCatalogProducts,
+      ]),
+    );
   },
   lu: () => {
     /* eslint-disable @typescript-eslint/no-require-imports */
@@ -184,10 +187,12 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
     const lifestyle =
       require("./lu/lu-lifestyle-catalog") as typeof import("./lu/lu-lifestyle-catalog");
     /* eslint-enable @typescript-eslint/no-require-imports */
-    return dropMissingImages([
-      ...umbrellas.luCatalogProducts,
-      ...lifestyle.luLifestyleCatalogProducts,
-    ]);
+    return applyDutyIncluded(
+      dropMissingImages([
+        ...umbrellas.luCatalogProducts,
+        ...lifestyle.luLifestyleCatalogProducts,
+      ]),
+    );
   },
   ps: () => {
     return readCatalogJson("ps/ps-catalog.json");
@@ -243,7 +248,7 @@ const LOADERS: Record<BrandCatalogKey, Loader> = {
   nq: () => {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const mod = require("./nq/nq-products") as typeof import("./nq/nq-products");
-    return dropMissingImages(mod.nqProducts);
+    return applyDutyIncluded(dropMissingImages(mod.nqProducts));
   },
   om: () => {
     return readCatalogJson("om/om-catalog.json");

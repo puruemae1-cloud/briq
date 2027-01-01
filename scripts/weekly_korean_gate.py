@@ -85,7 +85,25 @@ def check_new_korean(brand: str, since_iso: str) -> None:
     """Fail only if new English SKUs cannot be held back from the catalogue."""
     print(f"Checking Korean copy for new {brand} products since {since_iso}…", flush=True)
     if _run_check(brand, since_iso) == 0:
+        _run_duty_check(brand)
         return
     if hold_back_untranslated(brand, since_iso) and _run_check(brand, since_iso) == 0:
+        _run_duty_check(brand)
         return
     raise SystemExit(f"{brand}: new products still have English copy")
+
+
+def _run_duty_check(brand: str) -> None:
+    """Non-blog catalogues must not ship 관부가세 미포함."""
+    code = subprocess.call(
+        [
+            sys.executable,
+            str(ROOT / "scripts" / "check-duty-notes.py"),
+            "--brand",
+            brand,
+            "--fail",
+        ],
+        cwd=str(ROOT),
+    )
+    if code != 0:
+        raise SystemExit(f"{brand}: duty-note check failed")
