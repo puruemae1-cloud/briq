@@ -14,7 +14,7 @@ from pathlib import Path
 import edge_tts
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
-from yt_copy import build_description, build_pinned_comment
+from yt_copy import build_description, build_pinned_comment, product_page_url
 
 ROOT = Path("/Users/jeonghyunlee/Documents/briq/youtube-drafts/06-multi-brand-shorts-10")
 PUBLIC = Path("/Users/jeonghyunlee/Documents/briq/public/products")
@@ -1427,7 +1427,7 @@ def pick_topics(
             "gbp": gbp,
             "title": title,
             "search": search_name,
-            "productUrl": f"https://www.briq.kr/product/{chosen['id']}",
+            "productUrl": product_page_url(chosen["id"]),
             # VO: tensed 빽 + price 때(떼); on-screen cards keep normal Hangul.
             "lines": [prepare_vo_line(x, name_ko) for x in lines],
             "cards": [
@@ -1789,8 +1789,8 @@ def prepare_vo_line(text: str, name_ko: str = "") -> str:
 def closing_cta(search_name: str, platform: str = "shorts") -> str:
     """Last VO line — both platforms use briq.kr search.
 
-    Shorts comment/description URLs are non-clickable on mobile, so pinned-link
-    CTA does not convert. Same search CTA as Instagram.
+    Spoken/on-screen CTA stays briq.kr search. YouTube descriptions still carry
+    the matching /product/<id> shopping link from yt_copy.py.
     """
     return f"브릭 점 케이알에서 {search_name}{_object_particle(search_name)} 검색해 보세요."
 
@@ -3753,7 +3753,7 @@ async def main() -> None:
         "--platform",
         choices=("shorts", "instagram"),
         default="shorts",
-        help="shorts|instagram — both use briq.kr search CTA (Shorts links are non-clickable)",
+        help="shorts|instagram — both use briq.kr search CTA; YouTube descriptions still get /product/<id> shopping links",
     )
     args = p.parse_args()
 

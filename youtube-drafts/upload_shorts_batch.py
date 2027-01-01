@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Upload a Briq Shorts batch folder: rich description, tags, channel comment.
 
+Every description includes the featured product shopping link
+``{상품명} 구매하기 https://www.briq.kr/product/<product-id>``.
 Pinning is not exposed by YouTube Data API — comment is posted as the channel
 so you can pin it in Studio in one tap. Usage:
 
@@ -17,7 +19,12 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
 from yt_auth import get_credentials
-from yt_copy import build_description, build_pinned_comment
+from yt_copy import (
+    build_description,
+    build_pinned_comment,
+    product_page_url,
+    require_shop_links,
+)
 from yt_upload import upload
 
 ROOT = Path(__file__).resolve().parent
@@ -46,7 +53,12 @@ def load_meta(folder: Path) -> dict:
     if not meta.get("kind"):
         meta["kind"] = "상품"
     if not meta.get("productUrl") and meta.get("id"):
-        meta["productUrl"] = f"https://www.briq.kr/product/{meta['id']}"
+        meta["productUrl"] = product_page_url(meta["id"])
+    if not meta.get("id") and not meta.get("productUrl"):
+        raise SystemExit(
+            f"{folder}: missing catalogue product id — cannot build "
+            "https://www.briq.kr/product/<product-id> shopping link"
+        )
     return meta
 
 
@@ -80,7 +92,7 @@ def upload_folder(folder: Path, privacy: str, publish_at: str | None = None) -> 
             raise SystemExit(f"No mp4 in {folder}")
         video = mp4s[0]
 
-    desc = build_description(meta)
+    desc = require_shop_links(build_description(meta), meta)
     pinned = build_pinned_comment(meta)
     (folder / "description.txt").write_text(desc)
     (folder / "pinned-comment.txt").write_text(pinned)

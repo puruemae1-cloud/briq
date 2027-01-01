@@ -7,7 +7,9 @@ Example:
     --title "Tom Ford 선글라스 | Briq" \\
     --description "영국 현지 명품 직송 briq.kr" \\
     --privacy private \\
-    --shorts
+    --shorts \\
+    --product-id bb-example-sku \\
+    --product-name "예시 상품명"
 """
 from __future__ import annotations
 
@@ -87,6 +89,19 @@ def main() -> None:
     )
     p.add_argument("--tags", default="", help="Comma-separated tags")
     p.add_argument("--shorts", action="store_true", help="Append #Shorts to description")
+    p.add_argument(
+        "--product-id",
+        action="append",
+        default=[],
+        help="Catalogue product id. Repeat for every featured SKU. "
+        "Adds '상품명 구매하기 https://www.briq.kr/product/<id>' when missing.",
+    )
+    p.add_argument(
+        "--product-name",
+        action="append",
+        default=[],
+        help="Shopper-facing name for the matching --product-id (same order).",
+    )
     args = p.parse_args()
 
     path = Path(args.file).expanduser()
@@ -94,10 +109,30 @@ def main() -> None:
         path = (ROOT / path).resolve()
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()] or None
+    description = args.description
+    if args.product_id:
+        from yt_copy import require_shop_links
+
+        names = list(args.product_name)
+        meta = {
+            "products": [
+                {
+                    "id": pid,
+                    "nameKo": names[i] if i < len(names) else "",
+                }
+                for i, pid in enumerate(args.product_id)
+            ]
+        }
+        description = require_shop_links(description, meta)
+    elif args.shorts:
+        raise SystemExit(
+            "Shorts uploads need --product-id so the description includes "
+            "https://www.briq.kr/product/<product-id>"
+        )
     upload(
         file=path,
         title=args.title,
-        description=args.description,
+        description=description,
         privacy=args.privacy,
         tags=tags,
         shorts=args.shorts,
