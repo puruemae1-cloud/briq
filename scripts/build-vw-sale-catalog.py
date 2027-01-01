@@ -27,6 +27,7 @@ from curl_cffi import requests
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from duty_note import apply_duty_included  # noqa: E402
 from ko_qa import has_hangul, is_good_korean  # noqa: E402
 from vw_common import clean_html_text, normalize_image_url, slugify  # noqa: E402
 
@@ -431,8 +432,9 @@ def main() -> None:
         name_ko, desc_ko, feats = korean_copy(existing, product, item["koreanName"], cache)
         if not existing:
             CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n")
-        if "관부가세가 포함된 제품입니다." not in desc_ko:
-            desc_ko = desc_ko.rstrip() + "\n관부가세가 포함된 제품입니다."
+        stamped = {"descriptionKo": desc_ko}
+        apply_duty_included(stamped)
+        desc_ko = stamped["descriptionKo"]
         display, stored = stored_price(int(item["sellingKrw"]))
         compare = int(item["listKrw"])
         category, subcategory, collections = placement(

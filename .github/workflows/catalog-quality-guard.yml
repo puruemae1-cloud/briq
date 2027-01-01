@@ -5,14 +5,20 @@ on:
     branches: [main]
     paths:
       - "src/data/**/*.json"
+      - "src/data/**/*catalog.ts"
       - "scripts/catalog_quality_guard.py"
       - "scripts/catalog-quality-rules.json"
+      - "scripts/check-duty-notes.py"
+      - "scripts/duty_note.py"
       - ".github/workflows/catalog-quality-guard.yml"
   pull_request:
     paths:
       - "src/data/**/*.json"
+      - "src/data/**/*catalog.ts"
       - "scripts/catalog_quality_guard.py"
       - "scripts/catalog-quality-rules.json"
+      - "scripts/check-duty-notes.py"
+      - "scripts/duty_note.py"
       - ".github/workflows/catalog-quality-guard.yml"
   workflow_dispatch:
 
@@ -31,3 +37,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Reject page control text in names and placeholder photos
         run: python3 scripts/catalog_quality_guard.py
+      - name: Reject 관부가세 미포함 on non-blog products
+        run: python3 scripts/check-duty-notes.py --fail

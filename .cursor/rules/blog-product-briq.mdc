@@ -13,3 +13,4 @@ When a europenewlove blog product is added or updated on Briq:
 - The browser title starts with the product name, then ` | Briq`. The price stays in the description and on the page.
 - Rebuild photos with `python3 scripts/fill_bicester_blog_media.py` or `python3 scripts/refresh_bicester_blog_photos.py`, then `python3 scripts/verify_bicester_blog_photos.py`. Publish with `python3 scripts/push-product-images-tag.py --dirs bo-pdp` and update `src/data/product-images-manifest.json`.
 - If the blog photo count and the catalog gallery count differ, fix the catalog before publishing. Do not leave an old numbered photo on the page.
+- Duty copy follows the blog post: keep `관부가세가 포함된 제품입니다.` or `관부가세가 미포함된 제품입니다.` exactly as the post says. Do not overwrite blog products with the non-blog default of 포함.

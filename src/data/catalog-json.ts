@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 import type { Product } from "@/data/product-types";
+import { applyDutyIncluded } from "@/lib/product-duty";
 
 /**
  * Read a catalogue JSON (path relative to src/data) from disk at runtime.
@@ -15,7 +16,9 @@ import type { Product } from "@/data/product-types";
  */
 export function readCatalogJson(rel: string): Product[] {
   const file = path.join(process.cwd(), "catalog-dist", `${rel}.gz`);
-  return JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString("utf8")) as Product[];
+  return applyDutyIncluded(
+    JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString("utf8")) as Product[],
+  );
 }
 
 let missingImages: Set<string> | null | undefined;
