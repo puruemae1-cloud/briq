@@ -674,8 +674,8 @@ def main() -> int:
     banner_roots = [(n, s) for n, s in src_roots if n == "banners"]
     if blob_enabled() and product_roots:
         print(
-            "BLOB_READ_WRITE_TOKEN set — publishing new/changed PDP photos to "
-            "Vercel Blob (product-images tag left unchanged).",
+            "PRODUCT_BLOB_READ_WRITE_TOKEN set — publishing new/changed PDP photos to "
+            "the public product Blob store (product-images tag left unchanged).",
             flush=True,
         )
         try:
@@ -702,8 +702,8 @@ def main() -> int:
                 return 0
     elif product_roots:
         print(
-            "WARN: BLOB_READ_WRITE_TOKEN is not set — publishing PDP photos to "
-            "the product-images git tag. Add the secret to GitHub Actions to "
+            "WARN: PRODUCT_BLOB_READ_WRITE_TOKEN is not set — publishing PDP photos to "
+            "the product-images git tag. Add the public-store secret to GitHub Actions to "
             "stop repository growth.",
             flush=True,
         )

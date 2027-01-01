@@ -78,15 +78,16 @@ def main() -> int:
     blob_paths: set[str] = set()
     try:
         sys.path.insert(0, str(ROOT / "scripts"))
-        from product_blob_store import published_web_paths
+        from product_blob_store import blob_has, load_origin
 
-        blob_paths = {
-            p[len("/products/") :]
-            for p in published_web_paths()
-            if p.startswith("/products/")
-        }
+        if load_origin():
+            for p in refs:
+                if p in on_tag:
+                    continue
+                if blob_has("/products/" + p):
+                    blob_paths.add(p)
     except Exception as e:
-        print(f"WARN: blob manifest unreadable ({e})", file=sys.stderr)
+        print(f"WARN: product blob origin unreadable ({e})", file=sys.stderr)
     missing = sorted(p for p in refs if p not in on_tag and p not in blob_paths)
 
     by_dir: dict[str, list[str]] = defaultdict(list)

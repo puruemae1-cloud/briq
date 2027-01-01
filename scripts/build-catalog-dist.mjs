@@ -74,11 +74,16 @@ function tagImagePaths() {
       return null;
     }
     const onTag = new Set(listed.stdout.split("\n").filter(Boolean).map((p) => p.slice("public".length)));
+    // A configured public origin means new photos may live on Blob rather than
+    // the tag. Do not hide those products; the browser falls back to GitHub.
     try {
-      const blob = JSON.parse(fs.readFileSync(path.join(DATA, "product-blob-manifest.json"), "utf8"));
-      for (const web of Object.keys(blob.urls || {})) onTag.add(web);
+      const blob = JSON.parse(fs.readFileSync(path.join(DATA, "product-blob-origin.json"), "utf8"));
+      if (String(blob.origin || "").startsWith("https://") || process.env.NEXT_PUBLIC_PRODUCT_BLOB_ORIGIN) {
+        console.log("[catalog-dist] product blob origin configured — tag miss will not hide photos");
+        return null;
+      }
     } catch {
-      // Empty / missing blob manifest — tag-only CDN is the current live path.
+      // Empty origin — tag-only CDN is the current live path.
     }
     return onTag;
   } finally {

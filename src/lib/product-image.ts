@@ -21,13 +21,38 @@
  */
 
 import type {  Product, ProductVariant  } from "@/data/product-types";
-import blobManifest from "@/data/product-blob-manifest.json";
+import blobOriginFile from "@/data/product-blob-origin.json";
 import { bannerMediaVersion } from "@/lib/banner-media-version";
 import { productMediaVersion } from "@/lib/product-media-version";
 
+/** Public product-photo origin. Empty keeps today's GitHub tag URLs. */
+export function productBlobOrigin(): string {
+  const env = (process.env.NEXT_PUBLIC_PRODUCT_BLOB_ORIGIN || "").replace(/\/$/, "");
+  if (env) return env;
+  return String((blobOriginFile as { origin?: string }).origin || "").replace(/\/$/, "");
+}
+
 function blobUrlFor(src: string): string {
-  const urls = (blobManifest as { urls?: Record<string, string> }).urls || {};
-  return urls[src] || "";
+  const origin = productBlobOrigin();
+  if (!origin || !src.startsWith("/products/")) return "";
+  return `${origin}${encodeMediaPath(src)}`;
+}
+
+function githubUrlFromBlobUrl(url: string): string {
+  const blobOrigin = productBlobOrigin();
+  if (!blobOrigin || !url.startsWith(`${blobOrigin}/`)) return "";
+  const encodedPath = url.slice(blobOrigin.length).split("?")[0];
+  if (!encodedPath.startsWith("/products/")) return "";
+  const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
+  if (!origin) return "";
+  let out = `${origin}${encodedPath}`;
+  const v = productMediaVersion();
+  if (v) out += `?v=${encodeURIComponent(v)}`;
+  return out;
+}
+
+function blobOriginVersion(): string {
+  return String((blobOriginFile as { updatedAt?: string | null }).updatedAt || "");
 }
 
 /**
@@ -105,7 +130,10 @@ export function mediaUrl(src: string | undefined | null): string {
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return src;
   const blob = blobUrlFor(src);
-  if (blob) return blob;
+  if (blob) {
+    const v = blobOriginVersion();
+    return v ? `${blob}?v=${encodeURIComponent(v)}` : blob;
+  }
   if (src.startsWith("/products/") || src.startsWith("/banners/")) {
     let url = `${origin}${encodeMediaPath(src)}`;
     if (src.startsWith("/banners/")) {
@@ -124,13 +152,13 @@ export function mediaUrl(src: string | undefined | null): string {
 export function mediaUrlFallback(src: string | undefined | null): string {
   if (!src) return "";
   if (/^https?:\/\//i.test(src) || src.startsWith("data:") || src.startsWith("blob:")) {
+    const github = githubUrlFromBlobUrl(src);
+    if (github) return github;
     return swapCdnHost(src);
   }
   if (!src.startsWith("/products/") && !src.startsWith("/banners/")) return "";
   const origin = preferredMediaOrigin(process.env.NEXT_PUBLIC_MEDIA_ORIGIN || "");
   if (!origin) return "";
-  const blob = blobUrlFor(src);
-  if (blob) return blob;
   const alt = origin.includes("jsdelivr")
     ? mediaOriginPrimary()
     : mediaOriginFallback();
