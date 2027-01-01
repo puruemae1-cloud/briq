@@ -188,6 +188,10 @@ def build_product(raw: dict, family: str, cache: dict[str, str]) -> dict | None:
         return None
     price = gbp_to_krw(gbp)
     name = str(raw.get("name") or pid)
+    if name.strip() == pid or name.strip() == str(raw.get("sku") or ""):
+        # Product-Variation sometimes returns an empty title; keep the code out
+        # of the shop heading when a later PDP fetch stored productName.
+        name = str(raw.get("productName") or raw.get("title") or name)
     name_ko = translate(name, cache)
     bullets_en = list(raw.get("shortDescription") or [])
     care_en = list(raw.get("longDescription") or [])
@@ -333,6 +337,10 @@ def main() -> int:
                         )
                         existing["alCollections"] = cols
                         existing["subcategory"] = cols[-1] if cols else existing.get("subcategory")
+                        # Accessories are scraped first; bags/shoes must win on merge.
+                        rank = {"luxury": 0, "accessories": 1, "shoes": 2, "bags": 3}
+                        if rank.get(p.get("category"), 0) > rank.get(existing.get("category"), 0):
+                            existing["category"] = p["category"]
                         for v in existing.get("variants") or []:
                             v["alCollections"] = cols
                         # Prefer chart / richer story if missing

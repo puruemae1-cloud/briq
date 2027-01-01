@@ -651,8 +651,8 @@ def build_product(r: dict, cache: dict[str, str]) -> dict | None:
 
     return {
         "id": pid,
-        "name": title_en,
-        "nameKo": title_ko,
+        "name": html.unescape(title_en or ""),
+        "nameKo": html.unescape(title_ko or ""),
         "brand": meta["brand"],
         "price": price,
         "gbpPrice": gbp,

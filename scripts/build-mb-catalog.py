@@ -426,13 +426,15 @@ def group_rows(rows: list[dict]) -> dict[str, list[dict]]:
     return groups
 
 
-def build_product(style: str, colourways: list[dict], cache: dict[str, str], idx: int) -> dict:
+def build_product(style: str, colourways: list[dict], cache: dict[str, str], idx: int) -> dict | None:
     # Category must be inferred before SKU dedupe — what's-new/gifts rows can
     # outscore bag-leaf rows on images and would otherwise wipe `bags`.
     cats = {(row.get("category") or "bags") for row in colourways}
     colourways = dedupe_colourways(colourways)
     lead = colourways[0]
     title_en = (lead.get("title") or style).strip()
+    if re.search(r"we['’]?re sorry|unable to complete|요청을 완료할 수 없", title_en, re.I):
+        return None
     # Prefer shorter style name without colour
     for row in colourways:
         t = (row.get("title") or "").strip()
@@ -607,7 +609,9 @@ def main() -> None:
         print(f"styles={len(groups)}", flush=True)
         products = []
         for idx, (style, colourways) in enumerate(sorted(groups.items(), key=lambda x: x[0])):
-            products.append(build_product(style, colourways, cache, idx))
+            built = build_product(style, colourways, cache, idx)
+            if built:
+                products.append(built)
             # Persist cache often; write catalog only at the end so a kill never
             # publishes a truncated product list.
             if (idx + 1) % 3 == 0 or (idx + 1) == len(groups):

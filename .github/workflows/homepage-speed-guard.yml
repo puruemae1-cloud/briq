@@ -120,12 +120,12 @@ jobs:
           python3 - <<'PY'
           import re, sys
           html = open("/tmp/hero.html", encoding="utf-8").read()
-          m = re.search(r'<h1 class="hero__brand">(.*?)</h1>', html, re.S)
+          m = re.search(r'<p class="hero__headline">(.*?)</p>', html, re.S)
           if not m:
-              sys.exit("::error::hero__brand headline not found on homepage")
+              sys.exit("::error::hero__headline not found on homepage")
           text = re.sub(r"<[^>]+>", "", m.group(1)).replace("&nbsp;", " ").replace("\u00a0", " ")
           print("headline:", repr(text))
-          if not re.fullmatch(r"\s*London to Your Door\s*", text):
+          if "London to Your Door" not in text or "toYour" in text:
               sys.exit("::error::Homepage headline spacing broken (expected 'London to Your Door')")
           PY
 

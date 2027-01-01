@@ -370,7 +370,7 @@ def scrape_leaf_rows(
             try:
                 data = fetch_product(pid)
                 prod = data.get("product") or {}
-                row["name"] = prod.get("productName") or pid
+                row["name"] = (prod.get("productName") or prod.get("name") or "").strip() or pid
                 row["brand"] = prod.get("brand") or "AllSaints"
                 row["link"] = prod.get("selectedProductUrl") or prod.get("link") or ""
                 row["gbpPrice"] = gbp_from_price(prod.get("price"))

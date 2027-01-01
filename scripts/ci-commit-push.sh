@@ -23,6 +23,7 @@ for path in "$@"; do
     catalog="src/data/${BASH_REMATCH[1]}/${BASH_REMATCH[1]}-catalog.json"
     if [[ -f "$catalog" ]]; then
       python3 scripts/catalog_quality_guard.py --fix "$catalog"
+      python3 scripts/catalog_qa_guard.py --fix
     fi
   fi
 done

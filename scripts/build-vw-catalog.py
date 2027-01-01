@@ -430,12 +430,14 @@ def build_story(description_ko: str, images: list[str], features_ko: list[str]) 
     return sections
 
 
-def build_product(row: dict, cache: dict[str, str], idx: int) -> dict:
+def build_product(row: dict, cache: dict[str, str], idx: int) -> dict | None:
     sku = str(row.get("sku") or row.get("id") or "").strip()
     pid = f"vw-{slugify(sku.replace('.', '-'))}"
     title_en = (row.get("title") or sku).strip()
     title_ko = tr(title_en, cache, allow_remote=True) or clean_title_ko(title_en) or title_en
     gbp = float(row.get("gbpPrice") or 0)
+    if gbp <= 0:
+        return None
     price = gbp_to_krw(gbp)
     images = row.get("images") or []
     image = images[0] if images else "/products/vw-pdp/placeholder.jpg"
@@ -536,6 +538,8 @@ def main() -> None:
         if not row.get("id"):
             continue
         p = build_product(row, cache, idx)
+        if not p:
+            continue
         by_id[p["id"]] = _merge_vw_product(by_id.get(p["id"]), p)
         if (idx + 1) % 10 == 0:
             save_json(CACHE, cache)
