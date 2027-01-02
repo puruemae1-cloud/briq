@@ -1,16 +1,44 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import { BannerImage } from "@/components/BannerImage";
 import { CollectionBestsellerTier } from "@/components/CollectionReveal";
 import { CollectionTierBlock } from "@/components/CollectionTierBlock";
 import { ShopFastLink } from "@/components/ShopFastLink";
 import { bannerFocalForSrc } from "@/lib/banner-focal";
-import { getHomepageData } from "@/lib/homepage-feed";
+import type { Product } from "@/data/product-types";
 
 /** Locked Gucci Primavera hero — not rotated weekly. */
 const COLLECTION_100_BANNER = "/banners/collection-100-gucci.jpg";
 
-export async function Collection100() {
-  // Server-side: 신상품 / 하이엔드 always reflect newest registeredAt in HTML.
-  const { signature, newItems } = await getHomepageData();
+type HomeCollectionPayload = {
+  signature?: Product[];
+  newItems?: Product[];
+};
+
+export function Collection100() {
+  const [signature, setSignature] = useState<Product[]>([]);
+  const [newItems, setNewItems] = useState<Product[]>([]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/home-data", { cache: "force-cache" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: HomeCollectionPayload | null) => {
+        if (cancelled || !data) return;
+        setSignature(Array.isArray(data.signature) ? data.signature : []);
+        setNewItems(Array.isArray(data.newItems) ? data.newItems : []);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setSignature([]);
+          setNewItems([]);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   return (
     <section className="collection-100" id="collection-100" aria-label="Briq 100 컬렉션">

@@ -86,6 +86,15 @@ def category_problems(product: dict) -> list[str]:
             problems.append(f"{pid}: Dior sneaker filed as {cat}/{sub}")
     if cat == "bags" and any(m in sub for m in SHOE_LEAF_MARKERS):
         problems.append(f"{pid}: shoe leaf {sub} filed as bags")
+    ba_cols = [str(c) for c in (product.get("baCollections") or [])]
+    name = str(product.get("name") or "").lower()
+    if pid.startswith("ba-") and "sunglass" in name and cat != "accessories":
+        problems.append(f"{pid}: Barbour sunglasses filed as {cat}/{sub}")
+    if pid.startswith("ba-") and "sunglass" in name and "ba-acc-women-sunglasses" not in ba_cols and "ba-women" in ba_cols:
+        problems.append(f"{pid}: Barbour women's sunglasses missing ba-acc-women-sunglasses")
+    bag_name = any(token in name for token in (" bag", "backpack", "holdall", "tote", "luggage"))
+    if pid.startswith("ba-") and bag_name and cat != "bags":
+        problems.append(f"{pid}: Barbour bag filed as {cat}/{sub}")
     return problems
 
 

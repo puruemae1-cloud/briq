@@ -611,6 +611,11 @@ export function getProductsByCategory(
         c === "mb-gifts-him" ||
         c === "mb-gifts-her",
     ) ?? false;
+  // Barbour accessories nav lists bags under 액세서리, but those SKUs stay
+  // filed as bags so Bags → Barbour keeps working.
+  const isBaAccBags =
+    expanded?.some((c) => c === "ba-acc-men-bags" || c === "ba-acc-women-bags") ??
+    false;
   // Moncler women's Grenoble and accessories PLPs include shoes and clothing
   // that stay filed under their own category.
   const isMcWomenMixed =
@@ -629,7 +634,8 @@ export function getProductsByCategory(
     !isBvGifts &&
     !isDiDiorIcons &&
     !isMbMixedHub &&
-    !isMcWomenMixed
+    !isMcWomenMixed &&
+    !isBaAccBags
   ) {
     list = list.filter((p) => p.category === category);
   }

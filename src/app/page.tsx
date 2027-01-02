@@ -8,6 +8,7 @@ import {
 } from "@/components/Collection100";
 import { BicesterHomeBanner } from "@/components/BicesterHomeBanner";
 import { FlannelsHomeBanner } from "@/components/FlannelsHomeBanner";
+import { HomeDeferredRail } from "@/components/HomeDeferredRail";
 import { LookBannerBlock } from "@/components/LookBanner";
 import { ProductCard } from "@/components/ProductCard";
 import { heroImage, homeLookBanners, resolveHomeRailLinks } from "@/data/home-banners";
@@ -55,8 +56,6 @@ export default async function HomePage() {
   // Watches rail stays Christopher Ward New Releases, rotated daily at 04:00 KST.
   const {
     rails: railProducts,
-    bicester: bicesterProducts = [],
-    flannels: flannelsProducts = [],
     deployKey,
     rotationDay,
   } = await getHomepageData();
@@ -192,45 +191,17 @@ export default async function HomePage() {
               {banner.id === "luxury" ? (
                 <>
                   <BicesterHomeBanner />
-                  {bicesterProducts.length > 0 ? (
-                    <section className="section lookbook__rail lookbook__rail--bleed">
-                      <div className="lookbook__rail-inner">
-                        <div className="section__head">
-                          <div>
-                            <h2>영국 비스터빌리지아울렛</h2>
-                          </div>
-                          <Link href="/shop?category=luxury&sub=bicester">
-                            전체 보기
-                          </Link>
-                        </div>
-                        <div className="product-grid product-grid--lookbook">
-                          {bicesterProducts.map((p) => (
-                            <ProductCard key={p.id} product={p} />
-                          ))}
-                        </div>
-                      </div>
-                    </section>
-                  ) : null}
+                  <HomeDeferredRail
+                    section="bicester"
+                    title="영국 비스터빌리지아울렛"
+                    href="/shop?category=luxury&sub=bicester"
+                  />
                   <FlannelsHomeBanner />
-                  {flannelsProducts.length > 0 ? (
-                    <section className="section lookbook__rail lookbook__rail--bleed">
-                      <div className="lookbook__rail-inner">
-                        <div className="section__head">
-                          <div>
-                            <h2>FLANNELS</h2>
-                          </div>
-                          <Link href="/shop?category=luxury&sub=flannels">
-                            전체 보기
-                          </Link>
-                        </div>
-                        <div className="product-grid product-grid--lookbook">
-                          {flannelsProducts.map((p) => (
-                            <ProductCard key={p.id} product={p} />
-                          ))}
-                        </div>
-                      </div>
-                    </section>
-                  ) : null}
+                  <HomeDeferredRail
+                    section="flannels"
+                    title="FLANNELS"
+                    href="/shop?category=luxury&sub=flannels"
+                  />
                 </>
               ) : null}
 

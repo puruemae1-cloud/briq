@@ -80,17 +80,31 @@ def add_worktree(tmp: Path, *, sparse_paths: list[str] | None = None) -> bool:
 
 
 def sync_banners(tmp: Path, src: Path) -> bool:
-    """Replace public/banners on the tag with the local tree (desktop/m/t)."""
+    """Merge the local banner tree onto the tag.
+
+    A replace (`rmtree` + copy) dropped live Flannels/Bicester files whenever
+    main's `public/banners` lagged the tag. Overlay local files and keep any
+    tag-only assets that main has not restored yet.
+    """
     dest = tmp / "public" / "banners"
-    if dest.exists():
-        shutil.rmtree(dest)
+    dest.mkdir(parents=True, exist_ok=True)
+
     def _ignore(dirpath: str, names: list[str]) -> set[str]:
         # Source download cache — not needed on CDN
         if Path(dirpath).name == "banners" and "_cache" in names:
             return {"_cache"}
         return set()
 
-    shutil.copytree(src, dest, ignore=_ignore)
+    for root, dirs, files in os.walk(src):
+        ignored = _ignore(root, dirs + files)
+        dirs[:] = [name for name in dirs if name not in ignored]
+        rel = Path(root).relative_to(src)
+        target_dir = dest / rel
+        target_dir.mkdir(parents=True, exist_ok=True)
+        for name in files:
+            if name in ignored:
+                continue
+            shutil.copy2(Path(root) / name, target_dir / name)
     run(["git", "add", "-f", "public/banners"], cwd=tmp)
     status = subprocess.run(
         ["git", "status", "--porcelain", "--", "public/banners"],

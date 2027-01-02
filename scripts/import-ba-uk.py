@@ -220,6 +220,8 @@ PAGES: list[tuple[str, list[str]]] = [
     ("/gb/accessories/wax-care", ["barbour-accessories", "ba-acc-wax-care"]),
     ("/gb/accessories/care-kits", ["barbour-accessories", "ba-acc-wax-care"]),
     ("/gb/accessories/pin-badges", ["barbour-accessories", "ba-acc-pin-badges"]),
+    ("/gb/dogs", ["barbour-accessories", "ba-dogs"]),
+    ("/gb/gifts", ["barbour-accessories", "ba-gifts"]),
 ]
 
 NAME_KO = list(intl.NAME_KO) + [
@@ -671,8 +673,19 @@ def classify(url: str, hits: list[tuple[str, list[str]]], raw: dict) -> tuple[st
         any("/accessories" in p for p in pages)
         and any(k in n for k in ("bag", "backpack", "holdall", "tote", "pouch", "luggage"))
     )
-    is_acc = any("/accessories" in p or "/accessories/" in p for p in pages) or any(
-        k in n for k in ("beanie", "scarf", "glove", "sock", "belt", "wallet", "umbrella", "fragrance")
+    is_acc = any("/accessories" in p or "/accessories/" in p or "sunglass" in p for p in pages) or any(
+        k in n
+        for k in (
+            "beanie",
+            "scarf",
+            "glove",
+            "sock",
+            "belt",
+            "wallet",
+            "umbrella",
+            "fragrance",
+            "sunglass",
+        )
     )
     if gender == "kids":
         tags.append("ba-kids")
@@ -688,6 +701,21 @@ def classify(url: str, hits: list[tuple[str, list[str]]], raw: dict) -> tuple[st
             leaf = keyword_leaf(name, "kids")
             tags.append(leaf)
         return "luxury", leaf if leaf != "ba-kids" else "ba-kids", uniq(tags), gender
+    if any("/dogs" in p for p in pages):
+        tags.extend(["barbour-accessories", "ba-dogs"])
+        leaf = "ba-dogs-accessories"
+        if "coat" in n or "jacket" in n:
+            leaf = "ba-dogs-coats"
+        elif "bed" in n:
+            leaf = "ba-dogs-beds"
+        elif "collar" in n:
+            leaf = "ba-dogs-collars"
+        elif "lead" in n or "leash" in n:
+            leaf = "ba-dogs-leads"
+        elif "toy" in n:
+            leaf = "ba-dogs-toys"
+        tags.append(leaf)
+        return "accessories", leaf, uniq(tags), gender
     if is_shoe:
         leaf = next((t for t in tags if t.startswith("ba-shoes-") and t.count("-") >= 3), None) or shoe_leaf(name, gender)
         tags.extend(["barbour-shoes", "ba-shoes-men" if gender == "men" else "ba-shoes-women", leaf])
@@ -700,13 +728,32 @@ def classify(url: str, hits: list[tuple[str, list[str]]], raw: dict) -> tuple[st
         leaf = "ba-bags-men" if gender == "men" else "ba-bags-women"
         tags.extend(["barbour-bags", leaf, "ba-men" if gender == "men" else "ba-women"])
         return "bags", leaf, uniq(tags), gender
-    if is_acc and not any(t.startswith("ba-men-") or t.startswith("ba-women-") for t in tags):
+    clothing_leaf = any(
+        t.startswith("ba-men-") or t.startswith("ba-women-")
+        for t in tags
+        if t
+        not in {
+            "ba-men-new",
+            "ba-men-clothing",
+            "ba-men-jackets",
+            "ba-men-collections",
+            "ba-men-collaborations",
+            "ba-women-new",
+            "ba-women-clothing",
+            "ba-women-jackets",
+            "ba-women-collections",
+            "ba-women-collaborations",
+        }
+    )
+    if is_acc and (not clothing_leaf or "sunglass" in n or "gift" in n):
         if "umbrella" in n or any("umbrellas" in p for p in pages):
             leaf = "ba-acc-umbrellas"
         elif any(k in n for k in ("wax", "care", "dressing")) or any("wax-care" in p or "care-kits" in p for p in pages):
             leaf = "ba-acc-wax-care"
         elif "pin" in n or "badge" in n:
             leaf = "ba-acc-pin-badges"
+        elif "sunglass" in n:
+            leaf = "ba-acc-women-sunglasses" if gender != "men" else "ba-acc-men"
         else:
             leaf = intl.accessory_leaf(name, gender if gender != "kids" else "men")
         tags.extend(["barbour-accessories", leaf])
@@ -714,6 +761,9 @@ def classify(url: str, hits: list[tuple[str, list[str]]], raw: dict) -> tuple[st
             tags.extend(["ba-men", "ba-acc-men"])
         elif gender == "women":
             tags.extend(["ba-women", "ba-acc-women"])
+        if "gift" in n or any("gift" in p for p in pages):
+            tags.append("ba-gifts")
+            tags.append("ba-gifts-him" if gender == "men" else "ba-gifts-her")
         return "accessories", leaf, uniq(tags), gender
     skip_specific = {
         "ba-men-new",
