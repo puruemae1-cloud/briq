@@ -1822,8 +1822,11 @@ export type SubcategoryId =
   | "of-men"
   | "herno"
   | "hr-women"
+  | "herno-bags"
   | "hr-women-bags"
+  | "herno-shoes"
   | "hr-women-shoes"
+  | "herno-accessories"
   | "hr-women-accessories";
 
 /** Bottega Veneta men's bags leaves. */
@@ -6019,8 +6022,11 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "hb-men": ["hb-men"],
   herno: ["hr-women"],
   "hr-women": ["hr-women"],
+  "herno-bags": ["hr-women-bags"],
   "hr-women-bags": ["hr-women-bags"],
+  "herno-shoes": ["hr-women-shoes"],
   "hr-women-shoes": ["hr-women-shoes"],
+  "herno-accessories": ["hr-women-accessories"],
   "hr-women-accessories": ["hr-women-accessories"],
   "fortnum-mason": ["fortnum-mason"],
   "office-shoes": ["of-women", "of-men"],
