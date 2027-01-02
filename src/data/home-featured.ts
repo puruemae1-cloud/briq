@@ -17,6 +17,81 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-tods-13989702165",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13989688690",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-moose-knuckles-13989688691",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13989688692",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13989688693",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13989688694",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13989688695",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13989688696",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-mulberry-13989688697",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13989688698",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13989688699",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13989688700",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13989688701",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-hogan-13989688702",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13989688703",
+    featuredAt: "2027-01-01T13:50:04Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-kenzo-13979303028",
     featuredAt: "2026-12-27T08:59:39Z",
     note: "Bicester blog product",
