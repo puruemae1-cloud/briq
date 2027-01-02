@@ -45,6 +45,8 @@ def main() -> int:
         errors.append("homepage-feed.ts must key cache by the 04:00 KST rotation day")
     if "rotateHomepageSection" not in DATA:
         errors.append("homepage-data.ts must rotate Bicester and Flannels rows")
+    if '"ssense"' not in DATA:
+        errors.append("homepage-data.ts must rotate the SSENSE row")
     if "featuredCap" not in RAILS:
         errors.append("HOME_FEATURED must not freeze an entire homepage rail")
     if "04:00 KST" not in ROTATE:

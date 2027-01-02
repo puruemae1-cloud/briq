@@ -28,6 +28,11 @@ import { toCardProduct } from "@/lib/product-card-dto";
 import { getSiteUrl, seoTitle } from "@/lib/site";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo-metadata";
 import { sortNavChildrenByBrandOrder } from "@/lib/brand-nav-order";
+import { getProductsByCategory } from "@/data/products";
+import {
+  filterStockedSsenseNav,
+  ssenseStockedIds,
+} from "@/lib/ssense-nav";
 import { BrandChipContent, isBrandChipNavId } from "@/components/BrandChip";
 import { BrandChipRail } from "@/components/BrandChipRail";
 
@@ -117,6 +122,10 @@ export async function generateMetadata({
       titleBare = "플라날스 세일 명품직구";
       description =
         "플라날스(Flannels) 영국 현지 세일. 구찌·오프화이트·톰포드 코트, 니트, 패딩. 배송비·관부가세 포함 Briq.";
+    } else if (brand.key === "ssense") {
+      titleBare = "SSENSE 디자이너 명품직구";
+      description =
+        "SSENSE 디자이너 의류·슈즈·가방·액세서리. 배송비·관부가세 포함 Briq.";
     } else {
       titleBare = `${brand.nameKo} ${brand.nameEn} 명품직구`;
       description = `${brand.nameKo}(${brand.nameEn}) 영국 정품 셀렉션 — 관부가세·항공배송 포함 명품직구 Briq.`;
@@ -245,9 +254,19 @@ export default async function ShopPage({ searchParams }: Props) {
       : undefined;
   const pathIds = new Set((openPath ?? []).map((n) => n.id));
   const nestedRows: NavChild[][] = [];
+  const ssenseStocked =
+    category === "luxury" && sub && (sub === "ssense" || sub.startsWith("ss-"))
+      ? ssenseStockedIds(getProductsByCategory("luxury", "ssense"))
+      : null;
   if (openPath) {
     for (const node of openPath) {
-      if (node.children?.length) nestedRows.push(node.children);
+      if (node.children?.length) {
+        nestedRows.push(
+          ssenseStocked
+            ? filterStockedSsenseNav(node.children, ssenseStocked)
+            : node.children,
+        );
+      }
     }
   }
 

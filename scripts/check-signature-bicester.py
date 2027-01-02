@@ -20,6 +20,8 @@ DATA = ROOT / "src/lib/homepage-data.ts"
 RAILS = ROOT / "src/lib/homepage-rails.ts"
 BICESTER_CATALOG = ROOT / "src/data/bo/bo-catalog.json"
 FLANNELS_CATALOG = ROOT / "src/data/fl/fl-catalog.json"
+SSENSE_HELPER = ROOT / "src/lib/ssense-product.ts"
+SSENSE_CATALOG = ROOT / "src/data/ss/ss-catalog.json"
 
 BLOG_RE = re.compile(r"blog\.naver\.com/europenewlove", re.I)
 FLANNELS_SOURCE_RE = re.compile(r"flannels\.com", re.I)
@@ -52,8 +54,23 @@ def is_flannels(product: dict) -> bool:
     return mall and (flag or fl_id)
 
 
+def is_ssense(product: dict) -> bool:
+    source = str(product.get("sourceUrl") or "")
+    mall = bool(re.search(r"ssense\.com", source, re.I))
+    sub = str(product.get("subcategory") or "").lower()
+    tags = product.get("tags") or []
+    flag = (
+        sub == "ssense"
+        or sub.startswith("ss-")
+        or any(re.search(r"^(ssense|ss-)", str(tag), re.I) for tag in tags)
+        or bool(re.search(r"ssense", str(product.get("brand") or ""), re.I))
+    )
+    ss_id = str(product.get("id") or "").lower().startswith("ss-")
+    return mall and (flag or ss_id)
+
+
 def is_excluded(product: dict) -> bool:
-    return is_bicester_blog(product) or is_flannels(product)
+    return is_bicester_blog(product) or is_flannels(product) or is_ssense(product)
 
 
 def main() -> int:
@@ -72,8 +89,17 @@ def main() -> int:
         errors.append("flannels-product.ts must key off the flannels.com source")
     if 'startsWith("fl-")' not in flannels_helper:
         errors.append("flannels-product.ts must key off the Flannels subcategory/id flag")
-    if "isBicesterBlogProduct" not in exclude_helper or "isFlannelsProduct" not in exclude_helper:
-        errors.append("signature-rail-exclude.ts must drop both Bicester and Flannels products")
+    if (
+        "isBicesterBlogProduct" not in exclude_helper
+        or "isFlannelsProduct" not in exclude_helper
+        or "isSsenseProduct" not in exclude_helper
+    ):
+        errors.append("signature-rail-exclude.ts must drop Bicester, Flannels, and SSENSE products")
+    ssense_helper = SSENSE_HELPER.read_text(encoding="utf-8")
+    if "ssense\\.com" not in ssense_helper and "ssense.com" not in ssense_helper:
+        errors.append("ssense-product.ts must key off the ssense.com source")
+    if 'startsWith("ss-")' not in ssense_helper:
+        errors.append("ssense-product.ts must key off the SSENSE subcategory/id flag")
     if "isExcludedFromSignatureRail" not in data or 'b.id === "luxury"' not in data:
         errors.append("homepage-data.ts must drop Bicester and Flannels products from the luxury rail pool")
     if "isExcludedFromSignatureRail" not in rails or 'rail.railId === "luxury"' not in rails:
@@ -124,6 +150,32 @@ def main() -> int:
         if not is_flannels(sample):
             errors.append("flag check missed a future Flannels product")
 
+    ssense_catalog = json.loads(SSENSE_CATALOG.read_text(encoding="utf-8"))
+    if not isinstance(ssense_catalog, list) or not ssense_catalog:
+        errors.append("ss-catalog.json is empty — cannot verify the SSENSE flag")
+    else:
+        missed = [p.get("id") for p in ssense_catalog if not is_ssense(p)]
+        if missed:
+            errors.append(
+                "SSENSE catalogue rows that the source/brand flag would miss: "
+                + ", ".join(str(i) for i in missed[:8])
+            )
+        leaked = [p.get("id") for p in ssense_catalog if not is_excluded(p)]
+        if leaked:
+            errors.append(
+                "SSENSE catalogue rows that could still reach the signature rail: "
+                + ", ".join(str(i) for i in leaked[:8])
+            )
+        sample = {
+            "id": "ss-1",
+            "brand": "SSENSE",
+            "subcategory": "ss-women-jackets-coats",
+            "sourceUrl": "https://www.ssense.com/en-gb/women/product/example/1",
+            "tags": ["ssense", "ss-women-jackets-coats"],
+        }
+        if not is_ssense(sample):
+            errors.append("flag check missed a future SSENSE product")
+
     signature_brand = {
         "id": "bb-example",
         "brand": "Burberry",
@@ -141,8 +193,9 @@ def main() -> int:
         return 1
     print(
         "signature rail guard ok — "
-        f"{len(bicester_catalog)} Bicester blog rows and "
-        f"{len(flannels_catalog)} Flannels rows match the source/brand flags"
+        f"{len(bicester_catalog)} Bicester blog rows, "
+        f"{len(flannels_catalog)} Flannels rows, and "
+        f"{len(ssense_catalog)} SSENSE rows match the source/brand flags"
     )
     return 0
 

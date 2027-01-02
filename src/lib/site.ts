@@ -134,6 +134,15 @@ const SEO_BRANDS_BY_SLUG: Record<string, SeoBrand> = {
     blurb:
       "영국 현지 명품몰 Flannels 클리어런스 셀렉션을 Briq에서 만나보세요.",
   },
+  ssense: {
+    slug: "ssense",
+    nameEn: "SSENSE",
+    nameKo: "SSENSE",
+    shopHref: "/shop?category=luxury&sub=ssense",
+    keywords: ["SSENSE", "센스", "에센스", "SSENSE 직구"],
+    blurb:
+      "SSENSE 디자이너 의류·슈즈·가방·액세서리를 Briq에서 만나보세요.",
+  },
   mismo: {
     slug: "mismo",
     nameEn: "Mismo",

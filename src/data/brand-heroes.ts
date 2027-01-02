@@ -70,6 +70,7 @@ export type BrandKey =
   | "london-undercover"
   | "moncler"
   | "flannels"
+  | "ssense"
   | "moncler-shoes"
   | "moncler-accessories"
   | "mismo";
@@ -620,6 +621,13 @@ export const brandHeroes: Record<BrandKey, BrandHeroDef> = {
     logoSrc: "",
     // Christmas 2026 dual-gender Burberry outerwear hero (desktop / banners/m mobile).
     images: ["/banners/brand-flannels.jpg"],
+  },
+  ssense: {
+    key: "ssense",
+    nameEn: "SSENSE",
+    nameKo: "SSENSE",
+    logoSrc: "",
+    images: ["/banners/brand-ssense.jpg"],
   },
   mismo: {
     key: "mismo",
@@ -1184,6 +1192,7 @@ export const brandRootToKey: Record<string, BrandKey> = {
   flannels: "flannels",
   "fl-women": "flannels",
   "fl-men": "flannels",
+  ssense: "ssense",
   "moncler-shoes": "moncler-shoes",
   "moncler-accessories": "moncler-accessories",
   mismo: "mismo",

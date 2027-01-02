@@ -38,6 +38,7 @@ const FAMILY_DISPLAY: Record<string, string> = {
   moncler: "Moncler",
   bicester: "Bicester Village",
   flannels: "FLANNELS",
+  ssense: "SSENSE",
   "hugo-boss": "HUGO BOSS",
   barbour: "Barbour",
   "fortnum-mason": "Fortnum & Mason",

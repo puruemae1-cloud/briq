@@ -6,11 +6,13 @@ on:
     paths:
       - "src/lib/bicester-blog.ts"
       - "src/lib/flannels-product.ts"
+      - "src/lib/ssense-product.ts"
       - "src/lib/signature-rail-exclude.ts"
       - "src/lib/homepage-data.ts"
       - "src/lib/homepage-rails.ts"
       - "src/data/bo/bo-catalog.json"
       - "src/data/fl/fl-catalog.json"
+      - "src/data/ss/ss-catalog.json"
       - "src/data/home-featured.ts"
       - "scripts/check-signature-bicester.py"
       - ".github/workflows/signature-bicester-guard.yml"
@@ -18,11 +20,13 @@ on:
     paths:
       - "src/lib/bicester-blog.ts"
       - "src/lib/flannels-product.ts"
+      - "src/lib/ssense-product.ts"
       - "src/lib/signature-rail-exclude.ts"
       - "src/lib/homepage-data.ts"
       - "src/lib/homepage-rails.ts"
       - "src/data/bo/bo-catalog.json"
       - "src/data/fl/fl-catalog.json"
+      - "src/data/ss/ss-catalog.json"
       - "src/data/home-featured.ts"
       - "scripts/check-signature-bicester.py"
       - ".github/workflows/signature-bicester-guard.yml"
@@ -41,5 +45,5 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Reject Bicester and Flannels products on the signature rail
+      - name: Reject Bicester, Flannels, and SSENSE products on the signature rail
         run: python3 scripts/check-signature-bicester.py
