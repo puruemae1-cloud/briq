@@ -564,6 +564,10 @@ def keyword_leaf(name: str, gender: str) -> str:
     return "bi-women-clothing"
 
 
+def _name_has_word(name: str, *words: str) -> bool:
+    return any(re.search(rf"\b{re.escape(word)}s?\b", name) for word in words)
+
+
 def accessory_leaf(name: str, gender: str) -> str:
     n = name.lower()
     prefix = "ba-acc-men" if gender == "men" else "ba-acc-women"
@@ -576,19 +580,19 @@ def accessory_leaf(name: str, gender: str) -> str:
         and any(k in n for k in ("ml", "100", "50"))
     ):
         return f"{prefix}-fragrance"
-    if "cap" in n:
+    if _name_has_word(n, "cap"):
         return "ba-acc-men-caps" if gender == "men" else "ba-acc-women-hats"
-    if any(k in n for k in ("beanie", "hat", "beret", "fedora", "trapper")):
+    if _name_has_word(n, "beanie", "hat", "beret", "fedora", "trapper"):
         return f"{prefix}-hats"
-    if any(k in n for k in ("scarf", "glove", "snood", "mitt")):
-        return f"{prefix}-scarves" if gender == "men" else ("ba-acc-women-hats" if any(k in n for k in ("glove", "mitt")) else "ba-acc-women-scarves")
+    if _name_has_word(n, "scarf", "glove", "snood", "mitt", "mitten"):
+        return f"{prefix}-scarves" if gender == "men" else ("ba-acc-women-hats" if _name_has_word(n, "glove", "mitt", "mitten") else "ba-acc-women-scarves")
     if any(k in n for k in ("wallet", "card holder", "cardholder", "billfold", "purse")):
         return "ba-acc-men-wallets" if gender == "men" else "ba-acc-women-bags"
     if "belt" in n:
         return "ba-acc-men-belts" if gender == "men" else "ba-acc-women-bags"
     if any(k in n for k in ("sock", "stocking")):
         return f"{prefix}-socks"
-    if "hood" in n:
+    if _name_has_word(n, "hood"):
         return f"{prefix}-hoods"
     if any(k in n for k in ("bag", "backpack", "holdall", "tote", "pouch")):
         return f"{prefix}-bags"
