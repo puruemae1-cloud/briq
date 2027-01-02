@@ -94,8 +94,11 @@ def category_problems(product: dict) -> list[str]:
     if pid.startswith("ba-") and "sunglass" in name and "ba-acc-women-sunglasses" not in ba_cols and "ba-women" in ba_cols:
         problems.append(f"{pid}: Barbour women's sunglasses missing ba-acc-women-sunglasses")
     bag_name = any(token in name for token in (" bag", "backpack", "holdall", "tote", "luggage"))
-    if pid.startswith("ba-") and bag_name and cat != "bags":
+    is_dog = "ba-dogs" in ba_cols or sub == "ba-dogs" or sub.startswith("ba-dogs-")
+    if pid.startswith("ba-") and bag_name and cat != "bags" and not is_dog:
         problems.append(f"{pid}: Barbour bag filed as {cat}/{sub}")
+    if pid.startswith("ba-") and is_dog and cat != "accessories":
+        problems.append(f"{pid}: Barbour dog product filed as {cat}/{sub}")
     ba_tags = [str(c) for c in (product.get("tags") or [])]
     ba_variant_cols = [
         str(c)
@@ -166,6 +169,22 @@ def slice_problems() -> list[str]:
         expected = [p for p in full if isinstance(p, dict) and p.get("category") == "bags"]
         if expected and not bags:
             problems.append("al-bags-catalog.json is empty while al-catalog.json has bags")
+    ba_catalog = ROOT / "src/data/ba/ba-catalog.json"
+    if ba_catalog.exists():
+        products = json.loads(ba_catalog.read_text(encoding="utf-8"))
+        dogs = [
+            p
+            for p in products
+            if isinstance(p, dict)
+            and (
+                "ba-dogs" in (p.get("baCollections") or p.get("tags") or [])
+                or str(p.get("subcategory") or "").startswith("ba-dogs")
+            )
+        ]
+        if not dogs:
+            problems.append("ba-catalog.json has an empty Barbour dog range")
+        elif not any(p.get("inStock") is not False for p in dogs):
+            problems.append("ba-catalog.json Barbour dog range has no in-stock products")
     return problems
 
 
