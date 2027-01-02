@@ -60,6 +60,28 @@ class BarbourAccessoryClassifyTest(unittest.TestCase):
         self.assertIn("ba-acc-men-fragrance", tags)
         self.assertNotIn("ba-acc-men-hats", tags)
 
+    def test_catalog_variants_do_not_keep_hats_on_fragrance(self):
+        import json
+
+        catalog = json.loads((ROOT / "src/data/ba/ba-catalog.json").read_text())
+        leaked = []
+        for product in catalog:
+            pid = str(product.get("id") or "")
+            name = str(product.get("name") or "").lower()
+            fragrance = (
+                "-mlf" in pid
+                or "-llf" in pid
+                or any(k in name for k in ("parfum", "fragrance", "eau de"))
+            )
+            if not fragrance:
+                continue
+            cols = set(product.get("baCollections") or [])
+            for variant in product.get("variants") or []:
+                cols.update(variant.get("baCollections") or [])
+            if "ba-acc-men-hats" in cols or "ba-acc-women-hats" in cols:
+                leaked.append(pid)
+        self.assertEqual(leaked, [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -96,7 +96,13 @@ def category_problems(product: dict) -> list[str]:
     if pid.startswith("ba-") and bag_name and cat != "bags":
         problems.append(f"{pid}: Barbour bag filed as {cat}/{sub}")
     ba_tags = [str(c) for c in (product.get("tags") or [])]
-    ba_leaves = set(ba_cols) | set(ba_tags) | ({sub} if sub else set())
+    ba_variant_cols = [
+        str(c)
+        for variant in (product.get("variants") or [])
+        if isinstance(variant, dict)
+        for c in (variant.get("baCollections") or [])
+    ]
+    ba_leaves = set(ba_cols) | set(ba_tags) | set(ba_variant_cols) | ({sub} if sub else set())
     fragrance_name = any(
         token in name
         for token in ("fragrance", "parfum", "cologne", "perfume", "eau de")

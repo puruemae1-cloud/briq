@@ -123,6 +123,14 @@ def apply_leaf(product: dict, leaf: str) -> bool:
         if next_tags != tags:
             product[key] = next_tags
             changed = True
+    collections = [str(t) for t in (product.get("baCollections") or [])]
+    for variant in product.get("variants") or []:
+        if not isinstance(variant, dict):
+            continue
+        current = [str(t) for t in (variant.get("baCollections") or [])]
+        if current != collections:
+            variant["baCollections"] = list(collections)
+            changed = True
     return changed
 
 
