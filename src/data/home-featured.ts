@@ -17,6 +17,56 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "fl-parajumpers-womens-mariah-duck-down-slim-fit-short-puffer-jacket-663131",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-ted-baker-womens--wool-short-belted-overcoat-667882",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-tommy-hilfiger-womens-down-long-puffer-jacket-661627",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-boss-womens-ciera1-101-overcoat-660934",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-boss-womens-cafrina-wool-oversized-fit-overcoat-664153",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-stone-island-mens-cordura-puffer-jacket-605657",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-cp-company-mens-dd-shell-sn64-duck-down-full-zip-hooded-puffer-jacket-605886",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-polo-ralph-lauren-mens-el-cap-water-resistant-duck-down-detachable-hood-short-puffer-jacket-608440",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-belstaff-mens-fieldmaster-water-and-wind-resistant-cotton-long-sleeve-wax-jacket-604509",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
+    id: "fl-stone-island-mens-micro-twill-hooded-parka-605114",
+    featuredAt: "2027-01-02T11:00:55Z",
+    note: "Flannels winter clothing",
+  },
+  {
     id: "bo-tods-13990830310",
     featuredAt: "2027-01-02T00:34:00Z",
     note: "Bicester blog product",
