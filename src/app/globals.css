@@ -87,6 +87,25 @@ a {
   background: #fff;
 }
 
+.home-rail-recover {
+  margin: 0.75rem 1.25rem 1rem;
+  color: #3d4742;
+  font-size: 0.95rem;
+}
+
+.home-rail-recover button {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.home-rail-recover--pending {
+  opacity: 0.75;
+}
+
 html[data-home-navigating] {
   cursor: progress;
 }

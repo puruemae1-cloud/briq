@@ -569,25 +569,55 @@ def accessory_leaf(name: str, gender: str) -> str:
     prefix = "ba-acc-men" if gender == "men" else "ba-acc-women"
     if "gift" in n:
         return f"{prefix}-gifts"
+    if any(k in n for k in ("fragrance", "parfum", "cologne", "perfume", "eau de")):
+        return f"{prefix}-fragrance"
+    if (
+        ("for him" in n or "for her" in n or n.startswith("barbour her") or " her " in n)
+        and any(k in n for k in ("ml", "100", "50"))
+    ):
+        return f"{prefix}-fragrance"
     if "cap" in n:
         return "ba-acc-men-caps" if gender == "men" else "ba-acc-women-hats"
-    if any(k in n for k in ("beanie", "hat")):
+    if any(k in n for k in ("beanie", "hat", "beret", "fedora", "trapper")):
         return f"{prefix}-hats"
-    if any(k in n for k in ("scarf", "glove", "snood")):
-        return f"{prefix}-scarves" if gender == "men" else ("ba-acc-women-hats" if "glove" in n else "ba-acc-women-scarves")
-    if any(k in n for k in ("wallet", "card", "purse")):
+    if any(k in n for k in ("scarf", "glove", "snood", "mitt")):
+        return f"{prefix}-scarves" if gender == "men" else ("ba-acc-women-hats" if any(k in n for k in ("glove", "mitt")) else "ba-acc-women-scarves")
+    if any(k in n for k in ("wallet", "card holder", "cardholder", "billfold", "purse")):
         return "ba-acc-men-wallets" if gender == "men" else "ba-acc-women-bags"
     if "belt" in n:
         return "ba-acc-men-belts" if gender == "men" else "ba-acc-women-bags"
-    if "sock" in n:
+    if any(k in n for k in ("sock", "stocking")):
         return f"{prefix}-socks"
     if "hood" in n:
         return f"{prefix}-hoods"
     if any(k in n for k in ("bag", "backpack", "holdall", "tote", "pouch")):
         return f"{prefix}-bags"
     if "sunglass" in n:
-        return "ba-acc-women-sunglasses" if gender != "men" else f"{prefix}-hats"
-    return f"{prefix}-hats"
+        return "ba-acc-women-sunglasses" if gender != "men" else prefix
+    # Unrecognized accessories stay on the gender hub instead of hats.
+    return prefix
+
+
+ACC_LEAF_TAGS = {
+    "ba-acc-umbrellas",
+    "ba-acc-wax-care",
+    "ba-acc-pin-badges",
+}
+
+
+def retain_accessory_leaf(tags: list[str], leaf: str) -> list[str]:
+    """Drop accessory leaf tags that would leak a product onto the wrong PLP."""
+    kept: list[str] = []
+    for tag in tags:
+        if tag == leaf:
+            kept.append(tag)
+            continue
+        if tag in ACC_LEAF_TAGS or tag.startswith("ba-acc-men-") or tag.startswith("ba-acc-women-"):
+            continue
+        kept.append(tag)
+    if leaf not in kept:
+        kept.append(leaf)
+    return kept
 
 
 def classify(url: str, pages: list[str], raw: dict) -> tuple[str, str, list[str]]:
@@ -614,6 +644,7 @@ def classify(url: str, pages: list[str], raw: dict) -> tuple[str, str, list[str]
         if "gift" in name.lower():
             tags.append("bi-gifts-him" if gender == "men" else "bi-gifts-her")
             tags.append("ba-gifts")
+        tags = retain_accessory_leaf(tags, leaf)
         category = "accessories"
         sub = leaf
     else:

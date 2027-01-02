@@ -1,44 +1,45 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { BannerImage } from "@/components/BannerImage";
 import { CollectionBestsellerTier } from "@/components/CollectionReveal";
 import { CollectionTierBlock } from "@/components/CollectionTierBlock";
 import { ShopFastLink } from "@/components/ShopFastLink";
 import { bannerFocalForSrc } from "@/lib/banner-focal";
 import type { Product } from "@/data/product-types";
+import { loadHomeData } from "@/lib/home-data-client";
 
 /** Locked Gucci Primavera hero — not rotated weekly. */
 const COLLECTION_100_BANNER = "/banners/collection-100-gucci.jpg";
 
-type HomeCollectionPayload = {
-  signature?: Product[];
-  newItems?: Product[];
-};
-
 export function Collection100() {
   const [signature, setSignature] = useState<Product[]>([]);
   const [newItems, setNewItems] = useState<Product[]>([]);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
-  useEffect(() => {
+  const load = useCallback((force = false) => {
     let cancelled = false;
-    fetch("/api/home-data", { cache: "force-cache" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: HomeCollectionPayload | null) => {
-        if (cancelled || !data) return;
+    setStatus("loading");
+    loadHomeData(force)
+      .then((data) => {
+        if (cancelled) return;
         setSignature(Array.isArray(data.signature) ? data.signature : []);
         setNewItems(Array.isArray(data.newItems) ? data.newItems : []);
+        setStatus("ready");
       })
       .catch(() => {
         if (!cancelled) {
           setSignature([]);
           setNewItems([]);
+          setStatus("error");
         }
       });
     return () => {
       cancelled = true;
     };
   }, []);
+
+  useEffect(() => load(), [load]);
 
   return (
     <section className="collection-100" id="collection-100" aria-label="Briq 100 컬렉션">
@@ -63,6 +64,14 @@ export function Collection100() {
       </div>
 
       <div className="section collection-100__body">
+        {status === "error" ? (
+          <p className="home-rail-recover">
+            컬렉션을 불러오지 못했습니다.{" "}
+            <button type="button" onClick={() => load(true)}>
+              다시 시도
+            </button>
+          </p>
+        ) : null}
         <CollectionTierBlock tier="signature" products={signature} />
         <CollectionBestsellerTier />
         <CollectionTierBlock tier="new" products={newItems} />

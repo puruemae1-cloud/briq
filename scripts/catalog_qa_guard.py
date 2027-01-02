@@ -95,6 +95,68 @@ def category_problems(product: dict) -> list[str]:
     bag_name = any(token in name for token in (" bag", "backpack", "holdall", "tote", "luggage"))
     if pid.startswith("ba-") and bag_name and cat != "bags":
         problems.append(f"{pid}: Barbour bag filed as {cat}/{sub}")
+    ba_tags = [str(c) for c in (product.get("tags") or [])]
+    ba_variant_cols = [
+        str(c)
+        for variant in (product.get("variants") or [])
+        if isinstance(variant, dict)
+        for c in (variant.get("baCollections") or [])
+    ]
+    ba_leaves = set(ba_cols) | set(ba_tags) | set(ba_variant_cols) | ({sub} if sub else set())
+    fragrance_name = any(
+        token in name
+        for token in ("fragrance", "parfum", "cologne", "perfume", "eau de")
+    ) or "-mlf" in pid or "-llf" in pid or (
+        ("for him" in name or "for her" in name or " her " in name)
+        and any(token in name for token in ("ml", "100", "50"))
+    )
+    if pid.startswith("ba-") and fragrance_name:
+        if "ba-acc-men-hats" in ba_leaves or "ba-acc-women-hats" in ba_leaves:
+            problems.append(f"{pid}: Barbour fragrance filed under hats")
+        if "gift" not in name and not any(
+            leaf.endswith("-fragrance") for leaf in ba_leaves
+        ):
+            problems.append(f"{pid}: Barbour fragrance missing fragrance leaf")
+    headwear_or_hood = any(
+        token in name
+        for token in (
+            " cap",
+            "cap ",
+            " hat",
+            "hat ",
+            "beanie",
+            "hood",
+            "beret",
+            "fedora",
+            "trapper",
+        )
+    ) or name.endswith(" cap") or name.endswith(" hat")
+    if pid.startswith("ba-") and headwear_or_hood and "ba-acc-wax-care" in ba_leaves:
+        problems.append(f"{pid}: Barbour headwear/hood filed as wax care")
+    wax_care_name = any(
+        token in name
+        for token in ("dressing", "care kit", "reproof", "thornproof dressing")
+    )
+    if pid.startswith("ba-") and wax_care_name and "ba-acc-wax-care" not in ba_leaves:
+        problems.append(f"{pid}: Barbour wax care missing ba-acc-wax-care")
+    if (
+        pid.startswith("ba-")
+        and sub in {"ba-acc-men-hats", "ba-acc-women-hats"}
+        and not any(
+            token in name
+            for token in (
+                "hat",
+                "beanie",
+                "cap",
+                "beret",
+                "fedora",
+                "trapper",
+                "glove",
+                "mitt",
+            )
+        )
+    ):
+        problems.append(f"{pid}: Barbour non-hat accessory filed as {sub}")
     return problems
 
 

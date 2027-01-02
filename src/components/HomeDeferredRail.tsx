@@ -1,14 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { ProductCard } from "@/components/ProductCard";
 import type { Product } from "@/data/product-types";
-
-type HomeRailPayload = {
-  bicester?: Product[];
-  flannels?: Product[];
-};
+import { loadHomeData } from "@/lib/home-data-client";
 
 /**
  * Below-the-fold Bicester / Flannels rails. Fetched after paint so the
@@ -24,25 +20,35 @@ export function HomeDeferredRail({
   href: string;
 }) {
   const [products, setProducts] = useState<Product[]>([]);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
-  useEffect(() => {
-    let cancelled = false;
-    fetch("/api/home-data", { cache: "force-cache" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: HomeRailPayload | null) => {
-        if (cancelled || !data) return;
-        const list = section === "bicester" ? data.bicester : data.flannels;
-        setProducts(Array.isArray(list) ? list : []);
-      })
-      .catch(() => {
-        if (!cancelled) setProducts([]);
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [section]);
+  const load = useCallback(
+    (force = false) => {
+      let cancelled = false;
+      setStatus("loading");
+      loadHomeData(force)
+        .then((data) => {
+          if (cancelled) return;
+          const list = section === "bicester" ? data.bicester : data.flannels;
+          setProducts(Array.isArray(list) ? list : []);
+          setStatus("ready");
+        })
+        .catch(() => {
+          if (!cancelled) {
+            setProducts([]);
+            setStatus("error");
+          }
+        });
+      return () => {
+        cancelled = true;
+      };
+    },
+    [section],
+  );
 
-  if (products.length === 0) return null;
+  useEffect(() => load(), [load]);
+
+  if (status === "ready" && products.length === 0) return null;
 
   return (
     <section className="section lookbook__rail lookbook__rail--bleed">
@@ -53,11 +59,26 @@ export function HomeDeferredRail({
           </div>
           <Link href={href}>전체 보기</Link>
         </div>
-        <div className="product-grid product-grid--lookbook">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        {status === "error" ? (
+          <p className="home-rail-recover">
+            상품을 불러오지 못했습니다.{" "}
+            <button type="button" onClick={() => load(true)}>
+              다시 시도
+            </button>
+          </p>
+        ) : null}
+        {status === "loading" && products.length === 0 ? (
+          <p className="home-rail-recover home-rail-recover--pending">
+            상품을 불러오는 중입니다.
+          </p>
+        ) : null}
+        {products.length > 0 ? (
+          <div className="product-grid product-grid--lookbook">
+            {products.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+        ) : null}
       </div>
     </section>
   );
