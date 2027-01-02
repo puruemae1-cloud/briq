@@ -47,6 +47,56 @@ export const HOME_FEATURED: HomeFeaturedEntry[] = [
     note: "Bicester blog product",
   },
   {
+    id: "ss-226264792",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-397026465",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-517373647",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-864532734",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-79040270",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-682741616",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-239599554",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-182118920",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-19652891",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
+    id: "ss-169793964",
+    featuredAt: "2027-01-02T21:41:24Z",
+    note: "SSENSE sample import",
+  },
+  {
     id: "bo-polo-ralph-lauren-13994011013",
     featuredAt: "2027-01-02T21:32:10Z",
     note: "Bicester blog product",

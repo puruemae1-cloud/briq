@@ -29,6 +29,8 @@ export type HomepageData = {
   bicester: Product[];
   /** Top winter Flannels clearance picks under the Flannels interstitial. */
   flannels: Product[];
+  /** SSENSE designer picks under the SSENSE interstitial. */
+  ssense: Product[];
   signature: Product[];
   newItems: Product[];
   /** Seoul rotation day these cards belong to (flips at 04:00 KST). */
@@ -311,6 +313,15 @@ export function buildHomepageData(
   for (const product of bicester) shownIds.add(product.id);
   const flannels = getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT, rotationDay);
   for (const product of flannels) shownIds.add(product.id);
+  const ssense = rotateHomepageSection(
+    getHomepageCategoryProducts("luxury", "ssense").filter(
+      (product) => !shownIds.has(product.id),
+    ),
+    24,
+    rotationDay,
+    "ssense",
+  );
+  for (const product of ssense) shownIds.add(product.id);
 
   const collectionPool = getCollection100().filter(
     (product) =>
@@ -326,6 +337,7 @@ export function buildHomepageData(
     ),
     bicester: bicester.map(toProductCardProduct),
     flannels,
+    ssense: ssense.map(toProductCardProduct),
     signature: curated.signature.map(toProductCardProduct),
     newItems: curated.newItems.map(toProductCardProduct),
     rotationDay,

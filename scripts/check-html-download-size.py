@@ -55,7 +55,7 @@ def check_card_dto(path: str, payload: dict, errors: list[str]) -> None:
         for items in rails.values():
             if isinstance(items, list):
                 products.extend(items)
-    for key in ("signature", "newItems", "flannels"):
+    for key in ("signature", "newItems", "flannels", "ssense"):
         items = payload.get(key)
         if isinstance(items, list):
             products.extend(items)

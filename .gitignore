@@ -85,6 +85,7 @@ pr-mens-rtw-stages.log
 /public/products/mc-pdp/
 /public/products/ys-pdp/
 /public/products/fl-pdp/
+/public/products/ss-pdp/
 /public/products/bo-pdp/
 /public/products/ba-pdp/
 /public/products/hb-pdp/
@@ -92,6 +93,7 @@ pr-mens-rtw-stages.log
 /public/products/of-pdp/
 /public/products/hr-pdp/
 src/data/bv/bv-pdp-cache.json
+src/data/ss/import-state.json
 
 # Oversized scrape dumps — shop reads *-catalog.json; CI unpacks the .gz.
 src/data/ps/ps-catalog-raw.json

@@ -20,6 +20,8 @@ const FAMILY_RANK: Record<string, number> = {
   bicester: 5,
   /** Featured UK multi-brand clearance mall — pin to top of category nav. */
   flannels: 10,
+  /** Contemporary designer mall — pin beside Flannels. */
+  ssense: 11,
   "hugo-boss": 280,
   "fortnum-mason": 280,
   office: 280,
@@ -175,6 +177,9 @@ function brandFamily(id: string): string | null {
   if (x === "flannels" || x.startsWith("flannels-") || x.startsWith("fl-")) {
     return "flannels";
   }
+  if (x === "ssense" || x.startsWith("ssense-") || x.startsWith("ss-")) {
+    return "ssense";
+  }
   if (x === "hugo-boss" || x.startsWith("hugo-boss-") || x.startsWith("hb-")) {
     return "hugo-boss";
   }
@@ -251,6 +256,7 @@ export function sortNavChildrenByBrandOrder<T extends { id: string }>(
 export const SEO_BRAND_SLUG_ORDER = [
   "bicester",
   "flannels",
+  "ssense",
   "christopher-ward",
   "rolex",
   "patek-philippe",

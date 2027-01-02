@@ -1589,6 +1589,125 @@ export type SubcategoryId =
   | "flannels"
   | "fl-women"
   | "fl-men"
+  | "ssense"
+  | "ss-women"
+  | "ss-men"
+  | "ss-everything-else"
+  | "ss-women-clothing"
+  | "ss-women-shoes"
+  | "ss-women-bags"
+  | "ss-women-accessories"
+  | "ss-women-activewear"
+  | "ss-women-dresses"
+  | "ss-women-jackets-coats"
+  | "ss-women-jeans"
+  | "ss-women-jumpsuits"
+  | "ss-women-lingerie"
+  | "ss-women-pants"
+  | "ss-women-shorts"
+  | "ss-women-skirts"
+  | "ss-women-sweaters"
+  | "ss-women-swimwear"
+  | "ss-women-tops"
+  | "ss-women-boots"
+  | "ss-women-flats"
+  | "ss-women-heels"
+  | "ss-women-sandals"
+  | "ss-women-sneakers"
+  | "ss-women-backpacks"
+  | "ss-women-clutches-pouches"
+  | "ss-women-duffle-top-handle-bags"
+  | "ss-women-shoulder-bags"
+  | "ss-women-tote-bags"
+  | "ss-women-travel-bags"
+  | "ss-women-bag-accessories"
+  | "ss-women-belts-suspenders"
+  | "ss-women-eyewear"
+  | "ss-women-face-masks"
+  | "ss-women-fine-jewelry"
+  | "ss-women-gloves"
+  | "ss-women-hats"
+  | "ss-women-jewelry"
+  | "ss-women-keychains"
+  | "ss-women-scarves"
+  | "ss-women-socks"
+  | "ss-women-tech"
+  | "ss-women-wallets-card-holders"
+  | "ss-women-watches"
+  | "ss-men-clothing"
+  | "ss-men-shoes"
+  | "ss-men-bags"
+  | "ss-men-accessories"
+  | "ss-men-jackets-coats"
+  | "ss-men-jeans"
+  | "ss-men-pants"
+  | "ss-men-shirts"
+  | "ss-men-shorts"
+  | "ss-men-suits-blazers"
+  | "ss-men-sweaters"
+  | "ss-men-swimwear"
+  | "ss-men-tops"
+  | "ss-men-underwear-loungewear"
+  | "ss-men-boat-shoes-moccassins"
+  | "ss-men-boots"
+  | "ss-men-espadrilles"
+  | "ss-men-lace-ups-oxfords"
+  | "ss-men-monkstraps"
+  | "ss-men-sandals"
+  | "ss-men-slippers-loafers"
+  | "ss-men-sneakers"
+  | "ss-men-backpacks"
+  | "ss-men-briefcases"
+  | "ss-men-duffle-top-handle-bags"
+  | "ss-men-messenger-bags-satchels"
+  | "ss-men-pouches-document-holders"
+  | "ss-men-tote-bags"
+  | "ss-men-travel-bags"
+  | "ss-men-belts-suspenders"
+  | "ss-men-eyewear"
+  | "ss-men-face-masks"
+  | "ss-men-gloves"
+  | "ss-men-hats"
+  | "ss-men-jewelry"
+  | "ss-men-keychains"
+  | "ss-men-pocket-squares-tie-bars"
+  | "ss-men-scarves"
+  | "ss-men-socks"
+  | "ss-men-tech"
+  | "ss-men-ties"
+  | "ss-men-wallets-card-holders"
+  | "ss-men-watches"
+  | "ss-ee-activity"
+  | "ss-ee-home"
+  | "ss-ee-kids"
+  | "ss-ee-pets"
+  | "ss-ee-technology"
+  | "ss-ee-fitness"
+  | "ss-ee-outdoors"
+  | "ss-ee-sports"
+  | "ss-ee-art-collectibles"
+  | "ss-ee-bed-bath"
+  | "ss-ee-books-magazines"
+  | "ss-ee-candles-fragrances"
+  | "ss-ee-coffee-tea"
+  | "ss-ee-furniture"
+  | "ss-ee-glassware-barware"
+  | "ss-ee-home-decor"
+  | "ss-ee-kitchenware"
+  | "ss-ee-stationery"
+  | "ss-ee-tableware"
+  | "ss-ee-textiles"
+  | "ss-ee-baby-accessories"
+  | "ss-ee-baby-clothing"
+  | "ss-ee-baby-shoes"
+  | "ss-ee-kids-accessories"
+  | "ss-ee-kids-clothing"
+  | "ss-ee-kids-shoes"
+  | "ss-ee-pet-accessories"
+  | "ss-ee-pet-apparel"
+  | "ss-ee-audio-headphones"
+  | "ss-ee-cell-phones-accessories"
+  | "ss-ee-gaming"
   | "hugo-boss"
   | "hb-men"
   | "mc-men"
@@ -6030,6 +6149,125 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "pp-other": ["pp-other"],
   "fl-women": ["fl-women"],
   "fl-men": ["fl-men"],
+  "ssense": ["ss-women-activewear", "ss-women-dresses", "ss-women-jackets-coats", "ss-women-jeans", "ss-women-jumpsuits", "ss-women-lingerie", "ss-women-pants", "ss-women-shorts", "ss-women-skirts", "ss-women-sweaters", "ss-women-swimwear", "ss-women-tops", "ss-women-boots", "ss-women-flats", "ss-women-heels", "ss-women-sandals", "ss-women-sneakers", "ss-women-backpacks", "ss-women-clutches-pouches", "ss-women-duffle-top-handle-bags", "ss-women-shoulder-bags", "ss-women-tote-bags", "ss-women-travel-bags", "ss-women-bag-accessories", "ss-women-belts-suspenders", "ss-women-eyewear", "ss-women-face-masks", "ss-women-fine-jewelry", "ss-women-gloves", "ss-women-hats", "ss-women-jewelry", "ss-women-keychains", "ss-women-scarves", "ss-women-socks", "ss-women-tech", "ss-women-wallets-card-holders", "ss-women-watches", "ss-men-jackets-coats", "ss-men-jeans", "ss-men-pants", "ss-men-shirts", "ss-men-shorts", "ss-men-suits-blazers", "ss-men-sweaters", "ss-men-swimwear", "ss-men-tops", "ss-men-underwear-loungewear", "ss-men-boat-shoes-moccassins", "ss-men-boots", "ss-men-espadrilles", "ss-men-lace-ups-oxfords", "ss-men-monkstraps", "ss-men-sandals", "ss-men-slippers-loafers", "ss-men-sneakers", "ss-men-backpacks", "ss-men-briefcases", "ss-men-duffle-top-handle-bags", "ss-men-messenger-bags-satchels", "ss-men-pouches-document-holders", "ss-men-tote-bags", "ss-men-travel-bags", "ss-men-belts-suspenders", "ss-men-eyewear", "ss-men-face-masks", "ss-men-gloves", "ss-men-hats", "ss-men-jewelry", "ss-men-keychains", "ss-men-pocket-squares-tie-bars", "ss-men-scarves", "ss-men-socks", "ss-men-tech", "ss-men-ties", "ss-men-wallets-card-holders", "ss-men-watches", "ss-ee-fitness", "ss-ee-outdoors", "ss-ee-sports", "ss-ee-art-collectibles", "ss-ee-bed-bath", "ss-ee-books-magazines", "ss-ee-candles-fragrances", "ss-ee-coffee-tea", "ss-ee-furniture", "ss-ee-glassware-barware", "ss-ee-home-decor", "ss-ee-kitchenware", "ss-ee-stationery", "ss-ee-tableware", "ss-ee-textiles", "ss-ee-baby-accessories", "ss-ee-baby-clothing", "ss-ee-baby-shoes", "ss-ee-kids-accessories", "ss-ee-kids-clothing", "ss-ee-kids-shoes", "ss-ee-pet-accessories", "ss-ee-pet-apparel", "ss-ee-audio-headphones", "ss-ee-cell-phones-accessories", "ss-ee-gaming"],
+  "ss-women": ["ss-women-activewear", "ss-women-dresses", "ss-women-jackets-coats", "ss-women-jeans", "ss-women-jumpsuits", "ss-women-lingerie", "ss-women-pants", "ss-women-shorts", "ss-women-skirts", "ss-women-sweaters", "ss-women-swimwear", "ss-women-tops", "ss-women-boots", "ss-women-flats", "ss-women-heels", "ss-women-sandals", "ss-women-sneakers", "ss-women-backpacks", "ss-women-clutches-pouches", "ss-women-duffle-top-handle-bags", "ss-women-shoulder-bags", "ss-women-tote-bags", "ss-women-travel-bags", "ss-women-bag-accessories", "ss-women-belts-suspenders", "ss-women-eyewear", "ss-women-face-masks", "ss-women-fine-jewelry", "ss-women-gloves", "ss-women-hats", "ss-women-jewelry", "ss-women-keychains", "ss-women-scarves", "ss-women-socks", "ss-women-tech", "ss-women-wallets-card-holders", "ss-women-watches"],
+  "ss-men": ["ss-men-jackets-coats", "ss-men-jeans", "ss-men-pants", "ss-men-shirts", "ss-men-shorts", "ss-men-suits-blazers", "ss-men-sweaters", "ss-men-swimwear", "ss-men-tops", "ss-men-underwear-loungewear", "ss-men-boat-shoes-moccassins", "ss-men-boots", "ss-men-espadrilles", "ss-men-lace-ups-oxfords", "ss-men-monkstraps", "ss-men-sandals", "ss-men-slippers-loafers", "ss-men-sneakers", "ss-men-backpacks", "ss-men-briefcases", "ss-men-duffle-top-handle-bags", "ss-men-messenger-bags-satchels", "ss-men-pouches-document-holders", "ss-men-tote-bags", "ss-men-travel-bags", "ss-men-belts-suspenders", "ss-men-eyewear", "ss-men-face-masks", "ss-men-gloves", "ss-men-hats", "ss-men-jewelry", "ss-men-keychains", "ss-men-pocket-squares-tie-bars", "ss-men-scarves", "ss-men-socks", "ss-men-tech", "ss-men-ties", "ss-men-wallets-card-holders", "ss-men-watches"],
+  "ss-everything-else": ["ss-ee-fitness", "ss-ee-outdoors", "ss-ee-sports", "ss-ee-art-collectibles", "ss-ee-bed-bath", "ss-ee-books-magazines", "ss-ee-candles-fragrances", "ss-ee-coffee-tea", "ss-ee-furniture", "ss-ee-glassware-barware", "ss-ee-home-decor", "ss-ee-kitchenware", "ss-ee-stationery", "ss-ee-tableware", "ss-ee-textiles", "ss-ee-baby-accessories", "ss-ee-baby-clothing", "ss-ee-baby-shoes", "ss-ee-kids-accessories", "ss-ee-kids-clothing", "ss-ee-kids-shoes", "ss-ee-pet-accessories", "ss-ee-pet-apparel", "ss-ee-audio-headphones", "ss-ee-cell-phones-accessories", "ss-ee-gaming"],
+  "ss-women-clothing": ["ss-women-activewear", "ss-women-dresses", "ss-women-jackets-coats", "ss-women-jeans", "ss-women-jumpsuits", "ss-women-lingerie", "ss-women-pants", "ss-women-shorts", "ss-women-skirts", "ss-women-sweaters", "ss-women-swimwear", "ss-women-tops"],
+  "ss-women-shoes": ["ss-women-boots", "ss-women-flats", "ss-women-heels", "ss-women-sandals", "ss-women-sneakers"],
+  "ss-women-bags": ["ss-women-backpacks", "ss-women-clutches-pouches", "ss-women-duffle-top-handle-bags", "ss-women-shoulder-bags", "ss-women-tote-bags", "ss-women-travel-bags"],
+  "ss-women-accessories": ["ss-women-bag-accessories", "ss-women-belts-suspenders", "ss-women-eyewear", "ss-women-face-masks", "ss-women-fine-jewelry", "ss-women-gloves", "ss-women-hats", "ss-women-jewelry", "ss-women-keychains", "ss-women-scarves", "ss-women-socks", "ss-women-tech", "ss-women-wallets-card-holders", "ss-women-watches"],
+  "ss-men-clothing": ["ss-men-jackets-coats", "ss-men-jeans", "ss-men-pants", "ss-men-shirts", "ss-men-shorts", "ss-men-suits-blazers", "ss-men-sweaters", "ss-men-swimwear", "ss-men-tops", "ss-men-underwear-loungewear"],
+  "ss-men-shoes": ["ss-men-boat-shoes-moccassins", "ss-men-boots", "ss-men-espadrilles", "ss-men-lace-ups-oxfords", "ss-men-monkstraps", "ss-men-sandals", "ss-men-slippers-loafers", "ss-men-sneakers"],
+  "ss-men-bags": ["ss-men-backpacks", "ss-men-briefcases", "ss-men-duffle-top-handle-bags", "ss-men-messenger-bags-satchels", "ss-men-pouches-document-holders", "ss-men-tote-bags", "ss-men-travel-bags"],
+  "ss-men-accessories": ["ss-men-belts-suspenders", "ss-men-eyewear", "ss-men-face-masks", "ss-men-gloves", "ss-men-hats", "ss-men-jewelry", "ss-men-keychains", "ss-men-pocket-squares-tie-bars", "ss-men-scarves", "ss-men-socks", "ss-men-tech", "ss-men-ties", "ss-men-wallets-card-holders", "ss-men-watches"],
+  "ss-ee-activity": ["ss-ee-fitness", "ss-ee-outdoors", "ss-ee-sports"],
+  "ss-ee-home": ["ss-ee-art-collectibles", "ss-ee-bed-bath", "ss-ee-books-magazines", "ss-ee-candles-fragrances", "ss-ee-coffee-tea", "ss-ee-furniture", "ss-ee-glassware-barware", "ss-ee-home-decor", "ss-ee-kitchenware", "ss-ee-stationery", "ss-ee-tableware", "ss-ee-textiles"],
+  "ss-ee-kids": ["ss-ee-baby-accessories", "ss-ee-baby-clothing", "ss-ee-baby-shoes", "ss-ee-kids-accessories", "ss-ee-kids-clothing", "ss-ee-kids-shoes"],
+  "ss-ee-pets": ["ss-ee-pet-accessories", "ss-ee-pet-apparel"],
+  "ss-ee-technology": ["ss-ee-audio-headphones", "ss-ee-cell-phones-accessories", "ss-ee-gaming"],
+  "ss-women-activewear": ["ss-women-activewear"],
+  "ss-women-dresses": ["ss-women-dresses"],
+  "ss-women-jackets-coats": ["ss-women-jackets-coats"],
+  "ss-women-jeans": ["ss-women-jeans"],
+  "ss-women-jumpsuits": ["ss-women-jumpsuits"],
+  "ss-women-lingerie": ["ss-women-lingerie"],
+  "ss-women-pants": ["ss-women-pants"],
+  "ss-women-shorts": ["ss-women-shorts"],
+  "ss-women-skirts": ["ss-women-skirts"],
+  "ss-women-sweaters": ["ss-women-sweaters"],
+  "ss-women-swimwear": ["ss-women-swimwear"],
+  "ss-women-tops": ["ss-women-tops"],
+  "ss-women-boots": ["ss-women-boots"],
+  "ss-women-flats": ["ss-women-flats"],
+  "ss-women-heels": ["ss-women-heels"],
+  "ss-women-sandals": ["ss-women-sandals"],
+  "ss-women-sneakers": ["ss-women-sneakers"],
+  "ss-women-backpacks": ["ss-women-backpacks"],
+  "ss-women-clutches-pouches": ["ss-women-clutches-pouches"],
+  "ss-women-duffle-top-handle-bags": ["ss-women-duffle-top-handle-bags"],
+  "ss-women-shoulder-bags": ["ss-women-shoulder-bags"],
+  "ss-women-tote-bags": ["ss-women-tote-bags"],
+  "ss-women-travel-bags": ["ss-women-travel-bags"],
+  "ss-women-bag-accessories": ["ss-women-bag-accessories"],
+  "ss-women-belts-suspenders": ["ss-women-belts-suspenders"],
+  "ss-women-eyewear": ["ss-women-eyewear"],
+  "ss-women-face-masks": ["ss-women-face-masks"],
+  "ss-women-fine-jewelry": ["ss-women-fine-jewelry"],
+  "ss-women-gloves": ["ss-women-gloves"],
+  "ss-women-hats": ["ss-women-hats"],
+  "ss-women-jewelry": ["ss-women-jewelry"],
+  "ss-women-keychains": ["ss-women-keychains"],
+  "ss-women-scarves": ["ss-women-scarves"],
+  "ss-women-socks": ["ss-women-socks"],
+  "ss-women-tech": ["ss-women-tech"],
+  "ss-women-wallets-card-holders": ["ss-women-wallets-card-holders"],
+  "ss-women-watches": ["ss-women-watches"],
+  "ss-men-jackets-coats": ["ss-men-jackets-coats"],
+  "ss-men-jeans": ["ss-men-jeans"],
+  "ss-men-pants": ["ss-men-pants"],
+  "ss-men-shirts": ["ss-men-shirts"],
+  "ss-men-shorts": ["ss-men-shorts"],
+  "ss-men-suits-blazers": ["ss-men-suits-blazers"],
+  "ss-men-sweaters": ["ss-men-sweaters"],
+  "ss-men-swimwear": ["ss-men-swimwear"],
+  "ss-men-tops": ["ss-men-tops"],
+  "ss-men-underwear-loungewear": ["ss-men-underwear-loungewear"],
+  "ss-men-boat-shoes-moccassins": ["ss-men-boat-shoes-moccassins"],
+  "ss-men-boots": ["ss-men-boots"],
+  "ss-men-espadrilles": ["ss-men-espadrilles"],
+  "ss-men-lace-ups-oxfords": ["ss-men-lace-ups-oxfords"],
+  "ss-men-monkstraps": ["ss-men-monkstraps"],
+  "ss-men-sandals": ["ss-men-sandals"],
+  "ss-men-slippers-loafers": ["ss-men-slippers-loafers"],
+  "ss-men-sneakers": ["ss-men-sneakers"],
+  "ss-men-backpacks": ["ss-men-backpacks"],
+  "ss-men-briefcases": ["ss-men-briefcases"],
+  "ss-men-duffle-top-handle-bags": ["ss-men-duffle-top-handle-bags"],
+  "ss-men-messenger-bags-satchels": ["ss-men-messenger-bags-satchels"],
+  "ss-men-pouches-document-holders": ["ss-men-pouches-document-holders"],
+  "ss-men-tote-bags": ["ss-men-tote-bags"],
+  "ss-men-travel-bags": ["ss-men-travel-bags"],
+  "ss-men-belts-suspenders": ["ss-men-belts-suspenders"],
+  "ss-men-eyewear": ["ss-men-eyewear"],
+  "ss-men-face-masks": ["ss-men-face-masks"],
+  "ss-men-gloves": ["ss-men-gloves"],
+  "ss-men-hats": ["ss-men-hats"],
+  "ss-men-jewelry": ["ss-men-jewelry"],
+  "ss-men-keychains": ["ss-men-keychains"],
+  "ss-men-pocket-squares-tie-bars": ["ss-men-pocket-squares-tie-bars"],
+  "ss-men-scarves": ["ss-men-scarves"],
+  "ss-men-socks": ["ss-men-socks"],
+  "ss-men-tech": ["ss-men-tech"],
+  "ss-men-ties": ["ss-men-ties"],
+  "ss-men-wallets-card-holders": ["ss-men-wallets-card-holders"],
+  "ss-men-watches": ["ss-men-watches"],
+  "ss-ee-fitness": ["ss-ee-fitness"],
+  "ss-ee-outdoors": ["ss-ee-outdoors"],
+  "ss-ee-sports": ["ss-ee-sports"],
+  "ss-ee-art-collectibles": ["ss-ee-art-collectibles"],
+  "ss-ee-bed-bath": ["ss-ee-bed-bath"],
+  "ss-ee-books-magazines": ["ss-ee-books-magazines"],
+  "ss-ee-candles-fragrances": ["ss-ee-candles-fragrances"],
+  "ss-ee-coffee-tea": ["ss-ee-coffee-tea"],
+  "ss-ee-furniture": ["ss-ee-furniture"],
+  "ss-ee-glassware-barware": ["ss-ee-glassware-barware"],
+  "ss-ee-home-decor": ["ss-ee-home-decor"],
+  "ss-ee-kitchenware": ["ss-ee-kitchenware"],
+  "ss-ee-stationery": ["ss-ee-stationery"],
+  "ss-ee-tableware": ["ss-ee-tableware"],
+  "ss-ee-textiles": ["ss-ee-textiles"],
+  "ss-ee-baby-accessories": ["ss-ee-baby-accessories"],
+  "ss-ee-baby-clothing": ["ss-ee-baby-clothing"],
+  "ss-ee-baby-shoes": ["ss-ee-baby-shoes"],
+  "ss-ee-kids-accessories": ["ss-ee-kids-accessories"],
+  "ss-ee-kids-clothing": ["ss-ee-kids-clothing"],
+  "ss-ee-kids-shoes": ["ss-ee-kids-shoes"],
+  "ss-ee-pet-accessories": ["ss-ee-pet-accessories"],
+  "ss-ee-pet-apparel": ["ss-ee-pet-apparel"],
+  "ss-ee-audio-headphones": ["ss-ee-audio-headphones"],
+  "ss-ee-cell-phones-accessories": ["ss-ee-cell-phones-accessories"],
+  "ss-ee-gaming": ["ss-ee-gaming"],
   "hugo-boss": ["hb-men"],
   "hb-men": ["hb-men"],
   herno: ["hr-women"],
@@ -6483,6 +6721,635 @@ export const navCategories: NavCategory[] = [
             id: "fl-men",
             labelKo: "남성용",
             href: "/shop?category=luxury&sub=fl-men",
+          },
+        ],
+      },
+      {
+        id: "ssense",
+        labelKo: "SSENSE",
+        href: "/shop?category=luxury&sub=ssense",
+        children: [
+          {
+            id: "ss-women",
+            labelKo: "여성용",
+            href: "/shop?category=luxury&sub=ss-women",
+            children: [
+            {
+              id: "ss-women-clothing",
+              labelKo: "의류",
+              href: "/shop?category=luxury&sub=ss-women-clothing",
+              children: [
+              {
+                id: "ss-women-activewear",
+                labelKo: "액티브웨어",
+                href: "/shop?category=luxury&sub=ss-women-activewear",
+              },
+              {
+                id: "ss-women-dresses",
+                labelKo: "드레스",
+                href: "/shop?category=luxury&sub=ss-women-dresses",
+              },
+              {
+                id: "ss-women-jackets-coats",
+                labelKo: "재킷 & 코트",
+                href: "/shop?category=luxury&sub=ss-women-jackets-coats",
+              },
+              {
+                id: "ss-women-jeans",
+                labelKo: "진",
+                href: "/shop?category=luxury&sub=ss-women-jeans",
+              },
+              {
+                id: "ss-women-jumpsuits",
+                labelKo: "점프수트",
+                href: "/shop?category=luxury&sub=ss-women-jumpsuits",
+              },
+              {
+                id: "ss-women-lingerie",
+                labelKo: "란제리",
+                href: "/shop?category=luxury&sub=ss-women-lingerie",
+              },
+              {
+                id: "ss-women-pants",
+                labelKo: "팬츠",
+                href: "/shop?category=luxury&sub=ss-women-pants",
+              },
+              {
+                id: "ss-women-shorts",
+                labelKo: "쇼츠",
+                href: "/shop?category=luxury&sub=ss-women-shorts",
+              },
+              {
+                id: "ss-women-skirts",
+                labelKo: "스커트",
+                href: "/shop?category=luxury&sub=ss-women-skirts",
+              },
+              {
+                id: "ss-women-sweaters",
+                labelKo: "니트",
+                href: "/shop?category=luxury&sub=ss-women-sweaters",
+              },
+              {
+                id: "ss-women-swimwear",
+                labelKo: "스윔웨어",
+                href: "/shop?category=luxury&sub=ss-women-swimwear",
+              },
+              {
+                id: "ss-women-tops",
+                labelKo: "탑",
+                href: "/shop?category=luxury&sub=ss-women-tops",
+              },
+              ],
+            },
+            {
+              id: "ss-women-shoes",
+              labelKo: "슈즈",
+              href: "/shop?category=luxury&sub=ss-women-shoes",
+              children: [
+              {
+                id: "ss-women-boots",
+                labelKo: "부츠",
+                href: "/shop?category=luxury&sub=ss-women-boots",
+              },
+              {
+                id: "ss-women-flats",
+                labelKo: "플랫",
+                href: "/shop?category=luxury&sub=ss-women-flats",
+              },
+              {
+                id: "ss-women-heels",
+                labelKo: "힐",
+                href: "/shop?category=luxury&sub=ss-women-heels",
+              },
+              {
+                id: "ss-women-sandals",
+                labelKo: "샌들",
+                href: "/shop?category=luxury&sub=ss-women-sandals",
+              },
+              {
+                id: "ss-women-sneakers",
+                labelKo: "스니커즈",
+                href: "/shop?category=luxury&sub=ss-women-sneakers",
+              },
+              ],
+            },
+            {
+              id: "ss-women-bags",
+              labelKo: "가방",
+              href: "/shop?category=luxury&sub=ss-women-bags",
+              children: [
+              {
+                id: "ss-women-backpacks",
+                labelKo: "백팩",
+                href: "/shop?category=luxury&sub=ss-women-backpacks",
+              },
+              {
+                id: "ss-women-clutches-pouches",
+                labelKo: "클러치 & 파우치",
+                href: "/shop?category=luxury&sub=ss-women-clutches-pouches",
+              },
+              {
+                id: "ss-women-duffle-top-handle-bags",
+                labelKo: "더플 & 탑핸들",
+                href: "/shop?category=luxury&sub=ss-women-duffle-top-handle-bags",
+              },
+              {
+                id: "ss-women-shoulder-bags",
+                labelKo: "숄더백",
+                href: "/shop?category=luxury&sub=ss-women-shoulder-bags",
+              },
+              {
+                id: "ss-women-tote-bags",
+                labelKo: "토트백",
+                href: "/shop?category=luxury&sub=ss-women-tote-bags",
+              },
+              {
+                id: "ss-women-travel-bags",
+                labelKo: "트래블백",
+                href: "/shop?category=luxury&sub=ss-women-travel-bags",
+              },
+              ],
+            },
+            {
+              id: "ss-women-accessories",
+              labelKo: "액세서리",
+              href: "/shop?category=luxury&sub=ss-women-accessories",
+              children: [
+              {
+                id: "ss-women-bag-accessories",
+                labelKo: "백 액세서리",
+                href: "/shop?category=luxury&sub=ss-women-bag-accessories",
+              },
+              {
+                id: "ss-women-belts-suspenders",
+                labelKo: "벨트 & 서스펜더",
+                href: "/shop?category=luxury&sub=ss-women-belts-suspenders",
+              },
+              {
+                id: "ss-women-eyewear",
+                labelKo: "아이웨어",
+                href: "/shop?category=luxury&sub=ss-women-eyewear",
+              },
+              {
+                id: "ss-women-face-masks",
+                labelKo: "페이스 마스크",
+                href: "/shop?category=luxury&sub=ss-women-face-masks",
+              },
+              {
+                id: "ss-women-fine-jewelry",
+                labelKo: "파인 주얼리",
+                href: "/shop?category=luxury&sub=ss-women-fine-jewelry",
+              },
+              {
+                id: "ss-women-gloves",
+                labelKo: "장갑",
+                href: "/shop?category=luxury&sub=ss-women-gloves",
+              },
+              {
+                id: "ss-women-hats",
+                labelKo: "모자",
+                href: "/shop?category=luxury&sub=ss-women-hats",
+              },
+              {
+                id: "ss-women-jewelry",
+                labelKo: "주얼리",
+                href: "/shop?category=luxury&sub=ss-women-jewelry",
+              },
+              {
+                id: "ss-women-keychains",
+                labelKo: "키체인",
+                href: "/shop?category=luxury&sub=ss-women-keychains",
+              },
+              {
+                id: "ss-women-scarves",
+                labelKo: "스카프",
+                href: "/shop?category=luxury&sub=ss-women-scarves",
+              },
+              {
+                id: "ss-women-socks",
+                labelKo: "양말",
+                href: "/shop?category=luxury&sub=ss-women-socks",
+              },
+              {
+                id: "ss-women-tech",
+                labelKo: "테크",
+                href: "/shop?category=luxury&sub=ss-women-tech",
+              },
+              {
+                id: "ss-women-wallets-card-holders",
+                labelKo: "지갑 & 카드홀더",
+                href: "/shop?category=luxury&sub=ss-women-wallets-card-holders",
+              },
+              {
+                id: "ss-women-watches",
+                labelKo: "시계",
+                href: "/shop?category=luxury&sub=ss-women-watches",
+              },
+              ],
+            },
+            ],
+          },
+          {
+            id: "ss-men",
+            labelKo: "남성용",
+            href: "/shop?category=luxury&sub=ss-men",
+            children: [
+            {
+              id: "ss-men-clothing",
+              labelKo: "의류",
+              href: "/shop?category=luxury&sub=ss-men-clothing",
+              children: [
+              {
+                id: "ss-men-jackets-coats",
+                labelKo: "재킷 & 코트",
+                href: "/shop?category=luxury&sub=ss-men-jackets-coats",
+              },
+              {
+                id: "ss-men-jeans",
+                labelKo: "진",
+                href: "/shop?category=luxury&sub=ss-men-jeans",
+              },
+              {
+                id: "ss-men-pants",
+                labelKo: "팬츠",
+                href: "/shop?category=luxury&sub=ss-men-pants",
+              },
+              {
+                id: "ss-men-shirts",
+                labelKo: "셔츠",
+                href: "/shop?category=luxury&sub=ss-men-shirts",
+              },
+              {
+                id: "ss-men-shorts",
+                labelKo: "쇼츠",
+                href: "/shop?category=luxury&sub=ss-men-shorts",
+              },
+              {
+                id: "ss-men-suits-blazers",
+                labelKo: "수트 & 블레이저",
+                href: "/shop?category=luxury&sub=ss-men-suits-blazers",
+              },
+              {
+                id: "ss-men-sweaters",
+                labelKo: "니트",
+                href: "/shop?category=luxury&sub=ss-men-sweaters",
+              },
+              {
+                id: "ss-men-swimwear",
+                labelKo: "스윔웨어",
+                href: "/shop?category=luxury&sub=ss-men-swimwear",
+              },
+              {
+                id: "ss-men-tops",
+                labelKo: "탑",
+                href: "/shop?category=luxury&sub=ss-men-tops",
+              },
+              {
+                id: "ss-men-underwear-loungewear",
+                labelKo: "언더웨어 & 라운지웨어",
+                href: "/shop?category=luxury&sub=ss-men-underwear-loungewear",
+              },
+              ],
+            },
+            {
+              id: "ss-men-shoes",
+              labelKo: "슈즈",
+              href: "/shop?category=luxury&sub=ss-men-shoes",
+              children: [
+              {
+                id: "ss-men-boat-shoes-moccassins",
+                labelKo: "보트 슈즈 & 모카신",
+                href: "/shop?category=luxury&sub=ss-men-boat-shoes-moccassins",
+              },
+              {
+                id: "ss-men-boots",
+                labelKo: "부츠",
+                href: "/shop?category=luxury&sub=ss-men-boots",
+              },
+              {
+                id: "ss-men-espadrilles",
+                labelKo: "에스파드리유",
+                href: "/shop?category=luxury&sub=ss-men-espadrilles",
+              },
+              {
+                id: "ss-men-lace-ups-oxfords",
+                labelKo: "레이스업 & 옥스포드",
+                href: "/shop?category=luxury&sub=ss-men-lace-ups-oxfords",
+              },
+              {
+                id: "ss-men-monkstraps",
+                labelKo: "몽크스트랩",
+                href: "/shop?category=luxury&sub=ss-men-monkstraps",
+              },
+              {
+                id: "ss-men-sandals",
+                labelKo: "샌들",
+                href: "/shop?category=luxury&sub=ss-men-sandals",
+              },
+              {
+                id: "ss-men-slippers-loafers",
+                labelKo: "슬리퍼 & 로퍼",
+                href: "/shop?category=luxury&sub=ss-men-slippers-loafers",
+              },
+              {
+                id: "ss-men-sneakers",
+                labelKo: "스니커즈",
+                href: "/shop?category=luxury&sub=ss-men-sneakers",
+              },
+              ],
+            },
+            {
+              id: "ss-men-bags",
+              labelKo: "가방",
+              href: "/shop?category=luxury&sub=ss-men-bags",
+              children: [
+              {
+                id: "ss-men-backpacks",
+                labelKo: "백팩",
+                href: "/shop?category=luxury&sub=ss-men-backpacks",
+              },
+              {
+                id: "ss-men-briefcases",
+                labelKo: "브리프케이스",
+                href: "/shop?category=luxury&sub=ss-men-briefcases",
+              },
+              {
+                id: "ss-men-duffle-top-handle-bags",
+                labelKo: "더플 & 탑핸들",
+                href: "/shop?category=luxury&sub=ss-men-duffle-top-handle-bags",
+              },
+              {
+                id: "ss-men-messenger-bags-satchels",
+                labelKo: "메신저 & 사첼",
+                href: "/shop?category=luxury&sub=ss-men-messenger-bags-satchels",
+              },
+              {
+                id: "ss-men-pouches-document-holders",
+                labelKo: "파우치 & 도큐먼트",
+                href: "/shop?category=luxury&sub=ss-men-pouches-document-holders",
+              },
+              {
+                id: "ss-men-tote-bags",
+                labelKo: "토트백",
+                href: "/shop?category=luxury&sub=ss-men-tote-bags",
+              },
+              {
+                id: "ss-men-travel-bags",
+                labelKo: "트래블백",
+                href: "/shop?category=luxury&sub=ss-men-travel-bags",
+              },
+              ],
+            },
+            {
+              id: "ss-men-accessories",
+              labelKo: "액세서리",
+              href: "/shop?category=luxury&sub=ss-men-accessories",
+              children: [
+              {
+                id: "ss-men-belts-suspenders",
+                labelKo: "벨트 & 서스펜더",
+                href: "/shop?category=luxury&sub=ss-men-belts-suspenders",
+              },
+              {
+                id: "ss-men-eyewear",
+                labelKo: "아이웨어",
+                href: "/shop?category=luxury&sub=ss-men-eyewear",
+              },
+              {
+                id: "ss-men-face-masks",
+                labelKo: "페이스 마스크",
+                href: "/shop?category=luxury&sub=ss-men-face-masks",
+              },
+              {
+                id: "ss-men-gloves",
+                labelKo: "장갑",
+                href: "/shop?category=luxury&sub=ss-men-gloves",
+              },
+              {
+                id: "ss-men-hats",
+                labelKo: "모자",
+                href: "/shop?category=luxury&sub=ss-men-hats",
+              },
+              {
+                id: "ss-men-jewelry",
+                labelKo: "주얼리",
+                href: "/shop?category=luxury&sub=ss-men-jewelry",
+              },
+              {
+                id: "ss-men-keychains",
+                labelKo: "키체인",
+                href: "/shop?category=luxury&sub=ss-men-keychains",
+              },
+              {
+                id: "ss-men-pocket-squares-tie-bars",
+                labelKo: "포켓스퀘어 & 타이바",
+                href: "/shop?category=luxury&sub=ss-men-pocket-squares-tie-bars",
+              },
+              {
+                id: "ss-men-scarves",
+                labelKo: "스카프",
+                href: "/shop?category=luxury&sub=ss-men-scarves",
+              },
+              {
+                id: "ss-men-socks",
+                labelKo: "양말",
+                href: "/shop?category=luxury&sub=ss-men-socks",
+              },
+              {
+                id: "ss-men-tech",
+                labelKo: "테크",
+                href: "/shop?category=luxury&sub=ss-men-tech",
+              },
+              {
+                id: "ss-men-ties",
+                labelKo: "타이",
+                href: "/shop?category=luxury&sub=ss-men-ties",
+              },
+              {
+                id: "ss-men-wallets-card-holders",
+                labelKo: "지갑 & 카드홀더",
+                href: "/shop?category=luxury&sub=ss-men-wallets-card-holders",
+              },
+              {
+                id: "ss-men-watches",
+                labelKo: "시계",
+                href: "/shop?category=luxury&sub=ss-men-watches",
+              },
+              ],
+            },
+            ],
+          },
+          {
+            id: "ss-everything-else",
+            labelKo: "Everything Else",
+            href: "/shop?category=luxury&sub=ss-everything-else",
+            children: [
+            {
+              id: "ss-ee-activity",
+              labelKo: "액티비티",
+              href: "/shop?category=luxury&sub=ss-ee-activity",
+              children: [
+              {
+                id: "ss-ee-fitness",
+                labelKo: "피트니스",
+                href: "/shop?category=luxury&sub=ss-ee-fitness",
+              },
+              {
+                id: "ss-ee-outdoors",
+                labelKo: "아웃도어",
+                href: "/shop?category=luxury&sub=ss-ee-outdoors",
+              },
+              {
+                id: "ss-ee-sports",
+                labelKo: "스포츠",
+                href: "/shop?category=luxury&sub=ss-ee-sports",
+              },
+              ],
+            },
+            {
+              id: "ss-ee-home",
+              labelKo: "홈",
+              href: "/shop?category=luxury&sub=ss-ee-home",
+              children: [
+              {
+                id: "ss-ee-art-collectibles",
+                labelKo: "아트 & 컬렉터블",
+                href: "/shop?category=luxury&sub=ss-ee-art-collectibles",
+              },
+              {
+                id: "ss-ee-bed-bath",
+                labelKo: "베드 & 배스",
+                href: "/shop?category=luxury&sub=ss-ee-bed-bath",
+              },
+              {
+                id: "ss-ee-books-magazines",
+                labelKo: "북 & 매거진",
+                href: "/shop?category=luxury&sub=ss-ee-books-magazines",
+              },
+              {
+                id: "ss-ee-candles-fragrances",
+                labelKo: "캔들 & 프래그런스",
+                href: "/shop?category=luxury&sub=ss-ee-candles-fragrances",
+              },
+              {
+                id: "ss-ee-coffee-tea",
+                labelKo: "커피 & 티",
+                href: "/shop?category=luxury&sub=ss-ee-coffee-tea",
+              },
+              {
+                id: "ss-ee-furniture",
+                labelKo: "가구",
+                href: "/shop?category=luxury&sub=ss-ee-furniture",
+              },
+              {
+                id: "ss-ee-glassware-barware",
+                labelKo: "글라스 & 바웨어",
+                href: "/shop?category=luxury&sub=ss-ee-glassware-barware",
+              },
+              {
+                id: "ss-ee-home-decor",
+                labelKo: "홈 데코",
+                href: "/shop?category=luxury&sub=ss-ee-home-decor",
+              },
+              {
+                id: "ss-ee-kitchenware",
+                labelKo: "키친웨어",
+                href: "/shop?category=luxury&sub=ss-ee-kitchenware",
+              },
+              {
+                id: "ss-ee-stationery",
+                labelKo: "스테이셔너리",
+                href: "/shop?category=luxury&sub=ss-ee-stationery",
+              },
+              {
+                id: "ss-ee-tableware",
+                labelKo: "테이블웨어",
+                href: "/shop?category=luxury&sub=ss-ee-tableware",
+              },
+              {
+                id: "ss-ee-textiles",
+                labelKo: "텍스타일",
+                href: "/shop?category=luxury&sub=ss-ee-textiles",
+              },
+              ],
+            },
+            {
+              id: "ss-ee-kids",
+              labelKo: "키즈",
+              href: "/shop?category=luxury&sub=ss-ee-kids",
+              children: [
+              {
+                id: "ss-ee-baby-accessories",
+                labelKo: "베이비 액세서리",
+                href: "/shop?category=luxury&sub=ss-ee-baby-accessories",
+              },
+              {
+                id: "ss-ee-baby-clothing",
+                labelKo: "베이비 의류",
+                href: "/shop?category=luxury&sub=ss-ee-baby-clothing",
+              },
+              {
+                id: "ss-ee-baby-shoes",
+                labelKo: "베이비 슈즈",
+                href: "/shop?category=luxury&sub=ss-ee-baby-shoes",
+              },
+              {
+                id: "ss-ee-kids-accessories",
+                labelKo: "키즈 액세서리",
+                href: "/shop?category=luxury&sub=ss-ee-kids-accessories",
+              },
+              {
+                id: "ss-ee-kids-clothing",
+                labelKo: "키즈 의류",
+                href: "/shop?category=luxury&sub=ss-ee-kids-clothing",
+              },
+              {
+                id: "ss-ee-kids-shoes",
+                labelKo: "키즈 슈즈",
+                href: "/shop?category=luxury&sub=ss-ee-kids-shoes",
+              },
+              ],
+            },
+            {
+              id: "ss-ee-pets",
+              labelKo: "펫",
+              href: "/shop?category=luxury&sub=ss-ee-pets",
+              children: [
+              {
+                id: "ss-ee-pet-accessories",
+                labelKo: "펫 액세서리",
+                href: "/shop?category=luxury&sub=ss-ee-pet-accessories",
+              },
+              {
+                id: "ss-ee-pet-apparel",
+                labelKo: "펫 의류",
+                href: "/shop?category=luxury&sub=ss-ee-pet-apparel",
+              },
+              ],
+            },
+            {
+              id: "ss-ee-technology",
+              labelKo: "테크",
+              href: "/shop?category=luxury&sub=ss-ee-technology",
+              children: [
+              {
+                id: "ss-ee-audio-headphones",
+                labelKo: "오디오 & 헤드폰",
+                href: "/shop?category=luxury&sub=ss-ee-audio-headphones",
+              },
+              {
+                id: "ss-ee-cell-phones-accessories",
+                labelKo: "폰 & 액세서리",
+                href: "/shop?category=luxury&sub=ss-ee-cell-phones-accessories",
+              },
+              {
+                id: "ss-ee-gaming",
+                labelKo: "게이밍",
+                href: "/shop?category=luxury&sub=ss-ee-gaming",
+              },
+              ],
+            },
+            ],
           },
         ],
       },

@@ -35,4 +35,6 @@ jobs:
           npm run test:badge-scan
           npm run test:home-data
           python3 tests/test_ba_accessory_classify.py
+          python3 tests/test_ssense_classify.py
+          python3 scripts/check-ssense-catalog.py
           python3 scripts/catalog_qa_guard.py

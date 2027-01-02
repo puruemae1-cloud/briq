@@ -1,9 +1,10 @@
 import { isBicesterBlogProduct } from "@/lib/bicester-blog";
 import { isFlannelsProduct } from "@/lib/flannels-product";
+import { isSsenseProduct } from "@/lib/ssense-product";
 
 /**
  * Homepage 시그니처 의류 컬렉션 must not repeat products that already have
- * their own Bicester or Flannels banner and row.
+ * their own Bicester, Flannels, or SSENSE banner and row.
  */
 export function isExcludedFromSignatureRail(product: {
   id?: string;
@@ -12,5 +13,9 @@ export function isExcludedFromSignatureRail(product: {
   sourceUrl?: string;
   tags?: string[];
 }): boolean {
-  return isBicesterBlogProduct(product) || isFlannelsProduct(product);
+  return (
+    isBicesterBlogProduct(product) ||
+    isFlannelsProduct(product) ||
+    isSsenseProduct(product)
+  );
 }

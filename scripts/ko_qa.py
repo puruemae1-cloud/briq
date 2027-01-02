@@ -358,6 +358,7 @@ CATALOG_PATHS: dict[str, list[Path]] = {
     "al": [ROOT / "src/data/al/al-catalog.json"],
     "bv": [ROOT / "src/data/bv/bv-catalog.json"],
     "fl": [ROOT / "src/data/fl/fl-catalog.json"],
+    "ss": [ROOT / "src/data/ss/ss-catalog.json"],
     "ba": [ROOT / "src/data/ba/ba-catalog.json"],
     "hb": [ROOT / "src/data/hb/hb-catalog.json"],
     "fm": [ROOT / "src/data/fm/fm-catalog.json"],

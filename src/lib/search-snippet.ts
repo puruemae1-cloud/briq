@@ -14,7 +14,7 @@ import { seoTitle } from "@/lib/site";
  * in the description, not in front of the name.
  */
 
-const MALL_BRAND = /flannels/i;
+const MALL_BRAND = /flannels|ssense/i;
 
 /** Flannels id slug → the Korean query people actually type. */
 const FL_DESIGNER_KO: Record<string, string> = {
@@ -230,7 +230,7 @@ export type ShoppingFace = {
 };
 
 export function productShoppingFace(
-  product: Pick<Product, "id" | "name" | "nameKo" | "brand">,
+  product: Pick<Product, "id" | "name" | "nameKo" | "brand" | "designer">,
 ): ShoppingFace {
   const nameKo = (product.nameKo || product.name || "").trim();
   const nameEn = (product.name || "").trim();
@@ -243,6 +243,9 @@ export function productShoppingFace(
     if (fromId) {
       ko = fromId.ko;
       en = fromId.slug.replace(/-/g, " ");
+    } else if (product.designer) {
+      en = product.designer;
+      ko = BRAND_KO[product.designer] || product.designer;
     } else {
       const leading = nameEn.match(/^(.+?)\s+women'?s\b/i);
       if (leading?.[1]) {

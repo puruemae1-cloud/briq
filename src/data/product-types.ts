@@ -88,6 +88,8 @@ export type ProductVariant = {
   lvCollections?: SubcategoryId[];
   /** Dior Maison / tableware PLP memberships. */
   diCollections?: SubcategoryId[];
+  /** SSENSE PLP memberships (gender + department + leaf). */
+  ssCollections?: SubcategoryId[];
 };
 
 export type ProductTechSpec = {
@@ -119,6 +121,8 @@ export type Product = {
   /** Primary Korean display title on PDP / cards. */
   nameKo: string;
   brand: string;
+  /** Designer maison when `brand` is a mall label such as SSENSE. */
+  designer?: string;
   /** Selling price (KRW). When on sale this is the discounted amount. */
   price: number;
   /** Pre-sale / list price (KRW). Shown struck-through when higher than `price`. */
@@ -168,6 +172,8 @@ export type Product = {
   lvCollections?: SubcategoryId[];
   /** Dior Maison / tableware PLP memberships. */
   diCollections?: SubcategoryId[];
+  /** SSENSE PLP memberships (gender + department + leaf). */
+  ssCollections?: SubcategoryId[];
   tags: string[];
   /** Customer-facing Korean description only */
   descriptionKo?: string;

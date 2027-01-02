@@ -28,6 +28,7 @@ const EMPTY: HomepageData = {
   rails: {},
   bicester: [],
   flannels: [],
+  ssense: [],
   signature: [],
   newItems: [],
 };

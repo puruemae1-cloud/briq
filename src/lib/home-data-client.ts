@@ -4,6 +4,7 @@ export type HomeDataPayload = {
   rails?: Record<string, Product[]>;
   bicester?: Product[];
   flannels?: Product[];
+  ssense?: Product[];
   signature?: Product[];
   newItems?: Product[];
   deployKey?: string;

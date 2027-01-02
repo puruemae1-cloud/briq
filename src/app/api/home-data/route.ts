@@ -50,6 +50,7 @@ export async function GET() {
     ),
     bicester: (built.bicester ?? []).map(toCardProduct),
     flannels: (built.flannels ?? []).map(toCardProduct),
+    ssense: (built.ssense ?? []).map(toCardProduct),
     signature: built.signature.map(toCardProduct),
     newItems: built.newItems.map(toCardProduct),
     deployKey: HOMEPAGE_DEPLOY_KEY,

@@ -4,6 +4,7 @@ type HomepageCachePayload = {
   rails: Record<string, unknown>;
   bicester?: unknown;
   flannels?: unknown;
+  ssense?: unknown;
   signature?: unknown;
   newItems?: unknown;
   rotationDay?: string;

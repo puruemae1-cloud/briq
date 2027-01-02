@@ -8,6 +8,7 @@ import {
 } from "@/components/Collection100";
 import { BicesterHomeBanner } from "@/components/BicesterHomeBanner";
 import { FlannelsHomeBanner } from "@/components/FlannelsHomeBanner";
+import { SsenseHomeBanner } from "@/components/SsenseHomeBanner";
 import { HomeDeferredRail } from "@/components/HomeDeferredRail";
 import { LookBannerBlock } from "@/components/LookBanner";
 import { ProductCard } from "@/components/ProductCard";
@@ -201,6 +202,12 @@ export default async function HomePage() {
                     section="flannels"
                     title="FLANNELS"
                     href="/shop?category=luxury&sub=flannels"
+                  />
+                  <SsenseHomeBanner />
+                  <HomeDeferredRail
+                    section="ssense"
+                    title="SSENSE"
+                    href="/shop?category=luxury&sub=ssense"
                   />
                 </>
               ) : null}

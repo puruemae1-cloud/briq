@@ -15,7 +15,7 @@ export function HomeDeferredRail({
   title,
   href,
 }: {
-  section: "bicester" | "flannels";
+  section: "bicester" | "flannels" | "ssense";
   title: string;
   href: string;
 }) {
@@ -29,7 +29,12 @@ export function HomeDeferredRail({
       loadHomeData(force)
         .then((data) => {
           if (cancelled) return;
-          const list = section === "bicester" ? data.bicester : data.flannels;
+          const list =
+            section === "bicester"
+              ? data.bicester
+              : section === "ssense"
+                ? data.ssense
+                : data.flannels;
           setProducts(Array.isArray(list) ? list : []);
           setStatus("ready");
         })

@@ -3162,7 +3162,8 @@ body:has(.nav-drawer-toggle:checked) {
 }
 
 .look-banner--flannels .look-banner__eyebrow,
-.look-banner--bicester .look-banner__eyebrow {
+.look-banner--bicester .look-banner__eyebrow,
+.look-banner--ssense .look-banner__eyebrow {
   font-size: 1.44rem;
   letter-spacing: 0.22em;
 }
@@ -3170,12 +3171,14 @@ body:has(.nav-drawer-toggle:checked) {
 /* Flannels interstitial — Option 3 concise chic under 시그니처 의류 rail.
    Bicester uses the same frame so the village photo stays whole on every device. */
 .look-banner--flannels,
-.look-banner--bicester {
+.look-banner--bicester,
+.look-banner--ssense {
   margin-top: 0.35rem;
 }
 
 .look-banner--flannels .look-banner__title-en,
-.look-banner--bicester .look-banner__title-en {
+.look-banner--bicester .look-banner__title-en,
+.look-banner--ssense .look-banner__title-en {
   font-style: normal;
   font-size: clamp(1.85rem, 4.2vw, 3rem);
   font-weight: 500;
@@ -3184,13 +3187,15 @@ body:has(.nav-drawer-toggle:checked) {
 }
 
 .look-banner--flannels .look-banner__title-ko,
-.look-banner--bicester .look-banner__title-ko {
+.look-banner--bicester .look-banner__title-ko,
+.look-banner--ssense .look-banner__title-ko {
   margin-top: 0.55rem;
   font-weight: 600;
   color: rgba(247, 244, 236, 0.92);
 }
 
-.look-banner--flannels .look-banner__support {
+.look-banner--flannels .look-banner__support,
+.look-banner--ssense .look-banner__support {
   max-width: 38rem;
   white-space: nowrap;
 }
@@ -3210,14 +3215,16 @@ body:has(.nav-drawer-toggle:checked) {
 
 @media (max-width: 899px) {
   .look-banner--flannels .look-banner__support,
-  .look-banner--bicester .look-banner__support {
+  .look-banner--bicester .look-banner__support,
+  .look-banner--ssense .look-banner__support {
     max-width: min(38rem, 92vw);
     white-space: normal;
   }
 }
 
 .look-banner--flannels .look-banner__shade,
-.look-banner--bicester .look-banner__shade {
+.look-banner--bicester .look-banner__shade,
+.look-banner--ssense .look-banner__shade {
   background: linear-gradient(
     90deg,
     rgba(12, 10, 8, 0.78) 0%,
@@ -3230,12 +3237,14 @@ body:has(.nav-drawer-toggle:checked) {
 @media (max-width: 899px) {
   /* Liberty store interior — square crop on mobile asset, stage 1:1 */
   .look-banner--flannels.look-banner--fullframe,
-  .look-banner--bicester.look-banner--fullframe {
+  .look-banner--bicester.look-banner--fullframe,
+  .look-banner--ssense.look-banner--fullframe {
     aspect-ratio: 1 / 1;
   }
 
   .look-banner--flannels .look-banner__shade,
-  .look-banner--bicester .look-banner__shade {
+  .look-banner--bicester .look-banner__shade,
+  .look-banner--ssense .look-banner__shade {
     background: linear-gradient(
       180deg,
       rgba(12, 10, 8, 0.28) 0%,
@@ -9432,7 +9441,8 @@ a.welcome-popup__cta {
 
   .look-banner .home-banner-lockup .look-banner__title-en,
   .look-banner--flannels .home-banner-lockup .look-banner__title-en,
-  .look-banner--bicester .home-banner-lockup .look-banner__title-en {
+  .look-banner--bicester .home-banner-lockup .look-banner__title-en,
+  .look-banner--ssense .home-banner-lockup .look-banner__title-en {
     font-family: var(--font-display), serif;
     font-size: clamp(1.45rem, 6.6vw, 1.9rem);
     font-weight: 500;
@@ -9444,7 +9454,8 @@ a.welcome-popup__cta {
 
   .look-banner .home-banner-lockup .look-banner__title-ko,
   .look-banner--flannels .home-banner-lockup .look-banner__title-ko,
-  .look-banner--bicester .home-banner-lockup .look-banner__title-ko {
+  .look-banner--bicester .home-banner-lockup .look-banner__title-ko,
+  .look-banner--ssense .home-banner-lockup .look-banner__title-ko {
     display: block;
     margin-top: 0.28rem;
     font-family: var(--font-classic), "Nanum Myeongjo", serif;
@@ -9466,7 +9477,8 @@ a.welcome-popup__cta {
 
   .look-banner .home-banner-lockup .look-banner__eyebrow,
   .look-banner--flannels .home-banner-lockup .look-banner__eyebrow,
-  .look-banner--bicester .home-banner-lockup .look-banner__eyebrow {
+  .look-banner--bicester .home-banner-lockup .look-banner__eyebrow,
+  .look-banner--ssense .home-banner-lockup .look-banner__eyebrow {
     order: 3;
     margin: 0 0 0.55rem;
     font-size: 0.68rem;
@@ -9480,6 +9492,7 @@ a.welcome-popup__cta {
   .look-banner .home-banner-lockup .look-banner__support,
   .look-banner--flannels .home-banner-lockup .look-banner__support,
   .look-banner--bicester .home-banner-lockup .look-banner__support,
+  .look-banner--ssense .home-banner-lockup .look-banner__support,
   .look-banner--right .home-banner-lockup .look-banner__support,
   .look-banner--center .home-banner-lockup .look-banner__support {
     order: 4;

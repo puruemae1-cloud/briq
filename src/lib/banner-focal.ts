@@ -17,6 +17,8 @@ const FOCAL_OVERRIDES: Record<string, string> = {
   "bicester-village-gucci.jpg": "50% 50%",
   "brand-flannels.jpg": "center 42%",
   "brand-flannels.webp": "center 42%",
+  "ssense-home.jpg": "50% 42%",
+  "brand-ssense.jpg": "50% 42%",
   "brand-burberry-scarf.jpg": "center 46%",
   "brand-burberry-scarf.webp": "center 46%",
   /* Bags PLP night check tote — face + tote */
