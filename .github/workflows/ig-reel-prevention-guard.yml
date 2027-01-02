@@ -1,0 +1,50 @@
+name: Instagram reel prevention guard
+
+on:
+  pull_request:
+    paths:
+      - "scripts/ig_reel_media.py"
+      - "scripts/ig_reel_preflight.py"
+      - "scripts/encode_ig_reel.py"
+      - "scripts/publish_ig_reels.py"
+      - "scripts/publish_guard.py"
+      - "scripts/youtube_shorts_meta.py"
+      - "tests/test_ig_reel_prevention.py"
+      - "youtube-drafts/**"
+      - ".cursor/rules/shorts-instagram-vo.mdc"
+      - ".github/workflows/ig-reel-prevention-guard.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/ig_reel_media.py"
+      - "scripts/ig_reel_preflight.py"
+      - "scripts/encode_ig_reel.py"
+      - "scripts/publish_ig_reels.py"
+      - "scripts/publish_guard.py"
+      - "scripts/youtube_shorts_meta.py"
+      - "tests/test_ig_reel_prevention.py"
+      - "youtube-drafts/**"
+      - ".cursor/rules/shorts-instagram-vo.mdc"
+      - ".github/workflows/ig-reel-prevention-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ig-reel-prevention-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Run offline Instagram reel prevention tests
+        run: python3 tests/test_ig_reel_prevention.py

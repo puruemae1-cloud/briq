@@ -95,3 +95,9 @@ src/data/bv/bv-pdp-cache.json
 
 # Oversized scrape dumps — shop reads *-catalog.json; CI unpacks the .gz.
 src/data/ps/ps-catalog-raw.json
+
+# Local Instagram / YouTube publish state and normalized drafts
+youtube-drafts/ig-publish-ledger.json
+youtube-drafts/ig-ready/
+ig-reel-preflight.jsonl
+**/ig-ready/
