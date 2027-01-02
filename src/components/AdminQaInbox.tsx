@@ -71,6 +71,7 @@ export function AdminQaInbox() {
     }
     const res = await fetch("/api/qa", {
       method: "PATCH",
+      credentials: "include",
       headers: qaStaffHeaders(),
       body: JSON.stringify({
         id: qaId,

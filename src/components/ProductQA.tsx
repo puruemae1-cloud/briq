@@ -142,6 +142,7 @@ export function ProductQA({
     }
     const res = await fetch("/api/qa", {
       method: "PATCH",
+      credentials: "include",
       headers: qaStaffHeaders(),
       body: JSON.stringify({ id: qaId, answer: text, answeredBy: user.name }),
     });

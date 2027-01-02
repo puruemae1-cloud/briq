@@ -7,6 +7,7 @@
     "build": "node scripts/vercel-slim-public.mjs && node --expose-gc scripts/build-catalog-dist.mjs && NODE_OPTIONS='--max-old-space-size=12288' next build",
     "start": "next start",
     "lint": "next lint",
+    "test:admin-secret": "node --experimental-strip-types --test tests/admin-secret.test.ts",
     "mobile": "npm --prefix mobile start",
     "mobile:ios": "npm --prefix mobile run ios",
     "mobile:android": "npm --prefix mobile run android"
