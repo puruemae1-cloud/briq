@@ -9,10 +9,10 @@ import {
   saveCheckoutProfile,
   type CheckoutProfile,
 } from "@/lib/checkout-profile";
-import { useAuthStore } from "@/lib/auth-store";
+import { useAuthStore, useCurrentUser } from "@/lib/auth-store";
 
 export function AccountProfile() {
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const updateProfile = useAuthStore((s) => s.updateProfile);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");

@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { AccountNav } from "@/components/AccountNav";
 import { formatKrw } from "@/data/product-utils";
-import { useAuthStore } from "@/lib/auth-store";
+import { useCurrentUser } from "@/lib/auth-store";
 import { useCouponStore } from "@/lib/coupon-store";
 
 export function AccountCoupons() {
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const coupons = useCouponStore((s) => s.coupons);
 
   if (!user) {

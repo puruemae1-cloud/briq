@@ -8,6 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "test:admin-secret": "node --experimental-strip-types --test tests/admin-secret.test.ts",
+    "test:auth-session": "node --experimental-strip-types --test tests/auth-session-stability.test.ts",
+    "test:storefront-session": "node tests/storefront-session-smoke.mjs",
     "mobile": "npm --prefix mobile start",
     "mobile:ios": "npm --prefix mobile run ios",
     "mobile:android": "npm --prefix mobile run android"
@@ -30,6 +32,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.3.4",
+    "puppeteer-core": "^26.3.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

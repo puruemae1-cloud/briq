@@ -3,7 +3,7 @@
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { MessageCircleQuestion } from "lucide-react";
-import { isAdminUser, useAuthStore } from "@/lib/auth-store";
+import { isAdminUser, useAuthStore, useCurrentUser } from "@/lib/auth-store";
 import { maskInquiryEmail } from "@/lib/qa-privacy";
 import { qaStaffHeaders, refreshQa, useQaStore, type QaItem } from "@/lib/qa-store";
 import {
@@ -25,8 +25,11 @@ export function ProductQA({
   const items = useQaStore((s) => s.items);
   const answerQa = useQaStore((s) => s.answer);
   const ensureAdminSeeded = useAuthStore((s) => s.ensureAdminSeeded);
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const isAdmin = isAdminUser(user);
+  const userId = user?.id ?? null;
+  const userEmail = user?.email ?? "";
+  const userName = user?.name ?? "";
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -43,7 +46,7 @@ export function ProductQA({
   useEffect(() => {
     ensureAdminSeeded();
     let cancel = false;
-    const email = user && !isAdmin ? user.email : savedQaEmail();
+    const email = userId && !isAdmin ? userEmail : savedQaEmail();
     if (email) rememberQaEmail(email);
     const view = new URLSearchParams(window.location.search).get("qaView") || "";
     const cut = view.indexOf(".");
@@ -54,14 +57,14 @@ export function ProductQA({
     return () => {
       cancel = true;
     };
-  }, [ensureAdminSeeded, productId, isAdmin, user]);
+  }, [ensureAdminSeeded, productId, isAdmin, userId, userEmail]);
 
   useEffect(() => {
-    if (user && !isAdmin) {
-      setName(user.name || "");
-      setEmail((current) => current || user.email || "");
+    if (userId && !isAdmin) {
+      setName(userName || "");
+      setEmail((current) => current || userEmail || "");
     }
-  }, [user, isAdmin]);
+  }, [userId, userEmail, userName, isAdmin]);
 
   const list = useMemo(() => {
     const fromStore = items.filter((i) => i.productId === productId);

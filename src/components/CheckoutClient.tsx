@@ -19,7 +19,7 @@ import {
   normalizeCustomsCode,
   saveCheckoutProfile,
 } from "@/lib/checkout-profile";
-import { useAuthStore } from "@/lib/auth-store";
+import { useAuthStore, useCurrentUser } from "@/lib/auth-store";
 import { recordOrder } from "@/lib/order-store";
 import { INCLUDED_SHIPPING_NOTE } from "@/lib/orders";
 
@@ -88,7 +88,7 @@ function loadDaumPostcode(): Promise<void> {
 export function CheckoutClient({ items }: { items: CartItem[] }) {
   const router = useRouter();
   const recordPurchase = usePurchases((s) => s.record);
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const updateProfile = useAuthStore((s) => s.updateProfile);
   const detailRef = useRef<HTMLInputElement>(null);
   const subtotal = items.reduce((sum, i) => {

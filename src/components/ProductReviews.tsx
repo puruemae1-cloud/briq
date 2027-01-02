@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Gift, ImagePlus, Star, Video } from "lucide-react";
 import { formatKrw } from "@/data/product-utils";
-import { useAuthStore } from "@/lib/auth-store";
+import { useCurrentUser } from "@/lib/auth-store";
 import {
   REVIEW_COUPON_MEDIA,
   REVIEW_COUPON_TEXT,
@@ -26,7 +26,7 @@ export function ProductReviews({
   const items = useReviewStore((s) => s.items);
   const add = useReviewStore((s) => s.add);
   const issueCoupon = useCouponStore((s) => s.issueForReview);
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const fileRef = useRef<HTMLInputElement>(null);
 
   const [open, setOpen] = useState(false);

@@ -3,7 +3,7 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useAuthStore } from "@/lib/auth-store";
+import { ensureAuthHydrated, useAuthStore } from "@/lib/auth-store";
 
 export function SignupForm() {
   const router = useRouter();
@@ -14,8 +14,9 @@ export function SignupForm() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
 
-  function onSubmit(e: FormEvent) {
+  async function onSubmit(e: FormEvent) {
     e.preventDefault();
+    await ensureAuthHydrated();
     const result = signup({ email, password, name, phone });
     if (!result.ok) {
       setError(result.message);

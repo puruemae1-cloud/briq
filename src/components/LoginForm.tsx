@@ -3,7 +3,7 @@
 import { FormEvent, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ADMIN_EMAIL, useAuthStore } from "@/lib/auth-store";
+import { ADMIN_EMAIL, ensureAuthHydrated, useAuthStore } from "@/lib/auth-store";
 
 export function LoginForm() {
   const router = useRouter();
@@ -21,6 +21,7 @@ export function LoginForm() {
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
+    await ensureAuthHydrated();
     const normalized = email.trim().toLowerCase();
     const result =
       normalized === ADMIN_EMAIL

@@ -7783,6 +7783,18 @@ body:has(.pdp-dock) .back-to-top {
   line-height: 1.55;
 }
 .account-form__error { margin: 0; color: var(--danger); font-size: 0.9rem; }
+
+.error-fallback { padding-top: 3rem; padding-bottom: 4rem; }
+.error-fallback__panel { max-width: 36rem; }
+.error-fallback__panel h1 { margin: 0.4rem 0 0.8rem; font-size: 1.6rem; }
+.error-fallback__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.stale-js-recovery {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: var(--paper);
+  overflow: auto;
+}
 .account-form__ok { margin: 0; color: var(--accent); font-size: 0.9rem; font-weight: 600; }
 .account-form__switch {
   margin: 0.25rem 0 0;
