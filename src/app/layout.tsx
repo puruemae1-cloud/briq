@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Nanum_Myeongjo, Outfit } from "next/font/google";
+import localFont from "next/font/local";
 import { AdminSessionBoot } from "@/components/AdminSessionBoot";
 import { StaleJsRecovery } from "@/components/StaleJsRecovery";
 import { BackToTop } from "@/components/BackToTop";
@@ -20,29 +20,49 @@ import {
 } from "@/lib/site";
 import "./globals.css";
 
-const display = Fraunces({
+// Self-hosted OFL files. Fetching Google Fonts at build/dev time is unsafe:
+// css2 sometimes returns extensionless /l/font?kit=&skey= URLs, and Next 16.2
+// Turbopack then fails the font resolver ("queries have exactly one entry").
+const display = localFont({
+  src: "../fonts/fraunces-latin.woff2",
   variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: "400 600",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const classic = Nanum_Myeongjo({
+const classic = localFont({
+  src: [
+    {
+      path: "../fonts/nanum-myeongjo-400.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../fonts/nanum-myeongjo-700.woff2",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "../fonts/nanum-myeongjo-800.woff2",
+      weight: "800",
+      style: "normal",
+    },
+  ],
   variable: "--font-classic",
-  subsets: ["latin"],
-  weight: ["400", "700", "800"],
   display: "swap",
-  // Nanum Myeongjo ships ~276 unicode-range files. Preloading every file
-  // bloated HTML (~30KB of <link rel=preload>) for Yeti/Naver crawl size.
-  // The browser still fetches only the ranges used on the page.
+  // Full Korean faces are large. Preloading every weight bloated HTML for
+  // Yeti/Naver crawl size. The browser still fetches the faces the page uses.
   preload: false,
+  adjustFontFallback: "Times New Roman",
 });
 
-const body = Outfit({
+const body = localFont({
+  src: "../fonts/outfit-latin.woff2",
   variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 export const metadata: Metadata = rootMetadata;

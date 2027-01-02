@@ -40,10 +40,10 @@ jobs:
           # `next dev` reads gzipped catalogues from catalog-dist/. The normal
           # `npm run dev` script builds that first; skipping it left product
           # pages with an empty document title.
-          # Webpack avoids the Turbopack next/font google resolver crash that
-          # returned 500 for /account/login and skipped the session checks.
+          # Turbopack matches production. Fonts are self-hosted so the old
+          # next/font/google resolver crash cannot 500 /account/login.
           node --expose-gc scripts/build-catalog-dist.mjs
-          npx next dev --port 3000 --webpack > /tmp/briq-dev.log 2>&1 &
+          npx next dev --port 3000 > /tmp/briq-dev.log 2>&1 &
           for i in $(seq 1 120); do
             if curl -sf -o /dev/null http://localhost:3000/account/login \
               && curl -sf -o /dev/null "http://localhost:3000/product/fl-magda-butrym-womens-knitted-crew-neck-jumper-320493?color=cream"; then
