@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -141,22 +142,17 @@ def category_problems(product: dict) -> list[str]:
         problems.append(f"{pid}: Barbour wax care missing ba-acc-wax-care")
     if (
         pid.startswith("ba-")
-        and sub in {"ba-acc-men-hats", "ba-acc-women-hats"}
-        and not any(
-            token in name
-            for token in (
-                "hat",
-                "beanie",
-                "cap",
-                "beret",
-                "fedora",
-                "trapper",
-                "glove",
-                "mitt",
-            )
+        and (
+            sub in {"ba-acc-men-hats", "ba-acc-women-hats"}
+            or "ba-acc-men-hats" in ba_leaves
+            or "ba-acc-women-hats" in ba_leaves
+        )
+        and not re.search(
+            r"\b(hat|beanie|cap|beret|fedora|trapper|glove|mitt|mitten)s?\b",
+            name,
         )
     ):
-        problems.append(f"{pid}: Barbour non-hat accessory filed as {sub}")
+        problems.append(f"{pid}: Barbour non-hat accessory filed as hats")
     return problems
 
 

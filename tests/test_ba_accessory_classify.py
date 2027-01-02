@@ -39,6 +39,10 @@ class BarbourAccessoryClassifyTest(unittest.TestCase):
     def test_unknown_accessory_does_not_default_to_hats(self):
         self.assertEqual(intl.accessory_leaf("Beacon Keychain", "women"), "ba-acc-women")
         self.assertEqual(intl.accessory_leaf("Rain Choker", "men"), "ba-acc-men")
+        self.assertEqual(
+            intl.accessory_leaf("Chatton Leather Card Holder", "men"),
+            "ba-acc-men-wallets",
+        )
 
     def test_waxed_headwear_and_hoods_are_not_wax_care(self):
         self.assertFalse(uk.is_wax_care_product("waxed bucket hat", []))
@@ -81,6 +85,21 @@ class BarbourAccessoryClassifyTest(unittest.TestCase):
             if "ba-acc-men-hats" in cols or "ba-acc-women-hats" in cols:
                 leaked.append(pid)
         self.assertEqual(leaked, [])
+
+    def test_chatton_card_holder_is_not_hats(self):
+        import json
+
+        catalog = json.loads((ROOT / "src/data/ba/ba-catalog.json").read_text())
+        product = next(
+            row
+            for row in catalog
+            if row.get("id") == "ba-chatton-leather-card-holder-mlg0068ny91"
+        )
+        cols = set(product.get("baCollections") or [])
+        for variant in product.get("variants") or []:
+            cols.update(variant.get("baCollections") or [])
+        self.assertEqual(product.get("subcategory"), "ba-acc-men-wallets")
+        self.assertNotIn("ba-acc-men-hats", cols)
 
 
 if __name__ == "__main__":

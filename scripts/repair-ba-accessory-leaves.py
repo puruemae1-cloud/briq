@@ -17,15 +17,9 @@ assert _UK.loader is not None
 _UK.loader.exec_module(uk)
 intl = uk.intl
 
-HAT_TOKENS = (
-    "hat",
-    "beanie",
-    "cap",
-    "beret",
-    "fedora",
-    "trapper",
-    "glove",
-    "mitt",
+HAT_WORD_RE = __import__("re").compile(
+    r"\b(hat|beanie|cap|beret|fedora|trapper|glove|mitt|mitten)s?\b",
+    __import__("re").I,
 )
 
 
@@ -94,7 +88,7 @@ def desired_leaf(product: dict) -> str | None:
 
     # Only recompute rows that landed on the hats fallback or wax-care bucket.
     if current in {"ba-acc-men-hats", "ba-acc-women-hats", "ba-acc-wax-care"}:
-        if current.endswith("-hats") and any(token in n for token in HAT_TOKENS):
+        if current.endswith("-hats") and HAT_WORD_RE.search(name):
             return current
         return intl.accessory_leaf(name, g)
     return current or intl.accessory_leaf(name, g)
