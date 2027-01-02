@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { BannerImage } from "@/components/BannerImage";
+import { LookBannerCopy } from "@/components/LookBannerCopy";
 import { ShopFastLink } from "@/components/ShopFastLink";
 import { bannerFocalForSrc } from "@/lib/banner-focal";
 
@@ -41,20 +42,20 @@ export function BicesterHomeBanner() {
           />
           <div className="look-banner__shade" aria-hidden />
         </div>
-        <div className="look-banner__content">
-          <p className="look-banner__eyebrow">BICESTER VILLAGE</p>
-          <h2 className="look-banner__title">
-            <span className="look-banner__title-en">The Village Edit</span>
-            <span className="look-banner__title-ko">영국 비스터빌리지아울렛</span>
-          </h2>
-          <p className="look-banner__support">
-            <span className="look-banner__support-lead">
-              관부가세 포함 여부는 상품마다 다릅니다.
-            </span>
-            <span>각 상품 설명에서 확인해 주세요.</span>
-          </p>
-          <span className="look-banner__cta">비스터빌리지 쇼핑하러 가기</span>
-        </div>
+        <LookBannerCopy
+          eyebrow="BICESTER VILLAGE"
+          title="The Village Edit"
+          titleKo="영국 비스터빌리지아울렛"
+          support={
+            <>
+              <span className="look-banner__support-lead">
+                관부가세 포함 여부는 상품마다 다릅니다.
+              </span>
+              <span>각 상품 설명에서 확인해 주세요.</span>
+            </>
+          }
+          cta={<span className="look-banner__cta">비스터빌리지 쇼핑하러 가기</span>}
+        />
       </ShopFastLink>
     </section>
   );

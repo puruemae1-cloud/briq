@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { BannerImage } from "@/components/BannerImage";
+import { LookBannerCopy } from "@/components/LookBannerCopy";
 import { ShopFastLink } from "@/components/ShopFastLink";
 import { bannerFocalForSrc } from "@/lib/banner-focal";
 
@@ -41,17 +42,13 @@ export function FlannelsHomeBanner() {
           />
           <div className="look-banner__shade" aria-hidden />
         </div>
-        <div className="look-banner__content">
-          <p className="look-banner__eyebrow">FLANNELS EXCLUSIVE</p>
-          <h2 className="look-banner__title">
-            <span className="look-banner__title-en">Heritage of Britain</span>
-            <span className="look-banner__title-ko">영국 소비자 유통 정품</span>
-          </h2>
-          <p className="look-banner__support">
-            신뢰할 수 있는 영국의 품격을 대폭 할인된 특별한 가격으로 소장하세요.
-          </p>
-          <span className="look-banner__cta">플란넬스 쇼핑하러 가기</span>
-        </div>
+        <LookBannerCopy
+          eyebrow="FLANNELS EXCLUSIVE"
+          title="Heritage of Britain"
+          titleKo="영국 소비자 유통 정품"
+          support="신뢰할 수 있는 영국의 품격을 대폭 할인된 특별한 가격으로 소장하세요."
+          cta={<span className="look-banner__cta">플란넬스 쇼핑하러 가기</span>}
+        />
       </ShopFastLink>
     </section>
   );

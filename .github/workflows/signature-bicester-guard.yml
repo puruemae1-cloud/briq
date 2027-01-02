@@ -1,0 +1,39 @@
+name: Signature Bicester guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/lib/bicester-blog.ts"
+      - "src/lib/homepage-data.ts"
+      - "src/lib/homepage-rails.ts"
+      - "src/data/bo/bo-catalog.json"
+      - "src/data/home-featured.ts"
+      - "scripts/check-signature-bicester.py"
+      - ".github/workflows/signature-bicester-guard.yml"
+  pull_request:
+    paths:
+      - "src/lib/bicester-blog.ts"
+      - "src/lib/homepage-data.ts"
+      - "src/lib/homepage-rails.ts"
+      - "src/data/bo/bo-catalog.json"
+      - "src/data/home-featured.ts"
+      - "scripts/check-signature-bicester.py"
+      - ".github/workflows/signature-bicester-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: signature-bicester-guard
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject Bicester blog products on the signature rail
+        run: python3 scripts/check-signature-bicester.py

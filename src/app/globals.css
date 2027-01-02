@@ -3072,6 +3072,10 @@ body:has(.nav-drawer-toggle:checked) {
   }
 }
 
+.look-banner__rule {
+  display: none;
+}
+
 .look-banner__eyebrow {
   margin: 0 0 0.75rem;
   font-family: var(--font-display), serif;
@@ -9362,6 +9366,138 @@ a.welcome-popup__cta {
 
   .welcome-popup__panel--flannels .welcome-popup__later {
     margin-top: 0.65rem;
+  }
+}
+
+/* Shared homepage lockup. Desktop rules stay in force; phones restyle every
+   .home-banner-lockup the same way as the mobile hero. */
+@media (max-width: 899px) {
+  .look-banner .home-banner-lockup {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: min(20.5rem, 86%);
+    padding: 1.35rem 1.25rem 1.45rem;
+    text-align: left;
+    text-shadow: 0 1px 14px rgba(8, 12, 10, 0.62);
+  }
+
+  /* Keep the accessories lockup on the cheek and coat, off the eye. */
+  .look-banner--accessories .look-banner__img {
+    object-position: 62% 8%;
+  }
+
+  .look-banner--right .home-banner-lockup,
+  .look-banner--center .home-banner-lockup {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__title {
+    order: 1;
+    margin: 0 0 0.7rem;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__title-en,
+  .look-banner--flannels .home-banner-lockup .look-banner__title-en,
+  .look-banner--bicester .home-banner-lockup .look-banner__title-en {
+    font-family: var(--font-display), serif;
+    font-size: clamp(1.45rem, 6.6vw, 1.9rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.08;
+    font-style: normal;
+    color: #f7f4ec;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__title-ko,
+  .look-banner--flannels .home-banner-lockup .look-banner__title-ko,
+  .look-banner--bicester .home-banner-lockup .look-banner__title-ko {
+    display: block;
+    margin-top: 0.28rem;
+    font-family: var(--font-classic), "Nanum Myeongjo", serif;
+    font-size: 0.72em;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: rgba(247, 244, 236, 0.92);
+    word-break: keep-all;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__rule {
+    order: 2;
+    display: block;
+    width: 2.4rem;
+    height: 1px;
+    margin: 0 0 0.7rem;
+    background: rgba(247, 244, 236, 0.72);
+  }
+
+  .look-banner .home-banner-lockup .look-banner__eyebrow,
+  .look-banner--flannels .home-banner-lockup .look-banner__eyebrow,
+  .look-banner--bicester .home-banner-lockup .look-banner__eyebrow {
+    order: 3;
+    margin: 0 0 0.55rem;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    line-height: 1.45;
+    text-transform: uppercase;
+    color: #f7f4ec;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__support,
+  .look-banner--flannels .home-banner-lockup .look-banner__support,
+  .look-banner--bicester .home-banner-lockup .look-banner__support,
+  .look-banner--right .home-banner-lockup .look-banner__support,
+  .look-banner--center .home-banner-lockup .look-banner__support {
+    order: 4;
+    margin: 0 0 0.85rem;
+    max-width: 16.5rem;
+    color: rgba(247, 244, 236, 0.82);
+    font-family: var(--font-classic), "Nanum Myeongjo", serif;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.55;
+    word-break: keep-all;
+    white-space: normal;
+  }
+
+  .look-banner--bicester .home-banner-lockup .look-banner__support-lead {
+    color: rgba(247, 244, 236, 0.82);
+    font-weight: 400;
+  }
+
+  .look-banner .home-banner-lockup .look-banner__cta {
+    order: 5;
+  }
+
+  .look-banner .look-banner__shade,
+  .look-banner--fullframe .look-banner__shade,
+  .look-banner--left .look-banner__shade,
+  .look-banner--right .look-banner__shade,
+  .look-banner--center .look-banner__shade,
+  .look-banner--flannels .look-banner__shade,
+  .look-banner--bicester .look-banner__shade {
+    background:
+      linear-gradient(
+        0deg,
+        rgba(11, 18, 16, 0.86) 0%,
+        rgba(11, 18, 16, 0.55) 34%,
+        rgba(11, 18, 16, 0.18) 54%,
+        transparent 70%
+      ),
+      linear-gradient(180deg, rgba(11, 18, 16, 0.18) 0%, transparent 28%);
+  }
+}
+
+@media (min-width: 700px) and (max-width: 899px) {
+  .look-banner .home-banner-lockup,
+  .look-banner--fullframe .home-banner-lockup,
+  .look-banner--carousel .home-banner-lockup {
+    padding: 1.45rem 1.45rem 1.5rem;
+    max-width: min(20rem, 70%);
   }
 }
 
