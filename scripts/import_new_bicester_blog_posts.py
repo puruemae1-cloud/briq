@@ -85,6 +85,7 @@ BRANDS = [
     ("토즈", "tods"),
     ("포트넘앤메이슨", "fortnum-mason"),
     ("포트넘 앤 메이슨", "fortnum-mason"),
+    ("에르노", "herno"),
     ("호간", "hogan"),
     ("헌터", "hunter"),
     ("프라다", "prada"),

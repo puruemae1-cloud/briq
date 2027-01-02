@@ -17,6 +17,41 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-herno-13994245097",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-herno-13994245098",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-all-saints-13994225880",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swarovski-13994225881",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swarovski-13994225882",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swarovski-13994225883",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-swarovski-13994225884",
+    featuredAt: "2027-01-02T23:14:59Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "bo-swarovski-13994080883",
     featuredAt: "2027-01-02T22:01:32Z",
     note: "Bicester blog product",
