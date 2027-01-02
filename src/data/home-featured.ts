@@ -17,6 +17,21 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-tods-13990830310",
+    featuredAt: "2027-01-02T00:34:00Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13990830311",
+    featuredAt: "2027-01-02T00:34:00Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-tods-13990830312",
+    featuredAt: "2027-01-02T00:34:00Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "hr-ml000071d703532157",
     featuredAt: "2027-01-02T00:00:50Z",
     note: "Herno women sale",
