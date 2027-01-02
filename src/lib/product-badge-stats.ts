@@ -296,28 +296,63 @@ async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
   }
 
   const cached = await readBlobSnapshot(true);
-  if (
-    cached?.complete &&
-    cached.updatedAt &&
-    Date.now() - Date.parse(cached.updatedAt) < CACHE_MS
-  ) {
-    return rankSnapshot(cached.products, "blob-cache", true);
+  if (cached?.products && Object.keys(cached.products).length > 0) {
+    // Never block the storefront on a 12s scan when Blob already has counts.
+    // A timed-out scan must not overwrite a complete snapshot.
+    if (!cached.complete) {
+      void scanCatalog(cached)
+        .then((scanned) => (scanned.complete ? writeBlobSnapshot(scanned) : undefined))
+        .catch(() => undefined);
+    } else {
+      const ageMs = cached.updatedAt ? Date.now() - Date.parse(cached.updatedAt) : CACHE_MS;
+      if (Number.isFinite(ageMs) && ageMs >= CACHE_MS) {
+        void scanCatalog(cached)
+          .then((scanned) => (scanned.complete ? writeBlobSnapshot(scanned) : undefined))
+          .catch(() => undefined);
+      }
+    }
+    return rankSnapshot(cached.products, "blob-cache", Boolean(cached.complete));
   }
 
   const scanned = await scanCatalog(cached);
-  await writeBlobSnapshot(scanned);
-  if (!scanned.complete) {
-    if (cached?.products && Object.keys(cached.products).length > 0) {
-      return rankSnapshot(cached.products, "blob-cache", Boolean(cached.complete));
-    }
-    return emptySnapshot("npay-scan");
+  if (scanned.complete) {
+    await writeBlobSnapshot(scanned);
+    return rankSnapshot(scanned.products, "npay-scan", true);
   }
-  return rankSnapshot(scanned.products, "npay-scan", true);
+  // Never replace a complete Blob snapshot with a timed-out partial scan.
+  if (cached?.complete && cached.products && Object.keys(cached.products).length > 0) {
+    return rankSnapshot(cached.products, "blob-cache", true);
+  }
+  if (cached?.products && Object.keys(cached.products).length > 0) {
+    const merged: BlobSnapshot = {
+      updatedAt: new Date().toISOString(),
+      complete: false,
+      cursor: Math.max(cached.cursor || 0, scanned.cursor || 0),
+      catalogSize: scanned.catalogSize || cached.catalogSize || 0,
+      products: { ...cached.products, ...scanned.products },
+    };
+    await writeBlobSnapshot(merged);
+    return rankSnapshot(merged.products, "blob-cache", false);
+  }
+  await writeBlobSnapshot(scanned);
+  return emptySnapshot("npay-scan");
 }
 
 export async function getProductBadgeSnapshot(): Promise<ProductBadgeSnapshot> {
   if (memory?.snapshot.ready && Date.now() - memory.at < CACHE_MS) {
     return memory.snapshot;
+  }
+  if (!proxyConfig().proxyUrl) {
+    const cached = await readBlobSnapshot();
+    if (cached?.products && Object.keys(cached.products).length > 0) {
+      const snapshot = rankSnapshot(
+        cached.products,
+        "blob-cache",
+        Boolean(cached.complete),
+      );
+      if (snapshot.ready) memory = { at: Date.now(), snapshot };
+      return snapshot;
+    }
   }
   if (!inflight) {
     inflight = buildSnapshot()

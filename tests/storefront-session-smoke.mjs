@@ -73,6 +73,11 @@ async function visitAll(page, role, extra) {
       waitUntil: "domcontentloaded",
       timeout: 120000,
     });
+    await page
+      .waitForFunction(() => Boolean(document.title && document.title.trim()), {
+        timeout: 30000,
+      })
+      .catch(() => {});
     await sleep(entry.name === "product" ? 4500 : 2500);
     page.off("request", onReq);
     page.off("pageerror", onErr);

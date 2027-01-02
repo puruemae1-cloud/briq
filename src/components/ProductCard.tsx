@@ -60,6 +60,7 @@ export function ProductCard({ product }: { product: Product }) {
       />
       <Link
         href={href}
+        prefetch={false}
         className={`product-card group${soldOut ? " product-card--sold-out" : ""}${
           chPackshotZoom ? " product-card--ch-packshot-zoom" : ""
         }${chPackshotZoomPc ? " product-card--ch-packshot-zoom-pc" : ""}`}

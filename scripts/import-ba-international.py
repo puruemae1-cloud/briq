@@ -585,6 +585,8 @@ def accessory_leaf(name: str, gender: str) -> str:
         return f"{prefix}-hoods"
     if any(k in n for k in ("bag", "backpack", "holdall", "tote", "pouch")):
         return f"{prefix}-bags"
+    if "sunglass" in n:
+        return "ba-acc-women-sunglasses" if gender != "men" else f"{prefix}-hats"
     return f"{prefix}-hats"
 
 
