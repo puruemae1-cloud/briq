@@ -1665,10 +1665,17 @@ export type SubcategoryId =
   | "bi-women"
   | "bi-collections"
   | "ba-kids"
+  | "ba-kids-boys"
+  | "ba-kids-girls"
+  | "ba-kids-waxed"
+  | "ba-kids-quilted"
+  | "ba-kids-liners"
+  | "ba-kids-wellingtons"
   | "barbour-bags"
   | "barbour-shoes"
   | "ba-shoes-men"
   | "ba-shoes-women"
+  | "ba-shoes-kids"
   | "barbour-accessories"
   | "ba-acc-men"
   | "ba-acc-women"
@@ -3843,6 +3850,7 @@ export const BI_COLLECTION_IDS: SubcategoryId[] = ["bi-black-yellow", "bi-steve-
 export const BA_BAG_LEAF_IDS: SubcategoryId[] = ["ba-bags-men", "ba-bags-women", "bi-bags-men", "bi-bags-women"];
 export const BA_MEN_SHOE_IDS: SubcategoryId[] = ["ba-shoes-men-shoes", "ba-shoes-men-boots", "ba-shoes-men-wellingtons", "ba-shoes-men-slippers"];
 export const BA_WOMEN_SHOE_IDS: SubcategoryId[] = ["ba-shoes-women-shoes", "ba-shoes-women-boots", "ba-shoes-women-wellingtons", "ba-shoes-women-slippers"];
+export const BA_KIDS_LEAF_IDS: SubcategoryId[] = ["ba-kids-boys", "ba-kids-girls", "ba-kids-waxed", "ba-kids-quilted", "ba-kids-liners", "ba-kids-wellingtons"];
 export const BA_MEN_ACC_IDS: SubcategoryId[] = ["ba-acc-men-bags", "ba-acc-men-hats", "ba-acc-men-caps", "ba-acc-men-wallets", "ba-acc-men-belts", "ba-acc-men-scarves", "ba-acc-men-socks", "ba-acc-men-hoods", "ba-acc-men-fragrance", "ba-acc-men-gifts"];
 export const BA_WOMEN_ACC_IDS: SubcategoryId[] = ["ba-acc-women-bags", "ba-acc-women-hats", "ba-acc-women-scarves", "ba-acc-women-socks", "ba-acc-women-sunglasses", "ba-acc-women-hoods", "ba-acc-women-fragrance", "ba-acc-women-gifts"];
 export const BA_DOG_IDS: SubcategoryId[] = ["ba-dogs-coats", "ba-dogs-beds", "ba-dogs-collars", "ba-dogs-leads", "ba-dogs-toys", "ba-dogs-accessories"];
@@ -3859,6 +3867,7 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
     "bi-women",
     "bi-collections",
     "ba-kids",
+    ...BA_KIDS_LEAF_IDS,
     ...BA_MEN_LEAF_IDS,
     ...BA_WOMEN_LEAF_IDS,
     ...BI_MEN_LEAF_IDS,
@@ -3890,9 +3899,11 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "bi-women-clothing": ["bi-women-clothing", "bi-women-tops", "bi-women-knitwear", "bi-women-hoodies", "bi-women-dresses", "bi-women-trousers"],
   "bi-collections": ["bi-collections", ...BI_COLLECTION_IDS],
   "barbour-bags": ["barbour-bags", ...BA_BAG_LEAF_IDS],
-  "barbour-shoes": ["barbour-shoes", "ba-shoes-men", "ba-shoes-women", ...BA_MEN_SHOE_IDS, ...BA_WOMEN_SHOE_IDS],
+  "ba-kids": ["ba-kids", ...BA_KIDS_LEAF_IDS],
+  "barbour-shoes": ["barbour-shoes", "ba-shoes-men", "ba-shoes-women", "ba-shoes-kids", ...BA_MEN_SHOE_IDS, ...BA_WOMEN_SHOE_IDS, "ba-kids-wellingtons"],
   "ba-shoes-men": ["ba-shoes-men", ...BA_MEN_SHOE_IDS],
   "ba-shoes-women": ["ba-shoes-women", ...BA_WOMEN_SHOE_IDS],
+  "ba-shoes-kids": ["ba-shoes-kids", "ba-kids-wellingtons"],
   "barbour-accessories": [
     "barbour-accessories",
     "ba-acc-men",
@@ -3900,6 +3911,7 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
     "ba-dogs",
     "ba-gifts",
     "ba-kids",
+    ...BA_KIDS_LEAF_IDS,
     "ba-acc-umbrellas",
     "ba-acc-wax-care",
     "ba-acc-pin-badges",
@@ -6759,6 +6771,14 @@ export const navCategories: NavCategory[] = [
             labelKo: "키즈",
             href: "/shop?category=luxury&sub=ba-kids",
             navLeaf: true,
+            children: [
+              { id: "ba-kids-boys", labelKo: "남아", href: "/shop?category=luxury&sub=ba-kids-boys" },
+              { id: "ba-kids-girls", labelKo: "여아", href: "/shop?category=luxury&sub=ba-kids-girls" },
+              { id: "ba-kids-waxed", labelKo: "왁스 재킷", href: "/shop?category=luxury&sub=ba-kids-waxed" },
+              { id: "ba-kids-quilted", labelKo: "퀼팅 재킷", href: "/shop?category=luxury&sub=ba-kids-quilted" },
+              { id: "ba-kids-liners", labelKo: "라이너", href: "/shop?category=luxury&sub=ba-kids-liners" },
+              { id: "ba-kids-wellingtons", labelKo: "웰링턴", href: "/shop?category=luxury&sub=ba-kids-wellingtons" },
+            ],
           },
         ],
       },
@@ -9047,6 +9067,11 @@ export const navCategories: NavCategory[] = [
               { id: "ba-shoes-women-slippers", labelKo: "슬리퍼", href: "/shop?category=shoes&sub=ba-shoes-women-slippers" },
               ],
             },
+            {
+              id: "ba-shoes-kids",
+              labelKo: "키즈",
+              href: "/shop?category=shoes&sub=ba-shoes-kids",
+            },
         ],
       },
       {
@@ -9847,6 +9872,11 @@ export const navCategories: NavCategory[] = [
               id: "ba-kids",
               labelKo: "키즈",
               href: "/shop?category=accessories&sub=ba-kids",
+              navLeaf: true,
+              children: [
+              { id: "ba-kids-boys", labelKo: "남아", href: "/shop?category=accessories&sub=ba-kids-boys" },
+              { id: "ba-kids-girls", labelKo: "여아", href: "/shop?category=accessories&sub=ba-kids-girls" },
+              ],
             },
             {
               id: "ba-acc-umbrellas",
