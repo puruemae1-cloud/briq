@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Fail if a Bicester Village blog product can land on the signature clothing rail.
+"""Fail if a Bicester or Flannels product can land on the signature clothing rail.
 
-The homepage 시그니처 의류 컬렉션 rail must exclude outlet blog products by
-source + Bicester flags, not by a hardcoded id list. The Bicester row itself
-stays separate.
+The homepage 시그니처 의류 컬렉션 rail must exclude outlet blog products and
+Flannels mall products by source + flags, not by a hardcoded id list. The
+Bicester and Flannels rows themselves stay separate.
 """
 from __future__ import annotations
 
@@ -13,12 +13,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HELPER = ROOT / "src/lib/bicester-blog.ts"
+BICESTER_HELPER = ROOT / "src/lib/bicester-blog.ts"
+FLANNELS_HELPER = ROOT / "src/lib/flannels-product.ts"
+EXCLUDE_HELPER = ROOT / "src/lib/signature-rail-exclude.ts"
 DATA = ROOT / "src/lib/homepage-data.ts"
 RAILS = ROOT / "src/lib/homepage-rails.ts"
-CATALOG = ROOT / "src/data/bo/bo-catalog.json"
+BICESTER_CATALOG = ROOT / "src/data/bo/bo-catalog.json"
+FLANNELS_CATALOG = ROOT / "src/data/fl/fl-catalog.json"
 
 BLOG_RE = re.compile(r"blog\.naver\.com/europenewlove", re.I)
+FLANNELS_SOURCE_RE = re.compile(r"flannels\.com", re.I)
 
 
 def is_bicester_blog(product: dict) -> bool:
@@ -33,32 +37,58 @@ def is_bicester_blog(product: dict) -> bool:
     return blog and (outlet or blog_id)
 
 
+def is_flannels(product: dict) -> bool:
+    source = str(product.get("sourceUrl") or "")
+    mall = bool(FLANNELS_SOURCE_RE.search(source))
+    sub = str(product.get("subcategory") or "").lower()
+    tags = product.get("tags") or []
+    flag = (
+        sub == "flannels"
+        or sub.startswith("fl-")
+        or any(re.search(r"^(flannels|fl-)", str(tag), re.I) for tag in tags)
+        or bool(re.search(r"flannels", str(product.get("brand") or ""), re.I))
+    )
+    fl_id = str(product.get("id") or "").lower().startswith("fl-")
+    return mall and (flag or fl_id)
+
+
+def is_excluded(product: dict) -> bool:
+    return is_bicester_blog(product) or is_flannels(product)
+
+
 def main() -> int:
     errors: list[str] = []
-    helper = HELPER.read_text(encoding="utf-8")
+    bicester_helper = BICESTER_HELPER.read_text(encoding="utf-8")
+    flannels_helper = FLANNELS_HELPER.read_text(encoding="utf-8")
+    exclude_helper = EXCLUDE_HELPER.read_text(encoding="utf-8")
     data = DATA.read_text(encoding="utf-8")
     rails = RAILS.read_text(encoding="utf-8")
 
-    if "blog\\.naver\\.com\\/europenewlove" not in helper and "blog.naver.com/europenewlove" not in helper:
+    if "blog\\.naver\\.com\\/europenewlove" not in bicester_helper and "blog.naver.com/europenewlove" not in bicester_helper:
         errors.append("bicester-blog.ts must key off the europenewlove blog source")
-    if "bicester-" not in helper or "startsWith(\"bicester-\")" not in helper:
+    if "bicester-" not in bicester_helper or 'startsWith("bicester-")' not in bicester_helper:
         errors.append("bicester-blog.ts must key off the Bicester subcategory flag")
-    if "isBicesterBlogProduct" not in data or 'b.id === "luxury"' not in data:
-        errors.append("homepage-data.ts must drop Bicester blog products from the luxury rail pool")
-    if "isBicesterBlogProduct" not in rails or 'rail.railId === "luxury"' not in rails:
-        errors.append("homepage-rails.ts must drop Bicester blog products when assigning the luxury rail")
+    if "flannels\\.com" not in flannels_helper and "flannels.com" not in flannels_helper:
+        errors.append("flannels-product.ts must key off the flannels.com source")
+    if 'startsWith("fl-")' not in flannels_helper:
+        errors.append("flannels-product.ts must key off the Flannels subcategory/id flag")
+    if "isBicesterBlogProduct" not in exclude_helper or "isFlannelsProduct" not in exclude_helper:
+        errors.append("signature-rail-exclude.ts must drop both Bicester and Flannels products")
+    if "isExcludedFromSignatureRail" not in data or 'b.id === "luxury"' not in data:
+        errors.append("homepage-data.ts must drop Bicester and Flannels products from the luxury rail pool")
+    if "isExcludedFromSignatureRail" not in rails or 'rail.railId === "luxury"' not in rails:
+        errors.append("homepage-rails.ts must drop Bicester and Flannels products when assigning the luxury rail")
 
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    if not isinstance(catalog, list) or not catalog:
+    bicester_catalog = json.loads(BICESTER_CATALOG.read_text(encoding="utf-8"))
+    if not isinstance(bicester_catalog, list) or not bicester_catalog:
         errors.append("bo-catalog.json is empty — cannot verify the Bicester flag")
     else:
-        missed = [p.get("id") for p in catalog if not is_bicester_blog(p)]
+        missed = [p.get("id") for p in bicester_catalog if not is_bicester_blog(p)]
         if missed:
             errors.append(
                 "Bicester catalogue rows that the source/brand flag would miss: "
                 + ", ".join(str(i) for i in missed[:8])
             )
-        # A future blog row with a new id still matches when source + outlet flags are set.
         sample = {
             "id": "future-blog-sku",
             "subcategory": "bicester-women",
@@ -67,22 +97,52 @@ def main() -> int:
         }
         if not is_bicester_blog(sample):
             errors.append("flag check missed a future Bicester blog product")
-        signature_brand = {
-            "id": "bb-example",
-            "subcategory": "bb-women",
-            "sourceUrl": "https://uk.burberry.com/example",
-            "tags": ["burberry"],
+
+    flannels_catalog = json.loads(FLANNELS_CATALOG.read_text(encoding="utf-8"))
+    if not isinstance(flannels_catalog, list) or not flannels_catalog:
+        errors.append("fl-catalog.json is empty — cannot verify the Flannels flag")
+    else:
+        missed = [p.get("id") for p in flannels_catalog if not is_flannels(p)]
+        if missed:
+            errors.append(
+                "Flannels catalogue rows that the source/brand flag would miss: "
+                + ", ".join(str(i) for i in missed[:8])
+            )
+        leaked = [p.get("id") for p in flannels_catalog if not is_excluded(p)]
+        if leaked:
+            errors.append(
+                "Flannels catalogue rows that could still reach the signature rail: "
+                + ", ".join(str(i) for i in leaked[:8])
+            )
+        sample = {
+            "id": "future-flannels-sku",
+            "brand": "FLANNELS (영국현지명품몰)",
+            "subcategory": "fl-women",
+            "sourceUrl": "https://www.flannels.com/future-sku-1",
+            "tags": ["flannels", "fl-women"],
         }
-        if is_bicester_blog(signature_brand):
-            errors.append("flag check treated a signature brand as a Bicester blog product")
+        if not is_flannels(sample):
+            errors.append("flag check missed a future Flannels product")
+
+    signature_brand = {
+        "id": "bb-example",
+        "brand": "Burberry",
+        "subcategory": "bb-women",
+        "sourceUrl": "https://uk.burberry.com/example",
+        "tags": ["burberry"],
+    }
+    if is_excluded(signature_brand):
+        errors.append("flag check treated a signature brand as a Bicester or Flannels product")
 
     if errors:
-        print("signature Bicester guard failed:")
+        print("signature rail guard failed:")
         for err in errors:
             print(f"- {err}")
         return 1
     print(
-        f"signature Bicester guard ok — {len(catalog)} blog catalogue rows match the source/brand flag"
+        "signature rail guard ok — "
+        f"{len(bicester_catalog)} Bicester blog rows and "
+        f"{len(flannels_catalog)} Flannels rows match the source/brand flags"
     )
     return 0
 

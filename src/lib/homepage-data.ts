@@ -6,7 +6,7 @@ import {
   getHomepageCategoryProducts,
   toProductCardProduct,
 } from "@/data/products";
-import { isBicesterBlogProduct } from "@/lib/bicester-blog";
+import { isExcludedFromSignatureRail } from "@/lib/signature-rail-exclude";
 import { curateCollectionEdit } from "@/lib/collection-edit";
 import {
   assignHomepageCategoryRails,
@@ -278,7 +278,7 @@ export function buildHomepageData(): HomepageData {
       products:
         b.id === "luxury"
           ? getHomepageCategoryProducts(b.categoryId).filter(
-              (product) => !isBicesterBlogProduct(product),
+              (product) => !isExcludedFromSignatureRail(product),
             )
           : getHomepageCategoryProducts(b.categoryId),
     }));
