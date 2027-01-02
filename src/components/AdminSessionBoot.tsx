@@ -3,11 +3,16 @@
 import { useEffect } from "react";
 import { useAuthStore } from "@/lib/auth-store";
 
-/** Restores the admin UI session from the HttpOnly cookie. */
+/** Restores persisted auth after hydration, then the admin cookie session. */
 export function AdminSessionBoot() {
   const restoreAdminSession = useAuthStore((s) => s.restoreAdminSession);
   useEffect(() => {
-    void restoreAdminSession();
+    void (async () => {
+      if (!useAuthStore.persist.hasHydrated()) {
+        await useAuthStore.persist.rehydrate();
+      }
+      await restoreAdminSession();
+    })();
   }, [restoreAdminSession]);
   return null;
 }

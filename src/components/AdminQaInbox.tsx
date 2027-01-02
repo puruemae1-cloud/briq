@@ -3,12 +3,12 @@
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { AccountNav } from "@/components/AccountNav";
-import { isAdminUser, useAuthStore } from "@/lib/auth-store";
+import { isAdminUser, useAuthStore, useCurrentUser } from "@/lib/auth-store";
 import { qaStaffHeaders, refreshQa, useQaStore } from "@/lib/qa-store";
 
 export function AdminQaInbox() {
   const ensureAdminSeeded = useAuthStore((s) => s.ensureAdminSeeded);
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const items = useQaStore((s) => s.items);
   const answerQa = useQaStore((s) => s.answer);
   const [filter, setFilter] = useState<"pending" | "all">("pending");

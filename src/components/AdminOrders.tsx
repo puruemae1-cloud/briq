@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { AccountNav } from "@/components/AccountNav";
 import { formatKrw } from "@/data/product-utils";
-import { isAdminUser, useAuthStore } from "@/lib/auth-store";
+import { isAdminUser, useAuthStore, useCurrentUser } from "@/lib/auth-store";
 import {
   INCLUDED_SHIPPING_NOTE,
   SHIPPING_STAGE_COPY,
@@ -16,7 +16,7 @@ import { useOrderStore } from "@/lib/order-store";
 
 export function AdminOrders() {
   const ensureAdminSeeded = useAuthStore((s) => s.ensureAdminSeeded);
-  const user = useAuthStore((s) => s.currentUser());
+  const user = useCurrentUser();
   const localOrders = useOrderStore((s) => s.orders);
   const mergeOrders = useOrderStore((s) => s.mergeOrders);
   const setTracking = useOrderStore((s) => s.setTracking);

@@ -1,0 +1,51 @@
+name: Storefront session guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: storefront-session-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      ADMIN_PASSWORD: dummy-admin-secret-for-tests
+      BASE: http://localhost:3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: npm ci
+      - name: Guard auth session source
+        run: python3 scripts/check-auth-session-guard.py --fail
+      - name: Run auth session stability tests
+        run: npm run test:auth-session
+      - name: Start local storefront
+        run: |
+          npm run dev -- --port 3000 > /tmp/briq-dev.log 2>&1 &
+          for i in $(seq 1 120); do
+            if curl -sf -o /dev/null http://localhost:3000/account/login; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "dev server failed to start"
+          tail -n 80 /tmp/briq-dev.log
+          exit 1
+      - name: Check logged-out, member, and admin pages
+        run: npm run test:storefront-session

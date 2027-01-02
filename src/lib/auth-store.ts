@@ -3,23 +3,24 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { CheckoutProfile } from "@/lib/checkout-profile";
+import {
+  ADMIN_EMAIL,
+  buildAdminUser,
+  selectCurrentUser,
+  withAdminSeed,
+  type BriqUser,
+} from "@/lib/auth-admin-seed";
 import { hashPassword } from "@/lib/password-hash";
 
 export { hashPassword };
-
-export type UserRole = "member" | "admin";
-
-export type BriqUser = {
-  id: string;
-  email: string;
-  name: string;
-  phone?: string;
-  role: UserRole;
-  /** Demo password hash — replace with real auth server later */
-  passwordHash: string;
-  createdAt: string;
-  profile?: CheckoutProfile;
-};
+export {
+  ADMIN_EMAIL,
+  isAdminUser,
+  selectCurrentUser,
+  withAdminSeed,
+  type BriqUser,
+  type UserRole,
+} from "@/lib/auth-admin-seed";
 
 type AuthState = {
   users: BriqUser[];
@@ -45,53 +46,27 @@ type AuthState = {
   restoreAdminSession: () => Promise<void>;
 };
 
-/** Public staff mailbox. The password lives only in server env ADMIN_PASSWORD. */
-export const ADMIN_EMAIL =
-  (typeof process !== "undefined" &&
-    process.env.NEXT_PUBLIC_ADMIN_EMAIL?.trim().toLowerCase()) ||
-  "admin@briq.kr";
-
-export function isAdminUser(user: BriqUser | null | undefined): boolean {
-  return user?.role === "admin";
+export function useCurrentUser(): BriqUser | null {
+  return useAuthStore(selectCurrentUser);
 }
 
 function newId() {
   return `u_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
 }
 
-function buildAdminUser(): BriqUser {
-  return {
-    id: "admin_briq",
-    email: ADMIN_EMAIL,
-    name: "Briq Admin",
-    role: "admin",
-    passwordHash: "server-session",
-    createdAt: "2026-01-01T00:00:00.000Z",
-  };
+function usersPatch(
+  users: BriqUser[],
+  nextUsers: BriqUser[],
+): { users: BriqUser[] } | null {
+  return nextUsers !== users ? { users: nextUsers } : null;
 }
 
-function withoutClientAdminSecrets(users: BriqUser[]): BriqUser[] {
-  return users.map((u) =>
-    u.role === "admin" || u.email === ADMIN_EMAIL || u.id === "admin_briq"
-      ? {
-          ...u,
-          id: "admin_briq",
-          email: ADMIN_EMAIL,
-          name: u.name || "Briq Admin",
-          role: "admin" as const,
-          passwordHash: "server-session",
-        }
-      : u,
-  );
-}
+let restoreInFlight: Promise<void> | null = null;
 
-function withAdminSeed(users: BriqUser[]): BriqUser[] {
-  const cleaned = withoutClientAdminSecrets(users);
-  const existingIdx = cleaned.findIndex(
-    (u) => u.role === "admin" || u.email === ADMIN_EMAIL || u.id === "admin_briq",
-  );
-  if (existingIdx === -1) return [buildAdminUser(), ...cleaned];
-  return cleaned;
+export async function ensureAuthHydrated() {
+  if (typeof window === "undefined") return;
+  if (useAuthStore.persist.hasHydrated()) return;
+  await useAuthStore.persist.rehydrate();
 }
 
 export const useAuthStore = create<AuthState>()(
@@ -101,44 +76,60 @@ export const useAuthStore = create<AuthState>()(
       sessionUserId: null,
 
       ensureAdminSeeded() {
-        const { users } = get();
-        const next = withAdminSeed(users);
-        if (next !== users) set({ users: next });
-        void get().restoreAdminSession();
+        const applySeed = () => {
+          const { users } = get();
+          const next = withAdminSeed(users);
+          const patch = usersPatch(users, next);
+          if (patch) set(patch);
+          void get().restoreAdminSession();
+        };
+        if (typeof window !== "undefined" && !useAuthStore.persist.hasHydrated()) {
+          void ensureAuthHydrated().then(applySeed);
+          return;
+        }
+        applySeed();
       },
 
       async restoreAdminSession() {
-        try {
-          const res = await fetch("/api/admin/session", {
-            cache: "no-store",
-            credentials: "include",
-          });
-          const data = (await res.json()) as {
-            ok?: boolean;
-            admin?: boolean;
-            user?: { id: string; email: string; name: string; role: "admin" };
-          };
-          const { users, sessionUserId } = get();
-          const nextUsers = withAdminSeed(users);
-          if (data.ok && data.admin && data.user) {
-            set({ users: nextUsers, sessionUserId: data.user.id });
-            return;
+        if (restoreInFlight) return restoreInFlight;
+        restoreInFlight = (async () => {
+          try {
+            await ensureAuthHydrated();
+            const res = await fetch("/api/admin/session", {
+              cache: "no-store",
+              credentials: "include",
+            });
+            const data = (await res.json()) as {
+              ok?: boolean;
+              admin?: boolean;
+              user?: { id: string; email: string; name: string; role: "admin" };
+            };
+            const { users, sessionUserId } = get();
+            const nextUsers = withAdminSeed(users);
+            if (data.ok && data.admin && data.user) {
+              if (nextUsers !== users || sessionUserId !== data.user.id) {
+                set({ users: nextUsers, sessionUserId: data.user.id });
+              }
+              return;
+            }
+            const current = nextUsers.find((u) => u.id === sessionUserId);
+            if (current?.role === "admin") {
+              set({ users: nextUsers, sessionUserId: null });
+              return;
+            }
+            const patch = usersPatch(users, nextUsers);
+            if (patch) set(patch);
+          } catch {
+            /* keep the current member session if the check fails */
+          } finally {
+            restoreInFlight = null;
           }
-          const current = nextUsers.find((u) => u.id === sessionUserId);
-          if (current?.role === "admin") {
-            set({ users: nextUsers, sessionUserId: null });
-            return;
-          }
-          if (nextUsers !== users) set({ users: nextUsers });
-        } catch {
-          /* keep the current member session if the check fails */
-        }
+        })();
+        return restoreInFlight;
       },
 
       currentUser() {
-        const { users, sessionUserId } = get();
-        if (!sessionUserId) return null;
-        return users.find((u) => u.id === sessionUserId) ?? null;
+        return selectCurrentUser(get());
       },
 
       signup({ email, password, name, phone }) {
@@ -254,6 +245,7 @@ export const useAuthStore = create<AuthState>()(
     }),
     {
       name: "briq-auth-v1",
+      skipHydration: true,
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<AuthState>;
         const users = withAdminSeed(
