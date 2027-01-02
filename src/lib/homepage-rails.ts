@@ -31,12 +31,16 @@ const RAIL_MIN_BRANDS: Record<string, number> = {
 export const HOMEPAGE_WATCHES_COLLECTION = "cw-new-releases";
 export const HOMEPAGE_WATCHES_BRAND = "christopher-ward";
 
+/** Hour in Asia/Seoul when homepage product rails flip (04:00 KST = 19:00 UTC). */
+export const SEOUL_ROTATION_HOUR = 4;
+
 /**
  * Rails that reshuffle their non-featured slots once per Seoul rotation day.
- * Watches stays CW New Releases (newest), not a daily shuffle.
+ * Watches stays CW New Releases, but the four visible pieces change daily.
  */
 const DAILY_ROTATE_RAILS = new Set([
   "luxury",
+  "watches",
   "bags",
   "shoes",
   "accessories",
@@ -44,11 +48,11 @@ const DAILY_ROTATE_RAILS = new Set([
 ]);
 
 /**
- * Seoul calendar day that flips at 22:00 KST (UTC 13:00).
- * Used as the stable seed for homepage 4-product rails.
+ * Seoul calendar day that flips at 04:00 KST (UTC 19:00 previous day).
+ * Used as the stable seed for homepage product rails.
  */
 export function seoulRotationDay(now = Date.now()): string {
-  const shifted = new Date(now - 22 * 60 * 60 * 1000);
+  const shifted = new Date(now - SEOUL_ROTATION_HOUR * 60 * 60 * 1000);
   return new Intl.DateTimeFormat("en-CA", {
     timeZone: "Asia/Seoul",
     year: "numeric",
@@ -57,12 +61,12 @@ export function seoulRotationDay(now = Date.now()): string {
   }).format(shifted);
 }
 
-/** Seconds until the next 22:00 KST boundary (minimum 30s). */
+/** Seconds until the next 04:00 KST boundary (minimum 30s). */
 export function secondsUntilNextSeoulRotation(now = Date.now()): number {
   const day = seoulRotationDay(now);
   const [y, m, d] = day.split("-").map(Number);
-  // rotationDay D covers [D 22:00 KST, D+1 22:00 KST). Next flip = D+1 13:00 UTC.
-  const nextFlipUtc = Date.UTC(y, m - 1, d + 1, 13, 0, 0);
+  // rotationDay D covers [D 04:00 KST, D+1 04:00 KST). Next flip = D 19:00 UTC.
+  const nextFlipUtc = Date.UTC(y, m - 1, d, 19, 0, 0);
   return Math.max(30, Math.ceil((nextFlipUtc - now) / 1000));
 }
 
@@ -131,6 +135,67 @@ function sortWithFeaturedFirst(list: Product[]): Product[] {
   }
   featured.sort((a, b) => b.at - a.at);
   return [...featured.map((f) => f.product), ...sortProducts(rest, "new")];
+}
+
+/** Cards need a usable photo; skip catalogue rows that would render blank. */
+export function homepageProductHasImage(product: Product): boolean {
+  if ((product.image || "").trim()) return true;
+  if (product.images?.some((src) => String(src || "").trim())) return true;
+  return Boolean(product.variants?.some((v) => (v.image || "").trim()));
+}
+
+function homepageVisiblePool(list: Product[], limit: number): Product[] {
+  const withImages = list.filter(homepageProductHasImage);
+  const imaged = withImages.length >= limit ? withImages : list;
+  const inStock = imaged.filter((p) => isProductInStock(p));
+  return (inStock.length >= limit ? inStock : imaged).filter(
+    (p) => !isHomepageSwimwearProduct(p),
+  );
+}
+
+/**
+ * Daily shuffle for a homepage product row (Bicester / Flannels / similar).
+ * HOME_FEATURED still leads; remaining slots prefer products not shown yesterday.
+ */
+export function rotateHomepageSection(
+  list: Product[],
+  limit: number,
+  rotationDay: string,
+  sectionId: string,
+): Product[] {
+  const eligible = homepageVisiblePool(list, limit);
+  const featured: Array<{ product: Product; at: number }> = [];
+  const rest: Product[] = [];
+  for (const product of eligible) {
+    const at = homepageFeaturedAt(product);
+    if (at == null) rest.push(product);
+    else featured.push({ product, at });
+  }
+  featured.sort((a, b) => b.at - a.at);
+
+  // One HOME_FEATURED lead keeps manual adds visible; remaining slots rotate.
+  const featuredCap = Math.min(1, Math.max(0, limit - 1), featured.length);
+  const featuredPick = featured.map((f) => f.product).slice(0, featuredCap);
+  const remaining = Math.max(0, limit - featuredPick.length);
+  if (remaining === 0) return featuredPick;
+
+  const featuredIds = new Set(featuredPick.map((p) => p.id));
+  const restPool = [
+    ...featured.map((f) => f.product).filter((p) => !featuredIds.has(p.id)),
+    ...rest,
+  ];
+  const yesterdayIds = new Set(
+    seededShuffle(restPool, `${sectionId}:${previousRotationDay(rotationDay)}`)
+      .slice(0, remaining)
+      .map((p) => p.id),
+  );
+  const fresh = restPool.filter((p) => !yesterdayIds.has(p.id));
+  const overlap = restPool.filter((p) => yesterdayIds.has(p.id));
+  const rotated = [
+    ...seededShuffle(fresh, `${sectionId}:${rotationDay}:fresh`),
+    ...seededShuffle(overlap, `${sectionId}:${rotationDay}:overlap`),
+  ].slice(0, remaining);
+  return [...featuredPick, ...rotated];
 }
 
 /** True when a product belongs on the homepage watches lookbook rail. */
@@ -261,10 +326,7 @@ export function getHomepageRailProductsExclusive(
   excludeBrands: ReadonlySet<string> = new Set(),
   minBrands = 1,
 ): Product[] {
-  const inStock = list.filter((p) => isProductInStock(p));
-  const eligible = (inStock.length >= limit ? inStock : list).filter(
-    (p) => !isHomepageSwimwearProduct(p),
-  );
+  const eligible = homepageVisiblePool(list, limit);
   const pool = sortWithFeaturedFirst(eligible);
   return sortWithFeaturedFirst(
     pickExclusiveFromPool(pool, limit, excludeBrands, minBrands),
@@ -273,8 +335,8 @@ export function getHomepageRailProductsExclusive(
 
 /**
  * Daily rails: HOME_FEATURED still leads; remaining slots are a stable seeded
- * shuffle that changes at Seoul 22:00. Prefers products that were not in
- * yesterday's 4 so the set visibly changes each night.
+ * shuffle that changes at Seoul 04:00. Prefers products that were not in
+ * yesterday's 4 so the set visibly changes each morning.
  */
 export function getHomepageRailProductsDailyRotated(
   list: Product[],
@@ -284,10 +346,7 @@ export function getHomepageRailProductsDailyRotated(
   rotationDay = seoulRotationDay(),
   railId = "rail",
 ): Product[] {
-  const inStock = list.filter((p) => isProductInStock(p));
-  const eligible = (inStock.length >= limit ? inStock : list).filter(
-    (p) => !isHomepageSwimwearProduct(p),
-  );
+  const eligible = homepageVisiblePool(list, limit);
 
   const featured: Array<{ product: Product; at: number }> = [];
   const rest: Product[] = [];
@@ -298,11 +357,23 @@ export function getHomepageRailProductsDailyRotated(
   }
   featured.sort((a, b) => b.at - a.at);
 
+  // One HOME_FEATURED lead keeps manual adds visible; the other slots rotate.
+  const featuredCap = Math.min(1, Math.max(0, limit - 1), featured.length);
+  const featuredLead = featured.slice(0, featuredCap).map((f) => f.product);
+  const featuredLeadIds = new Set(featuredLead.map((p) => p.id));
+  const rotatable = [
+    ...featured.map((f) => f.product).filter((p) => !featuredLeadIds.has(p.id)),
+    ...rest,
+  ];
+
   const yesterdayIds = new Set(
     pickExclusiveFromPool(
       [
-        ...featured.map((f) => f.product),
-        ...seededShuffle(rest, `${railId}:${previousRotationDay(rotationDay)}`),
+        ...featuredLead,
+        ...seededShuffle(
+          rotatable,
+          `${railId}:${previousRotationDay(rotationDay)}`,
+        ),
       ],
       limit,
       excludeBrands,
@@ -310,14 +381,14 @@ export function getHomepageRailProductsDailyRotated(
     ).map((p) => p.id),
   );
 
-  const fresh = rest.filter((p) => !yesterdayIds.has(p.id));
-  const overlap = rest.filter((p) => yesterdayIds.has(p.id));
+  const fresh = rotatable.filter((p) => !yesterdayIds.has(p.id));
+  const overlap = rotatable.filter((p) => yesterdayIds.has(p.id));
   const shuffled = [
     ...seededShuffle(fresh, `${railId}:${rotationDay}:fresh`),
     ...seededShuffle(overlap, `${railId}:${rotationDay}:overlap`),
   ];
 
-  const pool = [...featured.map((f) => f.product), ...shuffled];
+  const pool = [...featuredLead, ...shuffled];
   return sortWithFeaturedFirst(
     pickExclusiveFromPool(pool, limit, excludeBrands, minBrands),
   );
@@ -334,8 +405,10 @@ export function getHomepageRailProductsDailyRotated(
 export function assignHomepageCategoryRails(
   rails: HomepageRailSpec[],
   limit = 4,
+  rotationDay = seoulRotationDay(),
 ): Record<string, Product[]> {
   const used = new Set<string>();
+  const usedIds = new Set<string>();
   const result: Record<string, Product[]> = {};
 
   for (const rail of rails) {
@@ -344,32 +417,35 @@ export function assignHomepageCategoryRails(
     if (blocked) {
       for (const brand of blocked) exclude.add(brand);
     }
-    const pool =
+    const pool = (
       rail.railId === "watches"
         ? rail.products.filter(isHomepageWatchesRailProduct)
         : rail.railId === "luxury"
           ? rail.products.filter((product) => !isExcludedFromSignatureRail(product))
-          : rail.products;
+          : rail.products
+    ).filter((product) => !usedIds.has(product.id));
     // Watches is CW-only — do not let exclusivity empty the rail if CW somehow
     // appeared earlier (it shouldn't; CW is watches-category only).
     const railExclude =
       rail.railId === "watches"
         ? new Set([...exclude].filter((b) => b !== HOMEPAGE_WATCHES_BRAND))
         : exclude;
-    const minBrands = RAIL_MIN_BRANDS[rail.railId] ?? 4;
+    const minBrands =
+      rail.railId === "watches" ? 1 : (RAIL_MIN_BRANDS[rail.railId] ?? 4);
     const picked = DAILY_ROTATE_RAILS.has(rail.railId)
       ? getHomepageRailProductsDailyRotated(
           pool,
           limit,
           railExclude,
           minBrands,
-          seoulRotationDay(),
+          rotationDay,
           rail.railId,
         )
       : getHomepageRailProductsExclusive(pool, limit, railExclude, minBrands);
     result[rail.railId] = picked;
     for (const product of picked) {
       used.add(homepageBrandKey(product));
+      usedIds.add(product.id);
     }
   }
 

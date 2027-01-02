@@ -16,7 +16,7 @@ import {
  * (rendered as `data-cards-deploy`); `/api/home-data/refresh`, called after
  * every deploy, re-renders the homepage when it doesn't match.
  *
- * `?day=` forces a new cache entry at every 22:00 KST flip even if the
+ * `?day=` forces a new cache entry at every 04:00 KST flip even if the
  * nightly cron is late; `revalidate` expires just before the next flip.
  */
 export const HOMEPAGE_DEPLOY_KEY =
@@ -50,8 +50,8 @@ export async function getHomepageData(): Promise<HomepageData> {
     try {
       const res = await fetch(url, {
         next: {
-          // Expire by the next 22:00 KST flip (cap 6h so a stuck clock still refreshes).
-          revalidate: Math.min(6 * 60 * 60, secondsUntilNextSeoulRotation()),
+          // Expire at the next 04:00 KST flip so visitors see the new rails then.
+          revalidate: secondsUntilNextSeoulRotation(),
           tags: [HOMEPAGE_DATA_TAG],
         },
         signal: AbortSignal.timeout(25_000),

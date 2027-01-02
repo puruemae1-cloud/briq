@@ -26,7 +26,7 @@
     },
     {
       "path": "/api/home-rotate",
-      "schedule": "0 13 * * *"
+      "schedule": "0 19 * * *"
     }
   ]
 }

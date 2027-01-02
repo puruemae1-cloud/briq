@@ -13,9 +13,9 @@ function cronAuthorized(req: Request): boolean {
 }
 
 /**
- * Daily homepage lookbook-rail rotation. Vercel Cron at 13:00 UTC (= 22:00 KST)
- * clears the home-data cache so Seoul-seeded rails (and Flannels top-discount
- * winter picks) refresh from live stock.
+ * Daily homepage product-rail rotation. Vercel Cron at 19:00 UTC (= 04:00 KST)
+ * clears the home-data cache so Seoul-seeded rails (and Flannels / Bicester
+ * rows) refresh from live stock.
  */
 export async function GET(req: Request) {
   if (!cronAuthorized(req)) {
