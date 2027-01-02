@@ -69,8 +69,25 @@ Feature VO is always inserted after the price line. Brand scripts must **not** r
 - Graph API `cover_url` must be that `poster.jpg`. Never use `frames/01.jpg` or any texted slide as the feed thumbnail — text and shade hide the product.
 - Package with `youtube-drafts/package_ig_from_shorts.py` (refuses missing/identical-to-frames posters). Slide reels: `make_reels.py` rebuilds `poster.jpg` from the stamped catalog source on `01.jpg`.
 
+## Instagram video encode (required before upload)
+
+- Instagram AAC must be **48 kHz or below**. Never ship 96 kHz mono drafts.
+- Generate Instagram files with `python3 scripts/encode_ig_reel.py SRC -o DEST` (or the same ffmpeg args from `scripts/ig_reel_media.py`): H.264 High, yuv420p, 1080×1920, 30 fps, closed GOP, AAC LC 48 kHz stereo 128 kbps, `moov` before `mdat`.
+- After every build, run `python3 scripts/ig_reel_preflight.py DEST --out-dir ./ig-ready` and upload the prepared file only.
+- Offline tests: `python3 tests/test_ig_reel_prevention.py` (generated/sample media only; never publish).
+
 ## Instagram publish
 
-- Run `publish_guard.py check` before creating a media container  
-- Host video via public HTTPS URL; record with `publish_guard.py record` after success  
-- Do not republish a product/keyword already on the live @briq.kr feed unless the user deletes it and asks to replace  
+- One product per run. Run `python3 scripts/publish_guard.py check --product-id ID --keyword KEYWORD` before creating a media container.
+- Prefer a public HTTPS `video_url` (`scripts/publish_ig_reels.py --video-url ...`). Dry-run is the default; pass `--publish` only when the owner asked to post.
+- If resumable upload returns HTTP 400 `ProcessingFailedError`, poll that container. Publish only if `status_code` is `FINISHED`. Do not re-upload bytes to the same container.
+- If the container is still `IN_PROGRESS` / `ERROR`, create a **new** reel container with the hosted `video_url`. Keep the same product as a **reel**. Do not publish a photo post as a fallback.
+- Record success with `python3 scripts/publish_guard.py record`.
+- Do not republish a product/keyword already on the live @briq.kr feed unless the user deletes it and asks to replace.
+- Leave existing posts unchanged unless the owner asks to replace a deleted post.
+
+## YouTube descriptions
+
+- Keep the clickable Briq product link in every Shorts description: `https://www.briq.kr/product/<productId>`.
+- Build title/description with `python3 scripts/youtube_shorts_meta.py --product-id ID --brand BRAND --name-ko NAME`.
+- Instagram captions still must not include `https://`.  
