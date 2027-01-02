@@ -17,6 +17,126 @@ export const HOME_FEATURED_DAYS = 30;
 
 export const HOME_FEATURED: HomeFeaturedEntry[] = [
   {
+    id: "bo-polo-ralph-lauren-13994011013",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13994011015",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988088",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988089",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988090",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988092",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988093",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988094",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988095",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988096",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-all-saints-13993988097",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-paul-smith-13993988098",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988099",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-weekend-max-mara-13993988100",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988101",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988102",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988103",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988104",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988105",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-fortnum-mason-13993988106",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-polo-ralph-lauren-13993988108",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13993988109",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13993988157",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
+    id: "bo-burberry-13993988158",
+    featuredAt: "2027-01-02T21:32:10Z",
+    note: "Bicester blog product",
+  },
+  {
     id: "fl-parajumpers-womens-mariah-duck-down-slim-fit-short-puffer-jacket-663131",
     featuredAt: "2027-01-02T11:00:55Z",
     note: "Flannels winter clothing",

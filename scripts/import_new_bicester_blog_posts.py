@@ -83,6 +83,8 @@ BRANDS = [
     ("가니", "ganni"),
     ("겐조", "kenzo"),
     ("토즈", "tods"),
+    ("포트넘앤메이슨", "fortnum-mason"),
+    ("포트넘 앤 메이슨", "fortnum-mason"),
     ("호간", "hogan"),
     ("헌터", "hunter"),
     ("프라다", "prada"),
@@ -227,6 +229,8 @@ def brand_of(name: str) -> tuple[str, str]:
                 canon = "바버 인터내셔널"
             elif label.startswith("위켄드"):
                 canon = "위켄드 막스마라"
+            elif label.startswith("포트넘"):
+                canon = "포트넘 앤 메이슨"
             elif label.startswith("아쿠아"):
                 canon = "아쿠아 디 파르마"
             return canon, slug

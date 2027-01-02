@@ -19,7 +19,10 @@ MIN_SIDE = 280
 
 def displayed_photo_url(part: str) -> str | None:
     """URL the post displays for one se-image component."""
-    lazy = re.search(r'data-lazy-src="(https://[^"]+)"', part)
+    # Naver plays animated GIFs as an mp4 <video>; the GIF itself is in data-gif-url.
+    lazy = re.search(r'data-lazy-src="(https://[^"]+)"', part) or re.search(
+        r'data-gif-url="(https://[^"]+)"', part
+    )
     if lazy:
         url = lazy.group(1)
     else:
@@ -110,4 +113,8 @@ def save_blog_photo(data: bytes, dest: Path) -> None:
     if image.format in {"WEBP", "AVIF"}:
         dest.write_bytes(data)
         return
+    frames = getattr(image, "n_frames", 1)
+    if frames > 1:
+        # The opening frame of a product animation is often empty.
+        image.seek(frames // 2)
     image.convert("RGB").save(dest, format="JPEG", quality=95, optimize=True)
