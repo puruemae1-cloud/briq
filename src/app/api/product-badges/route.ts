@@ -1,5 +1,7 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import {
+  badgeScanNeedsContinue,
+  continueBadgeScan,
   getProductBadgeSnapshot,
   toPublicBadgePayload,
 } from "@/lib/product-badge-stats";
@@ -11,6 +13,9 @@ export const maxDuration = 60;
 export async function GET() {
   try {
     const snapshot = await getProductBadgeSnapshot();
+    if (badgeScanNeedsContinue(snapshot)) {
+      after(() => continueBadgeScan().catch(() => undefined));
+    }
     const cacheable = snapshot.ready;
     return NextResponse.json(toPublicBadgePayload(snapshot), {
       headers: cacheable

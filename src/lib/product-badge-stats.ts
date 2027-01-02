@@ -3,15 +3,21 @@ import { loadAllBrandCatalogs } from "@/data/brand-catalogs-lazy";
 import { getYsCatalogProducts } from "@/data/ys/ys-catalog-lazy";
 import { toNaverProductId } from "@/lib/naverpay/order-xml";
 import { fetchNpayProxy } from "@/lib/npay-proxy-fetch";
+import {
+  mergeCounts,
+  preferBetterSnapshot,
+  scanCatalogResumable,
+  type BlobSnapshot,
+  type CountRow,
+} from "@/lib/product-badge-scan";
 
 /** Roughly the top sellers shown with a purchase badge. */
 export const BESTSELLER_BADGE_LIMIT = 30;
 
 const CACHE_MS = 5 * 60 * 1000;
 const BLOB_PATH = "badges/npay-summary.json";
-const SCAN_CONCURRENCY = 24;
-const SCAN_DEADLINE_MS = 12_000;
 const PROXY_TIMEOUT_MS = 5_000;
+const CONTINUE_SCAN_MS = 10_000;
 
 export type ProductBadgeStats = {
   buyerCount: number;
@@ -29,19 +35,11 @@ export type ProductBadgeSnapshot = {
   reviewProducts: number;
 };
 
-type CountRow = { buyerCount: number; reviewCount: number };
-
-type BlobSnapshot = {
-  updatedAt: string;
-  complete: boolean;
-  cursor: number;
-  catalogSize: number;
-  products: Record<string, CountRow>;
-};
-
 let memory: { at: number; snapshot: ProductBadgeSnapshot } | null = null;
 let inflight: Promise<ProductBadgeSnapshot> | null = null;
+let scanInflight: Promise<BlobSnapshot | null> | null = null;
 let idIndex: Map<string, string> | null = null;
+let catalogIdCache: string[] | null = null;
 
 function proxyConfig() {
   const proxyUrl = process.env.NPAY_PROXY_URL?.replace(/\/$/, "") || "";
@@ -69,10 +67,12 @@ function emptySnapshot(
 }
 
 function catalogIds(): string[] {
-  return [
+  if (catalogIdCache) return catalogIdCache;
+  catalogIdCache = [
     ...loadAllBrandCatalogs().map((product) => product.id),
     ...getYsCatalogProducts().map((product) => product.id),
   ];
+  return catalogIdCache;
 }
 
 function naverIdIndex(): Map<string, string> {
@@ -91,18 +91,6 @@ function resolveBriqId(raw: string): string | null {
   const key = raw.trim();
   if (!key) return null;
   return naverIdIndex().get(key) ?? null;
-}
-
-function mergeCounts(
-  target: Record<string, CountRow>,
-  briqId: string,
-  row: CountRow,
-) {
-  const prev = target[briqId] ?? { buyerCount: 0, reviewCount: 0 };
-  target[briqId] = {
-    buyerCount: Math.max(prev.buyerCount, row.buyerCount),
-    reviewCount: Math.max(prev.reviewCount, row.reviewCount),
-  };
 }
 
 function rankSnapshot(
@@ -201,42 +189,16 @@ async function scanProduct(
   return { ready: Boolean(data.ready), row: parseCountRow(data) };
 }
 
-async function scanCatalog(resume?: BlobSnapshot | null): Promise<BlobSnapshot> {
-  const ids = catalogIds();
-  const canResume =
-    Boolean(resume) &&
-    resume?.catalogSize === ids.length &&
-    !resume.complete &&
-    resume.cursor > 0 &&
-    resume.cursor < ids.length;
-  const products: Record<string, CountRow> = canResume
-    ? { ...(resume?.products || {}) }
-    : {};
-  let cursor = canResume ? resume!.cursor : 0;
-  const deadline = Date.now() + SCAN_DEADLINE_MS;
-
-  async function worker() {
-    while (cursor < ids.length && Date.now() < deadline) {
-      const index = cursor;
-      cursor += 1;
-      const id = ids[index];
-      let result = await scanProduct(id);
-      if (!result) result = await scanProduct(id);
-      if (result?.row) mergeCounts(products, id, result.row);
-    }
-  }
-
-  await Promise.all(
-    Array.from({ length: Math.min(SCAN_CONCURRENCY, ids.length) }, () => worker()),
-  );
-
-  return {
-    updatedAt: new Date().toISOString(),
-    complete: cursor >= ids.length,
-    cursor,
-    catalogSize: ids.length,
-    products,
-  };
+async function scanCatalog(
+  resume?: BlobSnapshot | null,
+  deadlineMs?: number,
+): Promise<BlobSnapshot> {
+  return scanCatalogResumable({
+    ids: catalogIds(),
+    resume,
+    scanProduct,
+    deadlineMs,
+  });
 }
 
 async function readBlobSnapshot(fresh = false): Promise<BlobSnapshot | null> {
@@ -252,6 +214,7 @@ async function readBlobSnapshot(fresh = false): Promise<BlobSnapshot | null> {
       cursor: Number(parsed.cursor) || 0,
       catalogSize: Number(parsed.catalogSize) || 0,
       products: parsed.products,
+      scannedIds: Array.isArray(parsed.scannedIds) ? parsed.scannedIds : undefined,
     };
   } catch {
     return null;
@@ -273,12 +236,58 @@ async function writeBlobSnapshot(snapshot: BlobSnapshot) {
   }
 }
 
+async function persistScanProgress(
+  resume: BlobSnapshot | null,
+  deadlineMs?: number,
+): Promise<BlobSnapshot | null> {
+  const ids = catalogIds();
+  const scanned = await scanCatalog(resume, deadlineMs);
+  const latest = (await readBlobSnapshot(true)) || resume;
+  const merged = preferBetterSnapshot(latest, scanned, ids);
+  await writeBlobSnapshot(merged);
+  if (merged.complete) {
+    const snapshot = rankSnapshot(merged.products, "npay-scan", true);
+    memory = { at: Date.now(), snapshot };
+  }
+  return merged;
+}
+
+/** Continue an incomplete scan after the storefront response is sent. */
+export async function continueBadgeScan(): Promise<void> {
+  const { proxyUrl, proxySecret } = proxyConfig();
+  if (!proxyUrl || !proxySecret) return;
+  if (scanInflight) {
+    await scanInflight;
+    return;
+  }
+  scanInflight = (async () => {
+    const cached = await readBlobSnapshot(true);
+    if (cached?.complete) {
+      const ageMs = cached.updatedAt
+        ? Date.now() - Date.parse(cached.updatedAt)
+        : CACHE_MS;
+      if (Number.isFinite(ageMs) && ageMs < CACHE_MS) return cached;
+    }
+    return persistScanProgress(cached, CONTINUE_SCAN_MS);
+  })().finally(() => {
+    scanInflight = null;
+  });
+  await scanInflight;
+}
+
+export function badgeScanNeedsContinue(snapshot: ProductBadgeSnapshot): boolean {
+  return !snapshot.ready;
+}
+
 async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
   const { proxyUrl, proxySecret } = proxyConfig();
   if (!proxyUrl || !proxySecret) {
     const cached = await readBlobSnapshot();
     if (cached?.complete) {
       return rankSnapshot(cached.products, "blob-cache", true);
+    }
+    if (cached?.products && Object.keys(cached.products).length > 0) {
+      return rankSnapshot(cached.products, "blob-cache", false);
     }
     return emptySnapshot("unavailable");
   }
@@ -297,44 +306,16 @@ async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
 
   const cached = await readBlobSnapshot(true);
   if (cached?.products && Object.keys(cached.products).length > 0) {
-    // Never block the storefront on a 12s scan when Blob already has counts.
-    // A timed-out scan must not overwrite a complete snapshot.
-    if (!cached.complete) {
-      void scanCatalog(cached)
-        .then((scanned) => (scanned.complete ? writeBlobSnapshot(scanned) : undefined))
-        .catch(() => undefined);
-    } else {
-      const ageMs = cached.updatedAt ? Date.now() - Date.parse(cached.updatedAt) : CACHE_MS;
-      if (Number.isFinite(ageMs) && ageMs >= CACHE_MS) {
-        void scanCatalog(cached)
-          .then((scanned) => (scanned.complete ? writeBlobSnapshot(scanned) : undefined))
-          .catch(() => undefined);
-      }
-    }
     return rankSnapshot(cached.products, "blob-cache", Boolean(cached.complete));
   }
 
-  const scanned = await scanCatalog(cached);
-  if (scanned.complete) {
-    await writeBlobSnapshot(scanned);
+  const scanned = await persistScanProgress(cached);
+  if (scanned?.complete) {
     return rankSnapshot(scanned.products, "npay-scan", true);
   }
-  // Never replace a complete Blob snapshot with a timed-out partial scan.
-  if (cached?.complete && cached.products && Object.keys(cached.products).length > 0) {
-    return rankSnapshot(cached.products, "blob-cache", true);
+  if (scanned?.products && Object.keys(scanned.products).length > 0) {
+    return rankSnapshot(scanned.products, "blob-cache", false);
   }
-  if (cached?.products && Object.keys(cached.products).length > 0) {
-    const merged: BlobSnapshot = {
-      updatedAt: new Date().toISOString(),
-      complete: false,
-      cursor: Math.max(cached.cursor || 0, scanned.cursor || 0),
-      catalogSize: scanned.catalogSize || cached.catalogSize || 0,
-      products: { ...cached.products, ...scanned.products },
-    };
-    await writeBlobSnapshot(merged);
-    return rankSnapshot(merged.products, "blob-cache", false);
-  }
-  await writeBlobSnapshot(scanned);
   return emptySnapshot("npay-scan");
 }
 

@@ -1,0 +1,38 @@
+name: QA regression guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qa-regression-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: npm ci
+      - name: Install Barbour importer deps
+        run: python3 -m pip install curl_cffi
+      - name: Badge scan, homepage client, Barbour leaves
+        run: |
+          npm run test:badge-scan
+          npm run test:home-data
+          python3 tests/test_ba_accessory_classify.py
+          python3 scripts/catalog_qa_guard.py

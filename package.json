@@ -11,6 +11,8 @@
     "test:auth-session": "node --experimental-strip-types --test tests/auth-session-stability.test.ts",
     "test:storefront-session": "node tests/storefront-session-smoke.mjs",
     "test:npay-proxy": "node --experimental-strip-types --test tests/npay-proxy-fetch.test.ts",
+    "test:badge-scan": "node --experimental-strip-types --test tests/product-badge-scan.test.ts",
+    "test:home-data": "node --experimental-strip-types --test tests/home-data-client.test.ts",
     "mobile": "npm --prefix mobile start",
     "mobile:ios": "npm --prefix mobile run ios",
     "mobile:android": "npm --prefix mobile run android"
