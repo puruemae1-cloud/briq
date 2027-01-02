@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Nanum_Myeongjo, Outfit } from "next/font/google";
+import { AdminSessionBoot } from "@/components/AdminSessionBoot";
 import { BackToTop } from "@/components/BackToTop";
 import { BriqAnalytics } from "@/components/BriqAnalytics";
 import { JsonLd } from "@/components/JsonLd";
@@ -130,6 +131,7 @@ export default async function RootLayout({
           <main className="shell__main">{children}</main>
           <SiteFooter />
         </div>
+        <AdminSessionBoot />
         <BackToTop />
         <WelcomePopupGate />
         <NaverWcsScript />

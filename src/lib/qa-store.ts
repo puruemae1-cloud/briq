@@ -1,7 +1,6 @@
 "use client";
 
 import { create } from "zustand";
-import { ADMIN_PASSWORD, hashPassword } from "@/lib/auth-store";
 import { qaViewerHeaders } from "@/lib/qa-viewer-client";
 
 export type QaVisibility = "public" | "private";
@@ -83,7 +82,6 @@ export const useQaStore = create<QaState>()((set, get) => ({
 export function qaStaffHeaders(): HeadersInit {
   return {
     "Content-Type": "application/json",
-    "x-briq-staff": hashPassword(ADMIN_PASSWORD),
   };
 }
 
@@ -95,7 +93,11 @@ export async function refreshQa(
   const headers: HeadersInit = opts?.staff
     ? qaStaffHeaders()
     : qaViewerHeaders(opts?.email);
-  const res = await fetch(`/api/qa${query}`, { cache: "no-store", headers });
+  const res = await fetch(`/api/qa${query}`, {
+    cache: "no-store",
+    credentials: "include",
+    headers,
+  });
   if (!res.ok) return;
   const data = (await res.json()) as {
     ok?: boolean;

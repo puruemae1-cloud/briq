@@ -9,6 +9,7 @@ export function LoginForm() {
   const router = useRouter();
   const params = useSearchParams();
   const login = useAuthStore((s) => s.login);
+  const loginAdmin = useAuthStore((s) => s.loginAdmin);
   const ensureAdminSeeded = useAuthStore((s) => s.ensureAdminSeeded);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -18,14 +19,17 @@ export function LoginForm() {
     ensureAdminSeeded();
   }, [ensureAdminSeeded]);
 
-  function onSubmit(e: FormEvent) {
+  async function onSubmit(e: FormEvent) {
     e.preventDefault();
-    const result = login(email, password);
+    const normalized = email.trim().toLowerCase();
+    const result =
+      normalized === ADMIN_EMAIL
+        ? await loginAdmin(email, password)
+        : login(email, password);
     if (!result.ok) {
       setError(result.message);
       return;
     }
-    const normalized = email.trim().toLowerCase();
     const next =
       params.get("next") ||
       (normalized === ADMIN_EMAIL ? "/account/admin/orders" : "/account");

@@ -1,4 +1,4 @@
-/** Lightweight demo hash shared by the client login and the Q&A staff check. */
+/** Lightweight demo hash for local member login only. Admin auth is server-side. */
 export function hashPassword(password: string) {
   let h = 2166136261;
   for (let i = 0; i < password.length; i++) {
