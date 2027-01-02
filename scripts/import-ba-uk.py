@@ -10,6 +10,7 @@ copy and photos; this run refreshes their price, sizes, and stock.
   python3 scripts/import-ba-uk.py scrape
   python3 scripts/import-ba-uk.py images
   python3 scripts/import-ba-uk.py build
+  python3 scripts/import-ba-uk.py dogs
 """
 from __future__ import annotations
 
@@ -221,8 +222,18 @@ PAGES: list[tuple[str, list[str]]] = [
     ("/gb/accessories/care-kits", ["barbour-accessories", "ba-acc-wax-care"]),
     ("/gb/accessories/pin-badges", ["barbour-accessories", "ba-acc-pin-badges"]),
     ("/gb/dogs", ["barbour-accessories", "ba-dogs"]),
+    ("/gb/dogs/coats", ["barbour-accessories", "ba-dogs", "ba-dogs-coats"]),
+    ("/gb/dogs/bed-blankets", ["barbour-accessories", "ba-dogs", "ba-dogs-beds"]),
+    ("/gb/dogs/collars-harnesses", ["barbour-accessories", "ba-dogs", "ba-dogs-collars"]),
+    ("/gb/dogs/leads", ["barbour-accessories", "ba-dogs", "ba-dogs-leads"]),
+    ("/gb/dogs/toys", ["barbour-accessories", "ba-dogs", "ba-dogs-toys"]),
+    ("/gb/dogs/dog-accessories", ["barbour-accessories", "ba-dogs", "ba-dogs-accessories"]),
+    ("/gb/gifts/dogs", ["barbour-accessories", "ba-dogs", "ba-gifts", "ba-gifts-dogs"]),
+    ("/gb/all-sale/dogs", ["barbour-accessories", "ba-dogs"]),
     ("/gb/gifts", ["barbour-accessories", "ba-gifts"]),
 ]
+
+DOG_PAGES: list[tuple[str, list[str]]] = [row for row in PAGES if "/dogs" in row[0]]
 
 NAME_KO = list(intl.NAME_KO) + [
     ("Wellington Boots", "웰링턴 부츠"),
@@ -275,6 +286,22 @@ NAME_KO = list(intl.NAME_KO) + [
     ("Backpack", "백팩"),
     ("Tote", "토트"),
     ("Umbrella", "우산"),
+    ("Waxed Dog Coat", "왁스 도그 코트"),
+    ("Quilted Dog Coat", "퀼팅 도그 코트"),
+    ("Dog Coat", "도그 코트"),
+    ("Dog Jumper", "도그 점퍼"),
+    ("Dog Shirt", "도그 셔츠"),
+    ("Dog Bed", "도그 베드"),
+    ("Dog Blanket", "도그 블랭킷"),
+    ("Dog Collar", "도그 칼라"),
+    ("Dog Harness", "도그 하네스"),
+    ("Dog Lead", "도그 리드"),
+    ("Dog Toy", "도그 토이"),
+    ("Bandana", "반다나"),
+    ("Bow Tie", "보타이"),
+    ("Harness", "하네스"),
+    ("Collar", "칼라"),
+    ("Lead", "리드"),
     ("Boys'", "남아"),
     ("Girls'", "여아"),
     ("Children's", "키즈"),
@@ -372,9 +399,9 @@ def crawl_page(s, page: str) -> tuple[str | None, list[str]]:
     return cg, urls
 
 
-def crawl(s) -> dict:
+def crawl(s, pages: list[tuple[str, list[str]]] | None = None) -> dict:
     index: dict[str, dict] = {}
-    for page, tags in PAGES:
+    for page, tags in pages or PAGES:
         cg, urls = crawl_page(s, page)
         index[page] = {"cgid": cg, "urls": urls, "tags": tags}
         print(f"crawl {len(urls):4d} {cg or '-':40} {page}", flush=True)
@@ -384,6 +411,58 @@ def crawl(s) -> dict:
     INDEX.write_text(json.dumps(payload, indent=2))
     print(f"unique {len(urls)}", flush=True)
     return payload
+
+
+def is_dog_page(page: str) -> bool:
+    path = page.split("?", 1)[0]
+    return path == "/gb/dogs" or path.startswith("/gb/dogs/") or path.endswith("/dogs") or "/sale/dogs" in path
+
+
+def is_dog_product(url: str, hits: list[tuple[str, list[str]]], raw: dict | None) -> bool:
+    pages = [p for p, _ in hits]
+    if any(is_dog_page(p) for p in pages):
+        return True
+    name = clean_name((raw or {}).get("productName") or "").lower()
+    sku = sku_of(url)
+    if sku.startswith(("DCO", "DAC")) and any(
+        token in name
+        for token in (
+            "dog",
+            "harness",
+            "lead",
+            "collar",
+            "bandana",
+            "poop bag",
+        )
+    ):
+        return True
+    return False
+
+
+def dog_leaf(name: str, tags: list[str]) -> str:
+    n = name.lower()
+    preferred = next((t for t in tags if t.startswith("ba-dogs-")), None)
+    if "coat" in n or "jacket" in n or "jumper" in n or "shirt" in n or "gilet" in n:
+        return "ba-dogs-coats"
+    if "bed" in n or "blanket" in n or "mat" in n:
+        return "ba-dogs-beds"
+    if "collar" in n or "harness" in n:
+        return "ba-dogs-collars"
+    if "lead" in n or "leash" in n:
+        return "ba-dogs-leads"
+    if "toy" in n:
+        return "ba-dogs-toys"
+    return preferred or "ba-dogs-accessories"
+
+
+def listed_dog_products(products: list[dict]) -> list[dict]:
+    out = []
+    for product in products:
+        tags = product.get("baCollections") or product.get("tags") or []
+        sub = str(product.get("subcategory") or "")
+        if "ba-dogs" in tags or sub == "ba-dogs" or sub.startswith("ba-dogs-"):
+            out.append(product)
+    return out
 
 
 def scrape(s, urls: list[str]) -> None:
@@ -741,21 +820,13 @@ def classify(url: str, hits: list[tuple[str, list[str]]], raw: dict) -> tuple[st
             leaf = keyword_leaf(name, "kids")
             tags.append(leaf)
         return "luxury", leaf if leaf != "ba-kids" else "ba-kids", uniq(tags), gender
-    if any("/dogs" in p for p in pages):
+    if is_dog_product(url, hits, raw):
         tags.extend(["barbour-accessories", "ba-dogs"])
-        leaf = "ba-dogs-accessories"
-        if "coat" in n or "jacket" in n:
-            leaf = "ba-dogs-coats"
-        elif "bed" in n:
-            leaf = "ba-dogs-beds"
-        elif "collar" in n:
-            leaf = "ba-dogs-collars"
-        elif "lead" in n or "leash" in n:
-            leaf = "ba-dogs-leads"
-        elif "toy" in n:
-            leaf = "ba-dogs-toys"
+        if any("gifts/dogs" in p or p.startswith("/gb/gifts") for p in pages):
+            tags.extend(["ba-gifts", "ba-gifts-dogs"])
+        leaf = dog_leaf(name, tags)
         tags.append(leaf)
-        return "accessories", leaf, uniq(tags), gender
+        return "accessories", leaf, uniq(tags), "dogs"
     if is_shoe:
         leaf = next((t for t in tags if t.startswith("ba-shoes-") and t.count("-") >= 3), None) or shoe_leaf(name, gender)
         tags.extend(["barbour-shoes", "ba-shoes-men" if gender == "men" else "ba-shoes-women", leaf])
@@ -968,8 +1039,19 @@ def build_new(url: str, raw: dict, hits, cache: dict, now: str) -> dict | None:
                 "reverse": True,
             }
         )
-    chart_gender = "women" if gender == "women" else "men"
-    chart = intl.size_chart(size_labels, chart_gender) if gender != "kids" else intl.size_chart(size_labels, "men")
+    chart = None
+    if gender == "dogs":
+        if size_labels and size_labels not in (["ONE SIZE"], ["One Size"], ["OS"], ["원 사이즈"]):
+            chart = {
+                "id": "ba-dog-size-note",
+                "titleKo": "사이즈 안내",
+                "noteKo": "표시된 사이즈는 바버 영국 공식 반려견 사이즈입니다. 스타일에 따라 핏이 다를 수 있으니 반려견의 가슴둘레와 등길이를 재 공식 사이즈와 맞춰 주세요.",
+                "headers": ["사이즈"],
+                "rows": [[s] for s in size_labels],
+            }
+    else:
+        chart_gender = "women" if gender == "women" else "men"
+        chart = intl.size_chart(size_labels, chart_gender) if gender != "kids" else intl.size_chart(size_labels, "men")
     in_stock = any(ok for _, ok in sizes) or bool(raw.get("available"))
     pid = "ba-" + slug_of(url)
     sku = sku_of(url)
@@ -1017,7 +1099,7 @@ def build_new(url: str, raw: dict, hits, cache: dict, now: str) -> dict | None:
         "image": images[0],
         "images": images,
         "hoverImage": images[1] if len(images) > 1 else images[0],
-        "descriptionKo": desc_ko,
+        "descriptionKo": desc_ko if desc_ko.endswith("관부가세가 포함된 제품입니다.") else f"{desc_ko}\n관부가세가 포함된 제품입니다.",
         "featuresKo": features,
         "techSpecs": [
             {"labelKo": "브랜드", "valueKo": "바버 인터내셔널" if brand.endswith("International") else "바버"},
@@ -1037,6 +1119,8 @@ def build_new(url: str, raw: dict, hits, cache: dict, now: str) -> dict | None:
 
 def section_of(product: dict) -> str:
     tags = product.get("baCollections") or product.get("tags") or []
+    if "ba-dogs" in tags or str(product.get("subcategory") or "").startswith("ba-dogs"):
+        return "dogs"
     if "ba-kids" in tags or str(product.get("subcategory") or "").startswith("ba-kids") or product.get("subcategory") == "ba-shoes-kids":
         return "kids"
     if "ba-women" in tags or str(product.get("subcategory") or "").startswith("ba-women") or str(product.get("subcategory") or "").startswith("ba-shoes-women") or product.get("subcategory") == "ba-bags-women":
@@ -1060,6 +1144,7 @@ def build(cache: dict) -> list[dict]:
         "men": {"added": 0, "updated": 0, "hidden": 0},
         "women": {"added": 0, "updated": 0, "hidden": 0},
         "kids": {"added": 0, "updated": 0, "hidden": 0},
+        "dogs": {"added": 0, "updated": 0, "hidden": 0},
         "international": {"added": 0, "updated": 0, "hidden": 0},
         "footwear_added": 0,
     }
@@ -1111,7 +1196,7 @@ def build(cache: dict) -> list[dict]:
         stats[sec]["added"] += 1
         if product["category"] == "shoes":
             stats["footwear_added"] += 1
-        added = stats["men"]["added"] + stats["women"]["added"] + stats["kids"]["added"]
+        added = stats["men"]["added"] + stats["women"]["added"] + stats["kids"]["added"] + stats["dogs"]["added"]
         if added % 20 == 0:
             TR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2))
             print(f"build new {stats}", flush=True)
@@ -1137,13 +1222,125 @@ def build(cache: dict) -> list[dict]:
             print(" ", row, flush=True)
     REPORT.write_text(json.dumps({"stats": stats, "failures": failures, "count": len(products)}, indent=2))
     print(json.dumps(stats, indent=2), flush=True)
+    dogs = listed_dog_products(products)
+    if not dogs:
+        raise RuntimeError("Barbour dog range is empty after UK import; refusing to write ba-catalog.json")
     return products
+
+
+def build_dogs(cache: dict) -> tuple[list[dict], dict]:
+    """Merge the live dog range into the existing catalogue without touching other SKUs."""
+    payload = json.loads(INDEX.read_text())
+    index = payload["index"]
+    existing = json.loads(CATALOG.read_text())
+    existing_by_id = {p["id"]: p for p in existing}
+    existing_by_sku = {str(p.get("sku") or "").upper(): p for p in existing}
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    stats = {"found": 0, "added": 0, "updated": 0, "skipped": 0, "hidden": 0, "skip_reasons": []}
+    dog_urls: list[str] = []
+    for url in payload["urls"]:
+        raw_path = RAW / f"{sku_of(url)}.json"
+        raw = json.loads(raw_path.read_text()) if raw_path.exists() else None
+        hits = membership(url, index)
+        if is_dog_product(url, hits, raw):
+            dog_urls.append(url)
+        else:
+            stats["skipped"] += 1
+            stats["skip_reasons"].append(f"{sku_of(url)}: not a dog-range SKU")
+    stats["found"] = len(dog_urls)
+    if not dog_urls:
+        raise RuntimeError("Barbour dog crawl returned no products")
+    live_ids: set[str] = set()
+    failures: list[str] = []
+    merged = {p["id"]: p for p in existing}
+    for url in dog_urls:
+        sku = sku_of(url)
+        pid = "ba-" + slug_of(url)
+        raw_path = RAW / f"{sku}.json"
+        raw = json.loads(raw_path.read_text()) if raw_path.exists() else None
+        prev = existing_by_id.get(pid) or existing_by_sku.get(sku)
+        hits = membership(url, index)
+        if prev and raw:
+            refresh_existing(prev, raw, now)
+            category, sub, tags, _gender = classify(url, hits, raw)
+            prev["category"] = category
+            prev["subcategory"] = sub
+            prev["baCollections"] = tags
+            prev["tags"] = tags
+            desc = str(prev.get("descriptionKo") or "")
+            if "관부가세가 포함된 제품입니다." not in desc and "blog.naver.com" not in str(prev.get("sourceUrl") or ""):
+                prev["descriptionKo"] = f"{desc}\n관부가세가 포함된 제품입니다." if desc else "관부가세가 포함된 제품입니다."
+            merged[prev["id"]] = prev
+            live_ids.add(prev["id"])
+            stats["updated"] += 1
+            continue
+        if not raw:
+            failures.append(f"missing raw {sku}")
+            stats["skipped"] += 1
+            stats["skip_reasons"].append(f"{sku}: missing variation payload")
+            continue
+        try:
+            product = build_new(url, raw, hits, cache, now)
+        except Exception as exc:  # noqa: BLE001
+            failures.append(f"build {sku}: {exc}")
+            stats["skipped"] += 1
+            stats["skip_reasons"].append(f"{sku}: {exc}")
+            print(f"build fail {sku}: {exc}", flush=True)
+            continue
+        if not product:
+            failures.append(f"incomplete {sku}")
+            stats["skipped"] += 1
+            stats["skip_reasons"].append(f"{sku}: missing images or price")
+            continue
+        merged[product["id"]] = product
+        live_ids.add(product["id"])
+        stats["added"] += 1
+        if stats["added"] % 10 == 0:
+            TR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2))
+            print(f"dogs build {stats['added']}/{stats['found']}", flush=True)
+    for prev in existing:
+        tags = prev.get("baCollections") or prev.get("tags") or []
+        sub = str(prev.get("subcategory") or "")
+        is_dog = "ba-dogs" in tags or sub.startswith("ba-dogs")
+        if is_dog and prev["id"] not in live_ids:
+            mark_hidden(prev, now)
+            merged[prev["id"]] = prev
+            stats["hidden"] += 1
+    products = sorted(merged.values(), key=lambda p: p["id"])
+    TR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2))
+    dogs = listed_dog_products(products)
+    if not dogs:
+        raise RuntimeError("Barbour dog range is empty after dog import; refusing to write ba-catalog.json")
+    report = {"stats": stats, "failures": failures, "count": len(products), "dogs": len(dogs)}
+    REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False))
+    print(json.dumps(report, indent=2, ensure_ascii=False), flush=True)
+    return products, report
+
+
+def write_catalog(products: list[dict]) -> None:
+    CATALOG.write_text(json.dumps(products, ensure_ascii=False, separators=(",", ":")) + "\n")
+    print(f"wrote {len(products)} products", flush=True)
 
 
 def main() -> int:
     WORK.mkdir(parents=True, exist_ok=True)
+    RAW.mkdir(parents=True, exist_ok=True)
     step = sys.argv[1] if len(sys.argv) > 1 else "all"
+    dogs_only = step == "dogs" or step.startswith("dogs-")
     s = session()
+    if dogs_only:
+        if step in {"dogs", "dogs-crawl"} or not INDEX.exists():
+            crawl(s, DOG_PAGES)
+        payload = json.loads(INDEX.read_text())
+        if step in {"dogs", "dogs-scrape"}:
+            scrape(s, payload["urls"])
+        if step in {"dogs", "dogs-images"}:
+            download_images(payload["urls"])
+        if step in {"dogs", "dogs-build"}:
+            cache = json.loads(TR_CACHE.read_text()) if TR_CACHE.exists() else {}
+            products, _report = build_dogs(cache)
+            write_catalog(products)
+        return 0
     if step in {"all", "crawl"} or not INDEX.exists():
         crawl(s)
     payload = json.loads(INDEX.read_text())
@@ -1156,8 +1353,7 @@ def main() -> int:
         if TR_CACHE.exists():
             cache = json.loads(TR_CACHE.read_text())
         products = build(cache)
-        CATALOG.write_text(json.dumps(products, ensure_ascii=False, indent=2) + "\n")
-        print(f"wrote {len(products)} products", flush=True)
+        write_catalog(products)
     return 0
 
 
