@@ -10,9 +10,10 @@ import { isExcludedFromSignatureRail } from "@/lib/signature-rail-exclude";
 import { curateCollectionEdit } from "@/lib/collection-edit";
 import {
   assignHomepageCategoryRails,
+  homepageProductHasImage,
+  rotateHomepageSection,
   seoulRotationDay,
 } from "@/lib/homepage-rails";
-import { compareProductsByNewest } from "@/lib/product-sort";
 
 /**
  * Builds the homepage product cards from the full brand catalogues.
@@ -30,6 +31,8 @@ export type HomepageData = {
   flannels: Product[];
   signature: Product[];
   newItems: Product[];
+  /** Seoul rotation day these cards belong to (flips at 04:00 KST). */
+  rotationDay?: string;
   /** Deployment that built these cards (set by `/api/home-data`). */
   deployKey?: string;
 };
@@ -232,14 +235,21 @@ function pickFlannelsDiverse(pool: Product[], limit: number): Product[] {
  */
 function getFlannelsHomepageProducts(
   limit = FLANNELS_HOME_LIMIT,
+  rotationDay = seoulRotationDay(),
 ): Product[] {
   const pool = getHomepageCategoryProducts("luxury", "flannels");
   const byId = new Map(pool.map((p) => [p.id, p]));
   const featured = FLANNELS_HOME_FEATURED_IDS.map((id) => byId.get(id)).filter(
-    (p): p is Product => Boolean(p && isProductInStock(p)),
+    (p): p is Product =>
+      Boolean(p && isProductInStock(p) && homepageProductHasImage(p)),
   );
   if (featured.length > 0) {
-    return featured.slice(0, limit).map(toProductCardProduct);
+    return rotateHomepageSection(
+      featured,
+      Math.min(limit, featured.length),
+      rotationDay,
+      "flannels",
+    ).map(toProductCardProduct);
   }
   const scored = pool.filter(
     (p) => {
@@ -261,13 +271,17 @@ function getFlannelsHomepageProducts(
     return tb - ta;
   });
 
-  return pickFlannelsDiverse(scored, limit).map(toProductCardProduct);
+  const diverse = pickFlannelsDiverse(scored, Math.max(limit * 3, limit));
+  return rotateHomepageSection(diverse, limit, rotationDay, "flannels").map(
+    toProductCardProduct,
+  );
 }
 
 let memo: { rotationDay: string; data: HomepageData } | null = null;
 
-export function buildHomepageData(): HomepageData {
-  const rotationDay = seoulRotationDay();
+export function buildHomepageData(
+  rotationDay = seoulRotationDay(),
+): HomepageData {
   if (memo?.rotationDay === rotationDay) return memo.data;
 
   // Skip YS merge here — homepage soft-nav was waiting on the 14MB catalogue.
@@ -282,21 +296,39 @@ export function buildHomepageData(): HomepageData {
             )
           : getHomepageCategoryProducts(b.categoryId),
     }));
-  const rails = assignHomepageCategoryRails(categoryRails, 4);
-  const curated = curateCollectionEdit(getCollection100());
+  const rails = assignHomepageCategoryRails(categoryRails, 4, rotationDay);
+  const shownIds = new Set(
+    Object.values(rails).flatMap((list) => list.map((product) => product.id)),
+  );
+  const bicester = rotateHomepageSection(
+    getHomepageCategoryProducts("luxury", "bicester").filter(
+      (product) => !shownIds.has(product.id),
+    ),
+    24,
+    rotationDay,
+    "bicester",
+  );
+  for (const product of bicester) shownIds.add(product.id);
+  const flannels = getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT, rotationDay);
+  for (const product of flannels) shownIds.add(product.id);
+
+  const collectionPool = getCollection100().filter(
+    (product) =>
+      homepageProductHasImage(product) && !shownIds.has(product.id),
+  );
+  const curated = curateCollectionEdit(
+    collectionPool.length > 0 ? collectionPool : getCollection100(),
+  );
 
   const data: HomepageData = {
     rails: Object.fromEntries(
       Object.entries(rails).map(([id, list]) => [id, list.map(toProductCardProduct)]),
     ),
-    bicester: getHomepageCategoryProducts("luxury", "bicester")
-      .filter(isProductInStock)
-      .sort(compareProductsByNewest)
-      .slice(0, 24)
-      .map(toProductCardProduct),
-    flannels: getFlannelsHomepageProducts(FLANNELS_HOME_LIMIT),
+    bicester: bicester.map(toProductCardProduct),
+    flannels,
     signature: curated.signature.map(toProductCardProduct),
     newItems: curated.newItems.map(toProductCardProduct),
+    rotationDay,
   };
   memo = { rotationDay, data };
   return data;

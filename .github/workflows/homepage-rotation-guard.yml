@@ -1,0 +1,43 @@
+name: Homepage rotation guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/lib/homepage-rails.ts"
+      - "src/lib/homepage-feed.ts"
+      - "src/lib/homepage-data.ts"
+      - "src/app/page.tsx"
+      - "src/app/api/home-rotate/route.ts"
+      - "src/app/api/home-data/refresh/route.ts"
+      - "vercel.json"
+      - "scripts/check-homepage-rotation.py"
+      - ".github/workflows/homepage-rotation-guard.yml"
+  pull_request:
+    paths:
+      - "src/lib/homepage-rails.ts"
+      - "src/lib/homepage-feed.ts"
+      - "src/lib/homepage-data.ts"
+      - "src/app/page.tsx"
+      - "src/app/api/home-rotate/route.ts"
+      - "src/app/api/home-data/refresh/route.ts"
+      - "vercel.json"
+      - "scripts/check-homepage-rotation.py"
+      - ".github/workflows/homepage-rotation-guard.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: homepage-rotation-guard
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject a homepage that does not rotate at 04:00 KST
+        run: python3 scripts/check-homepage-rotation.py

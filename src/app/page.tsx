@@ -52,12 +52,13 @@ export default async function HomePage() {
   const heroFocal = bannerFocalForSrc(heroImage, "50% 50%");
 
   // Cross-rail brand exclusivity: a brand on 시그니처 cannot also fill 슈즈/악세서리 등.
-  // Watches rail is locked to Christopher Ward New Releases (+ HOME_FEATURED).
+  // Watches rail stays Christopher Ward New Releases, rotated daily at 04:00 KST.
   const {
     rails: railProducts,
     bicester: bicesterProducts = [],
     flannels: flannelsProducts = [],
     deployKey,
+    rotationDay,
   } = await getHomepageData();
 
   return (
@@ -99,6 +100,7 @@ export default async function HomePage() {
         className="lookbook"
         aria-label="Briq lookbook"
         data-cards-deploy={deployKey ?? "none"}
+        data-rotation-day={rotationDay ?? ""}
       >
         {homeLookBanners.map((banner) => {
           const products = banner.categoryId

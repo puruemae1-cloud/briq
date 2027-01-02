@@ -1,6 +1,7 @@
 import { revalidatePath, revalidateTag } from "next/cache";
 import { NextResponse } from "next/server";
 import { HOMEPAGE_DATA_TAG, HOMEPAGE_DEPLOY_KEY } from "@/lib/homepage-feed";
+import { seoulRotationDay } from "@/lib/homepage-rails";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -15,6 +16,7 @@ export async function GET() {
   if (!host) return NextResponse.json({ stale: false, skipped: "no host" });
 
   let builtWith: string | null = null;
+  let liveDay: string | null = null;
   try {
     const res = await fetch(`https://${host}/`, {
       cache: "no-store",
@@ -23,14 +25,21 @@ export async function GET() {
     });
     const html = await res.text();
     builtWith = html.match(/data-cards-deploy="([^"]*)"/)?.[1] ?? null;
+    liveDay = html.match(/data-rotation-day="([^"]*)"/)?.[1] ?? null;
   } catch (err) {
     console.error("[home-data/refresh] homepage fetch failed", err);
   }
-  if (builtWith === HOMEPAGE_DEPLOY_KEY) {
-    return NextResponse.json({ stale: false });
+  const rotationDay = seoulRotationDay();
+  if (builtWith === HOMEPAGE_DEPLOY_KEY && liveDay === rotationDay) {
+    return NextResponse.json({ stale: false, rotationDay });
   }
 
   revalidateTag(HOMEPAGE_DATA_TAG, { expire: 0 });
   revalidatePath("/");
-  return NextResponse.json({ stale: true, builtWith });
+  return NextResponse.json({
+    stale: true,
+    builtWith,
+    liveDay,
+    rotationDay,
+  });
 }

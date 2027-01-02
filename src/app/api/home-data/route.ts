@@ -12,7 +12,7 @@ export const maxDuration = 60;
 
 /**
  * Homepage product cards. Callers add `?v=<deployment>&day=<rotationDay>` so
- * each deploy and each 22:00 KST flip gets a fresh CDN / Data Cache entry.
+ * each deploy and each 04:00 KST flip gets a fresh CDN / Data Cache entry.
  *
  * Re-apply `toCardProduct` at the edge so a stale memo / older build cannot
  * ship fat PDP variants into Yeti HTML (Naver download-size).
@@ -32,7 +32,7 @@ export async function GET() {
     signature: built.signature.map(toCardProduct),
     newItems: built.newItems.map(toCardProduct),
     deployKey: HOMEPAGE_DEPLOY_KEY,
-    rotationDay,
+    rotationDay: built.rotationDay ?? rotationDay,
     dto: CARD_DTO_VERSION,
   };
   const maxAge = Math.min(300, secondsUntilNextSeoulRotation());
