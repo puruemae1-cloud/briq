@@ -1821,7 +1821,10 @@ export type SubcategoryId =
   | "of-women"
   | "of-men"
   | "herno"
-  | "hr-women";
+  | "hr-women"
+  | "hr-women-bags"
+  | "hr-women-shoes"
+  | "hr-women-accessories";
 
 /** Bottega Veneta men's bags leaves. */
 export const BV_MEN_BAG_LEAF_IDS: SubcategoryId[] = [
@@ -6016,6 +6019,9 @@ export const subcategoryGroups: Partial<Record<SubcategoryId, SubcategoryId[]>> 
   "hb-men": ["hb-men"],
   herno: ["hr-women"],
   "hr-women": ["hr-women"],
+  "hr-women-bags": ["hr-women-bags"],
+  "hr-women-shoes": ["hr-women-shoes"],
+  "hr-women-accessories": ["hr-women-accessories"],
   "fortnum-mason": ["fortnum-mason"],
   "office-shoes": ["of-women", "of-men"],
   "of-women": ["of-women"],
@@ -8128,6 +8134,18 @@ export const navCategories: NavCategory[] = [
     href: "/shop?category=bags",
     children: [
       {
+        id: "herno-bags",
+        labelKo: "에르노",
+        href: "/shop?category=bags&sub=hr-women-bags",
+        children: [
+          {
+            id: "hr-women-bags",
+            labelKo: "여성용",
+            href: "/shop?category=bags&sub=hr-women-bags",
+          },
+        ],
+      },
+      {
         id: "barbour-bags",
         labelKo: "바버",
         href: "/shop?category=bags&sub=barbour-bags",
@@ -8965,6 +8983,18 @@ export const navCategories: NavCategory[] = [
     labelKo: "슈즈",
     href: "/shop?category=shoes",
     children: [
+      {
+        id: "herno-shoes",
+        labelKo: "에르노",
+        href: "/shop?category=shoes&sub=hr-women-shoes",
+        children: [
+          {
+            id: "hr-women-shoes",
+            labelKo: "여성용",
+            href: "/shop?category=shoes&sub=hr-women-shoes",
+          },
+        ],
+      },
       {
         id: "office-shoes",
         labelKo: "오피스",
@@ -12270,6 +12300,18 @@ export const navCategories: NavCategory[] = [
                 navLeaf: true,
               },
             ],
+          },
+        ],
+      },
+      {
+        id: "herno-accessories",
+        labelKo: "에르노",
+        href: "/shop?category=accessories&sub=hr-women-accessories",
+        children: [
+          {
+            id: "hr-women-accessories",
+            labelKo: "여성용",
+            href: "/shop?category=accessories&sub=hr-women-accessories",
           },
         ],
       },

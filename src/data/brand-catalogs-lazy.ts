@@ -110,6 +110,7 @@ const BAGS_BRAND_KEYS: BrandCatalogKey[] = [
   "mb",
   "ms",
   "ba",
+  "hr",
 ];
 
 /** Brands with a shoes-only JSON slice (shoes PLPs must not parse full catalogues). */
@@ -130,6 +131,7 @@ const SHOES_BRAND_KEYS: BrandCatalogKey[] = [
   "fl",
   "of",
   "ba",
+  "hr",
 ];
 
 /** Wrap a loader so its output carries the extra site discount (cached once per key). */
@@ -346,6 +348,11 @@ const BAGS_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
       (product) => product.category === "bags",
     );
   },
+  hr: () => {
+    return readCatalogJson("hr/hr-catalog.json").filter(
+      (product) => product.category === "bags",
+    );
+  },
 };
 
 export function loadBrandBagsCatalog(key: BrandCatalogKey): Product[] {
@@ -417,6 +424,8 @@ const SHOES_LOADERS: Partial<Record<BrandCatalogKey, Loader>> = {
   },
   ba: () =>
     readCatalogJson("ba/ba-catalog.json").filter((p) => p.category === "shoes"),
+  hr: () =>
+    readCatalogJson("hr/hr-catalog.json").filter((p) => p.category === "shoes"),
 };
 
 export function loadBrandShoesCatalog(key: BrandCatalogKey): Product[] {

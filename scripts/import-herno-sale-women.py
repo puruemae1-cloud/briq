@@ -8,6 +8,7 @@ photos, and writes src/data/hr/hr-catalog.json.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
 import re
@@ -154,14 +155,95 @@ def html_to_text(value: str) -> str:
     return text.strip()
 
 
+FIBER_CODE = {
+    "WOR": "울",
+    "WO": "울",
+    "WV": "버진 울",
+    "WS": "캐시미어",
+    "WP": "알파카",
+    "WK": "캐멀",
+    "PL": "폴리에스터",
+    "PLR": "폴리에스터",
+    "PA": "폴리아미드",
+    "PAR": "폴리아미드",
+    "VI": "비스코스",
+    "EA": "엘라스테인",
+    "AF": "기타 섬유",
+    "MD": "모달",
+    "SEM": "실크",
+    "SE": "실크",
+    "CO": "코튼",
+    "AC": "아세테이트",
+    "PC": "아크릴",
+}
+FIBER_PREFIX = re.compile(r"^(?:\d+%\s*[A-Z]{1,4}\s*-\s*)+")
+
+
 def polish_ko(text: str, english_title: str) -> str:
     out = text or ""
     if re.search(r"lynx", english_title or "", re.I) or "링스" in out or "린스" in out or "란스" in out:
+        out = out.replace("란스 이펙트", "링스 이펙트")
         out = out.replace("린스 이펙트", "링스 이펙트")
         out = out.replace("란스 모피", "링스 모피")
         out = out.replace("린스 모피", "링스 모피")
+    out = out.replace("SOFIA", "소피아").replace("Sofia", "소피아")
+    out = out.replace("A-셰이프", "A라인").replace("A 셰이프", "A라인")
+    out = out.replace("폴리아마드", "폴리아미드")
     out = out.replace("트리밍 2", "장식 2").replace("트리밍", "장식")
+    out = out.replace("Herno", "에르노").replace("HERNO", "에르노")
+    out = out.replace(" & ", " ")
     return out
+
+
+def expand_fiber_codes(text: str) -> str:
+    raw = (text or "").strip()
+    if not raw or re.search(r"[가-힣]", raw):
+        return raw
+    if not re.search(r"\d+%\s*[A-Z]{1,4}", raw):
+        return raw
+    parts = [
+        f"{pct}% {FIBER_CODE.get(code, code)}"
+        for pct, code in re.findall(r"(\d+)%\s*([A-Z]{1,4})", raw)
+    ]
+    return "겉감: " + ", ".join(parts) if parts else raw
+
+
+def polish_material(text: str, english_title: str) -> str:
+    lines = []
+    for raw in (text or "").splitlines():
+        line = FIBER_PREFIX.sub("", raw).strip(" -")
+        line = polish_ko(line, english_title)
+        line = re.sub(r"안감\s*:", "안감:", line)
+        if line:
+            lines.append(line)
+    joined = "\n".join(lines)
+    if joined and not re.search(r"[가-힣]", joined):
+        return expand_fiber_codes(joined.replace("\n", " "))
+    return joined
+
+
+def listing_place(url: str) -> tuple[str, str, list[str]]:
+    path = url.lower()
+    if "/accessories/bags/" in path:
+        return "bags", "hr-women-bags", ["herno", "hr-women-bags", "women", "bags", "sale"]
+    if "/accessories/footwear/" in path:
+        return "shoes", "hr-women-shoes", ["herno", "hr-women-shoes", "women", "shoes", "sale"]
+    if "/accessories/" in path:
+        return (
+            "accessories",
+            "hr-women-accessories",
+            ["herno", "hr-women-accessories", "women", "accessories", "sale"],
+        )
+    return "luxury", "hr-women", ["herno", "hr-women", "women", "sale"]
+
+
+def size_slug(size: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", size.lower()).strip("-")
+    if slug:
+        return slug
+    if size.strip() in {"단일", "원 사이즈", "OS", "TU"}:
+        return "os"
+    return "size"
 
 
 def korean_material(raw: str) -> str:
@@ -226,10 +308,21 @@ def download_images(pid_slug: str, urls: list[str]) -> list[str]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--remaining", action="store_true")
+    args = parser.parse_args()
     report = json.loads(STORE_JSON.read_text())
-    products_in = report["products"]
-    if len(products_in) != 100:
-        raise SystemExit(f"expected 100 products, got {len(products_in)}")
+    products_in = report["remainingProducts"] if args.remaining else report["products"]
+    expected = 244 if args.remaining else 100
+    if len(products_in) != expected:
+        raise SystemExit(f"expected {expected} products, got {len(products_in)}")
+
+    existing = []
+    if args.remaining:
+        existing = json.loads(OUT_JSON.read_text())
+        if len(existing) != 100:
+            raise SystemExit(f"expected existing catalogue of 100, got {len(existing)}")
+        existing_ids = {item["id"] for item in existing}
 
     registered_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     catalog = []
@@ -238,7 +331,10 @@ def main() -> None:
     for index, row in enumerate(products_in, start=1):
         pid = row["pid"]
         slug = f"hr-{pid.lower()}"
-        print(f"[{index}/100] {pid}", flush=True)
+        print(f"[{index}/{expected}] {pid}", flush=True)
+        if args.remaining and slug in existing_ids:
+            failures.append({"pid": pid, "error": "already in first 100"})
+            continue
         try:
             en_html = cached_html(row["hernoUrl"], f"{pid}-en.html")
             ko_html = cached_html(f"https://www.herno.com/ko-kr/{pid}.html", f"{pid}-ko.html")
@@ -254,13 +350,14 @@ def main() -> None:
                 english_title,
             )
             desc = polish_ko(html_to_text(ko.get("longDescription") or ""), english_title)
-            material = polish_ko(
+            material = polish_material(
                 korean_material(ko.get("c_material") or ko.get("c_materialDescription") or ""),
                 english_title,
             )
             live_sizes = orderable_sizes(en)
             store_sizes = [str(size) for size in row["sizes"]]
-            sizes = [size for size in live_sizes if size in store_sizes] or live_sizes or store_sizes
+            live_set = set(live_sizes)
+            sizes = [size for size in store_sizes if not live_set or size in live_set] or store_sizes or live_sizes
             if not sizes:
                 raise RuntimeError("no in-stock sizes")
             urls = image_urls(en)[:10]
@@ -271,6 +368,11 @@ def main() -> None:
             compare = int(row["listPrice"])
             duty_included = float(row["gbpPrice"]) < 300
             duty_line = DUTY_INCLUDED if duty_included else DUTY_EXCLUDED
+            name_ko = polish_ko(name_ko, english_title)
+            if english_title.upper() == "SOFIA":
+                name_ko = "소피아"
+            if english_title.upper() == "CLEOFE":
+                name_ko = "클레오페"
             name_ko_full = f"{name_ko} {colour_ko}".strip()
             body_parts = [desc] if desc else [name_ko_full]
             body_parts.append(f"색상: {colour_ko}")
@@ -286,10 +388,9 @@ def main() -> None:
             key = color_key(colour_en)
             variants = []
             for size in sizes:
-                size_slug = re.sub(r"[^a-z0-9]+", "-", size.lower()).strip("-")
                 variants.append(
                     {
-                        "id": f"{slug}-{size_slug}",
+                        "id": f"{slug}-{size_slug(size)}",
                         "name": f"{english_title} — {size}",
                         "nameKo": f"{name_ko_full} — {size}",
                         "sku": f"{pid}-{size}",
@@ -307,6 +408,7 @@ def main() -> None:
                         "inStock": True,
                     }
                 )
+            category, subcategory, tags = listing_place(row["hernoUrl"])
             catalog.append(
                 {
                     "id": slug,
@@ -315,9 +417,9 @@ def main() -> None:
                     "brand": "에르노",
                     "price": stored,
                     "compareAtPrice": compare,
-                    "category": "luxury",
-                    "subcategory": "hr-women",
-                    "tags": ["herno", "hr-women", "women", "sale"],
+                    "category": category,
+                    "subcategory": subcategory,
+                    "tags": tags,
                     "descriptionKo": "\n".join(body_parts),
                     "featuresKo": features,
                     "image": images[0],
@@ -347,16 +449,24 @@ def main() -> None:
         raise SystemExit(f"{len(failures)} products failed; see {fail_path}")
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+    written = existing + catalog if args.remaining else catalog
+    if args.remaining:
+        before = json.dumps(existing, ensure_ascii=False, sort_keys=True)
+        after_first = json.dumps(written[:100], ensure_ascii=False, sort_keys=True)
+        if before != after_first:
+            raise SystemExit("refusing to rewrite the first 100 catalogue rows")
+    OUT_JSON.write_text(json.dumps(written, ensure_ascii=False, indent=2) + "\n")
     meta = {
         "count": len(catalog),
+        "total": len(written),
         "registeredAt": registered_at,
         "ids": [item["id"] for item in catalog],
         "dutyIncluded": sum(1 for row in products_in if float(row["gbpPrice"]) < 300),
         "dutyExcluded": sum(1 for row in products_in if float(row["gbpPrice"]) >= 300),
     }
-    (CACHE / "build-meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
-    print(f"wrote {OUT_JSON} ({len(catalog)} products) at {registered_at}")
+    meta_name = "remaining-meta.json" if args.remaining else "build-meta.json"
+    (CACHE / meta_name).write_text(json.dumps(meta, ensure_ascii=False, indent=2))
+    print(f"wrote {OUT_JSON} ({len(written)} products, added {len(catalog)}) at {registered_at}")
 
 
 if __name__ == "__main__":
