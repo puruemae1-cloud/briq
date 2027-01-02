@@ -2,6 +2,7 @@ import { get, put } from "@vercel/blob";
 import { loadAllBrandCatalogs } from "@/data/brand-catalogs-lazy";
 import { getYsCatalogProducts } from "@/data/ys/ys-catalog-lazy";
 import { toNaverProductId } from "@/lib/naverpay/order-xml";
+import { fetchNpayProxy } from "@/lib/npay-proxy-fetch";
 
 /** Roughly the top sellers shown with a purchase badge. */
 export const BESTSELLER_BADGE_LIMIT = 30;
@@ -9,7 +10,8 @@ export const BESTSELLER_BADGE_LIMIT = 30;
 const CACHE_MS = 5 * 60 * 1000;
 const BLOB_PATH = "badges/npay-summary.json";
 const SCAN_CONCURRENCY = 24;
-const SCAN_DEADLINE_MS = 45_000;
+const SCAN_DEADLINE_MS = 12_000;
+const PROXY_TIMEOUT_MS = 5_000;
 
 export type ProductBadgeStats = {
   buyerCount: number;
@@ -142,10 +144,11 @@ async function proxyGet(path: string): Promise<Response | null> {
   const { proxyUrl, proxySecret } = proxyConfig();
   if (!proxyUrl || !proxySecret) return null;
   try {
-    return await fetch(`${proxyUrl}${path}`, {
-      headers: { Authorization: `Bearer ${proxySecret}` },
-      cache: "no-store",
-    });
+    return await fetchNpayProxy(
+      `${proxyUrl}${path}`,
+      { headers: { Authorization: `Bearer ${proxySecret}` } },
+      PROXY_TIMEOUT_MS,
+    );
   } catch {
     return null;
   }
@@ -304,6 +307,9 @@ async function buildSnapshot(): Promise<ProductBadgeSnapshot> {
   const scanned = await scanCatalog(cached);
   await writeBlobSnapshot(scanned);
   if (!scanned.complete) {
+    if (cached?.products && Object.keys(cached.products).length > 0) {
+      return rankSnapshot(cached.products, "blob-cache", Boolean(cached.complete));
+    }
     return emptySnapshot("npay-scan");
   }
   return rankSnapshot(scanned.products, "npay-scan", true);

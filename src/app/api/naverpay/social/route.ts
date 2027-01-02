@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getProduct } from "@/data/products";
 import { toNaverProductId } from "@/lib/naverpay/order-xml";
+import { fetchNpayProxy } from "@/lib/npay-proxy-fetch";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -37,9 +38,8 @@ export async function GET(req: Request) {
   });
 
   try {
-    const res = await fetch(`${proxyUrl}/product?${query}`, {
+    const res = await fetchNpayProxy(`${proxyUrl}/product?${query}`, {
       headers: { Authorization: `Bearer ${proxySecret}` },
-      next: { revalidate: 300 },
     });
     if (!res.ok) {
       return NextResponse.json(
